@@ -1,0 +1,1 @@
+independent root congruences=7499970 dyadic patterns=98304 status=pass

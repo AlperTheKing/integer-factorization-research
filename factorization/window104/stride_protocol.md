@@ -1,0 +1,13 @@
+# Compressed progressions in the quadratic sieve
+
+Freeze fresh seeds 105337 and 105349, two ordinary balanced products at every width 72–104 per seed, PARI-certified prime labels. On each input retain the classical-scored Kleinjung factor base, polynomial family, interval and numeric acceptance threshold. For Q(i-disp), evaluate the following geometries.
+
+* Keep the half of indices with even Q, equivalently 8 | Q when kN = 1 mod 8 and A is odd. Use the complementary odd half as a same-footprint control.
+* Keep the quarter with 16 | Q, or the eighth with 32 | Q. These normally require two progressions rather than one.
+* For each favorable geometry compare painting only the progressions against painting the full native interval and then suppressing the omitted positions. Include independent classical, stock and modified-disabled references. Score checks and audit counters run separately from timing.
+
+The compressed mark for i = st+r and odd p uses the physical root u mod p. Set j=(r-u)/p mod s. Then t=(u+p j-r)/s lies in [0,p) except when the offset difference gives a negative representative, which is reduced modulo p. Preserve both roots of every split prime and the native treatment of multiplier primes, factors of A, tiny primes, powers of two and the magnitude threshold. Restore high-score positions to their original index before native evaluation and exact decomposition. One factorization consumes no labels or data from another. Compare averages of per-input medians after six rotated measurements, charge any fallback and verify both returned primes. Report work, cache costs and scalar host scope with wall and thread-CPU times.
+
+## Native decomposition in compressed coordinates
+
+The initial even-only path marked about 31% fewer positions than disabled MPQS but expanded candidates into the ordinary physical interval. Freeze an independent matched comparison on seeds 105353 and 105359. Include direct classical, same-kernel disabled, full-paint filtered even, expanded even, in-place even, expanded odd, in-place odd, and a hybrid using full native polynomials every second, fourth or eighth polynomial with even-only in-place marking on the rest. Reset cadence on each native retry. Compare additionally against full-paint even / full-every-four for exact counter reconciliation. Derive the original four-byte scan groups when clipping the compact survivor list. For the pure even/odd pairs require identical selected positions, candidates, factorization results and retry/fallback counts between strategies. Match all those counters for the fourth-polynomial hybrid as well. Use six rotated complete timings and independently warmed conditioning contexts. All modulus-specific setup is charged.

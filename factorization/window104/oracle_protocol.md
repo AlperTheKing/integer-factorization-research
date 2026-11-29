@@ -1,0 +1,19 @@
+# Fixed-trajectory spatial selection
+
+Freeze the published 132-product prime-power audit panel (seeds 105211 and 105223, 72–104 bits) and its original polynomial order, interval and exact eligible-row trace. Give each polynomial an integer slot budget of L/2, L/4 or L/8. Compare the following deterministic rules before examining their aggregate outcomes.
+
+* Keep the positions of smallest exact absolute polynomial value. Within one polynomial this is equivalent to sorting by |(A(i−disp)+B)²−kN|. Break exact ties by ascending physical index.
+* Keep the centred contiguous window of the same size in the physical interval, or split its slots equally between the two outer ends.
+* As a no-trimming control, replay all positions.
+
+For each rule, report all smooth and eligible single-cofactor positions, how many inputs give a verified factor by the original native stopping polynomial, and the number of inspected polynomials and positions up to the first split or censoring, whichever comes first. The cost of inspecting a polynomial is its whole selected window. Retain the number of solved cases beside every prefix count. Give seeded and pooled results. For a separate thought experiment give all hits and scans zero cost, restart the independent classical MPQS from scratch on each miss, and report the ratio of direct classical time to this optimistic time. This is conditional on the frozen horizon and fallback model. These replays do not measure the wall time of a complete production solver.
+
+Use the same exact-residual definition and square congruence reconstruction as the earlier audit. Verify full-window results against that audit. Check slot counts, ties and the proper divisor of each successful replay. Both input labels are reserved for validation and the mathematical sign-character cross-check.
+
+## Native geometry comparison
+
+Before reviewing the aggregate first-pass results, add the native solver's prespecified three placements at fractions 1/2, 1/4 and 1/8. Use full 64-position blocks. The centred placement starts at floor((L/64−W)/2) blocks for W=floor((L/64)/d). A single root window centred on the negative real root on odd polynomial ordinals and positive root on even ordinals rounds its block start to nearest, with ties rounded up and clipping at the interval edges. The twin-root policy assigns floor(W/2) blocks to the negative-root interval and the remainder to the positive-root interval; if the intervals overlap use one W-block interval centred on the midpoint of the two roots. For W=1 revert to the alternating single-root path. The validated 132 traces each used one multiplier attempt. Implement exact algebraic rounding and compare all starts and sizes against the double-precision formula on the full trace.
+
+## Within-batch deferred windows
+
+After the first experiment's censoring counts were known, freeze a complementary replay that always exposes every original position if needed. For batches of 1, 4, 16 and 64 consecutive native polynomials, examine the chosen half of each polynomial in order, then the remaining half of each in order before starting the next batch. Keep all independent and partial relations across phases and batches. Compare twin-root halves and physical left halves for all four batch sizes, and the full-interval replay. Charge the entire selected half-segment in which a gcd first splits N. Count both selected positions and polynomial visits, including a second visit when the complementary half is used. Count each first visit to a polynomial as one distinct polynomial. Splits should occur on all original inputs before exhausting the trace. Report both seeds, full input and method counts, and the empirical ratio of positions relative to full-interval and same-batch left-half controls. This idealized work count gives the retained relations and revisiting machinery for free.
