@@ -1,0 +1,9 @@
+policy	stage	inputs	total_polynomials	mean_wall_us	mean_cpu_us	reference_ratio	ci_low	ci_high
+first-polynomial	classical	33	33	242.447	242.562	1.0000	1.0000	1.0000
+first-polynomial	setup	33	33	12.227	12.337	19.8292	17.3287	22.2517
+first-polynomial	polynomials	33	33	13.191	13.299	18.3793	16.0442	20.6431
+first-polynomial	paint	33	33	14.727	14.836	16.4624	14.2955	18.5326
+unrestricted	classical	33	651	241.653	241.767	1.0000	1.0000	1.0000
+unrestricted	setup	33	651	12.234	12.350	19.7522	17.2722	22.0965
+unrestricted	polynomials	33	651	16.129	16.241	14.9821	13.4904	16.3348
+unrestricted	paint	33	651	48.690	48.801	4.9631	4.7986	5.1073

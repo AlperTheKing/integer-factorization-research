@@ -151,3 +151,7 @@ Three disjoint 132-input panels cover 72–104-bit balanced semiprimes from six 
 ## Smaller real and modular subsets of MPQS polynomials
 
 The full-service studies use four disjoint 132-input panels with two factors proved independently. Real interval policies compare centred, one-root and two-root windows with native table retuning, and an independent replication retains the complementary blocks. The modular studies select original indices where Q is divisible by 8, 16 or 32 and compare dense masked and genuinely compressed sieves. A separate holdout keeps the compact coordinates through exact evaluation, checks trajectory identity, and charges the costs of alternating full and compressed polynomials. [Real-window timings](window104/bench.md) · [Replay](window104/bench_replay.md) · [Modular protocols](window104/stride_protocol.md)
+
+## Complete lattice intervals and large-prime relations
+
+Use disjoint 33-input slices of two pre-existing public seeds for retrospective whole-interval reconstruction at 72–104 bits. Use 132 separately generated inputs from two additional seeds for the native anchored service. Include both a matched single-large-prime service and the modified native code with the extension switched off. Exact earliest-position witnesses, CRT verification, and timings of incomplete native prefixes are separate from end-to-end timings. [Public inputs and trace](allrelations104/trace.md) · [Working service protocol](allrelations104/service_protocol.md) · [Prefix measurement protocol](allrelations104/prefix_protocol.md)
