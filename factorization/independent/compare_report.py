@@ -5,6 +5,7 @@ from collections import defaultdict
 from pathlib import Path
 import random
 from statistics import mean,median
+from compare_roster import attestation,expected_methods,header,parse,raw_attestation,verify_loaded
 
 
 def read(path):
@@ -22,7 +23,7 @@ def ratio_interval(ref,values):
     return ratios[24],ratios[974]
 
 
-def run(manifest,raw,out):
+def run(manifest,raw,out,required=None):
     cases={r["n_hex"]:r for r in manifest}
     if len(cases)!=132 or len(manifest)!=132: raise ValueError("wrong panel size")
     keys={(int(r["panel"]),int(r["id"]),int(r["bits"])) for r in manifest}
@@ -43,6 +44,8 @@ def run(manifest,raw,out):
             raise ValueError("invalid empty/reference hit")
         obs[n,method][rep]=wall,cpu,hit,back
     methods=sorted({m for _,m in obs},key=lambda m:(m!="classical",m))
+    if required is not None and set(methods)!=required:
+        raise ValueError(f"raw methods differ from the frozen roster: missing={sorted(required-set(methods))} extra={sorted(set(methods)-required)}")
     if "classical" not in methods or "empty-native" not in methods or len(methods)<3:
         raise ValueError("missing common reference, routed control or candidate")
     if any(len(obs[n,m])!=6 for n in cases for m in methods):
@@ -75,5 +78,22 @@ def run(manifest,raw,out):
 if __name__=="__main__":
     ap=argparse.ArgumentParser(description=__doc__)
     for name in ("manifest","raw","out"): ap.add_argument(name,type=Path)
+    mode=ap.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--roster",type=Path)
+    mode.add_argument("--exploratory",action="store_true")
     a=ap.parse_args()
-    with a.out.open("w") as out: run(read(a.manifest),read(a.raw),out)
+    observed=raw_attestation(a.raw)
+    required=None
+    if a.roster:
+        rh,doc=parse(a.roster)
+        if observed!=attestation(rh,doc,"final"):
+            raise ValueError("raw attestation differs from final frozen roster and artifact digests")
+        verify_loaded(a.raw,doc)
+        required=expected_methods(doc)
+    elif observed!={"mode":"exploratory"}:
+        raise ValueError("expected an explicitly exploratory timed raw ledger")
+    # Validate before replacing any existing summary.
+    import io
+    buf=io.StringIO()
+    run(read(a.manifest),read(a.raw),buf,required)
+    a.out.write_text(header(observed)+"\n"+buf.getvalue())

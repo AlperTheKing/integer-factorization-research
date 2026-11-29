@@ -8,6 +8,7 @@ import random
 import sys
 from pathlib import Path
 from time import perf_counter_ns, process_time_ns
+from compare_roster import header,validate_files,hash_file
 
 U64=ctypes.c_uint64
 PAIR=U64*2
@@ -34,20 +35,26 @@ class Native:
         self.miss=bind(self.library,"comparison_miss",[U64,U64],U64)
 
 
-def load_candidate(kind,path,entry):
+def load_candidate(kind,path,entry,expected_hash=None):
     if kind=="native":
+        if expected_hash is not None and hash_file(path)!=expected_hash:
+            raise ValueError("native artifact changed before load")
         lib=ctypes.CDLL(str(path.resolve()))
         fun=bind(lib,entry,[U64,U64],U64)
         initialize=bind(lib,entry+"_init",[],None) if hasattr(lib,entry+"_init") else None
         clear=bind(lib,entry+"_clear",[],None) if hasattr(lib,entry+"_clear") else None
         return (lambda n:fun(n>>64,n&U64MAX)),initialize,clear
     if kind=="python":
+        source=path.read_bytes()
+        if expected_hash is not None and hashlib.sha256(source).hexdigest()!=expected_hash:
+            raise ValueError("Python artifact changed before load")
         modname="frozen_compare_"+hashlib.sha256(str(path.resolve()).encode()).hexdigest()[:12]
         spec=importlib.util.spec_from_file_location(modname,path)
         if spec is None or spec.loader is None: raise ValueError("invalid Python source")
         module=importlib.util.module_from_spec(spec)
         sys.modules[modname]=module
-        spec.loader.exec_module(module)
+        # Bind the executed source to its digest even if a timestamp-valid .pyc exists.
+        exec(compile(source,str(path),"exec"),module.__dict__)
         return getattr(module,entry),getattr(module,entry+"_init",None),getattr(module,entry+"_clear",None)
     raise ValueError("unsupported candidate language")
 
@@ -108,10 +115,24 @@ def main():
     ap.add_argument("reference",type=Path)
     ap.add_argument("manifest",type=Path)
     ap.add_argument("--candidate",nargs=4,metavar=("NAME","KIND","FILE","ENTRY"),action="append",default=[])
+    run_mode=ap.add_mutually_exclusive_group()
+    run_mode.add_argument("--roster",type=Path,help="frozen JSON roster for a final run")
+    run_mode.add_argument("--exploratory",action="store_true",help="time an explicitly non-final public comparison")
     ap.add_argument("--check-only",action="store_true",help="validate outputs once, without clocks")
     a=ap.parse_args()
     sys.dont_write_bytecode=True
+    if a.roster:
+        a.candidate,record=validate_files(a.roster,a.reference,a.candidate,
+                                          "check-only" if a.check_only else "final")
+    elif not (a.check_only or a.exploratory):
+        ap.error("timing requires --roster for the final run, or --exploratory for a public comparison")
+    else:
+        record={"mode":"check-only" if a.check_only else "exploratory"}
+    print(header(record))
+    frozen={c["name"]:c["sha256"] for c in record.get("candidates",[])}
     native=Native(a.reference)
+    if a.roster and hash_file(a.reference)!=record["reference_sha256"]:
+        raise ValueError("reference artifact changed during initialization")
     cases=read_cases(a.manifest,native,a.check_only)
     callbacks={"classical":None,"empty-native":lambda n:native.miss(n>>64,n&U64MAX)}
     if any(kind=="python" for _,kind,_,_ in a.candidate):
@@ -124,13 +145,15 @@ def main():
                 raise ValueError("invalid candidate name")
             path=Path(source)
             start=perf_counter_ns()
-            callbacks[name],initialize,clear=load_candidate(kind,path,entry)
+            callbacks[name],initialize,clear=load_candidate(kind,path,entry,frozen.get(name))
             elapsed=perf_counter_ns()-start
             start=perf_counter_ns()
             if initialize: initialize()
             init_ns=perf_counter_ns()-start
             if clear: cleanup.append(clear)
-            print(f"# candidate={name} source_sha256={hashlib.sha256(path.read_bytes()).hexdigest()} kind={kind} load_ns={elapsed} init_ns={init_ns}")
+            actual=hash_file(path)
+            if name in frozen and actual!=frozen[name]: raise ValueError(f"{name} changed during initialization")
+            print(f"# candidate={name} source_sha256={actual} kind={kind} load_ns={elapsed} init_ns={init_ns}")
         for name,callback in [("conditioner",None),*callbacks.items()]:
             start=perf_counter_ns()
             services[name]=Service(native,callback)
