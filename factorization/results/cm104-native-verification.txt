@@ -1,0 +1,8 @@
+check_cm
+1826 native calls; folded-only fixtures at every 65..104 bits for both seeds; {'1-O': 512, '1-T': 172, '2-O': 120, 'after saturation': 2, 'clean miss': 200, 'event 3': 458, 'event 4': 179, 'folded-only proper split': 177, 'global exceptional stage1': 54, 'partial infinity': 76, 'saturated miss': 3}
+
+check_minus2
+2745 native calls; additive CM-only fixtures at each width 65..104 and seed; {'1-O': 720, '2-O': 201, 'clean miss': 508, 'event 3': 786, 'event 4': 209, 'extended ordinary only vs short': 72, 'global exceptional stage1': 60, 'partial infinity': 183, 'psi only vs both controls': 166, 'saturated miss': 3}
+
+check_square
+764 calls to linked object; 3186 exact abscissas; 62 folded-pair inclusions; composite outcomes by stage {0: 59, 1: 202, 2: 43, 3: 392}

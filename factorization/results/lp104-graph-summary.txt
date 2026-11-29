@@ -1,0 +1,33 @@
+# Stock threshold, all inputs: numbers of polynomial batches and survivors at the END of the first successful polynomial.
+policy	inputs	scheduled_poly	scanned_all	unique_kept	full	one_lp	two_lp	more_lp	dependencies	first_dep_poly	first_split_poly	first_split_surv	first_split_poly_pct	faster_than_one
+stock	198	15853	109643	106077	19092	86985	0	0	3440	14464	14687	101122	92.645	0
+split-stock	198	15853	109643	106077	19092	86985	0	0	3440	14464	14687	101122	92.645	0
+one	198	15853	109643	106212	19122	87090	0	0	3490	14429	14654	100907	92.437	0
+two	198	15853	109643	106212	19122	87090	0	0	3490	14429	14654	100907	92.437	0
+unrestricted	198	15853	109643	106239	19122	87117	0	0	3490	14429	14654	100907	92.437	0
+# Stock threshold on matched subset: numbers of polynomial batches and survivors at the END of the first successful polynomial.
+policy	inputs	scheduled_poly	scanned_all	unique_kept	full	one_lp	two_lp	more_lp	dependencies	first_dep_poly	first_split_poly	first_split_surv	first_split_poly_pct	faster_than_one
+stock	33	2853	18014	17411	3096	14315	0	0	546	2632	2657	16686	93.130	0
+split-stock	33	2853	18014	17411	3096	14315	0	0	546	2632	2657	16686	93.130	0
+one	33	2853	18014	17439	3104	14335	0	0	557	2615	2646	16637	92.744	0
+two	33	2853	18014	17439	3104	14335	0	0	557	2615	2646	16637	92.744	0
+unrestricted	33	2853	18014	17439	3104	14335	0	0	557	2615	2646	16637	92.744	0
+# Relaxed threshold on matched subset: numbers of polynomial batches and survivors at the END of the first successful polynomial.
+policy	inputs	scheduled_poly	scanned_all	unique_kept	full	one_lp	two_lp	more_lp	dependencies	first_dep_poly	first_split_poly	first_split_surv	first_split_poly_pct	faster_than_one
+stock	33	2853	39586	17411	3096	14315	0	0	546	2632	2657	36662	93.130	0
+split-stock	33	2853	39586	17411	3096	14315	0	0	546	2632	2657	36662	93.130	0
+one	33	2853	39586	37580	3154	34426	0	0	2359	2167	2189	30036	76.726	0
+two	33	2853	39586	37580	3154	34426	0	0	2359	2167	2189	30036	76.726	0
+unrestricted	33	2853	39586	38381	3154	35227	0	0	2361	2167	2189	30036	76.726	0
+# Cost in scanned candidates includes rejected rows and duplicates at each completed batch.
+scan	policy	inputs	first_split_poly	first_split_surv	earlier_than_stock_policy_native_scan	poly_vs_stock	scanned_vs_stock
+stock	stock	33	2657	16686	0	1.0000	1.0000
+stock	split-stock	33	2657	16686	0	1.0000	1.0000
+stock	one	33	2646	16637	1	0.9959	0.9971
+stock	two	33	2646	16637	1	0.9959	0.9971
+stock	unrestricted	33	2646	16637	1	0.9959	0.9971
+relaxed	stock	33	2657	36662	0	1.0000	2.1972
+relaxed	split-stock	33	2657	36662	0	1.0000	2.1972
+relaxed	one	33	2189	30036	33	0.8239	1.8001
+relaxed	two	33	2189	30036	33	0.8239	1.8001
+relaxed	unrestricted	33	2189	30036	33	0.8239	1.8001

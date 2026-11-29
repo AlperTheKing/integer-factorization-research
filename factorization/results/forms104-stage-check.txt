@@ -1,0 +1,5 @@
+48960 small stage outcomes, 28264 proper splits, 640 seeded even-order subgroups with unproductive involution.
+Certified 88-bit positive fixture, split prime 3, exact order 54.
+Certified 104-bit positive fixture, split prime 3, exact order 64.
+Certified 100-bit positive fixture, split prime 3, exact order 74.
+Certified 99-bit positive fixture, split prime 3, exact order 98.

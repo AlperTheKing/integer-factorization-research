@@ -1,0 +1,8 @@
+# Disabled collector matched the stock stopping polynomial on all 198 inputs.
+# 660 additional method/input cells outside the archived trace have a checked proper divisor.
+cap	verified_cases	prefix_only_splits	first_polynomials_sum	eligible_prefix_rows_consumed
+0	198	0	14687	0
+256	198	0	14479	4754
+1024	198	0	13872	19131
+4096	198	21	11488	71882
+16384	198	109	6010	157156

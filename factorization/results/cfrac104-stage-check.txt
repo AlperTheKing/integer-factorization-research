@@ -1,0 +1,3 @@
+# GMP Montgomery and inverse-division checks 43232
+# exact signed convergents and modular numerators checked 49056
+# small inputs x modes 6144; proper factors 5186; mixed anchor pairs 605; mixed-ancestry dependencies 36094

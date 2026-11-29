@@ -1,0 +1,32 @@
+# verified 6 hashes, 1152 inputs, full products/exponents from certified probe, 3092 distinct prime factors, independent_GP=True
+# linear-2over7 eligible_inputs=116 observed_proper_splits=116
+# quadratic-zero eligible_inputs=123 observed_proper_splits=123
+# quadratic-Dickson eligible_inputs=122 observed_proper_splits=122
+# quadratic-trained eligible_inputs=128 observed_proper_splits=128
+# Assume complete free factorization on any eligible input, pay unchanged per-input six-sample median YAFU-size-KMPQS on all misses, and charge zero for these initial torus attempts.
+# The last two columns also choose the fastest of all twelve measured full methods in hindsight for each miss and each clock, using the same six-sample medians.
+clock	seed	population	inputs	attempted	union_hits	a32_hits	base_us	best_policy	best_us	union_paid_us	base/union	best/union	a32_paid_us	base/a32	best/a32	union_best_per_miss_us	best_fixed/union_best_per_miss
+wall	104207	uniform	192	89	30	21	88.636	small-factor-aware	62.049	77.002	1.1511	0.8058	81.885	1.0824	0.7578	36.507	1.6996
+wall	104207	three-prime	192	192	59	27	108.690	Edwards-default-KMPQS	99.418	92.627	1.1734	1.0733	102.854	1.0567	0.9666	64.481	1.5418
+wall	104207	pooled	384	281	89	48	98.663	small-factor-aware	84.914	84.815	1.1633	1.0012	92.370	1.0681	0.9193	50.494	1.6816
+wall	104221	uniform	192	88	35	23	83.953	small-factor-aware	57.655	78.878	1.0643	0.7309	80.682	1.0405	0.7146	36.729	1.5697
+wall	104221	three-prime	192	192	34	13	136.749	small-factor-aware	135.074	124.962	1.0943	1.0809	133.812	1.0220	1.0094	90.169	1.4980
+wall	104221	pooled	384	280	69	36	110.351	small-factor-aware	96.364	101.920	1.0827	0.9455	107.247	1.0289	0.8985	63.449	1.5188
+wall	104239	uniform	192	95	35	23	101.546	width-prefix	74.705	96.724	1.0499	0.7724	98.429	1.0317	0.7590	48.681	1.5346
+wall	104239	three-prime	192	192	50	21	160.736	Edwards-default-KMPQS	154.066	140.725	1.1422	1.0948	151.356	1.0620	1.0179	95.205	1.6182
+wall	104239	pooled	384	287	85	44	131.141	small-factor-aware	118.764	118.724	1.1046	1.0003	124.893	1.0500	0.9509	71.943	1.6508
+wall	all	uniform	576	272	100	67	91.378	width-prefix	65.134	84.201	1.0852	0.7736	86.999	1.0503	0.7487	40.639	1.6027
+wall	all	three-prime	576	576	143	61	135.392	Edwards-default-KMPQS	132.601	119.438	1.1336	1.1102	129.341	1.0468	1.0252	83.285	1.5921
+wall	all	pooled	1152	848	243	128	113.385	small-factor-aware	100.014	101.820	1.1136	0.9823	108.170	1.0482	0.9246	61.962	1.6141
+cpu	104207	uniform	192	89	30	21	88.749	small-factor-aware	62.147	77.098	1.1511	0.8061	81.986	1.0825	0.7580	36.603	1.6979
+cpu	104207	three-prime	192	192	59	27	108.802	Edwards-default-KMPQS	99.511	92.705	1.1736	1.0734	102.951	1.0568	0.9666	64.547	1.5417
+cpu	104207	pooled	384	281	89	48	98.776	small-factor-aware	85.020	84.902	1.1634	1.0014	92.469	1.0682	0.9194	50.575	1.6811
+cpu	104221	uniform	192	88	35	23	84.057	small-factor-aware	57.764	78.962	1.0645	0.7316	80.773	1.0407	0.7151	36.803	1.5696
+cpu	104221	three-prime	192	192	34	13	136.858	small-factor-aware	135.158	125.051	1.0944	1.0808	133.913	1.0220	1.0093	90.263	1.4974
+cpu	104221	pooled	384	280	69	36	110.457	small-factor-aware	96.461	102.006	1.0829	0.9456	107.343	1.0290	0.8986	63.533	1.5183
+cpu	104239	uniform	192	95	35	23	101.645	width-prefix	74.821	96.802	1.0500	0.7729	98.515	1.0318	0.7595	48.780	1.5338
+cpu	104239	three-prime	192	192	50	21	160.769	Edwards-default-KMPQS	154.143	140.728	1.1424	1.0953	151.377	1.0620	1.0183	95.288	1.6176
+cpu	104239	pooled	384	287	85	44	131.207	small-factor-aware	118.878	118.765	1.1048	1.0010	124.946	1.0501	0.9514	72.034	1.6503
+cpu	all	uniform	576	272	100	67	91.484	width-prefix	65.250	84.287	1.0854	0.7741	87.091	1.0504	0.7492	40.729	1.6021
+cpu	all	three-prime	576	576	143	61	135.476	Edwards-default-KMPQS	132.696	119.495	1.1337	1.1105	129.413	1.0468	1.0254	83.366	1.5917
+cpu	all	pooled	1152	848	243	128	113.480	small-factor-aware	100.120	101.891	1.1137	0.9826	108.252	1.0483	0.9249	62.047	1.6136

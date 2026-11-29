@@ -1,0 +1,46 @@
+Verified 288 certified factorizations; benchmark SHA-256 015c8ed2370c16b03c9082d2e395189bddea57465c8c27911bb6d2f74c440039
+Times in microseconds. One standalone wall observation per input and mode/budget; direct-KMPQS is the median of six end-to-end wall observations on the same original input.
+population	inputs	eligible	base_splits	mean_cached_base_us	mean_plain_base_us	mean_direct_eligible_us
+uniform	96	46	0	1.951	6.831	133.501
+three-prime	96	96	0	1.728	5.913	219.373
+two-prime	96	96	0	1.820	5.826	250.740
+Standalone search includes collector reset. Counts are totals across eligible inputs; matched-direct on hits is descriptive and includes complete factorization.
+saved_budget_us is total direct time on hits divided by all eligible inputs, giving every success free completion and charging the direct fallback on misses.
+population	mode	cap	eligible	splits	hit_pct	mean_search_us	mean_cached_plus_search_us	direct_on_hits_us	saved_budget_us	draws	progressions	candidates	full	partial	duplicates	pairs	dependencies	capacity_drops
+uniform	original	1	46	0	0.00	32.588	34.538	-	0.000	46	736	1113	116	505	38	2	0	0
+uniform	centered	1	46	0	0.00	31.660	33.611	-	0.000	46	736	1123	117	511	38	3	0	0
+uniform	strip	1	46	0	0.00	34.418	36.369	-	0.000	46	736	1329	122	575	44	3	0	0
+uniform	valuation	1	46	0	0.00	119.088	121.039	-	0.000	46	736	377568	254	3782	458	111	0	0
+uniform	original	8	46	4	8.70	159.444	161.394	45.317	3.941	365	5805	9198	1097	4106	428	156	10	0
+uniform	centered	8	46	3	6.52	157.304	159.255	37.826	2.467	364	5808	9171	1091	4115	423	148	5	0
+uniform	strip	8	46	5	10.87	180.286	182.237	50.808	5.523	363	5772	10540	1059	4503	456	196	9	0
+uniform	valuation	8	46	18	39.13	633.592	635.543	61.795	24.181	307	4759	2441367	963	15442	2274	944	37	0
+three-prime	original	1	96	0	0.00	29.100	30.828	-	0.000	96	1536	2411	161	887	82	1	0	0
+three-prime	centered	1	96	0	0.00	29.054	30.782	-	0.000	96	1536	2436	162	906	81	3	0	0
+three-prime	strip	1	96	0	0.00	30.846	32.574	-	0.000	96	1536	2889	164	1031	90	9	0	0
+three-prime	valuation	1	96	0	0.00	97.796	99.524	-	0.000	96	1536	787968	264	4317	538	67	0	0
+three-prime	original	8	96	1	1.04	132.446	134.174	48.812	0.508	767	12259	18979	1329	6875	756	210	1	0
+three-prime	centered	8	96	1	1.04	130.308	132.036	48.812	0.508	767	12257	18931	1318	6921	761	215	1	0
+three-prime	strip	8	96	2	2.08	149.409	151.137	73.594	1.533	764	12210	22097	1294	7650	871	261	2	0
+three-prime	valuation	8	96	25	26.04	621.553	623.281	72.479	18.875	711	11143	5716359	1404	24727	4015	1435	36	0
+two-prime	original	1	96	0	0.00	27.647	29.467	-	0.000	96	1536	2442	138	766	50	3	0	0
+two-prime	centered	1	96	0	0.00	27.445	29.265	-	0.000	96	1536	2432	132	769	51	3	0	0
+two-prime	strip	1	96	0	0.00	29.409	31.229	-	0.000	96	1536	2818	129	834	57	4	0	0
+two-prime	valuation	1	96	0	0.00	91.892	93.712	-	0.000	96	1536	787968	192	3468	368	38	0	0
+two-prime	original	8	96	0	0.00	121.487	123.307	-	0.000	768	12288	19327	976	6289	636	171	0	0
+two-prime	centered	8	96	0	0.00	119.378	121.198	-	0.000	768	12288	19305	969	6306	654	166	0	0
+two-prime	strip	8	96	0	0.00	135.443	137.263	-	0.000	768	12288	22655	944	6818	730	192	0	0
+two-prime	valuation	8	96	15	15.62	600.325	602.145	76.473	11.949	736	11660	5981580	1093	22428	3736	1174	26	0
+two-prime	original	64	96	43	44.79	667.721	669.541	102.545	45.931	4723	75272	116947	3705	29759	8007	1714	82	0
+two-prime	centered	64	96	42	43.75	659.949	661.769	100.882	44.136	4731	75403	116817	3718	29847	8127	1704	87	0
+two-prime	strip	64	96	42	43.75	751.063	752.884	105.756	46.268	4740	75499	135973	3437	31064	8516	1799	86	0
+two-prime	valuation	64	96	52	54.17	2850.938	2852.758	120.345	65.187	3843	61052	31319676	2408	55410	18336	3041	94	0
+Optimistic finite-corpus diagnostic: free complete answer on any observed split from any of the four paths; unchanged direct service on all other inputs.
+population	cap	inputs	union_splits	direct_us	remaining_us	direct/remaining
+uniform	1	96	0	75.787	75.787	1.000
+uniform	8	96	18	75.787	64.200	1.180
+three-prime	1	96	0	219.373	219.373	1.000
+three-prime	8	96	25	219.373	200.499	1.094
+two-prime	1	96	0	250.740	250.740	1.000
+two-prime	8	96	15	250.740	238.791	1.050
+two-prime	64	96	52	250.740	185.553	1.351

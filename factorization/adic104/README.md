@@ -1,0 +1,17 @@
+# Which MPQS costs would have to change for a tenfold speedup?
+
+Across 396 distinct balanced 72–104-bit semiprimes, the prime-power and partial-relation experiments produced no reproducible tenfold end-to-end improvement. Each of the three panels contained 132 independently generated inputs. Solvers received only the composite, and the complete comparisons verified both prime factors. The prefix experiment reused the first panel and measured the cost of a deliberately incomplete calculation. Times below are single-thread wall times on the local arm64 machine. Each comparison uses its own simultaneous experiment's controls. [Prime-power protocol](bench_protocol.md) · [Partial-relation protocol](paired_protocol.md) · [Prefix protocol](prefix_protocol.md)
+
+| Panel and change | Complete factorization, µs | Same kernel, change disabled, µs | Independent classical MPQS, µs |
+|---|---:|---:|---:|
+| Prime powers, dyadic only | 242.56 | 243.86 | 247.61 |
+| Prime powers, odd and dyadic combined | 288.31 | 243.86 | 247.61 |
+| Root-feedback replication, eight residuals and eight-bit credit | 248.17 | 235.77 | 245.67 |
+
+The dyadic-only time ratio with the feature disabled versus enabled was 1.005× with a pointwise paired 95% interval of 0.997–1.014×. The same prime-power panel measured untouched stock Kleinjung MPQS at 300.68 µs, PARI at 705.03 µs and FLINT at 1,373.15 µs. The first root-feedback panel exposed a real selection effect. Of 1,646 extra candidates, 1,608 closed a partial-relation pair. Charging maintenance of the cache and modular-root work erased the benefit. A separate replication improved the arithmetic and corrected an asymmetry in the warmup. The fastest active replication setting still took 5.3% longer than its matched disabled kernel. [Prime-power timings](bench.md) · [Learned roots, controls and replication](paired.md)
+
+## How early could the fixed sieve have stopped?
+
+We independently tested all 34,006,528 polynomial positions on the prime-power panel. Treating each residual smaller than 2²⁰ and larger than the largest base prime as a single label, or accepting a fully smooth value, gave 333,843 eligible positions. Two independent computations determined the earliest nontrivial factor-producing dependency in each input's ordered polynomial sequence. They agreed for all 132 inputs. With no per-polynomial limits on usable positions, reaching those indices required 5,490 polynomials in total. The same elimination applied to the ordinary candidate selection required 8,258. Changing the factor base, polynomial sequence, relation type or permitted residuals can change both numbers. [Enumeration and independent algebraic check](oracle.md)
+
+Giving a diagnostic the earliest stopping index for free, then running the unmodified setup, polynomial generator and sieve through that index, cost 83.668 µs. The complete classical reference took 233.742 µs in that experiment. Its 10× budget is 23.374 µs, of which setup and polynomial generation already consume 19.046 µs. At those measured costs, 4.328 µs remain for both marking the sieve and finding the answer. The existing marking stage alone consumed an estimated 64.622 µs, the difference of the two measured prefix means. The optimistic ratio with marking retained was 2.794×. It applies to this prescribed computation and selected cohort. All clocks, width strata and independently checked stopping indices are available. [Prefix timings and scope](prefix.md) · [Byte-level GMP checks](native_notes.md)

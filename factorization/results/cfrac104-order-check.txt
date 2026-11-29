@@ -1,0 +1,13 @@
+# Exact quadratic-order norms, integer convergents, direct trial valuations, signed square dependencies
+fixture_inputs	16	total_distinct_inputs	60	families	7	cases	235	scored_multipliers	1,3,5,7,11,13,15,17,19,21,23,29,31
+native_positive_witnesses	122
+accepted	58333
+negative	113
+positive	122
+ramified_constant	369
+ramified_quadratic	2509
+split_linear	10735
+two_roots_0	1571
+two_roots_1	4131
+two_roots_2	913
+values	3189806

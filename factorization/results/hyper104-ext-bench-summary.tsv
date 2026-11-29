@@ -1,0 +1,290 @@
+# Complete wall/CPU in µs, equal-weight means of input medians; 1782 bounded decisions + 594 phase transitions checked.
+group	policy	inputs	stage_hits	second	wall_us	cpu_us	direct_over_method	survivors	roots	blocks
+all	classical-MPQS	198	0	0	249.726	249.749	1.0000	0	0	0
+all	stock-MPQS	198	0	0	317.122	317.098	0.7875	0	0	0
+all	FLINT	198	0	0	1456.449	1455.410	0.1715	0	0	0
+all	PARI	198	0	0	714.770	714.469	0.3494	0	0	0
+all	short-wheel	198	66	0	177.262	177.351	1.4088	276007	30086	0
+all	short-stride	198	66	0	165.024	165.112	1.5133	469	309	17694
+all	long-stride	198	132	0	320.529	320.414	0.7791	67738	39645	2944791
+all	long-local-index	198	132	0	121.136	121.184	2.0615	804188	804188	61249
+all	long-periodic	198	132	0	118.365	118.381	2.1098	826023	826023	250450
+all	long-extra	198	132	0	99.029	99.112	2.5218	207233	207233	250450
+all	short-then-local-index	198	132	132	111.147	111.233	2.2468	580479	580319	61429
+all	short-then-periodic	198	132	132	110.687	110.758	2.2561	619213	619053	204926
+all	short-then-extra	198	132	132	97.118	97.226	2.5714	155924	155764	204926
+# paired	all	long-periodic	long-extra	1.1953	1.1624	1.2385
+# paired	all	long-local-index	long-extra	1.2232	1.1862	1.2748
+# paired	all	short-then-periodic	short-then-extra	1.1397	1.1125	1.1757
+# paired	all	short-then-local-index	short-then-extra	1.1445	1.1165	1.1799
+# paired	all	long-local-index	short-then-local-index	1.0899	1.0612	1.1311
+# paired	all	long-periodic	short-then-periodic	1.0694	1.0441	1.1052
+# paired	all	long-extra	short-then-extra	1.0197	1.0031	1.0414
+# paired	all	long-stride	long-extra	3.2367	2.7855	3.8491
+# paired	all	classical-MPQS	long-extra	2.5218	2.0839	3.1595
+# paired	all	classical-MPQS	short-then-extra	2.5714	2.1164	3.2701
+# paired	all	short-stride	short-then-extra	1.6992	1.4278	2.0859
+all-104971	classical-MPQS	99	0	0	250.871	250.872	1.0000	0	0	0
+all-104971	stock-MPQS	99	0	0	324.073	323.943	0.7741	0	0	0
+all-104971	FLINT	99	0	0	1455.130	1454.266	0.1724	0	0	0
+all-104971	PARI	99	0	0	707.173	706.893	0.3548	0	0	0
+all-104971	short-wheel	99	33	0	179.815	179.888	1.3952	140241	14983	0
+all-104971	short-stride	99	33	0	167.218	167.329	1.5003	241	155	8939
+all-104971	long-stride	99	66	0	330.205	330.001	0.7597	33565	18828	1506455
+all-104971	long-local-index	99	66	0	122.730	122.792	2.0441	388193	388193	29656
+all-104971	long-periodic	99	66	0	120.650	120.631	2.0793	404990	404990	123505
+all-104971	long-extra	99	66	0	100.974	101.081	2.4845	101521	101521	123505
+all-104971	short-then-local-index	99	66	66	112.552	112.614	2.2289	269781	269695	29202
+all-104971	short-then-periodic	99	66	66	112.594	112.665	2.2281	301970	301884	100475
+all-104971	short-then-extra	99	66	66	99.927	100.035	2.5105	76045	75959	100475
+# paired	all-104971	long-periodic	long-extra	1.1949	1.1512	1.2564
+# paired	all-104971	long-local-index	long-extra	1.2155	1.1707	1.2803
+# paired	all-104971	short-then-periodic	short-then-extra	1.1268	1.0870	1.1763
+# paired	all-104971	short-then-local-index	short-then-extra	1.1263	1.0932	1.1743
+# paired	all-104971	long-local-index	short-then-local-index	1.0904	1.0476	1.1574
+# paired	all-104971	long-periodic	short-then-periodic	1.0715	1.0371	1.1228
+# paired	all-104971	long-extra	short-then-extra	1.0105	0.9865	1.0398
+# paired	all-104971	long-stride	long-extra	3.2702	2.7455	4.0150
+# paired	all-104971	classical-MPQS	long-extra	2.4845	1.9457	3.3722
+# paired	all-104971	classical-MPQS	short-then-extra	2.5105	1.9303	3.4658
+# paired	all-104971	short-stride	short-then-extra	1.6734	1.3524	2.2006
+all-104981	classical-MPQS	99	0	0	248.581	248.626	1.0000	0	0	0
+all-104981	stock-MPQS	99	0	0	310.171	310.254	0.8014	0	0	0
+all-104981	FLINT	99	0	0	1457.767	1456.554	0.1705	0	0	0
+all-104981	PARI	99	0	0	722.367	722.044	0.3441	0	0	0
+all-104981	short-wheel	99	33	0	174.709	174.815	1.4228	135766	15103	0
+all-104981	short-stride	99	33	0	162.829	162.895	1.5266	228	154	8755
+all-104981	long-stride	99	66	0	310.854	310.827	0.7997	34173	20817	1438336
+all-104981	long-local-index	99	66	0	119.542	119.576	2.0794	415995	415995	31593
+all-104981	long-periodic	99	66	0	116.080	116.131	2.1415	421033	421033	126945
+all-104981	long-extra	99	66	0	97.084	97.144	2.5605	105712	105712	126945
+all-104981	short-then-local-index	99	66	66	109.743	109.852	2.2651	310698	310624	32227
+all-104981	short-then-periodic	99	66	66	108.781	108.852	2.2852	317243	317169	104451
+all-104981	short-then-extra	99	66	66	94.309	94.417	2.6358	79879	79805	104451
+# paired	all-104981	long-periodic	long-extra	1.1957	1.1491	1.2578
+# paired	all-104981	long-local-index	long-extra	1.2313	1.1783	1.3159
+# paired	all-104981	short-then-periodic	short-then-extra	1.1535	1.1169	1.2040
+# paired	all-104981	short-then-local-index	short-then-extra	1.1637	1.1178	1.2273
+# paired	all-104981	long-local-index	short-then-local-index	1.0893	1.0491	1.1427
+# paired	all-104981	long-periodic	short-then-periodic	1.0671	1.0287	1.1220
+# paired	all-104981	long-extra	short-then-extra	1.0294	1.0065	1.0591
+# paired	all-104981	long-stride	long-extra	3.2019	2.5635	4.0219
+# paired	all-104981	classical-MPQS	long-extra	2.5605	1.9785	3.4378
+# paired	all-104981	classical-MPQS	short-then-extra	2.6358	2.0128	3.5945
+# paired	all-104981	short-stride	short-then-extra	1.7266	1.3977	2.2599
+ordinary	classical-MPQS	66	0	0	245.084	244.980	1.0000	0	0	0
+ordinary	stock-MPQS	66	0	0	315.855	315.715	0.7759	0	0	0
+ordinary	FLINT	66	0	0	1407.654	1406.893	0.1741	0	0	0
+ordinary	PARI	66	0	0	712.439	712.100	0.3440	0	0	0
+ordinary	short-wheel	66	0	0	259.976	260.083	0.9427	130518	13541	0
+ordinary	short-stride	66	0	0	242.934	243.044	1.0088	196	110	8340
+ordinary	long-stride	66	0	0	752.711	752.405	0.3256	48935	27790	2129940
+ordinary	long-local-index	66	0	0	292.839	292.768	0.8369	398949	398949	29837
+ordinary	long-periodic	66	0	0	287.426	287.267	0.8527	398949	398949	118816
+ordinary	long-extra	66	0	0	258.466	258.503	0.9482	100157	100157	118816
+ordinary	short-then-local-index	66	0	66	291.102	291.140	0.8419	399145	399059	38177
+ordinary	short-then-periodic	66	0	66	287.940	287.933	0.8512	399145	399059	127156
+ordinary	short-then-extra	66	0	66	262.185	262.295	0.9348	100353	100267	127156
+# paired	ordinary	long-periodic	long-extra	1.1120	1.0916	1.1383
+# paired	ordinary	long-local-index	long-extra	1.1330	1.1135	1.1567
+# paired	ordinary	short-then-periodic	short-then-extra	1.0982	1.0773	1.1253
+# paired	ordinary	short-then-local-index	short-then-extra	1.1103	1.0886	1.1373
+# paired	ordinary	long-local-index	short-then-local-index	1.0060	0.9961	1.0177
+# paired	ordinary	long-periodic	short-then-periodic	0.9982	0.9910	1.0060
+# paired	ordinary	long-extra	short-then-extra	0.9858	0.9749	0.9970
+# paired	ordinary	long-stride	long-extra	2.9122	2.5298	3.3843
+# paired	ordinary	classical-MPQS	long-extra	0.9482	0.9262	0.9688
+# paired	ordinary	classical-MPQS	short-then-extra	0.9348	0.9166	0.9524
+# paired	ordinary	short-stride	short-then-extra	0.9266	0.9082	0.9425
+ordinary-104971	classical-MPQS	33	0	0	252.176	251.964	1.0000	0	0	0
+ordinary-104971	stock-MPQS	33	0	0	328.672	328.278	0.7673	0	0	0
+ordinary-104971	FLINT	33	0	0	1387.333	1386.741	0.1818	0	0	0
+ordinary-104971	PARI	33	0	0	695.023	694.616	0.3628	0	0	0
+ordinary-104971	short-wheel	33	0	0	268.056	268.170	0.9408	67719	6989	0
+ordinary-104971	short-stride	33	0	0	251.312	251.422	1.0034	112	60	4234
+ordinary-104971	long-stride	33	0	0	771.558	771.194	0.3268	25256	14534	1081354
+ordinary-104971	long-local-index	33	0	0	302.951	302.925	0.8324	208800	208800	15481
+ordinary-104971	long-periodic	33	0	0	297.999	297.730	0.8462	208800	208800	61664
+ordinary-104971	long-extra	33	0	0	265.722	265.833	0.9490	52550	52550	61664
+ordinary-104971	short-then-local-index	33	0	33	302.152	302.117	0.8346	208912	208860	19715
+ordinary-104971	short-then-periodic	33	0	33	297.474	297.463	0.8477	208912	208860	65898
+ordinary-104971	short-then-extra	33	0	33	272.030	272.143	0.9270	52662	52610	65898
+# paired	ordinary-104971	long-periodic	long-extra	1.1215	1.0922	1.1572
+# paired	ordinary-104971	long-local-index	long-extra	1.1401	1.1114	1.1728
+# paired	ordinary-104971	short-then-periodic	short-then-extra	1.0935	1.0615	1.1365
+# paired	ordinary-104971	short-then-local-index	short-then-extra	1.1107	1.0780	1.1570
+# paired	ordinary-104971	long-local-index	short-then-local-index	1.0026	0.9854	1.0203
+# paired	ordinary-104971	long-periodic	short-then-periodic	1.0018	0.9933	1.0101
+# paired	ordinary-104971	long-extra	short-then-extra	0.9768	0.9610	0.9930
+# paired	ordinary-104971	long-stride	long-extra	2.9036	2.4759	3.5017
+# paired	ordinary-104971	classical-MPQS	long-extra	0.9490	0.9182	0.9738
+# paired	ordinary-104971	classical-MPQS	short-then-extra	0.9270	0.9014	0.9513
+# paired	ordinary-104971	short-stride	short-then-extra	0.9238	0.8956	0.9478
+ordinary-104981	classical-MPQS	33	0	0	237.992	237.996	1.0000	0	0	0
+ordinary-104981	stock-MPQS	33	0	0	303.039	303.152	0.7854	0	0	0
+ordinary-104981	FLINT	33	0	0	1427.975	1427.045	0.1667	0	0	0
+ordinary-104981	PARI	33	0	0	729.855	729.584	0.3261	0	0	0
+ordinary-104981	short-wheel	33	0	0	251.895	251.996	0.9448	62799	6552	0
+ordinary-104981	short-stride	33	0	0	234.557	234.665	1.0146	84	50	4106
+ordinary-104981	long-stride	33	0	0	733.864	733.616	0.3243	23679	13256	1048586
+ordinary-104981	long-local-index	33	0	0	282.727	282.610	0.8418	190149	190149	14356
+ordinary-104981	long-periodic	33	0	0	276.854	276.804	0.8596	190149	190149	57152
+ordinary-104981	long-extra	33	0	0	251.210	251.173	0.9474	47607	47607	57152
+ordinary-104981	short-then-local-index	33	0	33	280.051	280.163	0.8498	190233	190199	18462
+ordinary-104981	short-then-periodic	33	0	33	278.407	278.403	0.8548	190233	190199	61258
+ordinary-104981	short-then-extra	33	0	33	252.340	252.448	0.9431	47691	47657	61258
+# paired	ordinary-104981	long-periodic	long-extra	1.1021	1.0740	1.1399
+# paired	ordinary-104981	long-local-index	long-extra	1.1255	1.0971	1.1618
+# paired	ordinary-104981	short-then-periodic	short-then-extra	1.1033	1.0765	1.1365
+# paired	ordinary-104981	short-then-local-index	short-then-extra	1.1098	1.0778	1.1462
+# paired	ordinary-104981	long-local-index	short-then-local-index	1.0096	0.9976	1.0212
+# paired	ordinary-104981	long-periodic	short-then-periodic	0.9944	0.9827	1.0080
+# paired	ordinary-104981	long-extra	short-then-extra	0.9955	0.9807	1.0105
+# paired	ordinary-104981	long-stride	long-extra	2.9213	2.3189	3.9068
+# paired	ordinary-104981	classical-MPQS	long-extra	0.9474	0.9127	0.9788
+# paired	ordinary-104981	classical-MPQS	short-then-extra	0.9431	0.9163	0.9652
+# paired	ordinary-104981	short-stride	short-then-extra	0.9295	0.9036	0.9485
+close	classical-MPQS	66	0	0	258.442	258.551	1.0000	0	0	0
+close	stock-MPQS	66	0	0	329.470	329.429	0.7844	0	0	0
+close	FLINT	66	0	0	1441.830	1440.822	0.1792	0	0	0
+close	PARI	66	0	0	720.433	720.003	0.3587	0	0	0
+close	short-wheel	66	66	0	10.495	10.602	24.6253	19876	2333	0
+close	short-stride	66	66	0	8.563	8.670	30.1807	99	83	1229
+close	long-stride	66	66	0	8.514	8.621	30.3531	99	83	1229
+close	long-local-index	66	66	0	37.997	38.103	6.8017	224178	224178	17514
+close	long-periodic	66	66	0	33.141	33.245	7.7981	207279	207279	63218
+close	long-extra	66	66	0	19.437	19.545	13.2965	51778	51778	63218
+close	short-then-local-index	66	66	0	8.433	8.542	30.6462	99	83	1229
+close	short-then-periodic	66	66	0	8.422	8.530	30.6873	99	83	1229
+close	short-then-extra	66	66	0	8.538	8.643	30.2687	99	83	1229
+# paired	close	long-periodic	long-extra	1.7051	1.6249	1.7717
+# paired	close	long-local-index	long-extra	1.9549	1.7313	2.2167
+# paired	close	short-then-periodic	short-then-extra	0.9864	0.9722	1.0005
+# paired	close	short-then-local-index	short-then-extra	0.9877	0.9696	1.0066
+# paired	close	long-local-index	short-then-local-index	4.5057	3.9077	5.0949
+# paired	close	long-periodic	short-then-periodic	3.9352	3.3029	4.5802
+# paired	close	long-extra	short-then-extra	2.2764	1.9960	2.5690
+# paired	close	long-stride	long-extra	0.4381	0.3904	0.4971
+# paired	close	classical-MPQS	long-extra	13.2965	10.4980	16.7850
+# paired	close	classical-MPQS	short-then-extra	30.2687	24.8362	36.3756
+# paired	close	short-stride	short-then-extra	1.0029	0.9799	1.0256
+close-104971	classical-MPQS	33	0	0	255.597	255.712	1.0000	0	0	0
+close-104971	stock-MPQS	33	0	0	335.830	335.725	0.7611	0	0	0
+close-104971	FLINT	33	0	0	1458.737	1457.718	0.1752	0	0	0
+close-104971	PARI	33	0	0	717.569	717.165	0.3562	0	0	0
+close-104971	short-wheel	33	33	0	10.155	10.263	25.1687	8077	1095	0
+close-104971	short-stride	33	33	0	8.479	8.586	30.1464	47	40	473
+close-104971	long-stride	33	33	0	8.499	8.609	30.0726	47	40	473
+close-104971	long-local-index	33	33	0	39.604	39.707	6.4539	118653	118653	9393
+close-104971	long-periodic	33	33	0	33.190	33.295	7.7010	103261	103261	31969
+close-104971	long-extra	33	33	0	19.466	19.569	13.1305	25717	25717	31969
+close-104971	short-then-local-index	33	33	0	8.432	8.544	30.3133	47	40	473
+close-104971	short-then-periodic	33	33	0	8.397	8.510	30.4387	47	40	473
+close-104971	short-then-extra	33	33	0	8.422	8.525	30.3473	47	40	473
+# paired	close-104971	long-periodic	long-extra	1.7050	1.5977	1.7924
+# paired	close-104971	long-local-index	long-extra	2.0345	1.7367	2.4024
+# paired	close-104971	short-then-periodic	short-then-extra	0.9970	0.9821	1.0112
+# paired	close-104971	short-then-local-index	short-then-extra	1.0011	0.9816	1.0217
+# paired	close-104971	long-local-index	short-then-local-index	4.6969	3.9492	5.4502
+# paired	close-104971	long-periodic	short-then-periodic	3.9525	3.1958	4.7549
+# paired	close-104971	long-extra	short-then-extra	2.3112	1.9884	2.6583
+# paired	close-104971	long-stride	long-extra	0.4366	0.3796	0.5052
+# paired	close-104971	classical-MPQS	long-extra	13.1305	9.3973	17.6332
+# paired	close-104971	classical-MPQS	short-then-extra	30.3473	22.9320	38.3817
+# paired	close-104971	short-stride	short-then-extra	1.0067	0.9815	1.0317
+close-104981	classical-MPQS	33	0	0	261.286	261.391	1.0000	0	0	0
+close-104981	stock-MPQS	33	0	0	323.111	323.132	0.8087	0	0	0
+close-104981	FLINT	33	0	0	1424.923	1423.926	0.1834	0	0	0
+close-104981	PARI	33	0	0	723.297	722.842	0.3612	0	0	0
+close-104981	short-wheel	33	33	0	10.835	10.941	24.1159	11799	1238	0
+close-104981	short-stride	33	33	0	8.648	8.753	30.2142	52	43	756
+close-104981	long-stride	33	33	0	8.530	8.634	30.6327	52	43	756
+close-104981	long-local-index	33	33	0	36.389	36.499	7.1803	105525	105525	8121
+close-104981	long-periodic	33	33	0	33.093	33.195	7.8955	104018	104018	31249
+close-104981	long-extra	33	33	0	19.408	19.520	13.4629	26061	26061	31249
+close-104981	short-then-local-index	33	33	0	8.434	8.540	30.9791	52	43	756
+close-104981	short-then-periodic	33	33	0	8.446	8.550	30.9344	52	43	756
+close-104981	short-then-extra	33	33	0	8.654	8.761	30.1922	52	43	756
+# paired	close-104981	long-periodic	long-extra	1.7051	1.5862	1.7939
+# paired	close-104981	long-local-index	long-extra	1.8750	1.4913	2.2801
+# paired	close-104981	short-then-periodic	short-then-extra	0.9760	0.9533	0.9950
+# paired	close-104981	short-then-local-index	short-then-extra	0.9746	0.9454	1.0013
+# paired	close-104981	long-local-index	short-then-local-index	4.3145	3.5108	5.2790
+# paired	close-104981	long-periodic	short-then-periodic	3.9180	3.0255	4.8434
+# paired	close-104981	long-extra	short-then-extra	2.2426	1.8376	2.6878
+# paired	close-104981	long-stride	long-extra	0.4395	0.3703	0.5304
+# paired	close-104981	classical-MPQS	long-extra	13.4629	9.5499	18.2609
+# paired	close-104981	classical-MPQS	short-then-extra	30.1922	22.2833	38.2847
+# paired	close-104981	short-stride	short-then-extra	0.9993	0.9665	1.0353
+far	classical-MPQS	66	0	0	245.653	245.716	1.0000	0	0	0
+far	stock-MPQS	66	0	0	306.040	306.152	0.8027	0	0	0
+far	FLINT	66	0	0	1519.862	1518.515	0.1616	0	0	0
+far	PARI	66	0	0	711.439	711.303	0.3453	0	0	0
+far	short-wheel	66	0	0	261.316	261.368	0.9401	125613	14212	0
+far	short-stride	66	0	0	243.573	243.623	1.0085	174	116	8125
+far	long-stride	66	66	0	200.362	200.215	1.2260	18704	11772	813622
+far	long-local-index	66	66	0	32.573	32.681	7.5416	181061	181061	13898
+far	long-periodic	66	66	0	34.527	34.631	7.1148	219795	219795	68416
+far	long-extra	66	66	0	19.184	19.289	12.8053	55298	55298	68416
+far	short-then-local-index	66	66	66	33.907	34.018	7.2448	181235	181177	22023
+far	short-then-periodic	66	66	66	35.700	35.812	6.8810	219969	219911	76541
+far	short-then-extra	66	66	66	20.631	20.739	11.9070	55472	55414	76541
+# paired	far	long-periodic	long-extra	1.7998	1.7139	1.8787
+# paired	far	long-local-index	long-extra	1.6979	1.4665	1.9637
+# paired	far	short-then-periodic	short-then-extra	1.7304	1.6295	1.8274
+# paired	far	short-then-local-index	short-then-extra	1.6435	1.4190	1.8938
+# paired	far	long-local-index	short-then-local-index	0.9606	0.9466	0.9728
+# paired	far	long-periodic	short-then-periodic	0.9671	0.9517	0.9787
+# paired	far	long-extra	short-then-extra	0.9299	0.8903	0.9664
+# paired	far	long-stride	long-extra	10.4444	6.8534	14.8911
+# paired	far	classical-MPQS	long-extra	12.8053	10.5137	15.8118
+# paired	far	classical-MPQS	short-then-extra	11.9070	9.7304	14.4844
+# paired	far	short-stride	short-then-extra	11.8062	9.6698	14.4009
+far-104971	classical-MPQS	33	0	0	244.840	244.940	1.0000	0	0	0
+far-104971	stock-MPQS	33	0	0	307.716	307.825	0.7957	0	0	0
+far-104971	FLINT	33	0	0	1519.319	1518.340	0.1612	0	0	0
+far-104971	PARI	33	0	0	708.929	708.898	0.3454	0	0	0
+far-104971	short-wheel	33	0	0	261.233	261.229	0.9372	64445	6899	0
+far-104971	short-stride	33	0	0	241.864	241.978	1.0123	82	55	4232
+far-104971	long-stride	33	33	0	210.557	210.199	1.1628	8262	4254	424628
+far-104971	long-local-index	33	33	0	25.636	25.743	9.5507	60740	60740	4782
+far-104971	long-periodic	33	33	0	30.761	30.868	7.9595	92929	92929	29872
+far-104971	long-extra	33	33	0	17.734	17.839	13.8066	23254	23254	29872
+far-104971	short-then-local-index	33	33	33	27.071	27.183	9.0445	60822	60795	9014
+far-104971	short-then-periodic	33	33	33	31.912	32.021	7.6724	93011	92984	34104
+far-104971	short-then-extra	33	33	33	19.330	19.436	12.6662	23336	23309	34104
+# paired	far-104971	long-periodic	long-extra	1.7346	1.6142	1.8424
+# paired	far-104971	long-local-index	long-extra	1.4456	1.2194	1.6963
+# paired	far-104971	short-then-periodic	short-then-extra	1.6509	1.5093	1.7670
+# paired	far-104971	short-then-local-index	short-then-extra	1.4004	1.2103	1.6240
+# paired	far-104971	long-local-index	short-then-local-index	0.9470	0.9281	0.9620
+# paired	far-104971	long-periodic	short-then-periodic	0.9639	0.9413	0.9854
+# paired	far-104971	long-extra	short-then-extra	0.9174	0.8670	0.9668
+# paired	far-104971	long-stride	long-extra	11.8734	6.4647	18.9864
+# paired	far-104971	classical-MPQS	long-extra	13.8066	10.2525	18.2915
+# paired	far-104971	classical-MPQS	short-then-extra	12.6662	9.3781	16.5398
+# paired	far-104971	short-stride	short-then-extra	12.5122	9.2692	16.2771
+far-104981	classical-MPQS	33	0	0	246.466	246.492	1.0000	0	0	0
+far-104981	stock-MPQS	33	0	0	304.364	304.478	0.8098	0	0	0
+far-104981	FLINT	33	0	0	1520.404	1518.691	0.1621	0	0	0
+far-104981	PARI	33	0	0	713.949	713.707	0.3452	0	0	0
+far-104981	short-wheel	33	0	0	261.398	261.508	0.9429	61168	7313	0
+far-104981	short-stride	33	0	0	245.283	245.268	1.0048	92	61	3893
+far-104981	long-stride	33	33	0	190.167	190.231	1.2960	10442	7518	388994
+far-104981	long-local-index	33	33	0	39.510	39.618	6.2381	120321	120321	9116
+far-104981	long-periodic	33	33	0	38.293	38.394	6.4363	126866	126866	38544
+far-104981	long-extra	33	33	0	20.634	20.738	11.9447	32044	32044	38544
+far-104981	short-then-local-index	33	33	33	40.744	40.852	6.0491	120413	120382	13009
+far-104981	short-then-periodic	33	33	33	39.489	39.603	6.2414	126958	126927	42437
+far-104981	short-then-extra	33	33	33	21.932	22.042	11.2378	32136	32105	42437
+# paired	far-104981	long-periodic	long-extra	1.8558	1.7258	1.9590
+# paired	far-104981	long-local-index	long-extra	1.9148	1.5244	2.3472
+# paired	far-104981	short-then-periodic	short-then-extra	1.8005	1.6387	1.9439
+# paired	far-104981	short-then-local-index	short-then-extra	1.8578	1.4844	2.2741
+# paired	far-104981	long-local-index	short-then-local-index	0.9697	0.9499	0.9862
+# paired	far-104981	long-periodic	short-then-periodic	0.9697	0.9502	0.9841
+# paired	far-104981	long-extra	short-then-extra	0.9408	0.8856	0.9927
+# paired	far-104981	long-stride	long-extra	9.2163	5.0956	15.2206
+# paired	far-104981	classical-MPQS	long-extra	11.9447	8.7164	16.1121
+# paired	far-104981	classical-MPQS	short-then-extra	11.2378	8.2260	14.9841
+# paired	far-104981	short-stride	short-then-extra	11.1839	8.2326	14.8994

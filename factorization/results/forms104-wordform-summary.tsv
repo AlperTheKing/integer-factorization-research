@@ -1,0 +1,10 @@
+cohort	inputs	method	wall_us	cpu_us	FLINT_wall/method_wall
+primary	96	FLINT	36.573	36.392	1.0000
+primary	96	word-classical	27.269	27.125	1.3412
+primary	96	word-short	20.705	20.568	1.7664
+replication	96	FLINT	33.836	33.690	1.0000
+replication	96	word-classical	25.549	25.419	1.3243
+replication	96	word-short	19.189	19.055	1.7633
+all	192	FLINT	35.205	35.041	1.0000
+all	192	word-classical	26.409	26.272	1.3330
+all	192	word-short	19.947	19.812	1.7649

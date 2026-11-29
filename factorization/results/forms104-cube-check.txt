@@ -1,0 +1,3 @@
+Mixed-only witness: N=2224589=1069*2081 k=3 D=-6673767 B=32 h=1112 prime_forms=13,17,37,41 coefficients=0,1,2,-1 involution=(1069,1069,1828) squarings_to_involution=1 proper_gcd=1069 productive_tuples=6 isolated_boxes=0 isolated_if_odd_order_free=3
+Mixed-only witness: N=3978463=1511*2633 k=7 D=-111396964 B=32 h=3680 prime_forms=5,11,13,19 coefficients=1,-1,2,2 involution=(3022,3022,9971) squarings_to_involution=0 proper_gcd=1511 productive_tuples=60 isolated_boxes=0 isolated_if_odd_order_free=0
+512 cases, 320000 signed tuples, 433 positive and 79 negative cases; 146 successes from mixed coefficients alone, 19 even if each isolated odd order were free.

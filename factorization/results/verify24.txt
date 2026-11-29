@@ -1,0 +1,4 @@
+odd-spf16 verified for 1..16777215
+wheel-spf16 verified for 1..16777215
+wheel-spf8 verified for 1..16777215
+cofactor-dictionary verified for 1..16777215

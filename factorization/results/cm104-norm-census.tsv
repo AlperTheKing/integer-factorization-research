@@ -1,0 +1,5 @@
+# Independently recomputed affine events, each distinct eligible residual prime weighted once.
+# Finite original pairs only, with nonexceptional Q and 30Q. Squared endpoints are projective.
+x0	primes	exceptional	pairs	ordinary	mapped	mapped_only	weighted	weighted_extra	weighted_extra_finite
+2	2303	4	459595	156	53	53	194	141	141
+3	2303	5	459395	179	55	55	212	157	157

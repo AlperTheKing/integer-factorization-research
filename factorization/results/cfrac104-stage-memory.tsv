@@ -1,0 +1,9 @@
+# stage heap requested bytes, transient old+new hash tables during growth included; Row 48, Slot 64, Context 944, Collector 3088, Stream 80, Stats 64 bytes
+bound	steps	mode	inputs	proper_factors	mean_input_peak_heap_bytes	max_peak_heap_bytes
+127	256	0	132	0	729.2	2048
+127	2048	0	132	0	1551.5	6144
+127	2048	1	132	0	2265.2	4096
+127	2048	2	132	0	1458.4	6144
+251	8192	0	132	10	14041.2	49152
+251	8192	1	132	0	11962.2	40960
+251	8192	2	132	0	12737.9	49152

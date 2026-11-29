@@ -1,0 +1,259 @@
+# FLINT=3.7.0-dev GMP=6.3.0 threads=1 native_setup_ns=5359000 batch_setup_ns=445000 batch_owned_bytes=48793 B=65521
+# input hash: FNV1a over 16 little-endian bytes per integer
+# residual: seed bits panel inputs residual_gt_64_bits residual_composite residual_one unchanged input_hash
+# forecast: seed bits panel inputs composite_residual_gt_64_bits actual_median_bits predicted_median_bits mean_predicted_minus_actual_bits fraction_within_2_bits fraction_actual_le_predicted input_hash
+# profile: seed bits panel method inputs input_hash word_attempts word_splits word_FLINT_fallbacks b65_80_attempts b65_80_splits b65_80_FLINT_fallbacks b81_96_attempts b81_96_splits b81_96_FLINT_fallbacks b97_104_attempts b97_104_splits b97_104_FLINT_fallbacks
+# one untimed pass per method; event counts refer only to recursive calls inside ecm_rough
+residual	104059	72	uniform	128	33	60	1	11	3ccb355c1555f1eb
+forecast	104059	72	uniform	128	18	24.0	23.0	-1.4444	0.166667	0.444444	3ccb355c1555f1eb
+profile	104059	72	uniform	FLINT	128	3ccb355c1555f1eb	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	72	uniform	PARI	128	3ccb355c1555f1eb	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	72	uniform	primorial-batch-FLINT	128	3ccb355c1555f1eb	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	72	uniform	primorial-batch-PARI	128	3ccb355c1555f1eb	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	72	uniform	classic-default	128	3ccb355c1555f1eb	46	46	0	18	18	0	0	0	0	0	0	0
+profile	104059	72	uniform	Edwards-default	128	3ccb355c1555f1eb	46	46	0	18	18	0	0	0	0	0	0	0
+profile	104059	72	uniform	Edwards-fixed24	128	3ccb355c1555f1eb	46	46	0	18	15	3	0	0	0	0	0	0
+profile	104059	72	uniform	Edwards-fixed26	128	3ccb355c1555f1eb	46	46	0	18	15	3	0	0	0	0	0	0
+profile	104059	72	uniform	Edwards-fixed29	128	3ccb355c1555f1eb	46	46	0	18	17	1	0	0	0	0	0	0
+profile	104059	72	uniform	Edwards-fixed31	128	3ccb355c1555f1eb	46	46	0	18	17	1	0	0	0	0	0	0
+profile	104059	72	uniform	Edwards-fixed32	128	3ccb355c1555f1eb	46	46	0	18	18	0	0	0	0	0	0	0
+profile	104059	72	uniform	Edwards-Buchstab-median	128	3ccb355c1555f1eb	46	46	0	18	15	3	0	0	0	0	0	0
+residual	104059	72	three-prime	128	128	128	0	128	fc7d730626d49e1c
+forecast	104059	72	three-prime	128	128	24.0	23.0	-1.0000	1.000000	0.000000	fc7d730626d49e1c
+profile	104059	72	three-prime	FLINT	128	fc7d730626d49e1c	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	72	three-prime	PARI	128	fc7d730626d49e1c	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	72	three-prime	primorial-batch-FLINT	128	fc7d730626d49e1c	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	72	three-prime	primorial-batch-PARI	128	fc7d730626d49e1c	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	72	three-prime	classic-default	128	fc7d730626d49e1c	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104059	72	three-prime	Edwards-default	128	fc7d730626d49e1c	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104059	72	three-prime	Edwards-fixed24	128	fc7d730626d49e1c	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104059	72	three-prime	Edwards-fixed26	128	fc7d730626d49e1c	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104059	72	three-prime	Edwards-fixed29	128	fc7d730626d49e1c	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104059	72	three-prime	Edwards-fixed31	128	fc7d730626d49e1c	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104059	72	three-prime	Edwards-fixed32	128	fc7d730626d49e1c	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104059	72	three-prime	Edwards-Buchstab-median	128	fc7d730626d49e1c	128	128	0	128	128	0	0	0	0	0	0	0
+residual	104059	88	uniform	128	107	76	0	5	33b541ec57b3d648
+forecast	104059	88	uniform	128	68	22.0	24.0	-0.7941	0.264706	0.602941	33b541ec57b3d648
+profile	104059	88	uniform	FLINT	128	33b541ec57b3d648	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	88	uniform	PARI	128	33b541ec57b3d648	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	88	uniform	primorial-batch-FLINT	128	33b541ec57b3d648	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	88	uniform	primorial-batch-PARI	128	33b541ec57b3d648	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	88	uniform	classic-default	128	33b541ec57b3d648	19	19	0	52	51	1	21	18	3	0	0	0
+profile	104059	88	uniform	Edwards-default	128	33b541ec57b3d648	19	19	0	52	52	0	21	19	2	0	0	0
+profile	104059	88	uniform	Edwards-fixed24	128	33b541ec57b3d648	19	19	0	52	47	5	21	16	5	0	0	0
+profile	104059	88	uniform	Edwards-fixed26	128	33b541ec57b3d648	19	19	0	52	48	4	21	17	4	0	0	0
+profile	104059	88	uniform	Edwards-fixed29	128	33b541ec57b3d648	20	20	0	51	48	3	21	18	3	0	0	0
+profile	104059	88	uniform	Edwards-fixed31	128	33b541ec57b3d648	20	20	0	51	51	0	21	19	2	0	0	0
+profile	104059	88	uniform	Edwards-fixed32	128	33b541ec57b3d648	20	20	0	51	51	0	21	19	2	0	0	0
+profile	104059	88	uniform	Edwards-Buchstab-median	128	33b541ec57b3d648	19	19	0	52	47	5	21	16	5	0	0	0
+residual	104059	88	three-prime	128	128	128	0	128	d588d474813879b9
+forecast	104059	88	three-prime	128	128	29.0	25.0	-4.0000	0.000000	0.000000	d588d474813879b9
+profile	104059	88	three-prime	FLINT	128	d588d474813879b9	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	88	three-prime	PARI	128	d588d474813879b9	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	88	three-prime	primorial-batch-FLINT	128	d588d474813879b9	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	88	three-prime	primorial-batch-PARI	128	d588d474813879b9	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	88	three-prime	classic-default	128	d588d474813879b9	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104059	88	three-prime	Edwards-default	128	d588d474813879b9	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104059	88	three-prime	Edwards-fixed24	128	d588d474813879b9	126	126	0	0	0	0	128	126	2	0	0	0
+profile	104059	88	three-prime	Edwards-fixed26	128	d588d474813879b9	127	127	0	0	0	0	128	127	1	0	0	0
+profile	104059	88	three-prime	Edwards-fixed29	128	d588d474813879b9	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104059	88	three-prime	Edwards-fixed31	128	d588d474813879b9	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104059	88	three-prime	Edwards-fixed32	128	d588d474813879b9	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104059	88	three-prime	Edwards-Buchstab-median	128	d588d474813879b9	127	127	0	0	0	0	128	127	1	0	0	0
+residual	104059	104	uniform	128	123	84	0	4	19f34f92514c0bba
+forecast	104059	104	uniform	128	81	24.0	25.0	-2.4074	0.197531	0.518519	19f34f92514c0bba
+profile	104059	104	uniform	FLINT	128	19f34f92514c0bba	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	104	uniform	PARI	128	19f34f92514c0bba	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	104	uniform	primorial-batch-FLINT	128	19f34f92514c0bba	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	104	uniform	primorial-batch-PARI	128	19f34f92514c0bba	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	104	uniform	classic-default	128	19f34f92514c0bba	16	16	0	29	27	2	40	37	3	28	26	2
+profile	104059	104	uniform	Edwards-default	128	19f34f92514c0bba	16	16	0	28	27	1	41	33	8	28	25	3
+profile	104059	104	uniform	Edwards-fixed24	128	19f34f92514c0bba	18	18	0	26	22	4	41	26	15	28	22	6
+profile	104059	104	uniform	Edwards-fixed26	128	19f34f92514c0bba	14	14	0	30	28	2	41	30	11	28	22	6
+profile	104059	104	uniform	Edwards-fixed29	128	19f34f92514c0bba	17	17	0	29	27	2	39	30	9	28	24	4
+profile	104059	104	uniform	Edwards-fixed31	128	19f34f92514c0bba	17	17	0	29	28	1	39	31	8	28	25	3
+profile	104059	104	uniform	Edwards-fixed32	128	19f34f92514c0bba	19	19	0	27	26	1	39	31	8	28	25	3
+profile	104059	104	uniform	Edwards-Buchstab-median	128	19f34f92514c0bba	15	15	0	29	25	4	41	29	12	28	22	6
+residual	104059	104	three-prime	128	128	128	0	128	0862dd95eec2653d
+forecast	104059	104	three-prime	128	128	34.0	26.0	-8.0000	0.000000	0.000000	0862dd95eec2653d
+profile	104059	104	three-prime	FLINT	128	0862dd95eec2653d	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	104	three-prime	PARI	128	0862dd95eec2653d	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	104	three-prime	primorial-batch-FLINT	128	0862dd95eec2653d	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	104	three-prime	primorial-batch-PARI	128	0862dd95eec2653d	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104059	104	three-prime	classic-default	128	0862dd95eec2653d	0	0	0	128	126	2	0	0	0	128	128	0
+profile	104059	104	three-prime	Edwards-default	128	0862dd95eec2653d	0	0	0	128	127	1	0	0	0	128	128	0
+profile	104059	104	three-prime	Edwards-fixed24	128	0862dd95eec2653d	0	0	0	62	16	46	0	0	0	128	62	66
+profile	104059	104	three-prime	Edwards-fixed26	128	0862dd95eec2653d	0	0	0	93	46	47	0	0	0	128	93	35
+profile	104059	104	three-prime	Edwards-fixed29	128	0862dd95eec2653d	0	0	0	113	84	29	0	0	0	128	113	15
+profile	104059	104	three-prime	Edwards-fixed31	128	0862dd95eec2653d	0	0	0	126	120	6	0	0	0	128	126	2
+profile	104059	104	three-prime	Edwards-fixed32	128	0862dd95eec2653d	0	0	0	127	126	1	0	0	0	128	127	1
+profile	104059	104	three-prime	Edwards-Buchstab-median	128	0862dd95eec2653d	0	0	0	93	26	67	0	0	0	128	93	35
+residual	104071	72	uniform	128	37	66	0	11	e357e5b9a141f63b
+forecast	104071	72	uniform	128	24	25.0	23.0	-1.8333	0.166667	0.458333	e357e5b9a141f63b
+profile	104071	72	uniform	FLINT	128	e357e5b9a141f63b	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	72	uniform	PARI	128	e357e5b9a141f63b	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	72	uniform	primorial-batch-FLINT	128	e357e5b9a141f63b	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	72	uniform	primorial-batch-PARI	128	e357e5b9a141f63b	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	72	uniform	classic-default	128	e357e5b9a141f63b	47	47	0	24	24	0	0	0	0	0	0	0
+profile	104071	72	uniform	Edwards-default	128	e357e5b9a141f63b	47	47	0	24	24	0	0	0	0	0	0	0
+profile	104071	72	uniform	Edwards-fixed24	128	e357e5b9a141f63b	47	47	0	24	20	4	0	0	0	0	0	0
+profile	104071	72	uniform	Edwards-fixed26	128	e357e5b9a141f63b	47	47	0	24	21	3	0	0	0	0	0	0
+profile	104071	72	uniform	Edwards-fixed29	128	e357e5b9a141f63b	47	47	0	24	22	2	0	0	0	0	0	0
+profile	104071	72	uniform	Edwards-fixed31	128	e357e5b9a141f63b	47	47	0	24	23	1	0	0	0	0	0	0
+profile	104071	72	uniform	Edwards-fixed32	128	e357e5b9a141f63b	47	47	0	24	24	0	0	0	0	0	0	0
+profile	104071	72	uniform	Edwards-Buchstab-median	128	e357e5b9a141f63b	47	47	0	24	20	4	0	0	0	0	0	0
+residual	104071	72	three-prime	128	128	128	0	128	129f8c1f120ebdcd
+forecast	104071	72	three-prime	128	128	24.0	23.0	-1.0000	1.000000	0.000000	129f8c1f120ebdcd
+profile	104071	72	three-prime	FLINT	128	129f8c1f120ebdcd	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	72	three-prime	PARI	128	129f8c1f120ebdcd	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	72	three-prime	primorial-batch-FLINT	128	129f8c1f120ebdcd	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	72	three-prime	primorial-batch-PARI	128	129f8c1f120ebdcd	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	72	three-prime	classic-default	128	129f8c1f120ebdcd	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104071	72	three-prime	Edwards-default	128	129f8c1f120ebdcd	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104071	72	three-prime	Edwards-fixed24	128	129f8c1f120ebdcd	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104071	72	three-prime	Edwards-fixed26	128	129f8c1f120ebdcd	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104071	72	three-prime	Edwards-fixed29	128	129f8c1f120ebdcd	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104071	72	three-prime	Edwards-fixed31	128	129f8c1f120ebdcd	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104071	72	three-prime	Edwards-fixed32	128	129f8c1f120ebdcd	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104071	72	three-prime	Edwards-Buchstab-median	128	129f8c1f120ebdcd	128	128	0	128	128	0	0	0	0	0	0	0
+residual	104071	88	uniform	128	108	73	0	8	51061765dea1f077
+forecast	104071	88	uniform	128	66	25.0	24.0	-2.4697	0.227273	0.469697	51061765dea1f077
+profile	104071	88	uniform	FLINT	128	51061765dea1f077	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	88	uniform	PARI	128	51061765dea1f077	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	88	uniform	primorial-batch-FLINT	128	51061765dea1f077	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	88	uniform	primorial-batch-PARI	128	51061765dea1f077	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	88	uniform	classic-default	128	51061765dea1f077	17	17	0	50	49	1	19	17	2	0	0	0
+profile	104071	88	uniform	Edwards-default	128	51061765dea1f077	19	19	0	48	47	1	19	14	5	0	0	0
+profile	104071	88	uniform	Edwards-fixed24	128	51061765dea1f077	17	17	0	50	38	12	19	12	7	0	0	0
+profile	104071	88	uniform	Edwards-fixed26	128	51061765dea1f077	17	17	0	50	45	5	19	12	7	0	0	0
+profile	104071	88	uniform	Edwards-fixed29	128	51061765dea1f077	18	18	0	49	44	5	19	14	5	0	0	0
+profile	104071	88	uniform	Edwards-fixed31	128	51061765dea1f077	18	18	0	49	47	2	19	14	5	0	0	0
+profile	104071	88	uniform	Edwards-fixed32	128	51061765dea1f077	18	18	0	49	48	1	19	14	5	0	0	0
+profile	104071	88	uniform	Edwards-Buchstab-median	128	51061765dea1f077	17	17	0	50	38	12	19	12	7	0	0	0
+residual	104071	88	three-prime	128	128	128	0	128	bf7addc6467b4c54
+forecast	104071	88	three-prime	128	128	29.0	25.0	-4.0000	0.000000	0.000000	bf7addc6467b4c54
+profile	104071	88	three-prime	FLINT	128	bf7addc6467b4c54	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	88	three-prime	PARI	128	bf7addc6467b4c54	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	88	three-prime	primorial-batch-FLINT	128	bf7addc6467b4c54	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	88	three-prime	primorial-batch-PARI	128	bf7addc6467b4c54	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	88	three-prime	classic-default	128	bf7addc6467b4c54	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104071	88	three-prime	Edwards-default	128	bf7addc6467b4c54	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104071	88	three-prime	Edwards-fixed24	128	bf7addc6467b4c54	127	127	0	0	0	0	128	127	1	0	0	0
+profile	104071	88	three-prime	Edwards-fixed26	128	bf7addc6467b4c54	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104071	88	three-prime	Edwards-fixed29	128	bf7addc6467b4c54	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104071	88	three-prime	Edwards-fixed31	128	bf7addc6467b4c54	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104071	88	three-prime	Edwards-fixed32	128	bf7addc6467b4c54	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104071	88	three-prime	Edwards-Buchstab-median	128	bf7addc6467b4c54	128	128	0	0	0	0	128	128	0	0	0	0
+residual	104071	104	uniform	128	124	87	0	4	19221f51f857dc40
+forecast	104071	104	uniform	128	84	25.0	25.0	-2.3333	0.214286	0.511905	19221f51f857dc40
+profile	104071	104	uniform	FLINT	128	19221f51f857dc40	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	104	uniform	PARI	128	19221f51f857dc40	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	104	uniform	primorial-batch-FLINT	128	19221f51f857dc40	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	104	uniform	primorial-batch-PARI	128	19221f51f857dc40	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	104	uniform	classic-default	128	19221f51f857dc40	8	8	0	25	25	0	48	43	5	25	19	6
+profile	104071	104	uniform	Edwards-default	128	19221f51f857dc40	10	10	0	26	26	0	45	41	4	25	19	6
+profile	104071	104	uniform	Edwards-fixed24	128	19221f51f857dc40	10	10	0	26	19	7	45	34	11	25	17	8
+profile	104071	104	uniform	Edwards-fixed26	128	19221f51f857dc40	10	10	0	26	22	4	45	36	9	25	18	7
+profile	104071	104	uniform	Edwards-fixed29	128	19221f51f857dc40	11	11	0	25	23	2	45	36	9	25	18	7
+profile	104071	104	uniform	Edwards-fixed31	128	19221f51f857dc40	10	10	0	25	24	1	46	39	7	25	19	6
+profile	104071	104	uniform	Edwards-fixed32	128	19221f51f857dc40	11	11	0	24	24	0	46	42	4	25	19	6
+profile	104071	104	uniform	Edwards-Buchstab-median	128	19221f51f857dc40	10	10	0	26	19	7	45	36	9	25	18	7
+residual	104071	104	three-prime	128	128	128	0	128	7492bcaa75aa347e
+forecast	104071	104	three-prime	128	128	34.0	26.0	-8.0000	0.000000	0.000000	7492bcaa75aa347e
+profile	104071	104	three-prime	FLINT	128	7492bcaa75aa347e	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	104	three-prime	PARI	128	7492bcaa75aa347e	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	104	three-prime	primorial-batch-FLINT	128	7492bcaa75aa347e	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	104	three-prime	primorial-batch-PARI	128	7492bcaa75aa347e	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104071	104	three-prime	classic-default	128	7492bcaa75aa347e	0	0	0	127	125	2	0	0	0	128	127	1
+profile	104071	104	three-prime	Edwards-default	128	7492bcaa75aa347e	0	0	0	128	126	2	0	0	0	128	128	0
+profile	104071	104	three-prime	Edwards-fixed24	128	7492bcaa75aa347e	0	0	0	65	24	41	0	0	0	128	65	63
+profile	104071	104	three-prime	Edwards-fixed26	128	7492bcaa75aa347e	0	0	0	87	52	35	0	0	0	128	87	41
+profile	104071	104	three-prime	Edwards-fixed29	128	7492bcaa75aa347e	0	0	0	114	91	23	0	0	0	128	114	14
+profile	104071	104	three-prime	Edwards-fixed31	128	7492bcaa75aa347e	0	0	0	125	118	7	0	0	0	128	125	3
+profile	104071	104	three-prime	Edwards-fixed32	128	7492bcaa75aa347e	0	0	0	127	122	5	0	0	0	128	127	1
+profile	104071	104	three-prime	Edwards-Buchstab-median	128	7492bcaa75aa347e	0	0	0	87	31	56	0	0	0	128	87	41
+residual	104083	72	uniform	128	39	58	0	7	bfd5ef11eb191e06
+forecast	104083	72	uniform	128	21	20.0	23.0	0.6190	0.190476	0.666667	bfd5ef11eb191e06
+profile	104083	72	uniform	FLINT	128	bfd5ef11eb191e06	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	72	uniform	PARI	128	bfd5ef11eb191e06	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	72	uniform	primorial-batch-FLINT	128	bfd5ef11eb191e06	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	72	uniform	primorial-batch-PARI	128	bfd5ef11eb191e06	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	72	uniform	classic-default	128	bfd5ef11eb191e06	49	49	0	21	21	0	0	0	0	0	0	0
+profile	104083	72	uniform	Edwards-default	128	bfd5ef11eb191e06	49	49	0	21	21	0	0	0	0	0	0	0
+profile	104083	72	uniform	Edwards-fixed24	128	bfd5ef11eb191e06	49	49	0	21	20	1	0	0	0	0	0	0
+profile	104083	72	uniform	Edwards-fixed26	128	bfd5ef11eb191e06	49	49	0	21	21	0	0	0	0	0	0	0
+profile	104083	72	uniform	Edwards-fixed29	128	bfd5ef11eb191e06	49	49	0	21	21	0	0	0	0	0	0	0
+profile	104083	72	uniform	Edwards-fixed31	128	bfd5ef11eb191e06	49	49	0	21	21	0	0	0	0	0	0	0
+profile	104083	72	uniform	Edwards-fixed32	128	bfd5ef11eb191e06	49	49	0	21	21	0	0	0	0	0	0	0
+profile	104083	72	uniform	Edwards-Buchstab-median	128	bfd5ef11eb191e06	49	49	0	21	20	1	0	0	0	0	0	0
+residual	104083	72	three-prime	128	128	128	0	128	2bf65dffc14a08ad
+forecast	104083	72	three-prime	128	128	24.0	23.0	-1.0000	1.000000	0.000000	2bf65dffc14a08ad
+profile	104083	72	three-prime	FLINT	128	2bf65dffc14a08ad	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	72	three-prime	PARI	128	2bf65dffc14a08ad	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	72	three-prime	primorial-batch-FLINT	128	2bf65dffc14a08ad	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	72	three-prime	primorial-batch-PARI	128	2bf65dffc14a08ad	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	72	three-prime	classic-default	128	2bf65dffc14a08ad	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104083	72	three-prime	Edwards-default	128	2bf65dffc14a08ad	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104083	72	three-prime	Edwards-fixed24	128	2bf65dffc14a08ad	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104083	72	three-prime	Edwards-fixed26	128	2bf65dffc14a08ad	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104083	72	three-prime	Edwards-fixed29	128	2bf65dffc14a08ad	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104083	72	three-prime	Edwards-fixed31	128	2bf65dffc14a08ad	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104083	72	three-prime	Edwards-fixed32	128	2bf65dffc14a08ad	128	128	0	128	128	0	0	0	0	0	0	0
+profile	104083	72	three-prime	Edwards-Buchstab-median	128	2bf65dffc14a08ad	128	128	0	128	128	0	0	0	0	0	0	0
+residual	104083	88	uniform	128	97	77	0	11	66a6a204c5ff500a
+forecast	104083	88	uniform	128	66	22.5	24.0	-1.5758	0.196970	0.545455	66a6a204c5ff500a
+profile	104083	88	uniform	FLINT	128	66a6a204c5ff500a	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	88	uniform	PARI	128	66a6a204c5ff500a	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	88	uniform	primorial-batch-FLINT	128	66a6a204c5ff500a	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	88	uniform	primorial-batch-PARI	128	66a6a204c5ff500a	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	88	uniform	classic-default	128	66a6a204c5ff500a	23	23	0	39	37	2	28	26	2	0	0	0
+profile	104083	88	uniform	Edwards-default	128	66a6a204c5ff500a	23	23	0	39	39	0	28	24	4	0	0	0
+profile	104083	88	uniform	Edwards-fixed24	128	66a6a204c5ff500a	23	23	0	39	34	5	28	20	8	0	0	0
+profile	104083	88	uniform	Edwards-fixed26	128	66a6a204c5ff500a	23	23	0	39	36	3	28	21	7	0	0	0
+profile	104083	88	uniform	Edwards-fixed29	128	66a6a204c5ff500a	23	23	0	39	37	2	28	24	4	0	0	0
+profile	104083	88	uniform	Edwards-fixed31	128	66a6a204c5ff500a	23	23	0	39	39	0	28	24	4	0	0	0
+profile	104083	88	uniform	Edwards-fixed32	128	66a6a204c5ff500a	23	23	0	39	39	0	28	24	4	0	0	0
+profile	104083	88	uniform	Edwards-Buchstab-median	128	66a6a204c5ff500a	23	23	0	39	34	5	28	21	7	0	0	0
+residual	104083	88	three-prime	128	128	128	0	128	2f33fc6783e48e58
+forecast	104083	88	three-prime	128	128	29.0	25.0	-4.0000	0.000000	0.000000	2f33fc6783e48e58
+profile	104083	88	three-prime	FLINT	128	2f33fc6783e48e58	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	88	three-prime	PARI	128	2f33fc6783e48e58	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	88	three-prime	primorial-batch-FLINT	128	2f33fc6783e48e58	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	88	three-prime	primorial-batch-PARI	128	2f33fc6783e48e58	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	88	three-prime	classic-default	128	2f33fc6783e48e58	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104083	88	three-prime	Edwards-default	128	2f33fc6783e48e58	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104083	88	three-prime	Edwards-fixed24	128	2f33fc6783e48e58	127	127	0	0	0	0	128	127	1	0	0	0
+profile	104083	88	three-prime	Edwards-fixed26	128	2f33fc6783e48e58	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104083	88	three-prime	Edwards-fixed29	128	2f33fc6783e48e58	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104083	88	three-prime	Edwards-fixed31	128	2f33fc6783e48e58	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104083	88	three-prime	Edwards-fixed32	128	2f33fc6783e48e58	128	128	0	0	0	0	128	128	0	0	0	0
+profile	104083	88	three-prime	Edwards-Buchstab-median	128	2f33fc6783e48e58	128	128	0	0	0	0	128	128	0	0	0	0
+residual	104083	104	uniform	128	120	88	0	8	e2a7722c732988d2
+forecast	104083	104	uniform	128	83	24.0	25.0	-1.6867	0.216867	0.578313	e2a7722c732988d2
+profile	104083	104	uniform	FLINT	128	e2a7722c732988d2	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	104	uniform	PARI	128	e2a7722c732988d2	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	104	uniform	primorial-batch-FLINT	128	e2a7722c732988d2	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	104	uniform	primorial-batch-PARI	128	e2a7722c732988d2	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	104	uniform	classic-default	128	e2a7722c732988d2	13	13	0	25	25	0	47	44	3	34	26	8
+profile	104083	104	uniform	Edwards-default	128	e2a7722c732988d2	16	16	0	23	23	0	46	43	3	34	27	7
+profile	104083	104	uniform	Edwards-fixed24	128	e2a7722c732988d2	14	14	0	26	20	6	45	37	8	34	21	13
+profile	104083	104	uniform	Edwards-fixed26	128	e2a7722c732988d2	16	16	0	24	21	3	45	39	6	34	22	12
+profile	104083	104	uniform	Edwards-fixed29	128	e2a7722c732988d2	15	15	0	24	21	3	46	42	4	34	23	11
+profile	104083	104	uniform	Edwards-fixed31	128	e2a7722c732988d2	17	17	0	22	22	0	46	43	3	34	25	9
+profile	104083	104	uniform	Edwards-fixed32	128	e2a7722c732988d2	19	19	0	21	21	0	45	42	3	34	26	8
+profile	104083	104	uniform	Edwards-Buchstab-median	128	e2a7722c732988d2	16	16	0	24	19	5	45	39	6	34	22	12
+residual	104083	104	three-prime	128	128	128	0	128	079c29aebfc7e9e6
+forecast	104083	104	three-prime	128	128	34.0	26.0	-8.0000	0.000000	0.000000	079c29aebfc7e9e6
+profile	104083	104	three-prime	FLINT	128	079c29aebfc7e9e6	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	104	three-prime	PARI	128	079c29aebfc7e9e6	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	104	three-prime	primorial-batch-FLINT	128	079c29aebfc7e9e6	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	104	three-prime	primorial-batch-PARI	128	079c29aebfc7e9e6	0	0	0	0	0	0	0	0	0	0	0	0
+profile	104083	104	three-prime	classic-default	128	079c29aebfc7e9e6	0	0	0	128	123	5	0	0	0	128	128	0
+profile	104083	104	three-prime	Edwards-default	128	079c29aebfc7e9e6	0	0	0	127	124	3	0	0	0	128	127	1
+profile	104083	104	three-prime	Edwards-fixed24	128	079c29aebfc7e9e6	0	0	0	67	20	47	0	0	0	128	67	61
+profile	104083	104	three-prime	Edwards-fixed26	128	079c29aebfc7e9e6	0	0	0	93	49	44	0	0	0	128	93	35
+profile	104083	104	three-prime	Edwards-fixed29	128	079c29aebfc7e9e6	0	0	0	115	91	24	0	0	0	128	115	13
+profile	104083	104	three-prime	Edwards-fixed31	128	079c29aebfc7e9e6	0	0	0	127	123	4	0	0	0	128	127	1
+profile	104083	104	three-prime	Edwards-fixed32	128	079c29aebfc7e9e6	0	0	0	127	122	5	0	0	0	128	127	1
+profile	104083	104	three-prime	Edwards-Buchstab-median	128	079c29aebfc7e9e6	0	0	0	93	29	64	0	0	0	128	93	35
+# batch_owned_bytes_after_queries=66729

@@ -1,0 +1,45 @@
+Verified 9 panel hashes, 1152 input identities, 5760 probe rows, and 2833 distinct prime factors with PARI isprime.
+Observed first-attempt proper splits. Stage 0 on an Edwards hit is unclassified.
+population	method	inputs	reached	hits	misses_on_reached	stage0	stage1	stage2	stage3	stage4
+uniform	one-Edwards-then-size	384	181	53	128	53	0	0	0	0
+uniform	CM2-ordinary	384	181	36	145	0	8	3	25	0
+uniform	CM2-folded	384	181	37	144	0	8	3	24	2
+uniform	CM3-ordinary	384	181	35	146	0	8	2	25	0
+uniform	CM3-folded	384	181	37	144	0	8	2	25	2
+three-prime	one-Edwards-then-size	384	384	85	299	85	0	0	0	0
+three-prime	CM2-ordinary	384	384	23	361	0	1	1	21	0
+three-prime	CM2-folded	384	384	27	357	0	1	1	19	6
+three-prime	CM3-ordinary	384	384	24	360	0	1	1	22	0
+three-prime	CM3-folded	384	384	28	356	0	1	1	19	7
+two-prime	one-Edwards-then-size	384	384	0	384	0	0	0	0	0
+two-prime	CM2-ordinary	384	384	0	384	0	0	0	0	0
+two-prime	CM2-folded	384	384	0	384	0	0	0	0	0
+two-prime	CM3-ordinary	384	384	1	383	0	0	0	1	0
+two-prime	CM3-folded	384	384	1	383	0	0	0	1	0
+pooled	one-Edwards-then-size	1152	949	138	811	138	0	0	0	0
+pooled	CM2-ordinary	1152	949	59	890	0	9	4	46	0
+pooled	CM2-folded	1152	949	64	885	0	9	4	43	8
+pooled	CM3-ordinary	1152	949	60	889	0	9	3	48	0
+pooled	CM3-folded	1152	949	66	883	0	9	3	45	9
+
+Paired outcomes on reached inputs. Stage counts are ordered 1,2,3,4.
+population	baseline	candidate	neither	both	gained	lost	net	both_different_divisor	gained_by_stage	lost_by_stage
+uniform	CM2-ordinary	CM2-folded	144	36	1	0	1	0	0,0,0,1	0,0,0,0
+uniform	CM3-ordinary	CM3-folded	144	35	2	0	2	1	0,0,0,2	0,0,0,0
+three-prime	CM2-ordinary	CM2-folded	357	23	4	0	4	1	0,0,0,4	0,0,0,0
+three-prime	CM3-ordinary	CM3-folded	356	24	4	0	4	0	0,0,0,4	0,0,0,0
+two-prime	CM2-ordinary	CM2-folded	384	0	0	0	0	0	0,0,0,0	0,0,0,0
+two-prime	CM3-ordinary	CM3-folded	383	1	0	0	0	0	0,0,0,0	0,0,0,0
+pooled	CM2-ordinary	CM2-folded	885	59	5	0	5	1	0,0,0,5	0,0,0,0
+pooled	CM3-ordinary	CM3-folded	883	60	6	0	6	1	0,0,0,6	0,0,0,0
+
+Conditional hindsight diagnostic. Observed splits from any listed CM method cost zero. Each miss is charged its observed six-sample median for the fallback or the cheapest measured complete method on that input. These are hypothetical costs. Times are us/input.
+clock	population	inputs	cm_union	best_fixed	best_fixed_us	fallback_us	zero_then_fallback_us	fallback/zero_then_fallback	zero_then_cheapest_us	best_fixed/zero_then_cheapest
+wall	uniform	384	41	four-curves-KMPQS	63.013	84.743	80.164	1.057	44.617	1.412
+wall	three-prime	384	32	YAFU-size-KMPQS	121.645	121.645	119.147	1.021	84.749	1.435
+wall	two-prime	384	1	four-curves-KMPQS	329.688	696.883	696.044	1.001	318.655	1.035
+wall	pooled	1152	74	width-prefix	192.703	301.091	298.452	1.009	149.341	1.290
+cpu	uniform	384	41	four-curves-KMPQS	63.104	84.826	80.241	1.057	44.711	1.411
+cpu	three-prime	384	32	YAFU-size-KMPQS	121.711	121.711	119.206	1.021	84.855	1.434
+cpu	two-prime	384	1	four-curves-KMPQS	329.632	696.363	695.523	1.001	318.633	1.035
+cpu	pooled	1152	74	width-prefix	192.681	300.967	298.324	1.009	149.400	1.290

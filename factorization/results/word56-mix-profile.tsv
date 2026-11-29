@@ -1,0 +1,124 @@
+# FLINT=3.7.0-dev threads=1 reference_setup_ns=6798000 front_setup_ns=5000 front_table_bytes=578
+# band_setup_ns=33000 band_table_bytes=19330
+# selftest passed: 12 edge inputs, 16 methods
+# method_id=0 name=FLINT
+# method_id=1 name=PARI
+# method_id=2 name=Brent
+# method_id=3 name=SQUFOF
+# method_id=4 name=pminus-baseline
+# method_id=5 name=pminus-recovery
+# method_id=6 name=Lucas-order-Brent
+# method_id=7 name=scalar-interval
+# method_id=8 name=product-interval
+# method_id=9 name=YAFU-microECM-Brent
+# method_id=10 name=product-interval-certified
+# method_id=11 name=scalar-interval-certified
+# method_id=12 name=YAFU-Edwards-Brent
+# method_id=13 name=original-width-route
+# method_id=14 name=residual-width-route
+# method_id=15 name=interval-Edwards-route
+# bits=0 denotes a uniform mixture of exact bit widths 40..56 inclusive
+# one untimed pass per method; external library internals are opaque
+# fields: seed bits panel method inputs input_fnv64_le split_calls scalar_attempts lucas_attempts ordinary_hits saturations recovery_hits brent_calls brent_hits squfof_calls squfof_hits fallback_calls band_calls band_hits ecm_calls ecm_hits inherited_band_skips direct_prime_pairs
+# width_counts seed=560231 panel=uniform bits40_to_56=501,489,480,478,470,487,483,466,493,484,486,483,480,476,462,523,451
+profile	560231	0	uniform	FLINT	8192	a9150e5f92b4dba5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+profile	560231	0	uniform	PARI	8192	a9150e5f92b4dba5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+profile	560231	0	uniform	Brent	8192	a9150e5f92b4dba5	7255	0	0	0	0	0	7255	7212	0	0	43	0	0	0	0	0	0
+profile	560231	0	uniform	SQUFOF	8192	a9150e5f92b4dba5	7254	0	0	0	0	0	0	0	7254	7254	0	0	0	0	0	0	0
+profile	560231	0	uniform	pminus-baseline	8192	a9150e5f92b4dba5	7256	7256	0	2445	177	0	4811	4791	0	0	20	0	0	0	0	0	0
+profile	560231	0	uniform	pminus-recovery	8192	a9150e5f92b4dba5	7256	7256	0	2445	177	176	4635	4619	0	0	16	0	0	0	0	0	0
+profile	560231	0	uniform	Lucas-order-Brent	8192	a9150e5f92b4dba5	7253	0	7253	2514	175	0	4739	4717	0	0	22	0	0	0	0	0	0
+profile	560231	0	uniform	scalar-interval	8192	a9150e5f92b4dba5	7257	0	0	0	0	0	2654	2646	0	0	8	7257	4603	0	0	0	0
+profile	560231	0	uniform	product-interval	8192	a9150e5f92b4dba5	7257	0	0	0	0	0	2654	2646	0	0	8	7257	4603	0	0	0	0
+profile	560231	0	uniform	YAFU-microECM-Brent	8192	a9150e5f92b4dba5	7252	0	0	0	0	0	32	28	0	0	4	0	0	7252	7220	0	0
+profile	560231	0	uniform	product-interval-certified	8192	a9150e5f92b4dba5	7257	0	0	0	0	0	2654	2646	0	0	8	7179	4603	0	0	78	1060
+profile	560231	0	uniform	scalar-interval-certified	8192	a9150e5f92b4dba5	7257	0	0	0	0	0	2654	2646	0	0	8	7179	4603	0	0	78	1060
+profile	560231	0	uniform	YAFU-Edwards-Brent	8192	a9150e5f92b4dba5	7252	0	0	0	0	0	107	100	0	0	7	0	0	7252	7145	0	0
+profile	560231	0	uniform	original-width-route	8192	a9150e5f92b4dba5	7255	0	0	0	0	0	1812	1807	0	0	5	5281	3529	1939	1914	35	873
+profile	560231	0	uniform	residual-width-route	8192	a9150e5f92b4dba5	7257	0	0	0	0	0	2508	2504	0	0	4	6880	4436	313	313	64	1055
+profile	560231	0	uniform	interval-Edwards-route	8192	a9150e5f92b4dba5	7257	0	0	0	0	0	2533	2529	0	0	4	7179	4603	121	121	78	1061
+# width_counts seed=560231 panel=three-prime bits40_to_56=479,519,470,475,481,454,491,502,496,443,462,432,515,519,465,486,503
+profile	560231	0	three-prime	FLINT	8192	d47398180ec21ade	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+profile	560231	0	three-prime	PARI	8192	d47398180ec21ade	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+profile	560231	0	three-prime	Brent	8192	d47398180ec21ade	16378	0	0	0	0	0	16378	16273	0	0	105	0	0	0	0	0	0
+profile	560231	0	three-prime	SQUFOF	8192	d47398180ec21ade	16376	0	0	0	0	0	0	0	16376	16376	0	0	0	0	0	0	0
+profile	560231	0	three-prime	pminus-baseline	8192	d47398180ec21ade	16377	16377	0	2191	167	0	14186	14103	0	0	83	0	0	0	0	0	0
+profile	560231	0	three-prime	pminus-recovery	8192	d47398180ec21ade	16377	16377	0	2191	167	167	14019	13936	0	0	83	0	0	0	0	0	0
+profile	560231	0	three-prime	Lucas-order-Brent	8192	d47398180ec21ade	16378	0	16378	2080	180	0	14298	14210	0	0	88	0	0	0	0	0	0
+profile	560231	0	three-prime	scalar-interval	8192	d47398180ec21ade	16379	0	0	0	0	0	14902	14819	0	0	83	16379	1477	0	0	0	0
+profile	560231	0	three-prime	product-interval	8192	d47398180ec21ade	16379	0	0	0	0	0	14902	14819	0	0	83	16379	1477	0	0	0	0
+profile	560231	0	three-prime	YAFU-microECM-Brent	8192	d47398180ec21ade	16380	0	0	0	0	0	0	0	0	0	0	0	0	16380	16380	0	0
+profile	560231	0	three-prime	product-interval-certified	8192	d47398180ec21ade	16379	0	0	0	0	0	14902	14819	0	0	83	9190	1477	0	0	7189	7625
+profile	560231	0	three-prime	scalar-interval-certified	8192	d47398180ec21ade	16379	0	0	0	0	0	14902	14819	0	0	83	9190	1477	0	0	7189	7625
+profile	560231	0	three-prime	YAFU-Edwards-Brent	8192	d47398180ec21ade	16381	0	0	0	0	0	0	0	0	0	0	0	0	16381	16381	0	0
+profile	560231	0	three-prime	original-width-route	8192	d47398180ec21ade	16379	0	0	0	0	0	10956	10883	0	0	73	7217	1477	3946	3946	5216	5662
+profile	560231	0	three-prime	residual-width-route	8192	d47398180ec21ade	16379	0	0	0	0	0	12929	12855	0	0	74	9190	1477	1973	1973	5216	7634
+profile	560231	0	three-prime	interval-Edwards-route	8192	d47398180ec21ade	16379	0	0	0	0	0	12929	12855	0	0	74	9190	1477	1973	1973	7189	7634
+# width_counts seed=560257 panel=uniform bits40_to_56=485,479,473,458,502,516,516,508,450,472,443,483,481,440,485,471,530
+profile	560257	0	uniform	FLINT	8192	7a5b71a8aff2cc8f	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+profile	560257	0	uniform	PARI	8192	7a5b71a8aff2cc8f	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+profile	560257	0	uniform	Brent	8192	7a5b71a8aff2cc8f	7279	0	0	0	0	0	7279	7241	0	0	38	0	0	0	0	0	0
+profile	560257	0	uniform	SQUFOF	8192	7a5b71a8aff2cc8f	7279	0	0	0	0	0	0	0	7279	7279	0	0	0	0	0	0	0
+profile	560257	0	uniform	pminus-baseline	8192	7a5b71a8aff2cc8f	7284	7284	0	2446	195	0	4838	4820	0	0	18	0	0	0	0	0	0
+profile	560257	0	uniform	pminus-recovery	8192	7a5b71a8aff2cc8f	7284	7284	0	2446	195	194	4644	4629	0	0	15	0	0	0	0	0	0
+profile	560257	0	uniform	Lucas-order-Brent	8192	7a5b71a8aff2cc8f	7278	0	7278	2388	165	0	4890	4873	0	0	17	0	0	0	0	0	0
+profile	560257	0	uniform	scalar-interval	8192	7a5b71a8aff2cc8f	7283	0	0	0	0	0	2630	2620	0	0	10	7283	4653	0	0	0	0
+profile	560257	0	uniform	product-interval	8192	7a5b71a8aff2cc8f	7284	0	0	0	0	0	2630	2620	0	0	10	7284	4654	0	0	0	0
+profile	560257	0	uniform	YAFU-microECM-Brent	8192	7a5b71a8aff2cc8f	7279	0	0	0	0	0	56	53	0	0	3	0	0	7279	7223	0	0
+profile	560257	0	uniform	product-interval-certified	8192	7a5b71a8aff2cc8f	7284	0	0	0	0	0	2630	2620	0	0	10	7207	4654	0	0	77	1019
+profile	560257	0	uniform	scalar-interval-certified	8192	7a5b71a8aff2cc8f	7283	0	0	0	0	0	2630	2620	0	0	10	7206	4653	0	0	77	1019
+profile	560257	0	uniform	YAFU-Edwards-Brent	8192	7a5b71a8aff2cc8f	7279	0	0	0	0	0	113	108	0	0	5	0	0	7279	7166	0	0
+profile	560257	0	uniform	original-width-route	8192	7a5b71a8aff2cc8f	7284	0	0	0	0	0	1826	1821	0	0	5	5268	3502	1985	1956	31	840
+profile	560257	0	uniform	residual-width-route	8192	7a5b71a8aff2cc8f	7284	0	0	0	0	0	2470	2466	0	0	4	6881	4472	342	342	61	1018
+profile	560257	0	uniform	interval-Edwards-route	8192	7a5b71a8aff2cc8f	7284	0	0	0	0	0	2491	2487	0	0	4	7207	4654	139	139	77	1022
+# width_counts seed=560257 panel=three-prime bits40_to_56=504,472,498,479,469,481,482,472,445,473,493,450,503,497,484,454,536
+profile	560257	0	three-prime	FLINT	8192	ef501987f1a2d981	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+profile	560257	0	three-prime	PARI	8192	ef501987f1a2d981	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+profile	560257	0	three-prime	Brent	8192	ef501987f1a2d981	16377	0	0	0	0	0	16377	16278	0	0	99	0	0	0	0	0	0
+profile	560257	0	three-prime	SQUFOF	8192	ef501987f1a2d981	16376	0	0	0	0	0	0	0	16376	16376	0	0	0	0	0	0	0
+profile	560257	0	three-prime	pminus-baseline	8192	ef501987f1a2d981	16378	16378	0	2165	192	0	14213	14144	0	0	69	0	0	0	0	0	0
+profile	560257	0	three-prime	pminus-recovery	8192	ef501987f1a2d981	16378	16378	0	2165	192	192	14021	13952	0	0	69	0	0	0	0	0	0
+profile	560257	0	three-prime	Lucas-order-Brent	8192	ef501987f1a2d981	16376	0	16376	2060	183	0	14316	14250	0	0	66	0	0	0	0	0	0
+profile	560257	0	three-prime	scalar-interval	8192	ef501987f1a2d981	16378	0	0	0	0	0	14898	14821	0	0	77	16378	1480	0	0	0	0
+profile	560257	0	three-prime	product-interval	8192	ef501987f1a2d981	16378	0	0	0	0	0	14898	14821	0	0	77	16378	1480	0	0	0	0
+profile	560257	0	three-prime	YAFU-microECM-Brent	8192	ef501987f1a2d981	16379	0	0	0	0	0	0	0	0	0	0	0	0	16379	16379	0	0
+profile	560257	0	three-prime	product-interval-certified	8192	ef501987f1a2d981	16378	0	0	0	0	0	14898	14821	0	0	77	9168	1480	0	0	7210	7605
+profile	560257	0	three-prime	scalar-interval-certified	8192	ef501987f1a2d981	16378	0	0	0	0	0	14898	14821	0	0	77	9168	1480	0	0	7210	7605
+profile	560257	0	three-prime	YAFU-Edwards-Brent	8192	ef501987f1a2d981	16380	0	0	0	0	0	0	0	0	0	0	0	0	16380	16380	0	0
+profile	560257	0	three-prime	original-width-route	8192	ef501987f1a2d981	16378	0	0	0	0	0	10956	10887	0	0	69	7197	1480	3942	3942	5239	5642
+profile	560257	0	three-prime	residual-width-route	8192	ef501987f1a2d981	16378	0	0	0	0	0	12927	12854	0	0	73	9168	1480	1971	1971	5239	7609
+profile	560257	0	three-prime	interval-Edwards-route	8192	ef501987f1a2d981	16378	0	0	0	0	0	12927	12854	0	0	73	9168	1480	1971	1971	7210	7609
+# width_counts seed=560281 panel=uniform bits40_to_56=502,438,502,471,491,505,461,502,422,507,474,490,480,467,498,480,502
+profile	560281	0	uniform	FLINT	8192	6e9da464cd3837b5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+profile	560281	0	uniform	PARI	8192	6e9da464cd3837b5	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+profile	560281	0	uniform	Brent	8192	6e9da464cd3837b5	7230	0	0	0	0	0	7230	7188	0	0	42	0	0	0	0	0	0
+profile	560281	0	uniform	SQUFOF	8192	6e9da464cd3837b5	7227	0	0	0	0	0	0	0	7227	7227	0	0	0	0	0	0	0
+profile	560281	0	uniform	pminus-baseline	8192	6e9da464cd3837b5	7232	7232	0	2407	178	0	4825	4807	0	0	18	0	0	0	0	0	0
+profile	560281	0	uniform	pminus-recovery	8192	6e9da464cd3837b5	7232	7232	0	2407	178	178	4647	4631	0	0	16	0	0	0	0	0	0
+profile	560281	0	uniform	Lucas-order-Brent	8192	6e9da464cd3837b5	7226	0	7226	2406	200	0	4820	4796	0	0	24	0	0	0	0	0	0
+profile	560281	0	uniform	scalar-interval	8192	6e9da464cd3837b5	7233	0	0	0	0	0	2668	2658	0	0	10	7233	4565	0	0	0	0
+profile	560281	0	uniform	product-interval	8192	6e9da464cd3837b5	7233	0	0	0	0	0	2668	2658	0	0	10	7233	4565	0	0	0	0
+profile	560281	0	uniform	YAFU-microECM-Brent	8192	6e9da464cd3837b5	7225	0	0	0	0	0	37	36	0	0	1	0	0	7225	7188	0	0
+profile	560281	0	uniform	product-interval-certified	8192	6e9da464cd3837b5	7233	0	0	0	0	0	2668	2658	0	0	10	7143	4565	0	0	90	1049
+profile	560281	0	uniform	scalar-interval-certified	8192	6e9da464cd3837b5	7233	0	0	0	0	0	2668	2658	0	0	10	7143	4565	0	0	90	1049
+profile	560281	0	uniform	YAFU-Edwards-Brent	8192	6e9da464cd3837b5	7225	0	0	0	0	0	120	117	0	0	3	0	0	7225	7105	0	0
+profile	560281	0	uniform	original-width-route	8192	6e9da464cd3837b5	7232	0	0	0	0	0	1809	1803	0	0	6	5210	3469	1982	1954	40	854
+profile	560281	0	uniform	residual-width-route	8192	6e9da464cd3837b5	7233	0	0	0	0	0	2504	2499	0	0	5	6822	4386	343	343	68	1042
+profile	560281	0	uniform	interval-Edwards-route	8192	6e9da464cd3837b5	7233	0	0	0	0	0	2533	2528	0	0	5	7143	4565	135	135	90	1046
+# width_counts seed=560281 panel=three-prime bits40_to_56=503,473,461,495,469,498,454,514,481,476,483,477,496,503,449,470,490
+profile	560281	0	three-prime	FLINT	8192	f1c7efccdc7f0c76	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+profile	560281	0	three-prime	PARI	8192	f1c7efccdc7f0c76	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0	0
+profile	560281	0	three-prime	Brent	8192	f1c7efccdc7f0c76	16382	0	0	0	0	0	16382	16283	0	0	99	0	0	0	0	0	0
+profile	560281	0	three-prime	SQUFOF	8192	f1c7efccdc7f0c76	16376	0	0	0	0	0	0	0	16376	16376	0	0	0	0	0	0	0
+profile	560281	0	three-prime	pminus-baseline	8192	f1c7efccdc7f0c76	16381	16381	0	2171	166	0	14210	14132	0	0	78	0	0	0	0	0	0
+profile	560281	0	three-prime	pminus-recovery	8192	f1c7efccdc7f0c76	16381	16381	0	2171	166	165	14045	13969	0	0	76	0	0	0	0	0	0
+profile	560281	0	three-prime	Lucas-order-Brent	8192	f1c7efccdc7f0c76	16381	0	16381	2098	173	0	14283	14200	0	0	83	0	0	0	0	0	0
+profile	560281	0	three-prime	scalar-interval	8192	f1c7efccdc7f0c76	16383	0	0	0	0	0	14904	14827	0	0	77	16383	1479	0	0	0	0
+profile	560281	0	three-prime	product-interval	8192	f1c7efccdc7f0c76	16383	0	0	0	0	0	14904	14827	0	0	77	16383	1479	0	0	0	0
+profile	560281	0	three-prime	YAFU-microECM-Brent	8192	f1c7efccdc7f0c76	16380	0	0	0	0	0	0	0	0	0	0	0	0	16380	16380	0	0
+profile	560281	0	three-prime	product-interval-certified	8192	f1c7efccdc7f0c76	16383	0	0	0	0	0	14904	14827	0	0	77	9167	1479	0	0	7216	7611
+profile	560281	0	three-prime	scalar-interval-certified	8192	f1c7efccdc7f0c76	16383	0	0	0	0	0	14904	14827	0	0	77	9167	1479	0	0	7216	7611
+profile	560281	0	three-prime	YAFU-Edwards-Brent	8192	f1c7efccdc7f0c76	16378	0	0	0	0	0	0	0	0	0	0	0	0	16378	16378	0	0
+profile	560281	0	three-prime	original-width-route	8192	f1c7efccdc7f0c76	16383	0	0	0	0	0	11080	11010	0	0	70	7255	1479	3824	3824	5304	5706
+profile	560281	0	three-prime	residual-width-route	8192	f1c7efccdc7f0c76	16383	0	0	0	0	0	12992	12920	0	0	72	9167	1479	1912	1912	5304	7616
+profile	560281	0	three-prime	interval-Edwards-route	8192	f1c7efccdc7f0c76	16383	0	0	0	0	0	12992	12920	0	0	72	9167	1479	1912	1912	7216	7616

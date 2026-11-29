@@ -1,0 +1,30 @@
+# Verified first splits and multipliers on 924 cells, including exact rank on 914 exhausted cells.
+policy	B	steps	mode	inputs	splits	seed1_splits	seed2_splits	inputs_with_dependencies	nullity_sum	max_hit_bits
+all-factored	127	2048	0	132	0	0	0	52	147	0
+all-factored	127	2048	1	132	0	0	0	39	69	0
+all-factored	127	2048	2	132	0	0	0	39	69	0
+all-factored	251	8192	0	132	49	26	23	114	9932	85
+all-factored	251	8192	1	132	17	8	9	96	1654	78
+all-factored	251	8192	2	132	30	16	14	96	3685	79
+one-large	127	256	0	132	0	0	0	0	0	0
+one-large	127	2048	0	132	0	0	0	2	2	0
+one-large	127	2048	1	132	0	0	0	2	2	0
+one-large	127	2048	2	132	0	0	0	2	2	0
+one-large	251	8192	0	132	10	5	5	30	224	77
+one-large	251	8192	1	132	0	0	0	18	51	0
+one-large	251	8192	2	132	0	0	0	18	51	0
+one-large	251	32768	0	132	47	23	24	66	7633	85
+one-large	251	32768	1	132	31	17	14	57	2767	82
+one-large	251	32768	2	132	38	20	18	57	4239	84
+# all-factored B=127 steps=2048: 0 shared-only vs isolated, 0 additional vs both isolated and full-budget single, 0 shared earlier among isolated hits.
+# all-factored B=251 steps=8192: 13 shared-only vs isolated, 0 additional vs both isolated and full-budget single, 17 shared earlier among isolated hits.
+# one-large B=127 steps=2048: 0 shared-only vs isolated, 0 additional vs both isolated and full-budget single, 0 shared earlier among isolated hits.
+# one-large B=251 steps=8192: 0 shared-only vs isolated, 0 additional vs both isolated and full-budget single, 0 shared earlier among isolated hits.
+# one-large B=251 steps=32768: 7 shared-only vs isolated, 0 additional vs both isolated and full-budget single, 30 shared earlier among isolated hits.
+# all-factored B=127 steps=2048: 0 hits across modes; free hits / unchanged misses, 253.740 us vs 253.740 us, 1.0000x.
+# all-factored B=251 steps=8192: 49 hits across modes; free hits / unchanged misses, 218.789 us vs 253.740 us, 1.1597x.
+# one-large B=127 steps=256: 0 hits across modes; free hits / unchanged misses, 253.740 us vs 253.740 us, 1.0000x.
+# one-large B=127 steps=2048: 0 hits across modes; free hits / unchanged misses, 253.740 us vs 253.740 us, 1.0000x.
+# one-large B=251 steps=8192: 10 hits across modes; free hits / unchanged misses, 248.670 us vs 253.740 us, 1.0204x.
+# one-large B=251 steps=32768: 47 hits across modes; free hits / unchanged misses, 220.712 us vs 253.740 us, 1.1496x.
+# All supplied policies: 50 distinct hits; free hits / unchanged misses 217.819 us vs 253.740 us, 1.1649x.

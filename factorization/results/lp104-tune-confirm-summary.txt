@@ -1,0 +1,18 @@
+# Verified 132 distinct inputs, two certified factors each, 1584 timed calls and 264 warmups.
+# Mean of per-input six-sample medians. Ratio uses stock wall time / method wall time.
+seed	width	n	method	wall_us	cpu_us	stock/wall	faster_inputs	timed_fallback_calls
+104543	72-80	36	stock	74.125	73.927	1.0000	0	0
+104543	72-80	36	mpqs3-base-length	74.069	73.892	1.0008	12	0
+104543	81-88	32	stock	152.938	152.781	1.0000	0	0
+104543	81-88	32	mpqs3-base-length	152.766	152.550	1.0011	13	0
+104543	89-96	32	stock	268.766	268.611	1.0000	0	0
+104543	89-96	32	mpqs3-base-length	268.203	267.934	1.0021	16	0
+104543	97-104	32	stock	546.547	546.279	1.0000	0	0
+104543	97-104	32	mpqs3-base-length	535.109	534.788	1.0214	21	0
+104543	72-104	132	stock	254.943	254.749	1.0000	0	0
+104543	72-104	132	mpqs3-base-length	251.977	251.733	1.0118	62	0
+# Descriptive paired bootstrap for the wall ratio, stratified by seed and exact width.
+# Two-sided percentile interval, 2000 deterministic resamplings, no correction for multiple methods.
+seed	width	method	low_2.5pct	high_97.5pct
+104543	72-104	mpqs3-base-length	1.0023	1.0214
+104543	97-104	mpqs3-base-length	1.0024	1.0391

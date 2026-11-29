@@ -1,0 +1,8 @@
+shared_table_bytes	279176
+local_mask_and_jump_checks	680128
+oracle_cases	52418
+method_comparisons	209672
+search_splits	22250
+direct_gcd_splits	8812
+exhaustions	21356
+first_hit_boundaries	1523

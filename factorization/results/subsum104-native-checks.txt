@@ -1,0 +1,8 @@
+mode 0: {'progressions': 256, 'threshold_candidates': 406, 'exactly_three': 383, 'negative': 75, 'full': 29, 'partial': 137}
+mode 1: {'progressions': 256, 'threshold_candidates': 403, 'exactly_three': 380, 'negative': 81, 'full': 29, 'partial': 139}
+mode 2: {'progressions': 256, 'threshold_candidates': 486, 'exactly_three': 456, 'negative': 85, 'full': 28, 'partial': 140}
+mode 3: {'progressions': 256, 'exhaustive_arguments': 131328, 'negative': 400, 'full': 48, 'partial': 748}
+Native relation occurrences on 4 fixtures: centering +6/-4; complete interval adds 628 over its threshold filter.
+passed full, signed, partial, repeated exponent, 74-column, CRT and capacity checks
+mode 4: 48 distinct progressions, 24624 candidate visits, 577 exact relations
+mode 5: 81 distinct progressions, 41553 candidate visits, 1048 exact relations

@@ -1,0 +1,1 @@
+polynomials=58275 bytes_checked=10081575 smallest_cache=pass cache_bytes=1544

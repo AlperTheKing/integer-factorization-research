@@ -1,0 +1,43 @@
+Verified 9 panel hashes, 288 input records, 4032 method rows, 24192 measurements on each clock.
+
+Fixed methods: mean of per-input six-sample medians, microseconds per input.
+method	wall/three-prime	wall/two-prime	wall/uniform	wall/pooled	cpu/three-prime	cpu/two-prime	cpu/uniform	cpu/pooled
+FLINT	588.775	1352.081	292.600	744.485	588.743	1350.956	292.597	744.099
+PARI	625.921	674.730	221.040	507.230	625.753	674.502	221.150	507.135
+direct-KMPQS	219.373	250.740	75.787	181.967	219.488	250.786	75.898	182.057
+YAFU-size-KMPQS	89.245	627.583	76.603	264.477	89.349	627.550	76.705	264.535
+Edwards-default-KMPQS	84.969	844.267	83.947	337.728	85.056	844.138	84.055	337.750
+width-prefix	114.333	319.019	56.796	163.383	114.446	319.001	56.902	163.450
+sss-original-1	244.879	266.112	88.069	199.687	244.958	266.173	88.176	199.769
+sss-centered-1	243.296	263.675	87.837	198.270	243.420	263.750	87.943	198.371
+sss-strip-1	244.314	265.942	88.715	199.657	244.439	266.047	88.820	199.769
+sss-valuation-1	306.822	328.704	123.508	253.011	306.852	328.755	123.575	253.061
+sss-original-8	338.923	358.159	138.429	278.504	339.032	358.231	138.538	278.600
+sss-centered-8	340.968	360.462	139.552	280.327	341.095	360.407	139.658	280.387
+sss-strip-8	361.317	389.429	146.732	299.159	361.350	389.372	146.788	299.170
+sss-valuation-8	799.156	851.686	335.097	661.980	798.967	851.427	335.201	661.865
+
+All times below are microseconds per input. Pooled rows weight each input equally.
+clock	population	n	best_fixed	fixed	ideal	fixed/ideal	fixed_held	crossfit	fixed_held/crossfit	crossfit/ideal	fold_agreement_%
+wall	three-prime	96	Edwards-default-KMPQS	84.969	65.625	1.295	84.986	65.657	1.294	1.000	100.0
+wall	two-prime	96	direct-KMPQS	250.740	238.249	1.052	252.194	243.004	1.038	1.020	70.8
+wall	uniform	96	width-prefix	56.796	36.237	1.567	57.144	36.544	1.564	1.008	89.6
+wall	pooled	288	width-prefix	163.383	113.370	1.441	163.922	115.069	1.425	1.015	86.8
+cpu	three-prime	96	Edwards-default-KMPQS	85.056	65.728	1.294	85.057	65.768	1.293	1.001	100.0
+cpu	two-prime	96	direct-KMPQS	250.786	238.355	1.052	252.199	242.873	1.038	1.019	70.8
+cpu	uniform	96	width-prefix	56.902	36.344	1.566	57.250	36.649	1.562	1.008	88.5
+cpu	pooled	288	width-prefix	163.450	113.476	1.440	163.992	115.096	1.425	1.014	86.5
+
+Shares of the six-sample best fixed method's time, percent.
+clock	population	top_count	top_time_%	Omega1_%	Omega2_%	Omega3_%	Omega4+_%
+wall	three-prime	10	36.9	0.0	0.0	100.0	0.0
+wall	two-prime	10	25.2	0.0	100.0	0.0	0.0
+wall	uniform	10	47.3	1.9	0.4	27.3	70.5
+wall	pooled	29	39.2	0.2	65.1	26.5	8.2
+cpu	three-prime	10	36.9	0.0	0.0	100.0	0.0
+cpu	two-prime	10	25.2	0.0	100.0	0.0	0.0
+cpu	uniform	10	47.2	1.9	0.4	27.2	70.5
+cpu	pooled	29	39.2	0.2	65.1	26.5	8.2
+
+The ideal chooses the lowest six-sample median on each input. Crossfit selects on odd repetitions and evaluates on even repetitions, then reverses the halves. Fixed_held evaluates the six-sample best fixed method on the same two held-out halves. Ties use the lowest method ID.
+The selectors revisit the same inputs. They describe switching among these measured complete methods with their fixed seeds. Their speed ratios give no bound on new algorithms.

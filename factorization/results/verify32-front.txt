@@ -1,0 +1,3 @@
+sanity ok; exhaustive 1..65536, 16 edges, 2048 generated cases
+verified complete factors on 65536 inputs per panel
+verified complete factors on 65536 inputs per panel

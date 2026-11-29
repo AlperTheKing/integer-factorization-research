@@ -1,0 +1,1 @@
+search_cases=872 native_decisions=4360 first_local_cases=270 first_square_cases=83 different_local_gcd_cases=168 split_after_saturation=879 miss_after_saturation=484 wide_targets_checked=296 GMP_polynomial_values=2952 GMP_collective_values=2713

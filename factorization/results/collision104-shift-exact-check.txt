@@ -1,0 +1,4 @@
+signed_count_checks	15498
+collision104-shift.tsv	5280
+collision104-shift-fast.tsv	924
+collision104-shift-chirp.tsv	924

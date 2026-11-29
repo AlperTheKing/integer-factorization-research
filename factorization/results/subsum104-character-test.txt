@@ -1,0 +1,1 @@
+Exact square roots and both gcds agree on 35584 subsets from 140 signed relation sets.

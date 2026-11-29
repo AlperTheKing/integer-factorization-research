@@ -1,0 +1,17 @@
+panel	method	inputs	hits	mean_of_wall_medians_us
+long87	collective-16384	66	0	1563.375
+long87	collective-65536	66	66	2994.428
+long87	scalar-16384	66	0	4284.999
+long87	separate-16384	66	0	1842.540
+long87	separate-65536	66	66	2156.825
+ordinary	collective-16384	66	0	1568.345
+ordinary	collective-65536	66	0	3255.937
+ordinary	scalar-16384	66	0	4311.316
+ordinary	separate-16384	66	0	1852.981
+ordinary	separate-65536	66	0	4180.909
+short87	collective-16384	66	66	1309.557
+short87	collective-65536	66	66	2991.914
+short87	scalar-16384	66	66	2450.733
+short87	separate-16384	66	66	982.077
+short87	separate-65536	66	66	2403.365
+# early (4,1) at half-order shift among constructed cases	31	36	132	347	60250

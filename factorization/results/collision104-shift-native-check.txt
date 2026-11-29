@@ -1,0 +1,1 @@
+small_native_decisions=11198 misses=3717 stage1=7012 wheel=121 grid=348 saturated=7550 localized=263 square_recovery=64 sign_only=2 square_only=32 wide_grid_pairs=24

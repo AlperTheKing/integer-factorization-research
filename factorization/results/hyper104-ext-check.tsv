@@ -1,0 +1,14 @@
+base_bytes	346036
+extension_bytes	138808
+period_words	821744
+search_cases	5269
+legacy_gcd_cases	496
+extra_gcd_cases	182
+unit_splits	1695
+unit_exhaustions	2896
+naive_square_scans	2769
+naive_square_positions	149020
+full_candidate_counts	2007
+mode4_counted_roots	7912
+mode5_counted_roots	1978
+explicit_wrap_witnesses	2

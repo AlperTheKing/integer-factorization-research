@@ -1,0 +1,2 @@
+23 certified cyclic form orders, including 65535, 65537 and 99991; all BSGS decisions and three sliding-window exponents checked against FLINT.
+3072 exact seed orders checked against 12288 complete stage decisions. Proper splits B128/direct=0, B128/65536=29, B512/direct=10, B512/65536=108.

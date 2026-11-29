@@ -1,0 +1,1 @@
+FLINT_matched_decisions=2817 wide=16 localized=55 square_recoveries=21 GMP_polynomial_rows=184 unit_denominator_cases=24 nonunit_denominator_cases=22 wheel_H2048_heap_bytes=737392 grid_H2048_heap_bytes=852368

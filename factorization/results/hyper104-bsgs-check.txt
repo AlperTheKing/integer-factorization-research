@@ -1,0 +1,1 @@
+shared_bytes=267840 small_semiprime_cases=9024 small_prime_cases=104 aliases_before_valid=375,583 GMP_arithmetic_cases=3264
