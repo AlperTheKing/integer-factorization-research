@@ -4,4 +4,8 @@ This repository studies classical algorithms for recovering the complete prime f
 
 [Research results](factorization/README.md) · [Experiment protocols](factorization/PROTOCOL.md)
 
-The Codex and Gemini 4 Neon xhigh investigations use separate candidate designs. The comparison freezes each candidate before opening a common holdout. Reports distinguish a candidate's own successful splits from those supplied by fallback. A paper is conditional on a verified improvement.
+The Codex, Gemini 4 Neon xhigh and Fable 5.2 investigations use separate candidate designs. The comparison freezes each candidate before opening a common holdout. Reports distinguish a candidate's own successful splits from those supplied by fallback. A paper is conditional on a verified improvement.
+
+## License
+
+The original project code and its documentation are available under the [MIT License](LICENSE). Upstream code used by the build scripts and benchmarks retains its respective licenses.
