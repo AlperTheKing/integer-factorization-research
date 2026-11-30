@@ -1,5 +1,7 @@
 # Integer factorization research
 
+The theory review compares the mathematical mechanisms, identifies the conditions for a tenfold improvement, and gives exact bounds for several candidates on the public inputs. [Methods, proofs and comparison](theory.md)
+
 These benchmarks compare complete integer factorization methods on repeated small queries, individual machine-word inputs, and multiprecision inputs with known small prime factors. The initial measurements ran on an arm64 host with other workloads active and load averages around 16. Differences below 10% were unresolved in those runs. [Experiment protocol](PROTOCOL.md)
 
 On 132 new balanced semiprimes generated after fixing the Rust implementation, scalar Rust MPQS averaged 1,695.65 µs per factorization and the established scalar C MPQS averaged 289.50 µs. Within the Rust implementation, six workers sieving one input reduced its mean latency from 1,677.63 to 896.96 µs in the parallelism experiment. Spreading independent inputs across 18 workers reduced the complete 132-input batch time from 221.18 to 21.82 ms. [Rust results and reproduction](rust104/README.md) · [Replication](rust104/replication_summary.tsv)

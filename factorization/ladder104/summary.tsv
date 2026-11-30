@@ -1,0 +1,9 @@
+B	indices	pairs	raw_XZ_bytes	scope	inputs	attempts	stage_attempts	ladder_attempts	combined_attempts	stage_inputs	ladder_inputs	union_inputs	extra_inputs	union_free_speed
+64	181	16290	5792	first	66	66	0	0	0	0	0	0	0	1.000000
+64	181	16290	5792	nine	66	594	0	0	0	0	0	0	0	1.000000
+128	368	67528	11776	first	66	66	1	0	1	1	0	1	0	1.009143
+128	368	67528	11776	nine	66	594	3	0	3	3	0	3	0	1.018187
+256	727	263901	23264	first	66	66	1	0	1	1	0	1	0	1.009143
+256	727	263901	23264	nine	66	594	5	2	5	5	2	5	0	1.027489
+512	1487	1104841	47584	first	66	66	1	0	1	1	0	1	0	1.009143
+512	1487	1104841	47584	nine	66	594	14	6	14	11	4	11	0	1.083250

@@ -10,6 +10,8 @@ The current implementation uses Rust's standard library. The benchmark uses a ge
 
 ## Findings
 
+On a fresh panel of 132 balanced 72–104-bit semiprimes, classical MPQS averaged 319.146 µs per complete factorization and TinySIQS128 averaged 335.376 µs. In the 96–104-bit subgroup, TinySIQS128 averaged 608.519 µs and classical MPQS 624.421 µs. These rankings replicated those on an earlier 132-input panel. The benchmarks used one software thread, disabled both compiler vectorizers in both factoring kernels, and retained the system's installed arithmetic libraries. All 3,168 timed calls across the two panels returned the certified factors. Choosing Tiny from 96 bits upward projects a 1.36% reduction in mean time on the fresh panel. This projection uses the two executables' separate measurements. [Direct comparison](factorization/reference104/tiny.md) · [Literature and mathematical results](factorization/theory.md)
+
 After fixing the Rust implementation, we tested it on 132 newly generated balanced semiprimes of 72–104 bits on an Apple M5 Max. Every call returned the certified pair of prime factors. [Rust experiment](factorization/rust104/README.md) · [Replication measurements](factorization/rust104/replication_summary.tsv)
 
 | Task | One worker | Measured parallel result |

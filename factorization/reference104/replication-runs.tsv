@@ -1,0 +1,13 @@
+round	order	engine	verified	fallbacks	process_wall_ns
+0	0	classic	132	0	51566958
+0	1	tiny	132	0	49907417
+1	0	tiny	132	0	49354458
+1	1	classic	132	0	49041667
+2	0	classic	132	0	48648125
+2	1	tiny	132	0	49579541
+3	0	tiny	132	0	50947125
+3	1	classic	132	0	49854084
+4	0	classic	132	0	49138292
+4	1	tiny	132	0	49448750
+5	0	tiny	132	0	49147959
+5	1	classic	132	0	48727833
