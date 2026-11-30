@@ -1,0 +1,32 @@
+{
+  "seeds": {
+    "a": [
+      492211,
+      492233
+    ],
+    "b": [
+      492241,
+      492253
+    ]
+  },
+  "grid_sha256": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "policy": "general, one thread",
+  "binaries": {
+    "stock": "c8d286fbcfe6d654ffa09393b970d5709c8aee9d24189bea180eddbda08eb723",
+    "combined": "a756d608744fc19a56fc6fd63676468affec14c7c2dd5562913ef16630b50364",
+    "candidate": "b70e10b4f795547c13c28d98e1d68617aef65c080c6154028475ad8a50006312",
+    "combined-logged": "7eb38bab0fe9a24d1c241ed54f3321c91aa0fc1f5ebda8be4bcc9d3baa064f49",
+    "candidate-logged": "7c4887ebceb0f60340979b781b80fcf45f1513cea6489dc342176a520a5abc93"
+  },
+  "source": {
+    "dependency_order.rs": "707461c1f7d15b6f17ffba5c1d0a96279d10757fe01f46cccd9a96ce7dda1c44",
+    "dependency_order.c": "c6c8052fc11caddb81503d15542ca8bfb02778e605e1a611f4e155fa5decd14b",
+    "dependency_order_build.py": "95d8153672965f42a29c7634ae704b4737db0b7ffd91deaf4d3613f2b60817ab",
+    "dependency_order_study.py": "8482e878ad3a78b769ad0c5647c9b023cc4e76ca77a5c0ab173bf925815f8a2c",
+    "bench.py": "5a000c1402fa079dca5a7b071ab604ea92aa39483cf00ddc15932b57969544af",
+    "tune_study.py": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6",
+    "fill_runs_study.py": "fecdb1111c024de299bc831a5cb9f7c60c7ad2d120e419a68f9a90c3c533ef40"
+  },
+  "orders": "all six permutations; reversed initial order on panel B",
+  "primary": "combined / candidate mean of per-input medians at 72\u2013104 bits"
+}
