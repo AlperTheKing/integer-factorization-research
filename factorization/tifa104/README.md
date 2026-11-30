@@ -1,4 +1,8 @@
-# Reducing scalar SIQS time in TIFA 0.5.1
+# Reducing scalar SIQS time in TIFA
+
+The 0.5.2 package combines the earlier Rust kernels with direct construction of the factor-base product and a weighted smoothness test. On 132 freshly certified 72–104-bit balanced semiprimes its single-thread speed ratios against the released 0.5.2 were 1.081× using the general hint and 1.106× using the balanced hint. [Time, memory and worker results](root_product_study.md) · [Library build](root_product.md) · [Current stock release](release052.md)
+
+## Earlier 0.5.1 package
 
 The expanded library reads the two polynomial roots directly on each half of the sieve and uses the scalar single-chunk fill with factor bases of up to 1,024 primes. On two fresh balanced-input groups, **it was 1.087× as fast as stock TIFA in each group**. Against the previous three-kernel build, its speed ratios were 1.013× at five widths from 72 through 104 bits and 1.073× at five widths from 112 through 128 bits. The smaller group used the official grid table on all builds, and the larger group used built-in settings on all builds. Every one of the 1,440 timed calls returned both certified primes. [Packaged library and use](fast_library.md) · [Final paired comparison](joint_holdout.md) · [Root reflection](reflect.md) · [Larger factor bases](wide_holdout.md)
 

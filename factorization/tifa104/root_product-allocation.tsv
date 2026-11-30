@@ -1,0 +1,7 @@
+primes	stock_tree_bytes_including_context_pointer	packed_root_bytes_including_context_mpz	peak_gmp_allocated_bytes
+64	5640	72	56
+128	12296	144	264
+200	26632	240	448
+256	26632	312	600
+512	57352	672	1328
+1024	122888	1472	2928

@@ -1,0 +1,73 @@
+{
+  "seeds": [
+    442237,
+    442259
+  ],
+  "metrics": "ratio of means of per-input wall medians, paired width-stratified 95% bootstrap",
+  "primary": [
+    [
+      "expanded",
+      "power8"
+    ],
+    [
+      "expanded",
+      "root"
+    ],
+    [
+      "expanded",
+      "root_power8"
+    ]
+  ],
+  "secondary": [
+    [
+      "power8",
+      "root_power8"
+    ],
+    [
+      "root",
+      "root_power8"
+    ],
+    [
+      "stock052",
+      "expanded"
+    ],
+    [
+      "stock052",
+      "power8"
+    ],
+    [
+      "stock052",
+      "root"
+    ],
+    [
+      "stock052",
+      "root_power8"
+    ]
+  ],
+  "intervals": "unadjusted",
+  "scalar": "five rotations and their reversals; one thread, shared balanced hint and grid",
+  "batches": "ten counterbalanced orders for 132 numbers, fresh one or six workers",
+  "memory": "four fresh-process Darwin high-water marks per arm, separately from timed calls",
+  "sha256": {
+    "stock052": "d793e4c4d4d8571005b2453a19d25edc32bc4b0b95d9e37adaae6808bf7cb208",
+    "expanded": "dc135cda8005d4da09bf3ea4164cd05d4e7a928da9a7d6d5f7c6571aedb10d88",
+    "power8": "40e018b9403794d1dc0d280358dc9e20243b9be1fe542b801cb9067248e2f988",
+    "root": "6f215d65ffb12f7c06269302de27ff101627473627611cb9556c2c4b4de29fb3",
+    "root_power8": "b5465de8a622a18532b6b06c3e6856b7493a03eedba3fa9cdfeed58633d0bc2b",
+    "oracle": "36cfa131e8478be648b6b05012be3bd0a66ba6edb7ec8b44edab199a0abf5c42",
+    "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002",
+    "study": "fecdb1111c024de299bc831a5cb9f7c60c7ad2d120e419a68f9a90c3c533ef40",
+    "rust": "eff1df83bd19ee1f53e5081739787dd728fb0bce5b9242f14c13767a2bcf2113",
+    "builder": "6ebd7f29587325cb588fcc50102c61407ae1b77905f33c7c304d2b522f42c985",
+    "bench": "5a000c1402fa079dca5a7b071ab604ea92aa39483cf00ddc15932b57969544af",
+    "measure": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6"
+  },
+  "default_sha256": {
+    "stock052": "c639737dec1f205004399db05e676a0800c12c8b2f0b9e4394d463edf8f55939",
+    "expanded": "68481564c0d032c4c33d8ae49f9b7b9e8b9cb8fce8360220fadc52a266b2542f",
+    "power8": "6d25a3fdc041b2765c0095b61fdfa65dae68269be17e5841748426a9ab37b0d0",
+    "root": "e4ec0589734e9a88ac0354abfb730d585182e48aec01e98771bd139b13006c74",
+    "root_power8": "b3fd937460831dd750eb80e79928e7eb029b0d74a5dc0e918b78bd896df7dad3"
+  }
+}

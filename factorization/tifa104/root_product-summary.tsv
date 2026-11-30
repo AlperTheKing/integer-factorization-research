@@ -1,0 +1,10 @@
+stage	policy	bits	inputs	control	candidate	control_us	candidate_us	ratio	low	high	wins
+holdout	balanced	72-104	132	expanded	power8	174.180	173.754	1.00245	1.00095	1.00395	81
+holdout	balanced	72-104	132	expanded	root	174.180	173.021	1.00670	1.00458	1.00878	95
+holdout	balanced	72-104	132	expanded	root_power8	174.180	172.694	1.00860	1.00692	1.01030	101
+holdout	balanced	72-104	132	power8	root_power8	173.754	172.694	1.00613	1.00475	1.00752	106
+holdout	balanced	72-104	132	root	root_power8	173.021	172.694	1.00189	1.00004	1.00382	80
+holdout	balanced	72-104	132	stock052	expanded	190.913	174.180	1.09607	1.08647	1.10585	132
+holdout	balanced	72-104	132	stock052	power8	190.913	173.754	1.09876	1.08942	1.10854	132
+holdout	balanced	72-104	132	stock052	root	190.913	173.021	1.10341	1.09380	1.11353	131
+holdout	balanced	72-104	132	stock052	root_power8	190.913	172.694	1.10550	1.09610	1.11528	131
