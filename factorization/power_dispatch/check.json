@@ -1,0 +1,52 @@
+{
+  "exhaustive_gcd_inputs": 4096,
+  "structured_inputs": 25,
+  "main_trace_decisions": 125,
+  "matched_control_pairs": 50,
+  "root_certificate_cases": {
+    "bounded_residual": 2,
+    "failed_residual_certificate": 1,
+    "certified_residual_wheel": 4,
+    "stock_factor_certificate": 4,
+    "stock_cofactor_certificate": 1
+  },
+  "main_patterns": {
+    "0/0,-2,0,-2,0": 3,
+    "0/0,-2,0,-2,1": 1,
+    "0/0,-2,1,-2,-2": 1,
+    "0/0,0,0,-2,0": 3,
+    "0/0,0,1,-2,-2": 1,
+    "0/1,0,0,1,-2": 3,
+    "0/1,0,1,-2,-2": 9,
+    "0/1,1,-2,-2,-2": 4,
+    "1/-2,-2,0,-2,0": 6,
+    "1/-2,-2,0,-2,1": 5,
+    "1/-2,-2,1,-2,-2": 14,
+    "2/0,-2,0,-2,0": 6,
+    "2/0,-2,0,-2,1": 1,
+    "2/0,-2,1,-2,-2": 2,
+    "2/1,-2,-2,-2,-2": 16,
+    "3/0,-2,-2,-2,0": 6,
+    "3/0,-2,-2,-2,1": 3,
+    "3/1,-2,-2,-2,-2": 16,
+    "4/0,-2,0,-2,0": 3,
+    "4/0,-2,0,-2,1": 1,
+    "4/0,-2,1,-2,-2": 1,
+    "4/0,0,0,-2,0": 3,
+    "4/0,0,1,-2,-2": 1,
+    "4/1,0,-2,-2,-2": 2,
+    "4/1,0,-2,1,-2": 1,
+    "4/1,0,0,1,-2": 4,
+    "4/1,0,1,-2,-2": 4,
+    "4/1,0,1,1,-2": 1,
+    "4/1,1,-2,-2,-2": 4
+  },
+  "seed": 491993,
+  "sha256": {
+    "check.py": "e8f7c8298bd32ce808f061e9124ef8add02109be1e689e200a167b8c6c71a0f1",
+    "libdispatch.dylib": "e2a78cb6053cd98a03de395e924929b235d0231ba1f9dd739b52b815be1ebf94",
+    "libdispatch_control.dylib": "ecce9d3dfd0b01e20a92c23384ec4974c1adfaaa074c24cae7f24134c1496530",
+    "libwide_ref.dylib": "76647b255e45ecfa0d5c9e5341008928046b88dd3b8ab5faceffd122ddd7155b",
+    "libcomplete_sequence.dylib": "0aca2b930e84dcaa885dee593e2a64d9ce9d5f500d7a8231f385cba5bba3c33d"
+  }
+}

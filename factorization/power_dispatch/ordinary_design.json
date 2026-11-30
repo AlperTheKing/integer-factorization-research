@@ -1,0 +1,55 @@
+{
+  "formal_per_width": 8,
+  "methods": [
+    "residual",
+    "wide",
+    "raw_wide",
+    "stock_residual",
+    "pari"
+  ],
+  "prior_excluded": 1860,
+  "raw_panel_sha256": {
+    "k": "fcaeaad79fec672ad6eedb6d06eba88a10776bf26de97dd59332841e1eb31cab",
+    "l": "ae648c0495bc6c0e7f119b28e843af3ff51e4466df83f5ba7311b1b5d8cd11a1"
+  },
+  "rotations": 3,
+  "scalar_cap": 1,
+  "seeds": {
+    "k": 3651017,
+    "l": 3651371
+  },
+  "sha256": {
+    "allrelations104/trace_check_atoms.py": "e580e65fe1da1647e3b5091e197adfcf315a0f35a3dd31c1b6bbfc734ee3dd7d",
+    "power_decomposition/first_inputs.tsv.gz": "a1336f729db7b416812ab1cd150d0c88c2cff5585547b405e685d725fd62f71c",
+    "power_decomposition/repeat_inputs.tsv.gz": "bcbc480f5f6a1a7fecbfd73213bcc1a88716336cf27be27aaad6f5b443978c5d",
+    "power_decomposition/route1_inputs.tsv.gz": "77c7c2ecba5cd6bc28c6d1c571d96f91355e4ff38c567024c47a893e0ccfb80f",
+    "power_decomposition/route2_inputs.tsv.gz": "e288fba90d1d7412531e65207215cc8a6ecab0f5dba07209f1162d2cbd37bc45",
+    "power_decomposition/witness1_inputs.tsv.gz": "85a3cab33a8748a9f269209b3e30197008ea8218e72d88becd8ddeacc01ee02d",
+    "power_decomposition/witness2_inputs.tsv.gz": "b01b1e297c0eccd7a3c377dee0737496a97580f520e4198052eb6e36b24ccd01",
+    "power_dispatch/bench.py": "f1a3560be5784e0702777494a54491f0ccf6e946068e15aea981ec552c60489a",
+    "power_dispatch/i_inputs.tsv.gz": "26c00172f1f3fce2d47effa3a215f9d4717f0c0b164cfd92f71690588638817f",
+    "power_dispatch/inputs.py": "90e51077c509ffc0b922d636b633a224d42500c93ec42ff5eba9093f21c49351",
+    "power_dispatch/j_inputs.tsv.gz": "65b904aeea178012d8d900891d59d634f4c83f4d3ca6b50650045894d9ce3c23",
+    "power_dispatch/ordinary.py": "4d30d41dae3940131352e64658c2017e9b54d024feda508f5d285ead88fa67b0",
+    "power_dispatch/ordinary_protocol.md": "107827355dce89fbdf90bdf7dfe371f862f38b5bde93baaaf27c3a194cbc817f",
+    "power_dispatch/ordinary_results.py": "ffe1e518cb2c2a92139bff786c77d9abd83bcb923376f6150f0d2f89886d1ece",
+    "power_dispatch/pins.json": "a826278e0a41efd76760683d0f5ef681ed9dff1f711ef382a3fce9f739663426",
+    "power_sequence/a_inputs.tsv.gz": "67d63a8119e719d2c9c76032dc68c9cb515cae6dbab6f02019b7339c00a55134",
+    "power_sequence/b_inputs.tsv.gz": "6d2e95e474e0e02b206ac5a501e7026316ddec0bbd8685f69a1cf672eb918bf1",
+    "power_sequence/c_inputs.tsv.gz": "e4419f0de8e8ac03379d58647fbe27b19357c6b1771a63fa61366f931bee7434",
+    "power_sequence/d_inputs.tsv.gz": "eb892a79858e0cccec2fbc1e6199634ef40c8a79dc3c26fc3c4cb86301782dfc",
+    "power_sequence/e_inputs.tsv.gz": "d1cff49e0be9b24fbc8a16c0a2ac7071f98affbdc2ad65bfa427640130e949a2",
+    "power_sequence/f_inputs.tsv.gz": "241df7271ca4f83ca6b4d25a17f3c61753eba39d02339f88872cee05ab930652",
+    "power_sequence/g_inputs.tsv.gz": "51ab87ffbb35a4e693dcf7354d39bba4ae082b3214cc0d9607f06181c4a6ede6",
+    "power_sequence/h_inputs.tsv.gz": "91e3e8dc1c34f76e168ff7d4edf41801b3d6ad8dbcf385680a55490f3397bb5e",
+    "power_sequence/run.py": "8c6d3a6a228558e2b9a9844702a1c411b606a5375e24fe22b7865f32c07a4ce3",
+    "smooth_adaptive/study.py": "6e492d35de34619c7343a381e26cc6da97ae8fc4e28eff82865812f57d4def9a"
+  },
+  "warm_per_width": 1,
+  "widths": [
+    192,
+    196,
+    200,
+    204
+  ]
+}

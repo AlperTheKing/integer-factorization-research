@@ -1,0 +1,50 @@
+{
+  "k": {
+    "counts": {
+      "validated_output_vectors": 384,
+      "A4": 2148,
+      "stock_tifa_calls": 288,
+      "pari_completion_fallbacks": 0,
+      "matching_residual_replays": 192,
+      "distinct_inputs_with_observed_residual_hit": 32
+    },
+    "outcomes": {
+      "tifa": {
+        "ok": 96
+      },
+      "residual_tifa": {
+        "ok": 96
+      },
+      "pari": {
+        "ok": 96
+      },
+      "residual": {
+        "ok": 96
+      }
+    }
+  },
+  "l": {
+    "counts": {
+      "validated_output_vectors": 384,
+      "A4": 2076,
+      "stock_tifa_calls": 288,
+      "pari_completion_fallbacks": 0,
+      "matching_residual_replays": 192,
+      "distinct_inputs_with_observed_residual_hit": 32
+    },
+    "outcomes": {
+      "tifa": {
+        "ok": 96
+      },
+      "pari": {
+        "ok": 96
+      },
+      "residual_tifa": {
+        "ok": 96
+      },
+      "residual": {
+        "ok": 96
+      }
+    }
+  }
+}

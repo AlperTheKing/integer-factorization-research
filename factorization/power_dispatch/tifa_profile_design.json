@@ -1,0 +1,33 @@
+{
+  "schedule_sha": {
+    "k": "626e1398c1a28e00abed5f23afe4978556f50c25592fd0172a6d90568fdb13b4",
+    "l": "60bac91f6e5ffb408bb7753d31389559f669b905a29c6d63bf86ca9b86a7683d"
+  },
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_audit.json": "06cb508dce5843a1b35c9e1e1ee2ab79a8ec48ff0ca389a74d47a64b50d6662c",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_pins.json": "899e2c8987266d03b4772f650677e1eaef1cc3f35e3c322870efbf4038229939",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_profile.py": "1677bb27714e3494ece8bd76383a1134959ead49e529d9961b619ba914560aed",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_profile_build.json": "c85e2c14d365ba80bb1b8f447491a88645f11558ab0b4aa50c543aaa3887f512",
+    "/private/tmp/factor-power-dispatch/libdispatch_residual.dylib": "386c630ffe9aa1e43ae9bcdbecf153594d4dcdc1804df66f39558d801c2c83fc",
+    "/private/tmp/factor-power-dispatch/stock_tifa/attribution/profile": "cd29278e7be0d4641e1261d0cc590bb6584029325268a7bc1791f91d5078b672",
+    "/private/tmp/factor-power-dispatch/stock_tifa/driver": "78e7958755ba15d2bc2dc73d0e8ae6cbbdeac4aa15aa1115e9bfcffc1de205ac",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/power-decomposition/libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556"
+  },
+  "stages": [
+    "dispatch",
+    "tdiv",
+    "prime",
+    "power",
+    "word",
+    "squfof",
+    "plan",
+    "prepass",
+    "mont_pm1",
+    "mont_ecm",
+    "gmp_pm1",
+    "gmp_pp1",
+    "gmp_ecm",
+    "siqs"
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "families": [
+    "large-base",
+    "above28",
+    "uniform",
+    "squarefree",
+    "mixed-small",
+    "inverse-small",
+    "composite-multiplier",
+    "rough-uniform"
+  ],
+  "formal_per_cell": 2,
+  "hashes": {
+    "allrelations104/trace_check_atoms.py": "e580e65fe1da1647e3b5091e197adfcf315a0f35a3dd31c1b6bbfc734ee3dd7d",
+    "power_decomposition/first_inputs.tsv.gz": "a1336f729db7b416812ab1cd150d0c88c2cff5585547b405e685d725fd62f71c",
+    "power_decomposition/panel.py": "3038ffa3b0b5d42eec50e9b6e48068e5fd504d9055b8671b982f0a96f96893dd",
+    "power_decomposition/repeat_inputs.tsv.gz": "bcbc480f5f6a1a7fecbfd73213bcc1a88716336cf27be27aaad6f5b443978c5d",
+    "power_decomposition/residue_panel.py": "bef225b58d27249684ac166f0ccae597fe463a42423ea0e7f8989551b7112e81",
+    "power_decomposition/route1_inputs.tsv.gz": "77c7c2ecba5cd6bc28c6d1c571d96f91355e4ff38c567024c47a893e0ccfb80f",
+    "power_decomposition/route2_inputs.tsv.gz": "e288fba90d1d7412531e65207215cc8a6ecab0f5dba07209f1162d2cbd37bc45",
+    "power_decomposition/witness1_inputs.tsv.gz": "85a3cab33a8748a9f269209b3e30197008ea8218e72d88becd8ddeacc01ee02d",
+    "power_decomposition/witness2_inputs.tsv.gz": "b01b1e297c0eccd7a3c377dee0737496a97580f520e4198052eb6e36b24ccd01",
+    "power_dispatch/inputs.py": "90e51077c509ffc0b922d636b633a224d42500c93ec42ff5eba9093f21c49351",
+    "power_dispatch/protocol.md": "5159aa2d7d9c91653b0e0fef0c06216a520ca6d0f2dec5fb9be8918a56844a22",
+    "power_sequence/a_inputs.tsv.gz": "67d63a8119e719d2c9c76032dc68c9cb515cae6dbab6f02019b7339c00a55134",
+    "power_sequence/b_inputs.tsv.gz": "6d2e95e474e0e02b206ac5a501e7026316ddec0bbd8685f69a1cf672eb918bf1",
+    "power_sequence/broad_panels.py": "13070454d071ecce5289d3df93fb700352f0c03d6f3ea15aac8631746e4fa26c",
+    "power_sequence/c_inputs.tsv.gz": "e4419f0de8e8ac03379d58647fbe27b19357c6b1771a63fa61366f931bee7434",
+    "power_sequence/d_inputs.tsv.gz": "eb892a79858e0cccec2fbc1e6199634ef40c8a79dc3c26fc3c4cb86301782dfc",
+    "power_sequence/e_inputs.tsv.gz": "d1cff49e0be9b24fbc8a16c0a2ac7071f98affbdc2ad65bfa427640130e949a2",
+    "power_sequence/f_inputs.tsv.gz": "241df7271ca4f83ca6b4d25a17f3c61753eba39d02339f88872cee05ab930652",
+    "power_sequence/g_inputs.tsv.gz": "51ab87ffbb35a4e693dcf7354d39bba4ae082b3214cc0d9607f06181c4a6ede6",
+    "power_sequence/h_inputs.tsv.gz": "91e3e8dc1c34f76e168ff7d4edf41801b3d6ad8dbcf385680a55490f3397bb5e",
+    "power_sequence/panels.py": "da585d0064b692f448df064ae7c58f321f6a7d47fd5f1bf42335b689c43ab7fc",
+    "smooth_adaptive/study.py": "6e492d35de34619c7343a381e26cc6da97ae8fc4e28eff82865812f57d4def9a"
+  },
+  "prior_count": 1668,
+  "seeds": {
+    "i": 3401917,
+    "j": 3402143
+  },
+  "warm_per_cell": 1
+}

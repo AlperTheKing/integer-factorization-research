@@ -1,0 +1,83 @@
+{
+  "cap": 1,
+  "cases": {
+    "i": [
+      "i-above28-0-0",
+      "i-above28-3-0",
+      "i-composite-multiplier-0-0",
+      "i-composite-multiplier-3-0",
+      "i-inverse-small-0-0",
+      "i-inverse-small-3-0",
+      "i-large-base-0-0",
+      "i-large-base-3-0",
+      "i-mixed-small-0-0",
+      "i-mixed-small-3-0",
+      "i-rough-uniform-0-0",
+      "i-rough-uniform-3-0",
+      "i-squarefree-0-0",
+      "i-squarefree-3-0",
+      "i-uniform-0-0",
+      "i-uniform-3-0"
+    ],
+    "j": [
+      "j-above28-0-0",
+      "j-above28-3-0",
+      "j-composite-multiplier-0-0",
+      "j-composite-multiplier-3-0",
+      "j-inverse-small-0-0",
+      "j-inverse-small-3-0",
+      "j-large-base-0-0",
+      "j-large-base-3-0",
+      "j-mixed-small-0-0",
+      "j-mixed-small-3-0",
+      "j-rough-uniform-0-0",
+      "j-rough-uniform-3-0",
+      "j-squarefree-0-0",
+      "j-squarefree-3-0",
+      "j-uniform-0-0",
+      "j-uniform-3-0"
+    ]
+  },
+  "limit_ns": 2000000000,
+  "methods": [
+    "residual",
+    "direct",
+    "smooth28"
+  ],
+  "rotations": [
+    0,
+    1,
+    2
+  ],
+  "seeds": {
+    "i": 3401917,
+    "j": 3402143
+  },
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/build.json": "7054c71273e638c4add4e6732ff03eb23269ea4598777f367644dcf08ff7c9b6",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/flint_check.py": "0c878adedc8045191017d75a59169f3309805b78d66ece45e9658ad9afaa980d",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/flint_protocol.md": "9dfe83de2398aa4ce9c17321f7811e36ca35a9f4767102c8c6956b652748dada",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/i_inputs.tsv.gz": "26c00172f1f3fce2d47effa3a215f9d4717f0c0b164cfd92f71690588638817f",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/input_audit.json": "7919ac412a4a28afa311e6e3e64d2d7a16a556d0636c56a8fbaf49729decb8aa",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/j_inputs.tsv.gz": "65b904aeea178012d8d900891d59d634f4c83f4d3ca6b50650045894d9ce3c23",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/flint_smooth28_build.json": "89c9e429bf6dae8c25426b5182e13fd1d6059e1c541305ddf0e000077e5cf624",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/flint_subset.py": "b29da97b4e14f4ae00e36e6019a90f20d5b3143e8ba370eed83c816c25a58c63",
+    "/opt/homebrew/Cellar/gmp/6.3.0/lib/libgmp.10.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "/opt/homebrew/Cellar/mpfr/4.2.2/lib/libmpfr.6.dylib": "783c63a1eabe253aed197c1fa3ad5352ca0ac9796d0bc0950d7e296d1645a321",
+    "/private/tmp/asal-flint-dev/prefix/lib/libflint.25.0.dylib": "c80de11f3383c1d5cbe9fa9b1cc82a9c475e7bbfde5dfb7bf68f92a9f8781d7f",
+    "/private/tmp/factor-power-classical/libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "/private/tmp/factor-power-dispatch/libdispatch_residual.dylib": "386c630ffe9aa1e43ae9bcdbecf153594d4dcdc1804df66f39558d801c2c83fc",
+    "/private/tmp/factor-power-residue/driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "/private/tmp/factor-power-sequence/libbroad.dylib": "a33b28f722f362a9dfc061fa16e9a8b1ae778c7bc878da478feb04d8c3648558",
+    "/private/tmp/factor-power-sequence/libcomplete_sequence.dylib": "0aca2b930e84dcaa885dee593e2a64d9ce9d5f500d7a8231f385cba5bba3c33d",
+    "/private/tmp/factor-power-sequence/libprime_tail.dylib": "a0851c8cc71c8df2dc8ea7c2ab7366d52368872e2e9a4f523b15ca1c4a484972",
+    "/private/tmp/factor-power-sequence/libwide_ref.dylib": "76647b255e45ecfa0d5c9e5341008928046b88dd3b8ab5faceffd122ddd7155b",
+    "/private/tmp/factor-power-sequence/smooth28/driver_smooth28": "a4a74ee640554607999a3c3f3e8da491dec09a9ee41865c42632e5506474694d",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/power-decomposition/libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "/private/tmp/tifa104-pari-paired-lib/lib/libpari.a": "bf9659ca44d7e30402f7ab1c00b59289c69934a1c6ca052480a7163d008ee66f"
+  },
+  "system": [
+    "/usr/lib/libSystem.B.dylib"
+  ]
+}

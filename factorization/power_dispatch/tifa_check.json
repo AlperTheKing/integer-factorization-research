@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "outputs": 44,
+    "A4": 100,
+    "stock_tifa_jobs": 24
+  },
+  "methods": {
+    "pari": "parifull",
+    "residual": "res1",
+    "tifa": "tifafull",
+    "residual_tifa": "tifares1"
+  },
+  "input_cases": 11,
+  "driver": "78e7958755ba15d2bc2dc73d0e8ae6cbbdeac4aa15aa1115e9bfcffc1de205ac",
+  "check": "ee9064d56c0d4ea36d956b7b59891ca829fd7eba2263f486da24189afbc53f23"
+}

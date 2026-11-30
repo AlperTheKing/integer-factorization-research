@@ -1,0 +1,40 @@
+{
+  "design": {
+    "deadline_ns": 3000000000,
+    "draws_per_width": 8,
+    "methods": {
+      "pari": "parifull",
+      "residual": "res1",
+      "residual_tifa": "tifares1",
+      "tifa": "tifafull"
+    },
+    "rotations": [
+      0,
+      1,
+      2
+    ],
+    "seeds": {
+      "k": 3651017,
+      "l": 3651371
+    },
+    "sha256": {
+      "driver": "78e7958755ba15d2bc2dc73d0e8ae6cbbdeac4aa15aa1115e9bfcffc1de205ac",
+      "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+      "libdispatch_residual.dylib": "386c630ffe9aa1e43ae9bcdbecf153594d4dcdc1804df66f39558d801c2c83fc",
+      "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+      "ordinary_design.json": "234516ae0aea1100038b4de86a86e14774800e30c65f98a89f1bd2a307e6708d",
+      "tifa_backend.c": "7751b826b2a93cc7cd6c4649f8daf8165d5983272a2199d9aa922413037c54b6",
+      "tifa_build.json": "69c35ace42da34f52cda83d50c010836dee226843700a27602603d2e6befef5c",
+      "tifa_build.py": "1eda3677f1e4f79cf6e1de6e9db9186bdac8020a503a3dd4c26fe19f79621d0f",
+      "tifa_check.json": "4869df3629aeb45bbf6e81e094318f022adbbd3b996d0d50a52431467117c293",
+      "tifa_check.py": "ee9064d56c0d4ea36d956b7b59891ca829fd7eba2263f486da24189afbc53f23",
+      "tifa_protocol.md": "ffe1890f52c7048678a4a173ac8304f23cfc840edeb6b602639fd02de1d3ecef",
+      "tifa_run.py": "e7fe028d270749aee027228cc78cb47268ecbbdc918612c99873642c08d5d79c"
+    }
+  },
+  "inputs": {
+    "k": "be3aed2e5bd27e1765d5a3f626bcd2cae70134de9b893e921449e75a06316d0f",
+    "l": "67715c651f651cead58fa1a0b869e901ead5456c5acf7c4bae32b1955643cba9"
+  },
+  "ordinary_pins": "e83d9de0af9f42520222fae1b59ff9f68f88c94a8046b7476960279a87d2f065"
+}

@@ -1,0 +1,6 @@
+{
+  "ordinary": -474.9139375,
+  "bounded": 6896.40640625,
+  "equality_bounded_share": 0.06442725527492105,
+  "sign_convention": "microseconds saved per complete request relative to wide Brent"
+}

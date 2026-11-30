@@ -1,0 +1,7 @@
+method	cap	inputs	wall_ms
+residual	1	32	74.683682
+residual	2	32	74.713596
+stock_residual	1	32	76.12282
+stock_residual	2	32	76.528589
+wide	1	32	77.314211
+wide	2	32	77.42376

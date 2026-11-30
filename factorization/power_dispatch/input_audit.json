@@ -1,0 +1,41 @@
+{
+  "extra_distinct_prime_labels": 698,
+  "hashes": {
+    "power_dispatch/i_inputs.tsv.gz": "26c00172f1f3fce2d47effa3a215f9d4717f0c0b164cfd92f71690588638817f",
+    "power_dispatch/j_inputs.tsv.gz": "65b904aeea178012d8d900891d59d634f4c83f4d3ca6b50650045894d9ce3c23"
+  },
+  "panels": {
+    "i": {
+      "certified_distinct_primes": 437,
+      "formal": 64,
+      "formal_probe_eligible": {
+        "above28": 8,
+        "composite-multiplier": 8,
+        "inverse-small": 8,
+        "large-base": 8,
+        "mixed-small": 8,
+        "rough-uniform": 4,
+        "squarefree": 8,
+        "uniform": 8
+      },
+      "warm": 32
+    },
+    "j": {
+      "certified_distinct_primes": 431,
+      "formal": 64,
+      "formal_probe_eligible": {
+        "above28": 8,
+        "composite-multiplier": 8,
+        "inverse-small": 8,
+        "large-base": 8,
+        "mixed-small": 8,
+        "rough-uniform": 4,
+        "squarefree": 8,
+        "uniform": 8
+      },
+      "warm": 32
+    }
+  },
+  "prior_inputs": 1668,
+  "total_distinct_inputs": 1860
+}

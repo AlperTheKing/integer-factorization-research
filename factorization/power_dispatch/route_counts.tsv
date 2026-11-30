@@ -1,0 +1,17 @@
+panel	family	inputs	bypass	singleton_return	bounded_residual_return	search_on_residual	raw_return	search_on_original	mean_original_bits	mean_residual_bits	mean_multiplicity
+i	large-base	8	0	0	0	0	0	8	NA	NA	NA
+i	above28	8	0	0	0	0	0	8	NA	NA	NA
+i	uniform	8	0	7	0	0	0	1	NA	NA	NA
+i	squarefree	8	0	8	0	0	0	0	NA	NA	NA
+i	mixed-small	8	0	8	0	0	0	0	NA	NA	NA
+i	inverse-small	8	0	0	0	8	0	0	2639.375	1931.625	60.75
+i	composite-multiplier	8	0	8	0	0	0	0	NA	NA	NA
+i	rough-uniform	8	4	2	0	0	0	2	NA	NA	NA
+j	large-base	8	0	0	0	0	0	8	NA	NA	NA
+j	above28	8	0	0	0	0	0	8	NA	NA	NA
+j	uniform	8	0	7	0	0	0	1	NA	NA	NA
+j	squarefree	8	0	8	0	0	0	0	NA	NA	NA
+j	mixed-small	8	0	8	0	0	0	0	NA	NA	NA
+j	inverse-small	8	0	0	0	8	0	0	1945.125	1421.625	44.5
+j	composite-multiplier	8	0	8	0	0	0	0	NA	NA	NA
+j	rough-uniform	8	4	1	0	0	0	3	NA	NA	NA

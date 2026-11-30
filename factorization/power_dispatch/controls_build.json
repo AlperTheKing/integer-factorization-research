@@ -1,0 +1,37 @@
+{
+  "command": [
+    "rustc",
+    "--edition=2021",
+    "--crate-type=cdylib",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "panic=abort",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "-L",
+    "native=/opt/homebrew/opt/gmp/lib",
+    "/private/tmp/factor-power-dispatch/controls_provider.rs",
+    "-o",
+    "/private/tmp/factor-power-dispatch/libdispatch_control.dylib"
+  ],
+  "providers": {
+    "wide": "/private/tmp/factor-power-sequence/libwide_ref.dylib",
+    "gmp": "/opt/homebrew/opt/gmp/lib/libgmp.dylib"
+  },
+  "binary": "/private/tmp/factor-power-dispatch/libdispatch_control.dylib",
+  "sha256": {
+    "libwide_ref.dylib": "76647b255e45ecfa0d5c9e5341008928046b88dd3b8ab5faceffd122ddd7155b",
+    "libgmp.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "sequence.rs": "0ff0e2301edd0cf90997fea36103fef3034a81cde2aab3c9475add8f0a30c83d",
+    "refined.rs": "cc6b06a4af0bedc7e713958c47385256fcb00bc13983b927140e73a777e8b0a4",
+    "controls.rs": "1491fb79cc3e13eda8ff85ba404ae299a60504d52a236311d41d5bdba926a4a4",
+    "controls_provider.rs": "f0a6ff9e29fc892aea0f39eff8329f762f53b3403c47e4ecf8432da8ab600347",
+    "libdispatch_control.dylib": "ecce9d3dfd0b01e20a92c23384ec4974c1adfaaa074c24cae7f24134c1496530",
+    "controls_build.py": "4a3337322ff631dd6f57724ab0adede591b3c63419163bcefdd16215baa9437b"
+  }
+}

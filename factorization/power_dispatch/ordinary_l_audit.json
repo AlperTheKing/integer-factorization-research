@@ -1,0 +1,10 @@
+{
+  "checks": {
+    "formal_A4": 2595,
+    "formal_calls": 480,
+    "formal_even": 14,
+    "formal_primes": 0,
+    "warm_A4": 390,
+    "warm_calls": 60
+  }
+}

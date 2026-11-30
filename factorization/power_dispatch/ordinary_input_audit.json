@@ -1,0 +1,21 @@
+{
+  "distinct_proven_primes": 274,
+  "distinct_total_with_prior": 1932,
+  "panels": {
+    "k": {
+      "distinct_proved_prime_labels": 140,
+      "formal": 32,
+      "inputs": 36
+    },
+    "l": {
+      "distinct_proved_prime_labels": 151,
+      "formal": 32,
+      "inputs": 36
+    }
+  },
+  "prior": 1860,
+  "sha256": {
+    "power_dispatch/k_inputs.tsv.gz": "be3aed2e5bd27e1765d5a3f626bcd2cae70134de9b893e921449e75a06316d0f",
+    "power_dispatch/l_inputs.tsv.gz": "67715c651f651cead58fa1a0b869e901ead5456c5acf7c4bae32b1955643cba9"
+  }
+}

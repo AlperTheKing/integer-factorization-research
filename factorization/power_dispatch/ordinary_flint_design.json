@@ -1,0 +1,71 @@
+{
+  "arms": {
+    "direct": [
+      "/private/tmp/factor-power-residue/driver",
+      "direct"
+    ],
+    "pari": [
+      "/private/tmp/factor-power-residue/driver",
+      "parifull"
+    ],
+    "power_flint": [
+      "/private/tmp/factor-power-residue/driver",
+      "rust1"
+    ],
+    "residual": [
+      "/private/tmp/factor-power-residue/driver",
+      "res1"
+    ],
+    "residual_flint": [
+      "/private/tmp/factor-power-dispatch/flint-leaf/driver_residual_flint",
+      "res1flint"
+    ],
+    "smooth28": [
+      "/private/tmp/factor-power-sequence/smooth28/driver_smooth28",
+      "direct"
+    ],
+    "tifa": [
+      "/private/tmp/factor-power-dispatch/stock_tifa/driver",
+      "tifafull"
+    ]
+  },
+  "deadline_ns": 3000000000,
+  "formal_per_width": 8,
+  "rotations": [
+    0,
+    1,
+    2
+  ],
+  "seeds": {
+    "k": 3651017,
+    "l": 3651371
+  },
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/flint_leaf_build.json": "f7aea966b29352cf1b83e9fbecc76e88e0848821bc0a38a735d71919d4255d38",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/flint_leaf_build.py": "0f68eecc35313eca1636129a7ff463819768decfa419a7b893b38db8d282eb3e",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/flint_pins.json": "5a2ea941a683fd680cbf05373dcdf99eda6d66a19d6b3a65ce6006d33cc33d32",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/ordinary_design.json": "234516ae0aea1100038b4de86a86e14774800e30c65f98a89f1bd2a307e6708d",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/ordinary_flint.py": "4637ebbb74d70a06640521aaa456dc4944fe753b4aeb08097fbdfbc12cdb4d78",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/ordinary_flint_protocol.md": "1bae19a7a5e3077298c3bf870f42516368be38563783eff9db40a7b12e50355f",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/ordinary_pins.json": "e83d9de0af9f42520222fae1b59ff9f68f88c94a8046b7476960279a87d2f065",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_build.json": "69c35ace42da34f52cda83d50c010836dee226843700a27602603d2e6befef5c",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_check.py": "ee9064d56c0d4ea36d956b7b59891ca829fd7eba2263f486da24189afbc53f23",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_pins.json": "899e2c8987266d03b4772f650677e1eaef1cc3f35e3c322870efbf4038229939",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_run.py": "e7fe028d270749aee027228cc78cb47268ecbbdc918612c99873642c08d5d79c",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/flint_smooth28_build.json": "89c9e429bf6dae8c25426b5182e13fd1d6059e1c541305ddf0e000077e5cf624",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/flint_subset.py": "b29da97b4e14f4ae00e36e6019a90f20d5b3143e8ba370eed83c816c25a58c63",
+    "/private/tmp/factor-power-dispatch/flint-leaf/driver_residual_flint": "b06eaa7d5b6a6137ef459694c0a1189fe574851838ff9d74bd2610cfd3a814f2",
+    "/private/tmp/factor-power-dispatch/libdispatch_residual.dylib": "386c630ffe9aa1e43ae9bcdbecf153594d4dcdc1804df66f39558d801c2c83fc",
+    "/private/tmp/factor-power-dispatch/stock_tifa/driver": "78e7958755ba15d2bc2dc73d0e8ae6cbbdeac4aa15aa1115e9bfcffc1de205ac",
+    "/private/tmp/factor-power-residue/driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "/private/tmp/factor-power-sequence/smooth28/driver_smooth28": "a4a74ee640554607999a3c3f3e8da491dec09a9ee41865c42632e5506474694d",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/power-decomposition/libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556"
+  },
+  "width": [
+    192,
+    196,
+    200,
+    204
+  ]
+}

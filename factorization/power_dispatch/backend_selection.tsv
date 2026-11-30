@@ -1,0 +1,4 @@
+panel	inputs	tifa_mean_ms	oracle_mean_ms	tifa_over_oracle	tifa_time_saved_pct	tifa_selected	flint_selected	smooth28_selected	pari_selected
+K	32	26.980215	25.659399	1.051475	4.8955	25	3	0	4
+L	32	9.004421	8.087626	1.113358	10.181602	25	1	1	5
+K+L	64	17.992318	16.873512	1.066305	6.218239	50	4	1	9

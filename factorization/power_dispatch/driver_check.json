@@ -1,0 +1,16 @@
+{
+  "counts": {
+    "prescribed_divisor": 30,
+    "complete_requests": 40,
+    "A4_checks": 100
+  },
+  "sha256": {
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libdispatch.dylib": "e2a78cb6053cd98a03de395e924929b235d0231ba1f9dd739b52b815be1ebf94",
+    "libdispatch_raw.dylib": "e7cdbe5aea6cf6959c6eb99cee6245dc0778defba43d8a43b610cc228a61e548",
+    "libdispatch_residual.dylib": "386c630ffe9aa1e43ae9bcdbecf153594d4dcdc1804df66f39558d801c2c83fc",
+    "driver_check.py": "fa8d575545e4043e33b7b88e144d88d6226c526637064285f5751ad27ebc5604"
+  }
+}

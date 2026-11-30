@@ -1,0 +1,56 @@
+{
+  "command": [
+    "clang",
+    "-I/Users/alper/Projects/AsalCheck/factorization/power_decomposition",
+    "-O3",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-I/private/tmp/asal-flint-dev/prefix/include",
+    "-I/private/tmp/tifa104-pari-paired-lib/include",
+    "-I/opt/homebrew/opt/gmp/include",
+    "/private/tmp/factor-power-dispatch/flint-leaf/driver.c",
+    "/Users/alper/Projects/AsalCheck/factorization/power_decomposition/pari_stage.c",
+    "/private/tmp/tifa104-pari-paired-lib/lib/libpari.a",
+    "-L/private/tmp/asal-flint-dev/prefix/lib",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "-lflint",
+    "-lgmp",
+    "-lpthread",
+    "-lm",
+    "-o",
+    "/private/tmp/factor-power-dispatch/flint-leaf/driver_residual_flint"
+  ],
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/flint_leaf_build.py": "0f68eecc35313eca1636129a7ff463819768decfa419a7b893b38db8d282eb3e",
+    "/private/tmp/factor-power-residue/driver.c": "d083866cd1b27882cb7642a95ba582b640f91e3b8e045870ed4c05261f648b91",
+    "/Users/alper/Projects/AsalCheck/factorization/power_decomposition/residue_driver_search.h": "dcd09f7e4ce4266d173f4052749733dbfab4b2296097d3082a2822f9ce709e35",
+    "/private/tmp/factor-power-dispatch/flint-leaf/driver.c": "261e77d2ff0b517f00f7d772e4df02243d9ac651a20d5c2fd83c8f1f65a70f1f",
+    "/private/tmp/factor-power-dispatch/flint-leaf/residue_driver_search.h": "bf437e8942ff52db647ca9a18e5b1df346cdefaa7d70007d62c6bafb919aa16c",
+    "/private/tmp/factor-power-dispatch/flint-leaf/driver_residual_flint": "b06eaa7d5b6a6137ef459694c0a1189fe574851838ff9d74bd2610cfd3a814f2",
+    "/private/tmp/factor-power-residue/driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "/private/tmp/power-decomposition/libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/factor-power-dispatch/libdispatch_residual.dylib": "386c630ffe9aa1e43ae9bcdbecf153594d4dcdc1804df66f39558d801c2c83fc"
+  },
+  "smoke_inputs": 6,
+  "checked_vectors": 18,
+  "exercised_probe_states": [
+    [
+      0,
+      false
+    ],
+    [
+      1,
+      false
+    ],
+    [
+      1,
+      true
+    ]
+  ],
+  "binary": "/private/tmp/factor-power-dispatch/flint-leaf/driver_residual_flint"
+}
