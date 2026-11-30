@@ -4,6 +4,8 @@ On 132 fresh balanced 72–104-bit semiprimes, the fastest implementation that c
 
 Sharing rows does sometimes reveal a divisor early. The longest shared prefix produced a divisor during buffered-row replay on 23 of 132 inputs, versus six for the same work in separate matrices. Across all inputs it saved 670 polynomials in the main family against that matched control. Counting its side families brought total generation to 13,684 polynomials, versus 8,201 for the single-family online collector. [Audited work counters](service_summary.tsv) · [Setup and stopping policy](service_protocol.md)
 
+For 66 archived inputs with two or four workers, dividing disjoint polynomials of a single multiplier among all workers attained the shortest span in the recorded-prefix model. A search allowing workers to switch families excluded every shorter deadline. [Proof, scope and per-input results](parallel_prefix.md)
+
 ## How much can changing the order save?
 
 Small integer multiples of roots from distinct families can also coincide modulo one factor. In a separate calculation this produced four verified splits across the 66 inputs, including one before any square dependency yielded a factor in the four observed prefixes. [Exact witnesses and scope of the measured fallback cost](scaled_collisions.md)

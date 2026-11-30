@@ -1,0 +1,61 @@
+{
+  "arms": [
+    "prior_switch",
+    "donate",
+    "race",
+    "retained2",
+    "pari1",
+    "yama1",
+    "yama2"
+  ],
+  "repetitions": 4,
+  "case_order": "independent shuffle per width and repetition; four warmups per block",
+  "rotations": [
+    [
+      "race",
+      "yama1",
+      "donate",
+      "retained2",
+      "pari1",
+      "prior_switch",
+      "yama2"
+    ],
+    [
+      "retained2",
+      "race",
+      "donate",
+      "pari1",
+      "prior_switch",
+      "yama2",
+      "yama1"
+    ],
+    [
+      "yama2",
+      "prior_switch",
+      "pari1",
+      "retained2",
+      "donate",
+      "yama1",
+      "race"
+    ],
+    [
+      "yama1",
+      "yama2",
+      "prior_switch",
+      "pari1",
+      "donate",
+      "race",
+      "retained2"
+    ]
+  ],
+  "source_sha256": {
+    "race_extra.py": "fae5d54a2578aca67933deefd64c28c4679c2576541534b27be75b57e2cd613b",
+    "race_join_study.py": "f0fab0d696e9ffbc4f956231e9fce29d1d45817d91bb22ff0a77575f30a35fa4",
+    "race_extra.rs": "1afb0383e930b87fb66a24d574e27d0c4ec829d2cbf3fbed346c2f1d991228e7",
+    "race_extra_build.py": "ba56bec54fcb348c5e2a4068f2902b604419bc74f3bdffc527de00fe0a00e996",
+    "extra": "49ff40732de01f40b892e5c31530bc7753d8ae381967bf508c236a48af38965d",
+    "race_extra-build.json": "3b6d0a36e06aaf2501a68f0097c52cd02ba73015492e2d7c523d0f0fe81e852a",
+    "race_join-freeze.json": "6f0176e15e26d56c0036ed4e21266cd74a0a7e651b49494349f3f4262c252365",
+    "race_join-inputs.tsv": "8fcdaf0513620ca71c7ad93848e541fa3eec2ed7ffccc30a60981db1b64a4370"
+  }
+}

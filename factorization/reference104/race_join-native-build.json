@@ -1,0 +1,9 @@
+{
+  "race_join_build.py": "ca0ed3736296609c04abe661bbb78a96ff703ae955215ca1899f73595067396d",
+  "race_join.c": "763aa7875c29c2169509466e9da0fb8768f95ac3342deb913b10ae9a91a740b4",
+  "race_native.c": "5ddc7e917ebf199a32278d0f0465a30e47afcc8e7ed138723831d2d0d639b38d",
+  "libtifa-root-product.a": "b8a4d5f525b2ed5aaaaf38cc2f5a2f0349f34558d52c78e84048cf53d1e58d1c",
+  "siqs.c": "8f30a9670ecad1eb18534308769ed7cba9081f78e7d08d5acb4d205b5c266b8d",
+  "tifa_factor.c.o": "35888a6d79359d36ac56a490cbb53b6173f4a943ad3c10a527ef9eb5f282b937",
+  "libjoinnative.dylib": "eda736adb649bfc1247e0ce19012aae2a3175bafb78dc66747d7ac3f2de5bbee"
+}

@@ -1,0 +1,14 @@
+{
+  "seed": 719911,
+  "repeats": 5,
+  "warm_calls": 24,
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "schedule_sha256": "ab74c16b0aa99fbe0d25e036cd548c7f11e4e38cd0ef151e887200aa1c3bfe36",
+  "hashes": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/race_validation.rs": "34b724e1ef508f45429d70a27df7e3edb0453a748be44ac2fe135b609c63febc",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/race_validation.py": "fcdc909f87a2f93aa91ed8d6b9e901f831d0e9a47f9a095ea39d4d68f63b6f9a",
+    "/private/tmp/shape-race-build-01/libracenative.dylib": "a4a7b515676940febfdb4f09165de9e0c4487e0421b39c72b7b9a30c854bd8f4",
+    "/private/tmp/shape-race-confirm-01/race_join-inputs.tsv": "8fcdaf0513620ca71c7ad93848e541fa3eec2ed7ffccc30a60981db1b64a4370",
+    "/private/tmp/shape-race-validation-01/runner": "4ea65cb4206107a8a039b3aa5cbb3fb643efb698e52d5b1d1d8027d33c04c9c6"
+  }
+}

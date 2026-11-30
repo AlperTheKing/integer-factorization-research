@@ -1,0 +1,46 @@
+{
+  "protocol": {
+    "population": "Two independent PARI-certified panels at seeds 719821 and 719839. Each has eight products at each of 3 total bit widths (96,112,128) and 4 smaller-prime sizes (20,26,32,balanced). Four unequal classes receive equal weight. Warmup seed 719851. The solvers see only the hex modulus.",
+    "candidate": "A persistent second software thread attempts native bounded p-1/ECM on the same integer on which the calling thread runs the balanced quadratic-sieve route. Both paths complete independent primality and product checks before publishing a winner. The loser cooperatively stops. Wait for both before stopping the timer.",
+    "controls": "Single-thread retained general, native unbalanced hint, balanced sieve, and the same bounded curve arm then the same sieve in series. Two-thread matched balanced and unbalanced policies can use both workers for sieving. Upstream stock TIFA and retained TIFA with total worker caps 1,2,4; scalar mainline msiqs and threaded msiqs with 3 sieve workers plus coordinator; FLINT general at cap 2. For the two-thread cap, serial msiqs is the applicable upstream configuration.",
+    "timing": "Four fresh-process block rotations per input and arm; shuffle input order within each width with the same seed per arm; warm all four shapes independently before each block. Charge per-input setup, primality, product check, cancellation and join. Resident pool setup and process startup excluded from per-input timings. Record whole-process CPU ns, wall ns, peak resident memory, native failure or secondary fallback.",
+    "grid": "Use the retained trained TIFA grid at width 96 and built-in policies above 104 for both libraries. One synthetic input at a time, scalar portable builds.",
+    "summary": "Primary comparisons are against retained general on 1 and 2 software threads, the matched serial composition, and each independent native reference. Mean of per-input median wall times over four rounds. Report ratios separately by panel and subgroup with pooled paired bootstrap stratified by panel, width and shape. Also CPU and full release after the winner.",
+    "limit": "The equal class mixture deliberately overrepresents small prime factors compared with balanced products. The result concerns individual-request latency and is separate from throughput of concurrent requests."
+  },
+  "arms": [
+    "general",
+    "long",
+    "sieve",
+    "serial",
+    "race",
+    "sieve2",
+    "long2",
+    "stock1",
+    "stock2",
+    "stock4",
+    "retained1",
+    "retained2",
+    "retained4",
+    "msiqs1",
+    "msiqs4",
+    "flint2"
+  ],
+  "hashes": {
+    "/private/tmp/shape-race-study-01/runner": "92842b0928e813b3d71e5dae41d3953ca69d7c6b5130abc1afa456f7ecaf5495",
+    "/private/tmp/shape-race-build-01/libracenative.dylib": "a4a7b515676940febfdb4f09165de9e0c4487e0421b39c72b7b9a30c854bd8f4",
+    "/private/tmp/parallel-ref-01/runner": "2398065fa5b4bbd319ba49ae6ad74e26ee690f40837909c0c1703c5e5599c393",
+    "/private/tmp/tifa104-tune-study/trained/grid/siqs.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "/private/tmp/shape-race-study-01/race-inputs.tsv": "17d54f3b3526f34473a268caf371a1ba4590c44143ea07ae238ce685c29e7eca",
+    "/private/tmp/parallel-ref-01/msiqs.dylib": "8a12c74709144b29e7cfd57b800109b0ce18684d743dad2d5c009ccbcc464bc5",
+    "/private/tmp/parallel-ref-01/retained.dylib": "4649d99da510f545db0c2907700d7557b997f435ca17b491b19d95c15dc0426b",
+    "/private/tmp/parallel-ref-01/stock.dylib": "4298d6e57a5a82fbcdaacab9468f6bdd0a480c684d033cca29286af65439a89c",
+    "race_native.c": "5ddc7e917ebf199a32278d0f0465a30e47afcc8e7ed138723831d2d0d639b38d",
+    "race_build.py": "3151e74cd59c25503fad91857117bc0b3384639ab30cd2cb504a2a2d12647af4",
+    "parallel_ref.c": "2dbe0dcd626873241f96823b8e67e7552e31fb10af5ff0403524b620a6263375",
+    "parallel_ref.py": "8a69c6fb28869217388c85a995df4b76d64b31b5c2b28ce97566225d8136c88c",
+    "race_service.rs": "f99d7043afd31b56a4bde21f8b9a3a7406efce3aaceaaf207e8a7a66c14db9f5",
+    "race_protocol.json": "2a6c069ab580a9cbe186b5f73c031d8cd53aa6139b9b7480d779b680330d5dfc",
+    "race_study.py": "bbe028993edb61041c074750d4842efecf1412350610a39667c51ad1e1e6b7ac"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "yama_commit": "dd5868b72079cff56db12672eb454fead6c4ef55",
+  "rustflags": "-C target-cpu=generic -C no-vectorize-loops -C no-vectorize-slp",
+  "pari_engine": "2.19.1 single",
+  "sha256": {
+    "extra": "49ff40732de01f40b892e5c31530bc7753d8ae381967bf508c236a48af38965d",
+    "race_extra.rs": "1afb0383e930b87fb66a24d574e27d0c4ec829d2cbf3fbed346c2f1d991228e7",
+    "race_extra_build.py": "ba56bec54fcb348c5e2a4068f2902b604419bc74f3bdffc527de00fe0a00e996",
+    "Cargo.lock": "3790193d376374eebf3fe3504b45eda1e32862ea38b2d29e1a71ed1c5d77e0be",
+    "libpari.a": "bf9659ca44d7e30402f7ab1c00b59289c69934a1c6ca052480a7163d008ee66f",
+    "libracenative.dylib": "a4a7b515676940febfdb4f09165de9e0c4487e0421b39c72b7b9a30c854bd8f4",
+    "build.json": "e127c5d45836e27c5716642e27e35bebb87e379ae458ba10055a04a987272fe9"
+  }
+}

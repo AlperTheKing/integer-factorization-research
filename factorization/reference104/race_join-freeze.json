@@ -1,0 +1,44 @@
+{
+  "arms": [
+    "donate",
+    "donate_sieve",
+    "prior_switch",
+    "donor_switch",
+    "race",
+    "serial",
+    "sieve2",
+    "long2",
+    "retained1",
+    "retained2",
+    "retained4",
+    "stock2",
+    "stock4",
+    "msiqs4",
+    "flint2"
+  ],
+  "protocol": {
+    "design": "Test donation of the ECM worker to the same ongoing quadratic sieve on a miss. The fast first arrival and the fixed two-thread budget motivated this design on the prior 192 inputs. Compare to both the undonated race and a matched all-sieve use of the same donation mechanism. Record whether an auxiliary worker actually performed sieve work.",
+    "subjects": "Two fresh PARI-certified panels at seeds 719863 and 719893; 12 cases per each of widths 96,112,128 and hidden factor classes p20,p26,p32,balanced; 288 total. Separate warmup seed 719897. No timing or labels enter the algorithm; only N and the chosen finite work budget.",
+    "primary": "The donor route alone versus retained native TIFA general at a two-thread cap and the previously tested two-thread race. Mean of per-input median complete request times over four repetitions. Always wait for losing computation and confirm both primes before accepting. Report signed per-stratum changes and total process CPU. Report both independent cohorts separately.",
+    "additional": "A reference width-only switch learned from the first experiment runs the original race at 96/112 bits and retained general with two threads at 128. A second switch uses the same 96-bit original race and donates the worker at the other widths. Evaluate these exact rules on the new cases. At each width the dispatch key is public. Retained general one/four, stock two/four, two-thread sieve-first and long-ECM-first, matched serial stages, threaded msiqs, and FLINT general form additional controls.",
+    "costs": "Identical idle/library setup policy per measured process; dynamic memory, extra worker activation, native strategy overhead, cancellation and retirement charged per case. Four shuffled blocks per width and arm with representative warmup, identical input order per arm. Store raw verified factor pairs, RSS per block, and worker counters when supplied. Single user-space coordinator is included in the thread cap.",
+    "inference": "Within-width/shape/panel paired bootstrap, two independent panels. Treat single-digit estimates conservatively, especially if fastest existing reference has a compatible confidence interval or primary cohorts disagree. No asymptotic claims."
+  },
+  "hashes": {
+    "/private/tmp/shape-race-confirm-01/runner": "cf3f0bb7197bafa7fcd2eaf68e9521a518ff657c0103fee10585d42c0e53a84f",
+    "/private/tmp/shape-race-study-01/runner": "92842b0928e813b3d71e5dae41d3953ca69d7c6b5130abc1afa456f7ecaf5495",
+    "/private/tmp/parallel-ref-01/runner": "2398065fa5b4bbd319ba49ae6ad74e26ee690f40837909c0c1703c5e5599c393",
+    "/private/tmp/parallel-ref-01/msiqs.dylib": "8a12c74709144b29e7cfd57b800109b0ce18684d743dad2d5c009ccbcc464bc5",
+    "/private/tmp/parallel-ref-01/retained.dylib": "4649d99da510f545db0c2907700d7557b997f435ca17b491b19d95c15dc0426b",
+    "/private/tmp/parallel-ref-01/stock.dylib": "4298d6e57a5a82fbcdaacab9468f6bdd0a480c684d033cca29286af65439a89c",
+    "/private/tmp/shape-race-join-01/libjoinnative.dylib": "eda736adb649bfc1247e0ce19012aae2a3175bafb78dc66747d7ac3f2de5bbee",
+    "/private/tmp/shape-race-build-01/libracenative.dylib": "a4a7b515676940febfdb4f09165de9e0c4487e0421b39c72b7b9a30c854bd8f4",
+    "/private/tmp/tifa104-tune-study/trained/grid/siqs.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "/private/tmp/shape-race-confirm-01/race_join-inputs.tsv": "8fcdaf0513620ca71c7ad93848e541fa3eec2ed7ffccc30a60981db1b64a4370",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/race_join.c": "763aa7875c29c2169509466e9da0fb8768f95ac3342deb913b10ae9a91a740b4",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/race_join_build.py": "ca0ed3736296609c04abe661bbb78a96ff703ae955215ca1899f73595067396d",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/race_join_service.rs": "055a4cf0268bb11649538bbf594ec7d45d5050b250d25157a6a9986c0f26e582",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/race_join_protocol.json": "52accf784db8b98fbc3a2e8bd89a333f53f32ae86396d9d12cd6ac5a7e702478",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/race_join_study.py": "f0fab0d696e9ffbc4f956231e9fce29d1d45817d91bb22ff0a77575f30a35fa4"
+  }
+}
