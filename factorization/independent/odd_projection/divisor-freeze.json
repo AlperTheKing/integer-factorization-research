@@ -1,0 +1,30 @@
+{
+  "seeds": [
+    713287,
+    713311
+  ],
+  "arms": [
+    "tifa",
+    "unpowered",
+    "root_only",
+    "row_divisors",
+    "smooth_order"
+  ],
+  "rows": 16,
+  "bound": 127,
+  "rounds": 10,
+  "group": "four products of two independent primes per bit width",
+  "scalar": "means of per-input medians with paired bootstrap within width",
+  "throughput": "1 and 4 single-thread processes, identical 132 cases, 4 passes, separate startup per process charged",
+  "hashes": {
+    "divisor_study.py": "bebee7032fce4200d8e8c7db4d6b9c7b08e191c7c489a340d96392f3039be163",
+    "divisor_rows.rs": "6e7f422fce07983b2a3445f13c081799284d5f63f48db5dab517b45d6df2430e",
+    "solver.c": "a153d0430d52ac42fcfd8d007826291c72940682645464eac1e66e144b87d720",
+    "solver_study.py": "ec776ef066ad0bc3299cfdd22411e4b72e72c3dc39336288f2ee8db107ee0dbd",
+    "curve.rs": "b185d7773291710aeba924bf713b771fbfcc96ad21dae3ce2a394fc09c16fe4b",
+    "siqs.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "combined.dylib": "9de2a3479ed98d45e1b1a98ea6a81b8d4e3d9997d9236491d25b76a7093d914e",
+    "runner": "e7d24c5de7646ce19217c9911e0b72c4c3175d3098667d587c3a6882deb46205",
+    "divisor-inputs.tsv": "5c386d4339d80667b9f67f122e3c2ea736e1d4df9249264202d1a9813fe49178"
+  }
+}

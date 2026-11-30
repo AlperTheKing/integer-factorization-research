@@ -1,0 +1,17 @@
+rep	processes	arm	inputs	elapsed_ns
+0	1	tifa	132	35983917
+0	1	row_divisors	132	38347083
+0	4	tifa	132	18598500
+0	4	row_divisors	132	18526333
+1	1	row_divisors	132	38007000
+1	4	tifa	132	17827000
+1	4	row_divisors	132	19875500
+1	1	tifa	132	35288375
+2	4	tifa	132	17826916
+2	4	row_divisors	132	19680875
+2	1	tifa	132	35376833
+2	1	row_divisors	132	37917833
+3	4	row_divisors	132	19923209
+3	1	tifa	132	36341250
+3	1	row_divisors	132	37904291
+3	4	tifa	132	18565667

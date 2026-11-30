@@ -1,0 +1,6 @@
+engine	inputs	mean_us	median_peak_bytes
+row_divisors	132	236.908	6258688
+retained_tifa	132	215.533	6160384
+stock_tifa	132	233.981	6111232
+mainline_msiqs	132	305.394	4833280
+embedded_msiqs	132	304.681	4767744

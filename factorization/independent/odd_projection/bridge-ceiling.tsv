@@ -1,0 +1,6 @@
+scope	inputs_granted_free_solution	direct_mean_us	best_possible_mean_us	max_speed_ratio
+possible_nonidentity_even_with_unlimited_height	43	214.335	143.230	1.496438
+signed_single_or_double_height	0	214.335	214.335	1.000000
+signed_triple_height	20	214.335	197.800	1.083597
+positive_triples_arbitrary_labels	7	214.335	210.148	1.019923
+positive_triples_prime_labels	0	214.335	214.335	1.000000

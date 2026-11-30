@@ -2,6 +2,8 @@
 
 A sieve relation supplies an explicit square root of a product of labels modulo the integer being factored. An odd exponent from an order test can make two *different* labels equal. When this happens, the two columns can be merged in the parity matrix, and a formerly unusable combination of rows can supply a factor. A numerical example is given below. On **132 ordinary balanced semiprimes at 72–104 bits**, even permitting every positive integer through 16,384 as a label yielded **zero such mergers** for the full tested family of odd exponents. This makes an exact distinction between existence of the mechanism and its relevance in the tested range. [Exact per-input counts](spectrum.tsv) · [Input generation and reference implementations](../../reference104/matched_new.md)
 
+A follow-up permits products of labels and proves a height exclusion for **every odd exponent in the equal-local-order case**. On the same 132 inputs, seven allow positive triples of arbitrary labels through 16,384, while zero admit positive triples of prime labels at that bound. A new factor-blind row algorithm was timed separately on 132 fresh products. [Product relations, exact counts and cost ceilings](product_relations.md) · [Native benchmark](divisor_bench.md)
+
 ## Which operations can be shared?
 
 | Method | Strength to reuse | Limiting step | Design consequence |
