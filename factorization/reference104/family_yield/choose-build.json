@@ -1,0 +1,80 @@
+{
+  "native_chooser": "275210cc9d6446830fae54808b7aa00e6764c3bb8354750fb79b22e471aaddec",
+  "rust": "6534f64d75ff45e1f1802bfff4346352c6acb10ab215c9be0977cf0c1b170d49",
+  "builder": "d84015f8c64de2bb0199dcb21b042f38bbf004b10d5e6005c1eebaa5e798612a",
+  "rust_object": "13156d35aa99c7d189d1716fc2d2005904e02039091689c82e8a10cd3e2cbd0a",
+  "rust_command": [
+    "rustc",
+    "--edition=2021",
+    "--crate-type=lib",
+    "--emit=obj",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "panic=abort",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "-C",
+    "relocation-model=pic",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/family_yield/family_score.rs",
+    "-o",
+    "/private/tmp/qs-family-yield/chooser-source/family_score.o"
+  ],
+  "arms": {
+    "fit8": {
+      "chooser": "401adfc396b669e57f64e2a252b53ba2075328f56804e937773d17989af16b2e",
+      "solver": "c077b0f90018dd74601e334b5e95ab145548aa98e7ad1c82f869601bf7c9628c",
+      "command": [
+        "/Users/alper/.local/bin/python3",
+        "-B",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/family_yield/family_build.py",
+        "--q",
+        "9",
+        "--dest",
+        "/private/tmp/qs-family-yield/fit8",
+        "--chooser",
+        "/private/tmp/qs-family-yield/chooser-source/fit8.h",
+        "--object",
+        "/private/tmp/qs-family-yield/chooser-source/family_score.o"
+      ]
+    },
+    "alpha8": {
+      "chooser": "88bedaee0f96f6943b212d4e4c7aff6d8b398b68b014fd9cc2ed70354c59dc05",
+      "solver": "67a242e7d5d20f68d478313b2957ecaf0a8b6ec18fd4f2d0f956a834f39f6f9c",
+      "command": [
+        "/Users/alper/.local/bin/python3",
+        "-B",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/family_yield/family_build.py",
+        "--q",
+        "9",
+        "--dest",
+        "/private/tmp/qs-family-yield/alpha8",
+        "--chooser",
+        "/private/tmp/qs-family-yield/chooser-source/alpha8.h",
+        "--object",
+        "/private/tmp/qs-family-yield/chooser-source/family_score.o"
+      ]
+    },
+    "tilt8": {
+      "chooser": "76e55559ef3aa757837a2052f814c9c4e8fcfd01bc40fdf3457782f6610aeb34",
+      "solver": "2d2296cbc6324910f28756ad51e4aca496bab46fd9a8125076dfb20caa05bd6c",
+      "command": [
+        "/Users/alper/.local/bin/python3",
+        "-B",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/family_yield/family_build.py",
+        "--q",
+        "9",
+        "--dest",
+        "/private/tmp/qs-family-yield/tilt8",
+        "--chooser",
+        "/private/tmp/qs-family-yield/chooser-source/tilt8.h",
+        "--object",
+        "/private/tmp/qs-family-yield/chooser-source/family_score.o"
+      ]
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "arms": [
+    "q9_rust",
+    "q9",
+    "stock"
+  ],
+  "rule": "11c4647230e586705b23e94ec272dac1357235fb3370fc5612af9264665ee785",
+  "sha256": {
+    "A4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "child_capture": "6fe5bfde398c8f26b6e6f59bf8099ac59d08ee5534490bbfe42e1d2d80a4ffd9",
+    "q9/libdeferred.dylib": "5383ba66531192e923e56d80e3539167e5fd15d20a713369db0fbba365bc961b",
+    "q9/librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+    "q9/retained.dylib": "f01a7e70a65f822aeb81339d25e6befd68b2916717ae84919bd33c0064f1c940",
+    "q9_rust/libdeferred.dylib": "5383ba66531192e923e56d80e3539167e5fd15d20a713369db0fbba365bc961b",
+    "q9_rust/libfamily_roots.dylib": "d1f6d57c31fa362f4c774ab0c9a1a1cc49f80765dc086cdd50f80f941cd12e2d",
+    "q9_rust/librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+    "q9_rust/retained.dylib": "6fe4793bedbe00066cd29bdd05e6fb13d0108b49f2d566e2d93129b8b8feb4a0",
+    "runner": "470744bf19c5334f2b71491ff84ee08c7d4e0b9a07a8f8d502380ee1806884cb",
+    "shared_resident_dispatch": "caf96acd8f5bcac11af4f218324912225598d4241fcef4cbf2ed41d15a9c7554",
+    "stock/librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+    "stock/retained.dylib": "43ccab284f70e042f883eb52166d8b6f5a2e6923fbc5c2e460e9264ba4f84785",
+    "transfer_analysis.py": "21b81ee9a3231839340fcba136b2fcdbae249be69689f0bdec8c120b21b3529f",
+    "transfer_gate.json": "b5751ca7254516e280cae45e99d06c27916b576df2abbc924c8af95e2f5f63bf",
+    "transfer_inputs.tsv": "d291da037b2e006a01432449eb351cd4046c48a5897b352baa4e017766fda873",
+    "transfer_panel.json": "39221b1c4b62e07704a16548ea8d1493dac42eb3e4e3029377c52da44a12d4bd",
+    "transfer_panel.py": "e8d69db6f5cf814b0386f8bdb3f7e18c8778eecd8b68d6f11022c54b81f231e9",
+    "transfer_protocol.md": "11c4647230e586705b23e94ec272dac1357235fb3370fc5612af9264665ee785",
+    "transfer_run.py": "e571c86d278ea81a284925e5917fc4f44fc35df279dc61b5b79ab27f0d1a5f5a"
+  }
+}

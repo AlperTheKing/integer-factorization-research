@@ -1,0 +1,517 @@
+{
+  "runner": "470744bf19c5334f2b71491ff84ee08c7d4e0b9a07a8f8d502380ee1806884cb",
+  "A4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "fixtures": "31bf6b7130ddef0fb6e8d709c0f00222400a6ddf3fd28c6a91498ccab0a39a2a",
+  "degree_lookup": [
+    [
+      "34484617aa448a35e3588278996ce75407101a1d76397458d7",
+      2
+    ],
+    [
+      "26c544a988f31af80167fda1a4b8225bacc66edcf0a8ecc4e1",
+      2
+    ],
+    [
+      "22d020b98211988e204d0cb580251ab9c3b04546075de73beb",
+      2
+    ],
+    [
+      "28ff258491cbe7d94b91763b35843f3769b2f9d3421c404667",
+      2
+    ],
+    [
+      "2cd284447dc3236a735ede06ab7d476473ffd218ddd79134f8d",
+      1
+    ],
+    [
+      "2e52f43e8d6621e6a6cd67297147464c6a1c0e6e8f207f89c75",
+      2
+    ],
+    [
+      "23b2b241160aec2e125c47851dbdb5823be7802b5bdab4a9c23",
+      2
+    ],
+    [
+      "2f89fd0a61d3902fc5047cefd6384a65c9d2f42a6689895e04b",
+      2
+    ],
+    [
+      "287e019748f65b693615f92588a39aef3f178374f6f149dc36eb",
+      2
+    ],
+    [
+      "3b0eb65dc5fd4d765bc0cb1f6e8219764712242d4916a22c5ef1",
+      2
+    ],
+    [
+      "27ddf82f5a7ee7ad0985689d64b7fee7d98bf160d90683c6ed5f",
+      1
+    ],
+    [
+      "21306cea707913cfab2366deaf604eafc89fb0396b5168f08cef",
+      2
+    ],
+    [
+      "2eda2a3cff0a6fc755c465dd46f2dfea72b4bb7a3bcea92b3b",
+      2
+    ],
+    [
+      "3451e99f44a0f954708503eff45bc8ed2f211ca0c73ce611ff",
+      2
+    ],
+    [
+      "20a4ec802497621b0ee41504d792401075f2943d97cb821083",
+      1
+    ],
+    [
+      "2c6bbcc9a65478f074429c3034186236197208b7b44e1ec511",
+      2
+    ],
+    [
+      "2f91a7c266180cd607a06bedb26b6c4f47ecd03da318fbcf037",
+      2
+    ],
+    [
+      "264750be3c36f2b536cca68aefa7bbe190ea0d31c9a159c21ff",
+      1
+    ],
+    [
+      "2101fd8d9d53612eaa9b7eeb744d789ef6a952b2b8350823c2b",
+      2
+    ],
+    [
+      "2a95f331df1bcf3cce3932a3be64395ce3e239c4e09f29c7769",
+      2
+    ],
+    [
+      "20126a799863bd881cc92e94b7ad99c9f6f9b799a8ae0ebffc2d",
+      2
+    ],
+    [
+      "2c2720d3a6546f6b6d0c3b04ee6342f5693619fb17a611ab87b9",
+      2
+    ],
+    [
+      "315a03e387bcfe72055b5c1e196cd63832f96a7f7d8b4afa5c5d",
+      2
+    ],
+    [
+      "3ccc58af4bf102028dba67fc3d9da6a4ef8b7b2aab977ec94b3f",
+      2
+    ],
+    [
+      "25402fe8c8153a890b1e0cb54c746d2cca5926373275ecbdf5",
+      2
+    ],
+    [
+      "213445b57fdb652c98a880927155d175f92a535d5a4021eab3",
+      2
+    ],
+    [
+      "2a695e17551d21221bd9b338e231f7d7c190b58aef3610fc6f",
+      2
+    ],
+    [
+      "3bd73ed51d8d2a822c45cde3ee171399c55cdb168448f0256d",
+      2
+    ],
+    [
+      "2e895952d56f1e7670eec9583a2b9c293b1b5ad1ba4661d670f",
+      2
+    ],
+    [
+      "2e295a8fb53324fdf94b6fb8a269da9ed6f2947a2101e1053e3",
+      2
+    ],
+    [
+      "2fc84ef0c9df9d4bb73b9dadad1c31c7a55630b5bb8d581bca7",
+      2
+    ],
+    [
+      "2bcb6bf3ff6583a73e3246a1c4ca963565f541917aa21df54f5",
+      2
+    ],
+    [
+      "2c2d6822371831aab5e0f6199b8ca923787b933f33c1f0910d17",
+      2
+    ],
+    [
+      "206fae134a42083d216f89db664a4489c329d4d41274e6c33fd1",
+      2
+    ],
+    [
+      "2a206a9ddabe5a07b39722d07f790667553f1b1acb894dca3de3",
+      2
+    ],
+    [
+      "26b71a6b6a9d4df89bf0e2a454d3b79f490b6e9349b94dabb01f",
+      2
+    ],
+    [
+      "20c2470ffb78a9b7e1308192c7fca1cd0f4a06a4f7b9045fbd",
+      1
+    ],
+    [
+      "246915e1d78a55a25d888893ac3541557591fc7b6b682adda9",
+      2
+    ],
+    [
+      "202d886cf948ce5d51c381b7b7626466a4e4770e0858d69ca3",
+      1
+    ],
+    [
+      "28273b14e2cdb43f941e1311a20061d3e00b81f6027a258aa9",
+      2
+    ],
+    [
+      "3e280a42f3bc720441ea95dc48dd5d9c9a947c1cbcb20b042ef",
+      2
+    ],
+    [
+      "31085fef31a48ec6915726fd510d4c09e79056c3271a036fef3",
+      2
+    ],
+    [
+      "2abdd3501894deffd6ca76fe8675ba2a6444236a60c9d5a7fc3",
+      2
+    ],
+    [
+      "2837d281a3e11b5f26fc582ff89144e869cd1942c41f0d71c69",
+      2
+    ],
+    [
+      "23c574a373611385a883ecd99a97972ae8d2447bf2f6f9810acd",
+      2
+    ],
+    [
+      "219bc0bfc5ba2897a578de379849657f872150e1d71d62317e6b",
+      2
+    ],
+    [
+      "2aff40cfce6fec49f6fbbeda127c38603f2f4644c415c249561f",
+      2
+    ],
+    [
+      "2f21ba91ba98dd0b5bbc5fd293b285db11314d392609b06fbb5f",
+      2
+    ]
+  ],
+  "builds": {
+    "6": {
+      "q": 6,
+      "cache_columns": 64,
+      "source_sha256": "d6454ed03e701231f25e4c6dc8016bb9b38cce77f8f083392f6aad8345c53772",
+      "parent_sha256": "ebdfa1ddb10175b10a3933f9f45d5cf387238c15e866c276bd2be46fa4afffae",
+      "dependencies": {
+        "libdeferred.dylib": "5383ba66531192e923e56d80e3539167e5fd15d20a713369db0fbba365bc961b",
+        "librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+        "libfamily_roots.dylib": "d1f6d57c31fa362f4c774ab0c9a1a1cc49f80765dc086cdd50f80f941cd12e2d"
+      },
+      "release_sha256": "bc1c842de349e5b8011ef344afde4a2f67f411515d02939fd83be741715e3b6d",
+      "command": [
+        "clang",
+        "-DFY_CACHE_COLUMNS=64",
+        "-I/private/tmp/qs-early-square/bids",
+        "-DNATIVE_MODEL=3",
+        "-Wl,-exported_symbol,_native_choice",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "-falign-loops=32",
+        "-DMAINLINE",
+        "-I/private/tmp/qs-mainline-moment/quarter/src",
+        "-DPSIQS",
+        "-pthread",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/parallel_ref.c",
+        "/private/tmp/qs-family-roots/q6/root_main.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/lanczos.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/tinyecm64.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/pr32_iter.c",
+        "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+        "/private/tmp/qs-family-roots/q6/libdeferred.dylib",
+        "/private/tmp/qs-family-roots/q6/librust_quarter.dylib",
+        "/private/tmp/qs-family-roots/q6/libfamily_roots.dylib",
+        "-lgmp",
+        "-lm",
+        "-lpthread",
+        "-o",
+        "/private/tmp/qs-family-roots/q6/retained.dylib"
+      ],
+      "diagnostic_sha256": "734e8a05fb0a4f454accadeeadd432ae7a5f8a1afac7403022963149baffb4c9",
+      "diagnostic_command": [
+        "clang",
+        "-DFY_DIFFERENTIAL",
+        "-DFY_CACHE_COLUMNS=64",
+        "-I/private/tmp/qs-early-square/bids",
+        "-DNATIVE_MODEL=3",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-falign-loops=32",
+        "-DMAINLINE",
+        "-I/private/tmp/qs-mainline-moment/quarter/src",
+        "-DPSIQS",
+        "-pthread",
+        "/private/tmp/qs-family-roots/q6/root_driver.c",
+        "/private/tmp/qs-family-roots/q6/root_main.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/lanczos.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/tinyecm64.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/pr32_iter.c",
+        "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+        "/private/tmp/qs-family-roots/q6/libdeferred.dylib",
+        "/private/tmp/qs-family-roots/q6/librust_quarter.dylib",
+        "/private/tmp/qs-family-roots/q6/libfamily_roots.dylib",
+        "-lgmp",
+        "-lm",
+        "-lpthread",
+        "-o",
+        "/private/tmp/qs-family-roots/q6/root_probe"
+      ]
+    },
+    "7": {
+      "q": 7,
+      "cache_columns": 64,
+      "source_sha256": "1556c5c4f8f92011f95e251baa3b76b9e03febe239720ed602165bd5671f9ffa",
+      "parent_sha256": "6eca67d5cd57efddb275700a7857b78c7131502793a6445c7d4267ab45fc7bb3",
+      "dependencies": {
+        "libdeferred.dylib": "5383ba66531192e923e56d80e3539167e5fd15d20a713369db0fbba365bc961b",
+        "librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+        "libfamily_roots.dylib": "d1f6d57c31fa362f4c774ab0c9a1a1cc49f80765dc086cdd50f80f941cd12e2d"
+      },
+      "release_sha256": "9e6bc52c3a5222c8fc8020d5dc40a1dfb21e16200ee4af0ce7526acb4faad11f",
+      "command": [
+        "clang",
+        "-DFY_CACHE_COLUMNS=64",
+        "-I/private/tmp/qs-early-square/bids",
+        "-DNATIVE_MODEL=3",
+        "-Wl,-exported_symbol,_native_choice",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "-falign-loops=32",
+        "-DMAINLINE",
+        "-I/private/tmp/qs-mainline-moment/quarter/src",
+        "-DPSIQS",
+        "-pthread",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/parallel_ref.c",
+        "/private/tmp/qs-family-roots/q7/root_main.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/lanczos.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/tinyecm64.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/pr32_iter.c",
+        "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+        "/private/tmp/qs-family-roots/q7/libdeferred.dylib",
+        "/private/tmp/qs-family-roots/q7/librust_quarter.dylib",
+        "/private/tmp/qs-family-roots/q7/libfamily_roots.dylib",
+        "-lgmp",
+        "-lm",
+        "-lpthread",
+        "-o",
+        "/private/tmp/qs-family-roots/q7/retained.dylib"
+      ],
+      "diagnostic_sha256": "27ab831bd2fb216d7c34ba4033550e53c80c5f02f9ed3c56db2c51b4772ee281",
+      "diagnostic_command": [
+        "clang",
+        "-DFY_DIFFERENTIAL",
+        "-DFY_CACHE_COLUMNS=64",
+        "-I/private/tmp/qs-early-square/bids",
+        "-DNATIVE_MODEL=3",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-falign-loops=32",
+        "-DMAINLINE",
+        "-I/private/tmp/qs-mainline-moment/quarter/src",
+        "-DPSIQS",
+        "-pthread",
+        "/private/tmp/qs-family-roots/q7/root_driver.c",
+        "/private/tmp/qs-family-roots/q7/root_main.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/lanczos.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/tinyecm64.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/pr32_iter.c",
+        "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+        "/private/tmp/qs-family-roots/q7/libdeferred.dylib",
+        "/private/tmp/qs-family-roots/q7/librust_quarter.dylib",
+        "/private/tmp/qs-family-roots/q7/libfamily_roots.dylib",
+        "-lgmp",
+        "-lm",
+        "-lpthread",
+        "-o",
+        "/private/tmp/qs-family-roots/q7/root_probe"
+      ]
+    },
+    "8": {
+      "q": 8,
+      "cache_columns": 64,
+      "source_sha256": "36bdac399124bf8708df4705b2ee53a6560651fbd43f26e6431f2d47dba33af8",
+      "parent_sha256": "1eec38612361ed18f24f8dd8f56b9c07781db48f67c03f56fbab3faccb31967b",
+      "dependencies": {
+        "libdeferred.dylib": "5383ba66531192e923e56d80e3539167e5fd15d20a713369db0fbba365bc961b",
+        "librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+        "libfamily_roots.dylib": "d1f6d57c31fa362f4c774ab0c9a1a1cc49f80765dc086cdd50f80f941cd12e2d"
+      },
+      "release_sha256": "bc606d9b0864b46853a052f0f3aa2bab73d8273838b016e6a41744887ea85ce8",
+      "command": [
+        "clang",
+        "-DFY_CACHE_COLUMNS=64",
+        "-I/private/tmp/qs-early-square/bids",
+        "-DNATIVE_MODEL=3",
+        "-Wl,-exported_symbol,_native_choice",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "-falign-loops=32",
+        "-DMAINLINE",
+        "-I/private/tmp/qs-mainline-moment/quarter/src",
+        "-DPSIQS",
+        "-pthread",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/parallel_ref.c",
+        "/private/tmp/qs-family-roots/q8/root_main.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/lanczos.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/tinyecm64.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/pr32_iter.c",
+        "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+        "/private/tmp/qs-family-roots/q8/libdeferred.dylib",
+        "/private/tmp/qs-family-roots/q8/librust_quarter.dylib",
+        "/private/tmp/qs-family-roots/q8/libfamily_roots.dylib",
+        "-lgmp",
+        "-lm",
+        "-lpthread",
+        "-o",
+        "/private/tmp/qs-family-roots/q8/retained.dylib"
+      ],
+      "diagnostic_sha256": "02e27d412ad5597b7fd8267dbeffd4851a1e5dcdcc8d7f6d2451b9c917667605",
+      "diagnostic_command": [
+        "clang",
+        "-DFY_DIFFERENTIAL",
+        "-DFY_CACHE_COLUMNS=64",
+        "-I/private/tmp/qs-early-square/bids",
+        "-DNATIVE_MODEL=3",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-falign-loops=32",
+        "-DMAINLINE",
+        "-I/private/tmp/qs-mainline-moment/quarter/src",
+        "-DPSIQS",
+        "-pthread",
+        "/private/tmp/qs-family-roots/q8/root_driver.c",
+        "/private/tmp/qs-family-roots/q8/root_main.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/lanczos.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/tinyecm64.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/pr32_iter.c",
+        "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+        "/private/tmp/qs-family-roots/q8/libdeferred.dylib",
+        "/private/tmp/qs-family-roots/q8/librust_quarter.dylib",
+        "/private/tmp/qs-family-roots/q8/libfamily_roots.dylib",
+        "-lgmp",
+        "-lm",
+        "-lpthread",
+        "-o",
+        "/private/tmp/qs-family-roots/q8/root_probe"
+      ]
+    },
+    "9": {
+      "q": 9,
+      "cache_columns": 64,
+      "source_sha256": "5a0e46224f53a228c30317827dfc29efe4578789ff5ec211924c6df0134f7cb9",
+      "parent_sha256": "f01a7e70a65f822aeb81339d25e6befd68b2916717ae84919bd33c0064f1c940",
+      "dependencies": {
+        "libdeferred.dylib": "5383ba66531192e923e56d80e3539167e5fd15d20a713369db0fbba365bc961b",
+        "librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+        "libfamily_roots.dylib": "d1f6d57c31fa362f4c774ab0c9a1a1cc49f80765dc086cdd50f80f941cd12e2d"
+      },
+      "release_sha256": "6fe4793bedbe00066cd29bdd05e6fb13d0108b49f2d566e2d93129b8b8feb4a0",
+      "command": [
+        "clang",
+        "-DFY_CACHE_COLUMNS=64",
+        "-I/private/tmp/qs-early-square/bids",
+        "-DNATIVE_MODEL=3",
+        "-Wl,-exported_symbol,_native_choice",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "-falign-loops=32",
+        "-DMAINLINE",
+        "-I/private/tmp/qs-mainline-moment/quarter/src",
+        "-DPSIQS",
+        "-pthread",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/parallel_ref.c",
+        "/private/tmp/qs-family-roots/q9/root_main.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/lanczos.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/tinyecm64.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/pr32_iter.c",
+        "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+        "/private/tmp/qs-family-roots/q9/libdeferred.dylib",
+        "/private/tmp/qs-family-roots/q9/librust_quarter.dylib",
+        "/private/tmp/qs-family-roots/q9/libfamily_roots.dylib",
+        "-lgmp",
+        "-lm",
+        "-lpthread",
+        "-o",
+        "/private/tmp/qs-family-roots/q9/retained.dylib"
+      ],
+      "diagnostic_sha256": "7ec6641c4a73f071656a660d7a7e864479ebeeb5dfafaba476a7c7704e01482b",
+      "diagnostic_command": [
+        "clang",
+        "-DFY_DIFFERENTIAL",
+        "-DFY_CACHE_COLUMNS=64",
+        "-I/private/tmp/qs-early-square/bids",
+        "-DNATIVE_MODEL=3",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-falign-loops=32",
+        "-DMAINLINE",
+        "-I/private/tmp/qs-mainline-moment/quarter/src",
+        "-DPSIQS",
+        "-pthread",
+        "/private/tmp/qs-family-roots/q9/root_driver.c",
+        "/private/tmp/qs-family-roots/q9/root_main.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/lanczos.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/tinyecm64.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/pr32_iter.c",
+        "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+        "/private/tmp/qs-family-roots/q9/libdeferred.dylib",
+        "/private/tmp/qs-family-roots/q9/librust_quarter.dylib",
+        "/private/tmp/qs-family-roots/q9/libfamily_roots.dylib",
+        "-lgmp",
+        "-lm",
+        "-lpthread",
+        "-o",
+        "/private/tmp/qs-family-roots/q9/root_probe"
+      ]
+    }
+  }
+}

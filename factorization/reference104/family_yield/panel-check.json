@@ -1,0 +1,16 @@
+{
+  "formal": 18,
+  "warm": 6,
+  "new_certified_prime_factors": 48,
+  "excluded_inputs": 51,
+  "excluded_prime_factors": 102,
+  "excluded_manifests": {
+    "reference104/early_square/confirm_inputs.tsv": "e5948f521969d951fa83423cfa28d8df9b6ff94dc336555846bd2ee691eef99f",
+    "reference104/early_square/inputs.tsv": "c5a285bf4e8997c73b0e459737043ca7e02db397cd75e19e766bf70e8ac1d1a4",
+    "reference104/early_square/native-fixtures.tsv": "31bf6b7130ddef0fb6e8d709c0f00222400a6ddf3fd28c6a91498ccab0a39a2a"
+  },
+  "inputs": "a224a113b91d820fa812cb5cdab1c3b28551c798763d94a379fe07f14ae4b54f",
+  "generator": "ea8b9c1795ec2da644efed811ac375a433ebc729329b681de0240994a6ed2549",
+  "design": "bf20296d0a983328770ee7c4b3a8e26c58e30436d5e4621baf31390f7234488b",
+  "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002"
+}

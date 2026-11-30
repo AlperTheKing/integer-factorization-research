@@ -1,0 +1,33 @@
+{
+  "domain": {
+    "K": "-24 through 24 except 0",
+    "primes": [
+      3,
+      5,
+      7,
+      11,
+      13,
+      17,
+      19
+    ],
+    "selected": "all eligible subsets of size 1 to 3",
+    "gray": "all 2^(q-1) native signs",
+    "d": "always 1, also 2 when K=1 mod 8",
+    "M": [
+      0,
+      13
+    ]
+  },
+  "counts": {
+    "families": 1258,
+    "d1_delta0": 1030,
+    "ordinary_columns": 4408,
+    "ramified_ordinary_columns": 664,
+    "gray_polynomials": 3104,
+    "root_sets_vs_exhaustive_scan": 21644,
+    "d2_delta0": 164,
+    "d2_delta1": 64,
+    "wide_pairs": 42,
+    "coprime_word_pairs": 6431
+  }
+}

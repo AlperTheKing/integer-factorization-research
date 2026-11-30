@@ -1,0 +1,28 @@
+{
+  "measured_pairs": 36,
+  "warm_pairs": 12,
+  "rotations": 7,
+  "bootstrap_draws": 5000,
+  "files": {
+    "verifier_compare.py": "11201436038619491d6ccc1f178e1e1f55c758e670fe3206cdb68ca791eb9104",
+    "verifier_protocol.md": "ca9a8305c54d3a54d808439ab2bdbd1a4e496eda809eb6920d7aec85308b6065",
+    "panel_inputs.tsv": "a224a113b91d820fa812cb5cdab1c3b28551c798763d94a379fe07f14ae4b54f",
+    "panel-check.json": "fd2be4659279e3b168ef18c73eeab5434a94c0bf821886cd58ed00f085df5754",
+    "root_panel_inputs.tsv": "e48d3b52ae13094af3c9e0a54d193801aafaa1ba58b894a3fb8e9c13b25d2210",
+    "root_panel-check.json": "7194c49e8cabf470eddc7a653361850c34e087728d54c0b1bcc4bfe2acf73760"
+  },
+  "revision": "c2f7a3f89502dad6950535a50326cb00618bf7d9",
+  "binaries": {
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "liba4default.dylib": "9b40e797d200d7ebdb43af9ffdd701936d01947d807756a666c705e427574545",
+    "timer.dylib": "b91b83fdcef54e4e4b3794178c87490e996e29f6a19b88199de55190140b3ee3"
+  },
+  "gmp": "/opt/homebrew/Cellar/gmp/6.3.0/lib/libgmp.10.dylib",
+  "gmp_sha256": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+  "linkage": {
+    "liba4pair.dylib": "/private/tmp/pairproof-a4-01/liba4pair.dylib:\n\t@rpath/liba4pair.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t/opt/homebrew/opt/gmp/lib/libgmp.10.dylib (compatibility version 16.0.0, current version 16.0.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)\n",
+    "liba4default.dylib": "/private/tmp/qs-norm-a4-order/liba4default.dylib:\n\t@rpath/liba4default.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t/opt/homebrew/opt/gmp/lib/libgmp.10.dylib (compatibility version 16.0.0, current version 16.0.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)\n",
+    "timer.dylib": "/private/tmp/qs-norm-a4-order/timer.dylib:\n\t/private/tmp/qs-norm-a4-order/timer.dylib (compatibility version 0.0.0, current version 0.0.0)\n\t/opt/homebrew/opt/gmp/lib/libgmp.10.dylib (compatibility version 16.0.0, current version 16.0.0)\n\t/usr/lib/libSystem.B.dylib (compatibility version 1.0.0, current version 1359.40.3)\n"
+  },
+  "builder_manifest_sha256": "a66ee9ba76560259fff01f499b9424e1c738762e70cad8c76ab074134d94712f"
+}

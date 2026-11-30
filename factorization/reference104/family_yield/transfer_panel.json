@@ -1,0 +1,17 @@
+{
+  "formal": 12,
+  "warm": 6,
+  "certified_factors": 36,
+  "excluded_moduli": 99,
+  "excluded_manifests": {
+    "reference104/early_square/confirm_inputs.tsv": "e5948f521969d951fa83423cfa28d8df9b6ff94dc336555846bd2ee691eef99f",
+    "reference104/early_square/inputs.tsv": "c5a285bf4e8997c73b0e459737043ca7e02db397cd75e19e766bf70e8ac1d1a4",
+    "reference104/early_square/native-fixtures.tsv": "31bf6b7130ddef0fb6e8d709c0f00222400a6ddf3fd28c6a91498ccab0a39a2a",
+    "reference104/family_yield/panel_inputs.tsv": "a224a113b91d820fa812cb5cdab1c3b28551c798763d94a379fe07f14ae4b54f",
+    "reference104/family_yield/root_panel_inputs.tsv": "e48d3b52ae13094af3c9e0a54d193801aafaa1ba58b894a3fb8e9c13b25d2210"
+  },
+  "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002",
+  "panel": "d291da037b2e006a01432449eb351cd4046c48a5897b352baa4e017766fda873",
+  "generator": "e8d69db6f5cf814b0386f8bdb3f7e18c8778eecd8b68d6f11022c54b81f231e9",
+  "rule": "11c4647230e586705b23e94ec272dac1357235fb3370fc5612af9264665ee785"
+}

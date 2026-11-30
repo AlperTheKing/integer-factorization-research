@@ -1,0 +1,62 @@
+{
+  "details": [
+    {
+      "mode": "fit8",
+      "bits": "198",
+      "families": 75,
+      "changed_from_first": 62
+    },
+    {
+      "mode": "fit8",
+      "bits": "202",
+      "families": 89,
+      "changed_from_first": 74
+    },
+    {
+      "mode": "fit8",
+      "bits": "206",
+      "families": 106,
+      "changed_from_first": 92
+    },
+    {
+      "mode": "alpha8",
+      "bits": "198",
+      "families": 74,
+      "changed_from_first": 63
+    },
+    {
+      "mode": "alpha8",
+      "bits": "202",
+      "families": 90,
+      "changed_from_first": 75
+    },
+    {
+      "mode": "alpha8",
+      "bits": "206",
+      "families": 107,
+      "changed_from_first": 98
+    },
+    {
+      "mode": "tilt8",
+      "bits": "198",
+      "families": 73,
+      "changed_from_first": 64
+    },
+    {
+      "mode": "tilt8",
+      "bits": "202",
+      "families": 90,
+      "changed_from_first": 74
+    },
+    {
+      "mode": "tilt8",
+      "bits": "206",
+      "families": 106,
+      "changed_from_first": 96
+    }
+  ],
+  "families": 810,
+  "proposals": 6480,
+  "a4_calls": 42,
+  "archive_sha256": "cf6a7dabe36365cb0d5d16c0fbafb7c8804fcb6d99b751e5e384a88b42eb1aae"
+}

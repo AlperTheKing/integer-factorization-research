@@ -1,0 +1,3 @@
+# Unfiltered test inputs for the polynomial family comparison
+
+Use widths 198, 202 and 206 bits, in that order, and two independent fixture-generator seeds, 1518203 and 1518289. For each seed/width pair generate the first three products of two distinct equal-width primes that have the required bit length and do not repeat a historical product or prime factor in the archived matching-width input or fixture manifests. Generate one additional warm-up from a disjoint namespace. Place all accepted cases into the panel before timing. Run PARI isprime on all 48 prime factors. Solvers receive only the modulus and strict worker budget. Preserve the historical exclusion list in the panel receipt so subsequent unrelated studies cannot alter the regenerated sample.

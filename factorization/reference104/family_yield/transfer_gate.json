@@ -1,0 +1,18 @@
+{
+  "completed_analysis_sha": "2049d8cef35123d050853e279900b2c94f765d3a72035dc5cd9fe42407944417",
+  "eligible": true,
+  "invalid": 0,
+  "number_of_products": 18,
+  "rule": "11c4647230e586705b23e94ec272dac1357235fb3370fc5612af9264665ee785",
+  "selection_calls_sha": "27b7b82e1fb11a9d9c5ec862f3f77aed3d52648518ce2c18d05c54a450db67d9",
+  "selection_inputs_sha": "e48d3b52ae13094af3c9e0a54d193801aafaa1ba58b894a3fb8e9c13b25d2210",
+  "sums_input_medians_ns": {
+    "q6_rust": 8492501375,
+    "q7_rust": 7657512127,
+    "q8_rust": 7251242375,
+    "q9_rust": 7100751248,
+    "stock": 7828142333
+  },
+  "training_complete": true,
+  "winner": "q9_rust"
+}
