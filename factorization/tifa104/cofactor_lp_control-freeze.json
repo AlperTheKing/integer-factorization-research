@@ -1,0 +1,20 @@
+{
+  "service": "e50f0467271e8fd4cb58220700ac393689bbf92e92cf4b51ba7b93bbee213ca1",
+  "probe": "7ec58f7b9f244da47146c68a6395265533640bdb70acfaee1ce0974dd76e5c25",
+  "panel": "e7fb1f845640482d6a0c904735778459ae47b2aaff884e83cccffaaf6d2e2092",
+  "study": "b4ca758c952a7ee33cfb953f8558647dfdd033b1708379d71e0a9d0ceea6c3b9",
+  "tables": {
+    "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "lp-all": "16db5675d683f38c745637c33adf20ccbbded26a8c2dbd18043a38aa3340aa5c"
+  },
+  "rounds": 8,
+  "widths": [
+    72,
+    80,
+    88,
+    96,
+    104
+  ],
+  "endpoint": "mean per-input median wall_ns; grid / lp-all; 4000 paired resamples within width",
+  "order": "AB BA alternating; every other round reverse, rotate left 47*r; existing joint narrow cohort"
+}

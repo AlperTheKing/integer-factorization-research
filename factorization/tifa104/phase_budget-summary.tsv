@@ -1,0 +1,3 @@
+group	inputs	production_us	diagnostic_us	diagnostic_div_production	ci_low	ci_high
+grid-72-104	40	214.326	217.330	1.01402	1.00800	1.01980
+builtin-112-128	40	1624.787	1620.428	0.99732	0.99063	1.00428

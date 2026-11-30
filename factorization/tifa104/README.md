@@ -4,6 +4,14 @@ The expanded library reads the two polynomial roots directly on each half of the
 
 On a separate 40-input batch at 112–128 bits, six workers divided the integers among them. Median wall time including launch fell from 19.737 to 18.282 ms. The single-worker batch fell from 79.219 to 73.070 ms. These measurements cover different integers being factored at the same time. [Worker results, output and timing boundaries](wide_batch.md)
 
+## Limits of changing relation collection alone
+
+In the expanded package, filling and scanning the sieve took 50.4% of elapsed time on the narrow group and 58.4% on the wider group. Giving the entire relation collection phase zero cost while keeping the rest of the computation fixed would allow about 3.06× and 5.56× on those groups. On two earlier 132-input panels, even perfect knowledge of when the existing rows first yield a factor would retain about 90% of the marked positions. [Nonoverlapping phase timings](phase_budget.md) · [First splitting dependency in the native rows](dependency_budget.md)
+
+An exact replay allowed all square-product dependencies among the selected candidates, including those whose residuals differ. Compared with unrestricted matching of equal residuals, this left the first splitting candidate unchanged on all 40 smaller inputs and lowered the necessary candidate count by 1.23% across the 40 wider inputs. A separate executable test checked a less expensive representation for native matched pairs. It gave equivalent residues on 5,381 actual matches and increased full factoring time in both groups. [Coprime-base experiment and independent verification](cofactor.md) · [Modular division experiment](cofactor_lift.md)
+
+In the first quarter of the native polynomial/half-interval sequence on 16 inputs at 80 and 120 bits, lowering the threshold by eight score points offered 34,065 rows. On each input these rows had full signed parity rank, so no nonempty subset produced an integer square. Dropping the threshold by four or eight also increased complete factoring time in direct tests. [Rank and scope of the certificate](cofactor.md#can-lower-scoring-positions-supply-a-much-earlier-square) · [End-to-end experiments](cofactor_gate.md)
+
 ## Previous three-kernel implementation
 
 On 132 previously unseen balanced 72–104-bit semiprimes, three changes to TIFA cut elapsed time at both settings of its public factoring interface. Each call returned both prime factors. The comparison ran on one software thread on an Apple M5 Max. Both builds used the same native libraries and disabled compiler loop and SLP vectorization in the factoring kernels. The published experiment fixes the binaries before generating the panel and uses eight observations per integer per build. [Holdout design and measurements](tail_holdout.md) · [TIFA upstream](https://github.com/milanje/tifa)

@@ -1,0 +1,74 @@
+{
+  "service": "e50f0467271e8fd4cb58220700ac393689bbf92e92cf4b51ba7b93bbee213ca1",
+  "diagnostic": "0230b4d865741914de00dcfa31d3b04539ecf82fc4a1a80ac6b3a0ef8f79ac3e",
+  "probe": "ec736acfbd29af4b59da205b8c6f8eea9ffe0ad0346fb9d2ff6f7ab7a6da28c2",
+  "panel": "e7fb1f845640482d6a0c904735778459ae47b2aaff884e83cccffaaf6d2e2092",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "tables": {
+    "80-0": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "80-4": "0b19ac37727a02dd44a88c1fe00fb897c244f213922da4ab96489832cb405286",
+    "80-8": "c011d624cad38cdc241428f691db655c43426a5fc121fabdc7ec7faa0e0ae34b",
+    "120-0": "builtin",
+    "120-4": "29c1ad108968c8d045a73ad65662b55f776386958f08bb5805992d1b535f0155",
+    "120-8": "6fcfc485d7da12823e689a1123a86e5cb1c29d302ccf6ca97e32e1541af4eea7"
+  },
+  "study": "1b548add7c0eb264e54e70632e3d9c25eb0db57a65910af46f858e8d61ed6b92",
+  "builder": "0dd535005e84e0f3e34d6a7ad7c764a31fe0cd4f6588e3404bfb813408e66ab0",
+  "widths": [
+    80,
+    120
+  ],
+  "defaults": {
+    "80": [
+      126,
+      6000,
+      30,
+      126,
+      8,
+      0,
+      0
+    ],
+    "120": [
+      400,
+      30000,
+      45,
+      400,
+      8,
+      1,
+      0
+    ]
+  },
+  "rounds": [
+    [
+      0,
+      4,
+      8
+    ],
+    [
+      0,
+      8,
+      4
+    ],
+    [
+      4,
+      0,
+      8
+    ],
+    [
+      4,
+      8,
+      0
+    ],
+    [
+      8,
+      0,
+      4
+    ],
+    [
+      8,
+      4,
+      0
+    ]
+  ],
+  "endpoint": "mean per-input median over six rounds by width; paired 4000 input resamples"
+}

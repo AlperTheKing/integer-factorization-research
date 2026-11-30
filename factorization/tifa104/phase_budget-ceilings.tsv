@@ -1,0 +1,7 @@
+group	removed_component	inputs	mean_us	diagnostic_fraction	amdahl_limit
+grid-72-104	fill_only	40	91.525	0.421133	1.72751
+grid-72-104	fill_and_scan	40	109.592	0.504267	2.01721
+grid-72-104	collection	40	146.203	0.672725	3.05554
+builtin-112-128	fill_only	40	812.720	0.501546	2.00620
+builtin-112-128	fill_and_scan	40	946.961	0.584390	2.40610
+builtin-112-128	collection	40	1328.803	0.820032	5.55654

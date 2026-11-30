@@ -1,0 +1,11 @@
+{
+  "hashes": {
+    "production": "e50f0467271e8fd4cb58220700ac393689bbf92e92cf4b51ba7b93bbee213ca1",
+    "diagnostic": "ba2e388423ce732bbdda87f8b5a32d426316a5d238ecc1f6c90b5413153c6162",
+    "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "panel": "e7fb1f845640482d6a0c904735778459ae47b2aaff884e83cccffaaf6d2e2092"
+  },
+  "rounds": 6,
+  "harness": "aad0b4d257ee0ca4730698b973982b4d31616c285b65376142f00a37f46b937d",
+  "input": "previous joint holdout used as diagnostic panel"
+}
