@@ -21,6 +21,8 @@ For the cubic $f$ of the curve, write $h_N(T)=[X^{N-1}] f(X+T)^{(N-1)/2}$. If $p
 
 ## Cost of computing the coefficient
 
+Two further constructions replace the coefficient with a deterministic gcd on every input for which the nine-field selector succeeds. A single input-dependent class polynomial suffices. PARI and FLINT give the predicted factors on small controls. On all 132 larger inputs an explicit reduced-form count puts the degree of that polynomial above twenty million. Direct evaluation of one residue without constructing it remains open in this study. [Derivations, independent controls and representation bounds](cm_value.md)
+
 We tested a shortcut at the full 72–104-bit sizes. Given an integer shift, reduce the power of the cubic modulo $X^m-\epsilon$ and extract the slot containing exponent $N-1$. This folds other exponents into the slot. It changes the coefficient in the expansion variable $X$. The exact quadratic test above uses the translation variable $T$ after extracting the desired coefficient in $X$.
 
 The panel used two cubics ($X^3-X$, $X^3+1$), shifts 1 and 2, $m$ in $\{1,2,4,8,16\}$, and both signs. Of 5,280 input/configuration pairs, 4,950 gave gcd 1 and 330 gave the whole input. No input produced a proper gcd. The independent direct expansion agreed on 2,000 small configurations. Even with free preprocessing and free folded powers, this restricted panel of shortcuts followed by the same fallback would save zero of its calls. [All forty configurations](fold.tsv) · [Scalar Rust implementation](fold.rs) · [An exact counterexample where folding loses a factor](prior_art.md)
