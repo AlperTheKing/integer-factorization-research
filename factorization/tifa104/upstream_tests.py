@@ -5,6 +5,7 @@ from pathlib import Path
 import re
 import subprocess
 import tempfile
+from build_variant import source_root
 
 
 def main():
@@ -13,7 +14,7 @@ def main():
         parser.add_argument(name, type=Path)
     parser.add_argument("--only", nargs="+", help="select registered test names")
     args = parser.parse_args()
-    source = args.stock.resolve() / "tifa_factor-0.5.1"
+    source = source_root(args.stock)
     tests = source / "tests"
     names = re.findall(r"^tifa_add_test\((\w+)\)", (tests/"CMakeLists.txt").read_text(), re.M)
     if args.only:
@@ -22,7 +23,7 @@ def main():
             parser.error(f"unknown test names: {unknown}")
         names = args.only
     includes = [args.stock.resolve()/"build", source/"lib/algo/include",
-                source/"lib/data/include", source/"lib/utils/include", tests,
+                source/"lib/data/include", source/"lib/utils/include", source/"lib/utils/src", tests,
                 args.gmp.resolve()/"include"]
     archive = args.archive.resolve(strict=True)
     with tempfile.TemporaryDirectory() as tmp:

@@ -1,0 +1,4 @@
+panel	inputs	positive_halves	negative_halves	exact_bytes	native_halves
+tune-inputs.tsv	132	4553	4482	113093790	0
+wide-inputs.tsv	40	5683	5663	312674760	0
+joint_holdout-inputs.tsv	80	6520	6479	318037440	0

@@ -1,0 +1,23 @@
+{
+  "binaries": {
+    "stock051-default": "2a70e2301bedee391163de9a42c9fe379bd57557d1dd291f8a47c1431a4f205a",
+    "stock051-balanced": "fae20809353f9e4a16a698e52fb2209d53c5f21ba5af15c148470696d8c434f4",
+    "stock052-default": "c639737dec1f205004399db05e676a0800c12c8b2f0b9e4394d463edf8f55939",
+    "stock052-balanced": "d793e4c4d4d8571005b2453a19d25edc32bc4b0b95d9e37adaae6808bf7cb208",
+    "expanded051-default": "dc5de541ce641bd4d8f192b4fe64f575bfa6a01e4fd57189e047f30e28939fa5",
+    "expanded051-balanced": "870d20a23e078a4a52a031a917d325c2b2e575168a4b1a2a1b3151d1e575c806"
+  },
+  "bridges": {
+    "default": "20944caab0046cf1d9cde42a066b217d672b1695934e4186fac7daace1b7dffd",
+    "balanced": "e1d4f0687bd4f3b7681713944d8418ae2527bef55c4dfa2a0ae0a2392ee877ff"
+  },
+  "panel": "e7fb1f845640482d6a0c904735778459ae47b2aaff884e83cccffaaf6d2e2092",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "rounds": "all six three-arm permutations",
+  "source_sha256": {
+    "release052_study.py": "f2d6bb59eba48a1796bbea1cc6bb8dfcb930fe7c9e287ae83a7b0b674afd51f8",
+    "release052_build.py": "5c86495a99472c23d23e9445cbfaaeb3787eafcea33479c7325d6662bd799c0d",
+    "tune_study.py": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6",
+    "joint_holdout.py": "3255dc95cc1edc2ba3dfefbdef6aab77764121b6f4ed723f8c7abd902a9d965b"
+  }
+}

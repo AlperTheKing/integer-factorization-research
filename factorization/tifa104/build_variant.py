@@ -5,6 +5,20 @@ import shlex
 import subprocess
 
 
+def source_root(stock):
+    """Resolve the source tree selected when CMake built the stock archive."""
+    stock = Path(stock).resolve()
+    cache = stock / "build/CMakeCache.txt"
+    if cache.is_file():
+        marker = "CMAKE_HOME_DIRECTORY:INTERNAL="
+        for line in cache.read_text().splitlines():
+            if line.startswith(marker):
+                configured = Path(line[len(marker):])
+                local = stock / configured.name
+                return local if local.is_dir() else configured
+    return stock / "tifa_factor-0.5.1"
+
+
 def compile_objects(stock, work, sources, flags=()):
     stock = Path(stock).resolve()
     work = Path(work).resolve()
@@ -30,7 +44,7 @@ def compile_objects(stock, work, sources, flags=()):
 def link(stock, out, bridge, objects, flint, gmp, mpfr, archive=None):
     stock, out, bridge, flint, gmp, mpfr = map(lambda p: Path(p).resolve(),
                                                (stock, out, bridge, flint, gmp, mpfr))
-    src = stock / "tifa_factor-0.5.1/lib"
+    src = source_root(stock) / "lib"
     includes = [stock / "build", src / "algo/include", src / "utils/include",
                 src / "data/include", flint / "include", gmp / "include", mpfr / "include"]
     subprocess.run(["clang", "-O3", "-DNDEBUG", "-std=c11", "-fno-vectorize",

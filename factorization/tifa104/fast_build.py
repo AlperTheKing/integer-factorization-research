@@ -1,4 +1,4 @@
-"""Package the verified scalar changes into a standard TIFA 0.5.1 static library."""
+"""Package the verified scalar changes into a standard TIFA static library."""
 import argparse
 from collections import Counter
 import hashlib
@@ -8,8 +8,9 @@ from pathlib import Path
 import shlex
 import shutil
 import subprocess
+import tempfile
 
-from build_variant import compile_objects
+from build_variant import compile_objects, source_root
 from fill_build import fill_source
 from scan_build import DIGEST, RUST_FLAGS, scan_source
 from tail_build import tail_source
@@ -23,7 +24,7 @@ def main():
                         help="use direct polynomial roots and allow up to 1024 primes in a single chunk")
     args = parser.parse_args()
     stock, out, gmp = (p.resolve() for p in (args.stock, args.out, args.gmp))
-    src = stock / "tifa_factor-0.5.1/lib"
+    src = source_root(stock) / "lib"
     bld = stock / "build"
     original = bld / "lib/libtifa.a"
     here = Path(__file__).resolve().parent
@@ -32,7 +33,7 @@ def main():
                          (src / "utils/src/siqs_sieve.c", DIGEST)]:
         body = path.read_bytes()
         if hashlib.sha256(body).hexdigest() != digest:
-            raise ValueError(f"source differs from TIFA 0.5.1: {path}")
+            raise ValueError(f"source differs from the verified SIQS input: {path}")
         inputs[path.name] = body.decode()
     db = json.loads((bld / "compile_commands.json").read_text())
     records = [r for r in db if "CMakeFiles/tifa_objects.dir/" in r["command"]]
@@ -78,6 +79,16 @@ def main():
     for obj in objects:
         if subprocess.check_output(["ar", "p", library, obj.name]) != obj.read_bytes():
             raise ValueError(f"archive data differs for {obj.name}")
+    with tempfile.TemporaryDirectory() as temp:
+        native, packaged = (Path(temp) / name for name in ("native", "packaged"))
+        for directory, archive in ((native, original), (packaged, library)):
+            directory.mkdir()
+            subprocess.run(["ar", "x", str(archive)], cwd=directory, check=True)
+        replaced = {obj.name for obj in objects[:2]}
+        for name in before:
+            if name.endswith(".o") and name not in replaced:
+                if (native/name).read_bytes() != (packaged/name).read_bytes():
+                    raise ValueError(f"original object changed unexpectedly: {name}")
     includes = [bld, src / "algo/include", src / "data/include", src / "utils/include", gmp / "include"]
     subprocess.run([cc, "-O2", "-std=c11", "-fno-vectorize", "-fno-slp-vectorize",
                     *[f"-I{p}" for p in includes], str(here / "fast_cli.c"), library,

@@ -8,7 +8,7 @@ import os
 from pathlib import Path
 import subprocess
 import tempfile
-from build_variant import compile_objects, link
+from build_variant import compile_objects, link, source_root
 from reflect_build import sieve_source
 from scan_build import DIGEST
 from wide_build import wide_sieve
@@ -20,7 +20,7 @@ def main():
         parser.add_argument(key,type=Path)
     parser.add_argument('panels',type=Path,nargs='+')
     args = parser.parse_args()
-    native = args.stock/'tifa_factor-0.5.1/lib/utils/src/siqs_sieve.c'
+    native = source_root(args.stock)/'lib/utils/src/siqs_sieve.c'
     if hashlib.sha256(native.read_bytes()).hexdigest()!=DIGEST:
         raise ValueError('unexpected native source')
     base = wide_sieve(native.read_text())
@@ -28,7 +28,8 @@ def main():
         raise ValueError('package sieve differs from expected composition')
     binary = args.out/'check'
     objects = compile_objects(args.stock,args.out,{'siqs_sieve.c':sieve_source(base,True)})
-    link(args.stock,binary,args.ext/'driver.c',objects,args.flint,args.gmp,args.mpfr,
+    driver = args.ext/'driver.c' if args.ext.is_dir() else args.ext
+    link(args.stock,binary,driver,objects,args.flint,args.gmp,args.mpfr,
          archive=args.package/'libtifa-fast.a')
     print('panel\tinputs\tpositive_halves\tnegative_halves\texact_bytes\tnative_halves')
     with tempfile.TemporaryDirectory() as empty:
