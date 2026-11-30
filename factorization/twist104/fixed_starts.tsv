@@ -1,0 +1,9 @@
+B1	policy	inputs	neither_prime_flips	one_prime_flips	both_primes_flip	split_inputs
+64	fixed-minus	66	19	31	16	0
+64	residue-choice	66	1	62	3	0
+64	fixed-three	66	5	27	34	0
+64	fixed-four	66	0	15	51	0
+128	fixed-minus	66	19	31	16	0
+128	residue-choice	66	1	62	3	1
+128	fixed-three	66	5	27	34	1
+128	fixed-four	66	0	15	51	1

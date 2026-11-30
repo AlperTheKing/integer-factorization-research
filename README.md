@@ -6,9 +6,22 @@ This project tests ways to recover all the prime factors of an integer. The targ
 
 The experiments cover uniformly sampled integers, products of three primes, and balanced semiprimes formed from two primes of similar size. For the 72–104-bit semiprime benchmarks, each method receives the same integer and runs on one CPU thread. The timer includes input-specific setup, retries and any fallback needed to return both factors. The harness checks the factors against independently certified primes. Separate tests count how many sieve positions are needed to recover a factor and report memory use. [Experiment protocols](factorization/PROTOCOL.md)
 
-The timings below come from the original scalar C experiments. New candidates use Rust. The Rust comparison starts with one thread, then measures both the latency to factor one number in parallel and the throughput of a batch of independent numbers.
+The current implementation uses Rust's standard library. The benchmark uses a generic CPU target, disables compiler loop and SLP vectorization, and starts with one thread. The two parallel benchmarks use the same inputs. One distributes the sieve polynomials for a single integer among workers. The other assigns a different integer to each available worker. The earlier scalar C measurements provide an established external reference.
 
 ## Findings
+
+After fixing the Rust implementation, we tested it on 132 newly generated balanced semiprimes of 72–104 bits on an Apple M5 Max. Every call returned the certified pair of prime factors. [Rust experiment](factorization/rust104/README.md) · [Replication measurements](factorization/rust104/replication_summary.tsv)
+
+| Task | One worker | Measured parallel result |
+|---|---:|---:|
+| Factor one integer with Rust MPQS | 1.678 ms | 0.897 ms with 6 workers (1.87×) |
+| Factor a batch of 132 integers with Rust MPQS | 221.18 ms | 21.82 ms with 18 workers (10.14×) |
+
+In the separate scalar benchmark, Rust MPQS averaged 1.696 ms per number and the established C MPQS averaged 0.290 ms on the same inputs. The C implementation was 5.86× faster. Adding the residue-selected elliptic-curve test before Rust MPQS raised its time to 1.722 ms. The tenfold result in the table describes batch throughput relative to the same Rust algorithm on one worker. [Matched scalar times](factorization/rust104/replication_paired.tsv)
+
+We also ran both implementations through the same process-based batch driver. At 18 workers, the established C sieve returned 29,945 factorizations per second and Rust returned 5,821. Each method processed the same inputs in the same partitions and verified every factor pair. [Matched worker comparison](factorization/rust104/worker_control.md)
+
+### Earlier experiments
 
 - **Reusing the same modular roots.** On 132 balanced semiprimes, the fastest multiple-polynomial quadratic sieve (MPQS) variant that shared roots across several denominators took 248.88 µs per complete factorization. Using the ordinary denominator with the same relation collector took 241.85 µs. On a separate 66-input panel, the shared-root search split 15 numbers within its position budget. The ordinary sieve split 25 with the same per-input budgets. [Measurements and verification](factorization/homogeneous104/README.md)
 - **Choosing a sieve multiplier.** On the same 66-input diagnostic panel, the minimum work across allocations to four candidate multipliers was always attained by one multiplier alone. Perfect advance knowledge of that choice would have reduced the pooled number of sieve positions by a factor of 1.066. [Work counts and scope](factorization/multimult104/README.md)

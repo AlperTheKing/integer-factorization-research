@@ -1,0 +1,127 @@
+phase	group	method	workers	inputs	prefix_hits	value	unit	control	ratio	lo	hi	interval	efficiency	cpu_ms	peak_KiB
+scalar	all	direct	1	132	0	1553.096	us/input	direct	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000	207.038	3616
+scalar	hard-100-104	direct	1	20	0	3675.856	us/input	direct	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000		
+scalar	105911	direct	1	66	0	1574.081	us/input	direct	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000		
+scalar	105923	direct	1	66	0	1532.112	us/input	direct	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000		
+scalar	all	base-64	1	132	0	1593.419	us/input	direct	0.9747	0.9696	0.9796	paired-input bootstrap 95%	0.9747	210.753	3600
+scalar	hard-100-104	base-64	1	20	0	3744.642	us/input	direct	0.9816	0.9727	0.9901	paired-input bootstrap 95%	0.9816		
+scalar	105911	base-64	1	66	0	1625.821	us/input	direct	0.9682	0.9605	0.9757	paired-input bootstrap 95%	0.9682		
+scalar	105923	base-64	1	66	0	1561.017	us/input	direct	0.9815	0.9763	0.9864	paired-input bootstrap 95%	0.9815		
+scalar	all	base-128	1	132	1	1570.958	us/input	direct	0.9886	0.9829	0.9969	paired-input bootstrap 95%	0.9886	209.580	3712
+scalar	hard-100-104	base-128	1	20	0	3722.915	us/input	direct	0.9874	0.9830	0.9917	paired-input bootstrap 95%	0.9874		
+scalar	105911	base-128	1	66	1	1585.753	us/input	direct	0.9926	0.9829	1.0090	paired-input bootstrap 95%	0.9926		
+scalar	105923	base-128	1	66	0	1556.163	us/input	direct	0.9845	0.9796	0.9886	paired-input bootstrap 95%	0.9845		
+scalar	all	residue-64	1	132	0	1593.079	us/input	direct	0.9749	0.9692	0.9794	paired-input bootstrap 95%	0.9749	210.530	3664
+scalar	hard-100-104	residue-64	1	20	0	3731.473	us/input	direct	0.9851	0.9796	0.9909	paired-input bootstrap 95%	0.9851		
+scalar	105911	residue-64	1	66	0	1611.345	us/input	direct	0.9769	0.9712	0.9827	paired-input bootstrap 95%	0.9769		
+scalar	105923	residue-64	1	66	0	1574.812	us/input	direct	0.9729	0.9642	0.9797	paired-input bootstrap 95%	0.9729		
+scalar	all	residue-128	1	132	1	1582.086	us/input	direct	0.9817	0.9750	0.9899	paired-input bootstrap 95%	0.9817	210.930	3728
+scalar	hard-100-104	residue-128	1	20	0	3713.163	us/input	direct	0.9900	0.9846	0.9953	paired-input bootstrap 95%	0.9900		
+scalar	105911	residue-128	1	66	1	1596.071	us/input	direct	0.9862	0.9758	1.0026	paired-input bootstrap 95%	0.9862		
+scalar	105923	residue-128	1	66	0	1568.100	us/input	direct	0.9770	0.9708	0.9827	paired-input bootstrap 95%	0.9770		
+scalar	all	suyama11-64	1	132	0	1568.058	us/input	direct	0.9905	0.9872	0.9934	paired-input bootstrap 95%	0.9905	208.700	3728
+scalar	hard-100-104	suyama11-64	1	20	0	3702.333	us/input	direct	0.9928	0.9874	0.9977	paired-input bootstrap 95%	0.9928		
+scalar	105911	suyama11-64	1	66	0	1587.164	us/input	direct	0.9918	0.9874	0.9963	paired-input bootstrap 95%	0.9918		
+scalar	105923	suyama11-64	1	66	0	1548.952	us/input	direct	0.9891	0.9849	0.9933	paired-input bootstrap 95%	0.9891		
+scalar	all	suyama11-128	1	132	0	1573.643	us/input	direct	0.9869	0.9834	0.9902	paired-input bootstrap 95%	0.9869	209.316	3600
+scalar	hard-100-104	suyama11-128	1	20	0	3703.660	us/input	direct	0.9925	0.9871	0.9980	paired-input bootstrap 95%	0.9925		
+scalar	105911	suyama11-128	1	66	0	1590.178	us/input	direct	0.9899	0.9851	0.9942	paired-input bootstrap 95%	0.9899		
+scalar	105923	suyama11-128	1	66	0	1557.107	us/input	direct	0.9839	0.9783	0.9888	paired-input bootstrap 95%	0.9839		
+batch	all	direct	1	132	0	205.327	ms/batch	direct-pool1	1.0000	1.0000	1.0000	3 paired repeats min/max	1.0000	206.974	3760
+batch	all	base-64	1	132	0	206.885	ms/batch	base-64-pool1	1.0000	1.0000	1.0000	3 paired repeats min/max	1.0000	208.571	3760
+batch	all	base-128	1	132	1	208.727	ms/batch	base-128-pool1	1.0000	1.0000	1.0000	3 paired repeats min/max	1.0000	210.221	3792
+batch	all	residue-64	1	132	0	209.803	ms/batch	residue-64-pool1	1.0000	1.0000	1.0000	3 paired repeats min/max	1.0000	211.352	3696
+batch	all	residue-128	1	132	1	219.423	ms/batch	residue-128-pool1	1.0000	1.0000	1.0000	3 paired repeats min/max	1.0000	220.605	3776
+batch	all	suyama11-64	1	132	0	208.733	ms/batch	suyama11-64-pool1	1.0000	1.0000	1.0000	3 paired repeats min/max	1.0000	210.398	3776
+batch	all	suyama11-128	1	132	0	215.265	ms/batch	suyama11-128-pool1	1.0000	1.0000	1.0000	3 paired repeats min/max	1.0000	215.889	3792
+batch	all	direct	2	132	0	126.948	ms/batch	direct-pool1	1.6174	1.6049	1.6452	3 paired repeats min/max	0.8087	254.120	4224
+batch	all	base-64	2	132	0	126.886	ms/batch	base-64-pool1	1.6305	1.6058	1.6413	3 paired repeats min/max	0.8152	254.694	4320
+batch	all	base-128	2	132	1	129.763	ms/batch	base-128-pool1	1.6085	1.6085	1.6270	3 paired repeats min/max	0.8043	259.080	4432
+batch	all	residue-64	2	132	0	128.874	ms/batch	residue-64-pool1	1.6280	1.6270	1.6311	3 paired repeats min/max	0.8140	258.655	4288
+batch	all	residue-128	2	132	1	127.748	ms/batch	residue-128-pool1	1.7176	1.6548	1.7291	3 paired repeats min/max	0.8588	257.009	4304
+batch	all	suyama11-64	2	132	0	128.023	ms/batch	suyama11-64-pool1	1.6304	1.6225	1.6472	3 paired repeats min/max	0.8152	255.935	4240
+batch	all	suyama11-128	2	132	0	129.512	ms/batch	suyama11-128-pool1	1.6621	1.6010	1.6845	3 paired repeats min/max	0.8311	260.177	4320
+batch	all	direct	4	132	0	65.025	ms/batch	direct-pool1	3.1577	3.0763	3.4527	3 paired repeats min/max	0.7894	259.001	5312
+batch	all	base-64	4	132	0	65.263	ms/batch	base-64-pool1	3.1700	3.0870	3.4868	3 paired repeats min/max	0.7925	259.952	5296
+batch	all	base-128	4	132	1	63.068	ms/batch	base-128-pool1	3.3096	3.1887	3.6203	3 paired repeats min/max	0.8274	251.201	5088
+batch	all	residue-64	4	132	0	65.268	ms/batch	residue-64-pool1	3.2145	3.2031	3.3213	3 paired repeats min/max	0.8036	255.235	5264
+batch	all	residue-128	4	132	1	64.900	ms/batch	residue-128-pool1	3.3809	3.2103	3.5272	3 paired repeats min/max	0.8452	256.878	5360
+batch	all	suyama11-64	4	132	0	64.830	ms/batch	suyama11-64-pool1	3.2197	3.2037	3.2934	3 paired repeats min/max	0.8049	252.910	5232
+batch	all	suyama11-128	4	132	0	64.735	ms/batch	suyama11-128-pool1	3.3253	3.1879	3.4333	3 paired repeats min/max	0.8313	253.118	5184
+batch	all	direct	6	132	0	40.324	ms/batch	direct-pool1	5.0920	4.7356	5.1818	3 paired repeats min/max	0.8487	235.395	5936
+batch	all	base-64	6	132	0	40.796	ms/batch	base-64-pool1	5.0712	4.8843	5.1736	3 paired repeats min/max	0.8452	238.765	6176
+batch	all	base-128	6	132	1	40.463	ms/batch	base-128-pool1	5.1585	5.1264	5.3223	3 paired repeats min/max	0.8598	236.067	6128
+batch	all	residue-64	6	132	0	40.665	ms/batch	residue-64-pool1	5.1592	4.2106	5.1680	3 paired repeats min/max	0.8599	241.046	6240
+batch	all	residue-128	6	132	1	41.118	ms/batch	residue-128-pool1	5.3365	5.1413	5.4240	3 paired repeats min/max	0.8894	242.511	6144
+batch	all	suyama11-64	6	132	0	40.473	ms/batch	suyama11-64-pool1	5.1573	5.1362	5.2290	3 paired repeats min/max	0.8596	236.950	6208
+batch	all	suyama11-128	6	132	0	41.305	ms/batch	suyama11-128-pool1	5.2116	4.6455	5.3468	3 paired repeats min/max	0.8686	241.058	6448
+batch	all	direct	8	132	0	34.525	ms/batch	direct-pool1	5.9472	5.9049	6.0713	3 paired repeats min/max	0.7434	266.167	7536
+batch	all	base-64	8	132	0	34.880	ms/batch	base-64-pool1	5.9313	5.7936	5.9994	3 paired repeats min/max	0.7414	267.557	7312
+batch	all	base-128	8	132	1	34.776	ms/batch	base-128-pool1	6.0021	6.0021	6.1260	3 paired repeats min/max	0.7503	265.013	7040
+batch	all	residue-64	8	132	0	34.274	ms/batch	residue-64-pool1	6.1214	5.2233	6.1278	3 paired repeats min/max	0.7652	268.078	7168
+batch	all	residue-128	8	132	1	35.077	ms/batch	residue-128-pool1	6.2555	6.2142	6.2587	3 paired repeats min/max	0.7819	265.690	7232
+batch	all	suyama11-64	8	132	0	34.048	ms/batch	suyama11-64-pool1	6.1305	5.9437	6.1394	3 paired repeats min/max	0.7663	265.471	7120
+batch	all	suyama11-128	8	132	0	34.604	ms/batch	suyama11-128-pool1	6.2209	6.0066	6.3036	3 paired repeats min/max	0.7776	267.022	7408
+batch	all	direct	18	132	0	20.290	ms/batch	direct-pool1	10.1194	9.6914	10.4041	3 paired repeats min/max	0.5622	314.856	10816
+batch	all	base-64	18	132	0	20.533	ms/batch	base-64-pool1	10.0759	9.8863	10.5689	3 paired repeats min/max	0.5598	317.011	11072
+batch	all	base-128	18	132	1	20.285	ms/batch	base-128-pool1	10.2898	9.8549	10.6465	3 paired repeats min/max	0.5717	311.972	10384
+batch	all	residue-64	18	132	0	20.398	ms/batch	residue-64-pool1	10.2854	10.0201	10.8515	3 paired repeats min/max	0.5714	316.022	10304
+batch	all	residue-128	18	132	1	19.864	ms/batch	residue-128-pool1	11.0462	9.1964	11.0462	3 paired repeats min/max	0.6137	312.107	10928
+batch	all	suyama11-64	18	132	0	20.237	ms/batch	suyama11-64-pool1	10.3146	9.6297	10.6064	3 paired repeats min/max	0.5730	316.194	10704
+batch	all	suyama11-128	18	132	0	20.372	ms/batch	suyama11-128-pool1	10.5666	9.8760	10.9234	3 paired repeats min/max	0.5870	320.823	10928
+one-n	all	direct	1	132	0	1560.408	us/input	direct	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000	208.623	3728
+one-n	hard-100-104	direct	1	20	0	3683.302	us/input	direct	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000		
+one-n	105911	direct	1	66	0	1579.432	us/input	direct	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000		
+one-n	105923	direct	1	66	0	1541.384	us/input	direct	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000		
+one-n	all	residue-128	1	132	1	1594.040	us/input	residue-128	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000	211.518	3728
+one-n	hard-100-104	residue-128	1	20	0	3741.825	us/input	residue-128	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000		
+one-n	105911	residue-128	1	66	1	1599.829	us/input	residue-128	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000		
+one-n	105923	residue-128	1	66	0	1588.251	us/input	residue-128	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000		
+one-n	all	four-serial	1	132	2	1618.420	us/input	four-serial	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000	216.076	3616
+one-n	hard-100-104	four-serial	1	20	0	3762.252	us/input	four-serial	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000		
+one-n	105911	four-serial	1	66	1	1636.562	us/input	four-serial	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000		
+one-n	105923	four-serial	1	66	1	1600.278	us/input	four-serial	1.0000	1.0000	1.0000	paired-input bootstrap 95%	1.0000		
+one-n	all	four-parallel	4	132	2	1625.506	us/input	four-serial	0.9956	0.9926	0.9988	paired-input bootstrap 95%	0.2489	231.956	3824
+one-n	hard-100-104	four-parallel	4	20	0	3770.000	us/input	four-serial	0.9979	0.9927	1.0032	paired-input bootstrap 95%	0.2495		
+one-n	105911	four-parallel	4	66	1	1643.801	us/input	four-serial	0.9956	0.9914	0.9995	paired-input bootstrap 95%	0.2489		
+one-n	105923	four-parallel	4	66	1	1607.211	us/input	four-serial	0.9957	0.9909	1.0005	paired-input bootstrap 95%	0.2489		
+one-n	all	direct-p2	2	132	0	1596.580	us/input	direct	0.9773	0.9594	0.9926	paired-input bootstrap 95%	0.4887	328.662	4032
+one-n	hard-100-104	direct-p2	2	20	0	3487.985	us/input	direct	1.0560	1.0405	1.0707	paired-input bootstrap 95%	0.5280		
+one-n	105911	direct-p2	2	66	0	1613.884	us/input	direct	0.9787	0.9549	1.0000	paired-input bootstrap 95%	0.4893		
+one-n	105923	direct-p2	2	66	0	1579.277	us/input	direct	0.9760	0.9509	0.9982	paired-input bootstrap 95%	0.4880		
+one-n	all	residue128-p2	2	132	1	1618.520	us/input	residue-128	0.9849	0.9656	1.0014	paired-input bootstrap 95%	0.4924	332.045	3952
+one-n	hard-100-104	residue128-p2	2	20	0	3504.279	us/input	residue-128	1.0678	1.0516	1.0851	paired-input bootstrap 95%	0.5339		
+one-n	105911	residue128-p2	2	66	1	1625.551	us/input	residue-128	0.9842	0.9579	1.0068	paired-input bootstrap 95%	0.4921		
+one-n	105923	residue128-p2	2	66	0	1611.489	us/input	residue-128	0.9856	0.9608	1.0083	paired-input bootstrap 95%	0.4928		
+one-n	all	direct-p4	4	132	0	1007.271	us/input	direct	1.5491	1.5313	1.5667	paired-input bootstrap 95%	0.3873	334.904	4352
+one-n	hard-100-104	direct-p4	4	20	0	2334.258	us/input	direct	1.5779	1.5524	1.6037	paired-input bootstrap 95%	0.3945		
+one-n	105911	direct-p4	4	66	0	1019.909	us/input	direct	1.5486	1.5206	1.5744	paired-input bootstrap 95%	0.3872		
+one-n	105923	direct-p4	4	66	0	994.634	us/input	direct	1.5497	1.5240	1.5731	paired-input bootstrap 95%	0.3874		
+one-n	all	residue128-p4	4	132	1	1023.049	us/input	residue-128	1.5581	1.5386	1.5742	paired-input bootstrap 95%	0.3895	334.439	4240
+one-n	hard-100-104	residue128-p4	4	20	0	2313.777	us/input	residue-128	1.6172	1.6009	1.6339	paired-input bootstrap 95%	0.4043		
+one-n	105911	residue128-p4	4	66	1	1037.022	us/input	residue-128	1.5427	1.5164	1.5647	paired-input bootstrap 95%	0.3857		
+one-n	105923	residue128-p4	4	66	0	1009.076	us/input	residue-128	1.5740	1.5454	1.5982	paired-input bootstrap 95%	0.3935		
+one-n	all	direct-p6	6	132	0	827.663	us/input	direct	1.8853	1.8571	1.9132	paired-input bootstrap 95%	0.3142	359.474	4352
+one-n	hard-100-104	direct-p6	6	20	0	1876.425	us/input	direct	1.9629	1.9417	1.9833	paired-input bootstrap 95%	0.3272		
+one-n	105911	direct-p6	6	66	0	845.562	us/input	direct	1.8679	1.8252	1.9064	paired-input bootstrap 95%	0.3113		
+one-n	105923	direct-p6	6	66	0	809.765	us/input	direct	1.9035	1.8615	1.9402	paired-input bootstrap 95%	0.3172		
+one-n	all	residue128-p6	6	132	1	856.997	us/input	residue-128	1.8600	1.8264	1.8885	paired-input bootstrap 95%	0.3100	360.323	4368
+one-n	hard-100-104	residue128-p6	6	20	0	1912.471	us/input	residue-128	1.9565	1.9338	1.9799	paired-input bootstrap 95%	0.3261		
+one-n	105911	residue128-p6	6	66	1	872.516	us/input	residue-128	1.8336	1.7860	1.8709	paired-input bootstrap 95%	0.3056		
+one-n	105923	residue128-p6	6	66	0	841.477	us/input	residue-128	1.8875	1.8408	1.9267	paired-input bootstrap 95%	0.3146		
+one-n	all	direct-p8	8	132	0	956.912	us/input	direct	1.6307	1.6015	1.6570	paired-input bootstrap 95%	0.2038	429.581	4736
+one-n	hard-100-104	direct-p8	8	20	0	2132.823	us/input	direct	1.7270	1.7015	1.7546	paired-input bootstrap 95%	0.2159		
+one-n	105911	direct-p8	8	66	0	978.928	us/input	direct	1.6134	1.5735	1.6492	paired-input bootstrap 95%	0.2017		
+one-n	105923	direct-p8	8	66	0	934.896	us/input	direct	1.6487	1.6032	1.6854	paired-input bootstrap 95%	0.2061		
+one-n	all	residue128-p8	8	132	1	973.288	us/input	residue-128	1.6378	1.6056	1.6665	paired-input bootstrap 95%	0.2047	431.233	4704
+one-n	hard-100-104	residue128-p8	8	20	0	2127.679	us/input	residue-128	1.7586	1.7346	1.7854	paired-input bootstrap 95%	0.2198		
+one-n	105911	residue128-p8	8	66	1	990.846	us/input	residue-128	1.6146	1.5687	1.6549	paired-input bootstrap 95%	0.2018		
+one-n	105923	residue128-p8	8	66	0	955.730	us/input	residue-128	1.6618	1.6183	1.6988	paired-input bootstrap 95%	0.2077		
+one-n	all	direct-p18	18	132	0	863.128	us/input	direct	1.8079	1.7410	1.8668	paired-input bootstrap 95%	0.1004	497.555	5440
+one-n	hard-100-104	direct-p18	18	20	0	1741.367	us/input	direct	2.1152	2.0890	2.1367	paired-input bootstrap 95%	0.1175		
+one-n	105911	direct-p18	18	66	0	873.911	us/input	direct	1.8073	1.7130	1.8901	paired-input bootstrap 95%	0.1004		
+one-n	105923	direct-p18	18	66	0	852.345	us/input	direct	1.8084	1.7086	1.8965	paired-input bootstrap 95%	0.1005		
+one-n	all	residue128-p18	18	132	1	894.503	us/input	residue-128	1.7820	1.7145	1.8425	paired-input bootstrap 95%	0.0990	483.999	5472
+one-n	hard-100-104	residue128-p18	18	20	0	1786.527	us/input	residue-128	2.0945	2.0584	2.1266	paired-input bootstrap 95%	0.1164		
+one-n	105911	residue128-p18	18	66	1	902.681	us/input	residue-128	1.7723	1.6803	1.8555	paired-input bootstrap 95%	0.0985		
+one-n	105923	residue128-p18	18	66	0	886.326	us/input	residue-128	1.7919	1.6936	1.8819	paired-input bootstrap 95%	0.0996		

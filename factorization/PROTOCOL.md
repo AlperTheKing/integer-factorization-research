@@ -163,3 +163,11 @@ Generate four classical-score multiplier trajectories on the two public 33-input
 ## Sharing modular roots across rational coordinates
 
 Using the same two public 33-input panels, retain primitive pairs from the first four native polynomials. Charge all allocated positions in a band's physical order or by absolute norm across bands. Verify productive square dependencies, stopping ranks and censored decisions. On 132 separate inputs time complete services that visit narrow strips at several denominators, extend the ordinary integer intervals by equal widths, or continue using the ordinary collector. Include setup and final factor recovery. [Sample geometry](homogeneous104/geometry.md) · [Timed protocol](homogeneous104/service_protocol.md) · [Results](homogeneous104/README.md)
+
+## Quadratic-twist selection in ECM
+
+Check the local elliptic-curve group and candidate point orders at the two certified primes of each of 66 balanced semiprimes. Compare the actual composite gcds with the predicted endpoints. On a disjoint 132-input panel measure all 28 complete one-thread configurations on identical inputs and count all fallback work. [Curve and twist choices](twist104/README.md) · [Time and memory protocol](twist104/service_protocol.md)
+
+## Scalar Rust and multicore factorization
+
+Measure scalar Rust direct MPQS first with one thread, a generic CPU target and compiler vectorization disabled. Then compare both parallel polynomial sieving for one input and a batch pool for independent inputs. Use separate reported denominators for the two speed ratios and measure process memory. Repeat after freezing the implementation on distinct inputs, with the established native classical sieve on those same inputs. [Rust protocol](rust104/PROTOCOL.md) · [Replication results](rust104/replication_summary.tsv)

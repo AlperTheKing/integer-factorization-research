@@ -1,0 +1,13 @@
+population	inputs	ratio	numerator_mean_us	denominator_mean_us	time_ratio	bootstrap_low	bootstrap_high	denominator_faster
+all	132	Rust_direct_over_residue	1695.645	1721.681	0.984878	0.977976	0.991383	28
+all	132	classical_over_Rust_direct	289.499	1695.645	0.170731	0.163650	0.178240	0
+all	132	classical_over_Rust_residue	289.499	1721.681	0.168149	0.161592	0.174962	0
+100_to_104	20	Rust_direct_over_residue	4201.333	4206.285	0.998823	0.987781	1.009812	10
+100_to_104	20	classical_over_Rust_direct	635.146	4201.333	0.151177	0.141004	0.161488	0
+100_to_104	20	classical_over_Rust_residue	635.146	4206.285	0.150999	0.141110	0.160867	0
+106003	66	Rust_direct_over_residue	1726.228	1766.528	0.977187	0.966594	0.986582	10
+106003	66	classical_over_Rust_direct	291.682	1726.228	0.168971	0.162505	0.177132	0
+106003	66	classical_over_Rust_residue	291.682	1766.528	0.165116	0.159456	0.172267	0
+106019	66	Rust_direct_over_residue	1665.061	1676.833	0.992980	0.984578	1.000753	18
+106019	66	classical_over_Rust_direct	287.315	1665.061	0.172555	0.161207	0.185961	0
+106019	66	classical_over_Rust_residue	287.315	1676.833	0.171344	0.160546	0.183856	0

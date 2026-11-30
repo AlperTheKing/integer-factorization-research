@@ -1,0 +1,19 @@
+# Portable Rust MPQS control
+
+The control implements the classical multiple-polynomial quadratic sieve in safe Rust. It has no crate dependencies, FFI calls or explicit SIMD. Both LLVM loop vectorization and SLP vectorization were disabled for the comparison. The remaining machine operations include ordinary CPU scalar floating point for multiplier scoring. See the separate upstream control for comparisons against production implementations. [Scalar and parallel implementation](src/reference.rs) · [Silverman, *The Multiple Polynomial Quadratic Sieve*](https://doi.org/10.1090/S0025-5718-1987-0866119-8)
+
+For an odd composite $N$, the code scores squarefree odd multipliers $k\le127$ with $kN=1\pmod8$. For a prime $q$ with $kN$ a nonzero square modulo $q$, it lifts a square root to an odd $B$ modulo $q^2$. With $A=q^2$, $C=(B^2-kN)/(4A)$ and $Q(x)=Ax^2+Bx+C$, the exact identity is $(2Ax+B)^2-kN=4q^2Q(x)$. The two-adic contribution is counted exactly at every position. The odd-prime log sieve includes small prime powers. Each accepted $Q(x)$ is trial divided, with equal remaining cofactors paired even when the shared cofactor is composite. GF(2) elimination tracks the parity of the sign and all factor-base valuations. Each candidate divisor is checked against $N$.
+
+The input domain for the benchmark is 72–104-bit semiprimes. The routine returns a proper divisor or an explicit miss after 2,048 polynomials per multiplier, up to three multipliers. On the initial validation pass the first coefficient schedule exhausted its budget on one of the public inputs. The finalized version uses a larger factor base and retry budget. Its factor-base size is $34+\lfloor9(b-72)/4\rfloor$ in the measured bit range $b$. This panel was used for implementation QA, so it is not an untouched benchmark for parameter selection. The implementation does not claim a worst-case completion bound or new factoring complexity.
+
+The calling thread handles the first polynomial in each batch. Other threads each handle one subsequent polynomial in a private score buffer. The collector processes rows in the same order as the one-thread path. Every launched worker is joined, including workers computing extra polynomials at early termination. On 132 public products, all six thread counts returned the same certified divisor on each input. They consumed 17,239 polynomials each. The totals scheduled at 1, 2, 4, 6, 8 and 18 threads were 17,239, 17,306, 17,436, 17,544, 17,712 and 18,342. Of the 132 inputs, 131 consumed at least 18 polynomials. The maximum consumed by one input was 596. A second correctness check on 66 previously generated semiprimes from seeds 105211 and 105223, ids 0–32, also returned the same certified divisor at every worker count. Those 66 inputs were not used to adjust this implementation. The untimed audit records both counts without adding counters to the timed paths. [Audit driver](reference_work.rs) · [Work and divisor for each input](reference_work.tsv)
+
+The independent upstream Yamaquasi SIQS evaluates sieve blocks with `wide::u8x16` and uses `bitvec_simd` for dense elimination. An unchanged build on Apple Silicon would be a different arithmetic implementation. No Yamaquasi source was copied into this Rust control. [Reviewed sieve code](https://github.com/remyoudompheng/yamaquasi/blob/dd5868b72079cff56db12672eb454fead6c4ef55/src/sieve.rs#L575) · [Reviewed matrix dispatch](https://github.com/remyoudompheng/yamaquasi/blob/dd5868b72079cff56db12672eb454fead6c4ef55/src/relations.rs#L641)
+
+To reproduce the untimed record, run from this directory.
+
+```sh
+rustc --edition 2021 -O -C no-vectorize-loops -C no-vectorize-slp reference_work.rs -o /tmp/rust104-work
+/tmp/rust104-work < inputs.tsv > /tmp/rust104-work.tsv
+diff -u reference_work.tsv /tmp/rust104-work.tsv
+```
