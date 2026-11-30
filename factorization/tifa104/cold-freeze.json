@@ -1,0 +1,17 @@
+{
+  "sha256": {
+    "stock": "ae17b862498f93bbe4dfa788b0edc911ae59ac401de31775fcc89d447038aca4",
+    "lazy": "143fd46130c5fbafa01d5d2e9ceee843ec01b555b278dbd6ec29a024cd89451b",
+    "balanced": "6558af021bfe36790d6af11556cef293a38348e751fb2ed1fca6a7dac9bf812b",
+    "cold_driver": "f2c02350b595539d5791bcf26138d0dd42c736c8bbddfcddb177723de65017e2",
+    "bench_driver": "5a000c1402fa079dca5a7b071ab604ea92aa39483cf00ddc15932b57969544af",
+    "sampler": "1da1e95d3fba0f21ab3c329f63cafbd92028cddecf089b62fff482b274c3f79f",
+    "primes": "d247371ba7ceab8eccf8e04849129d42ac53c21b8719a3de1c2be45bae109002"
+  },
+  "seeds": [
+    109211,
+    109223
+  ],
+  "ids_per_seed": 33,
+  "rounds": 6
+}

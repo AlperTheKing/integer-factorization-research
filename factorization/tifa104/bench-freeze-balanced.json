@@ -1,0 +1,13 @@
+{
+  "sha256": {
+    "stock": "6558af021bfe36790d6af11556cef293a38348e751fb2ed1fca6a7dac9bf812b",
+    "candidate": "0be540341f1ad75b6e6a1c17095f082d30c495efd200dbb98ef4fa1d42d66a85"
+  },
+  "dev_sha256": "97e815a1d33d31a598a565662ba4d9bc2d86e22ac727ee97c131651fb1a564b9",
+  "holdout_seeds": [
+    108211,
+    108223
+  ],
+  "rounds": 8,
+  "harness_sha256": "5a000c1402fa079dca5a7b071ab604ea92aa39483cf00ddc15932b57969544af"
+}

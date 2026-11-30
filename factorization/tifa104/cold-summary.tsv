@@ -1,0 +1,5 @@
+metric	inputs	stock_us	lazy_us	balanced_us	stock_div_lazy	stock_lazy_ci_low	stock_lazy_ci_high	balanced_div_lazy	balanced_lazy_ci_low	balanced_lazy_ci_high	lazy_wins_vs_stock
+library_wall_ns	66	1772.927	444.897	380.735	3.98503	3.92269	4.04977	0.85578	0.84381	0.86798	66
+library_cpu_ns	66	1773.267	445.185	380.993	3.98321	3.92126	4.04819	0.85581	0.84379	0.86797	66
+process_wall_ns	66	6152.466	4819.912	4784.942	1.27647	1.27130	1.28170	0.99274	0.98697	0.99829	66
+process_cpu_ns	66	4870.485	3558.962	3508.674	1.36851	1.36417	1.37279	0.98587	0.98142	0.99029	66

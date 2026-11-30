@@ -1,0 +1,75 @@
+"""Package the verified scalar changes into a standard TIFA 0.5.1 static library."""
+import argparse
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path
+import shlex
+import shutil
+import subprocess
+
+from build_variant import compile_objects
+from fill_build import fill_source
+from scan_build import DIGEST, RUST_FLAGS, scan_source
+from tail_build import tail_source
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ("stock", "out", "gmp"):
+        parser.add_argument(name, type=Path)
+    args = parser.parse_args()
+    stock, out, gmp = (p.resolve() for p in (args.stock, args.out, args.gmp))
+    src = stock / "tifa_factor-0.5.1/lib"
+    bld = stock / "build"
+    original = bld / "lib/libtifa.a"
+    here = Path(__file__).resolve().parent
+    inputs = {}
+    for path, digest in [(src / "algo/src/siqs.c", "5c47926b8c410e68c57c59d232f3890309482c02610d1e0d200a6a2d58413f35"),
+                         (src / "utils/src/siqs_sieve.c", DIGEST)]:
+        body = path.read_bytes()
+        if hashlib.sha256(body).hexdigest() != digest:
+            raise ValueError(f"source differs from TIFA 0.5.1: {path}")
+        inputs[path.name] = body.decode()
+    db = json.loads((bld / "compile_commands.json").read_text())
+    records = [r for r in db if "CMakeFiles/tifa_objects.dir/" in r["command"]]
+    if not records:
+        raise ValueError("missing TIFA compiler records")
+    for record in records:
+        flags = set(shlex.split(record["command"]))
+        if not {"-fno-vectorize", "-fno-slp-vectorize", "-U__ARM_NEON", "-U__SSE2__",
+                "-DTIFA_NO_SIEVE_GROUPS", "-DTIFA_NO_AVX512"} <= flags:
+            raise ValueError("expected a scalar stock build")
+    cc = shlex.split(records[0]["command"])[0]
+    inputs["siqs.c"] = tail_source(inputs["siqs.c"])
+    inputs["siqs_sieve.c"] = scan_source(fill_source(inputs["siqs_sieve.c"]))
+    out.mkdir()
+    objects = compile_objects(stock, out, inputs)
+    for name in ("scan", "fill", "tail"):
+        obj = out / f"{name}.o"
+        subprocess.run(["rustc", *RUST_FLAGS, "--crate-type=lib", "--emit=obj", "-C", "panic=abort",
+                        str(here / f"{name}.rs"), "-o", str(obj)], check=True)
+        objects.append(obj)
+    library = out / "libtifa-fast.a"
+    shutil.copyfile(original, library)
+    before = Counter(subprocess.check_output(["ar", "t", library], text=True).splitlines())
+    for i, obj in enumerate(objects):
+        if before[obj.name] != (1 if i < 2 else 0):
+            raise ValueError(f"unexpected archive member {obj.name}")
+    subprocess.run(["ar", "r", library, *objects], check=True)
+    subprocess.run(["ranlib", library], check=True)
+    after = Counter(subprocess.check_output(["ar", "t", library], text=True).splitlines())
+    if after != before + Counter(obj.name for obj in objects[2:]):
+        raise ValueError("archive has duplicate or missing members")
+    for obj in objects:
+        if subprocess.check_output(["ar", "p", library, obj.name]) != obj.read_bytes():
+            raise ValueError(f"archive data differs for {obj.name}")
+    includes = [bld, src / "algo/include", src / "data/include", src / "utils/include", gmp / "include"]
+    subprocess.run([cc, "-O2", "-std=c11", "-fno-vectorize", "-fno-slp-vectorize",
+                    *[f"-I{p}" for p in includes], str(here / "fast_cli.c"), library,
+                    f"-L{gmp / 'lib'}", "-lgmp", "-pthread", "-lm", "-o", out / "tifa-fast"], check=True)
+    print(library)
+
+
+if __name__ == "__main__":
+    main()

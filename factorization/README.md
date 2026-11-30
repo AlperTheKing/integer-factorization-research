@@ -1,5 +1,7 @@
 # Integer factorization research
 
+The modified TIFA implementation cut the mean per-input median from 220.498 to 198.517 µs in a matched balanced-input comparison on 132 new semiprimes. [Implementation, holdout and worker throughput](tifa104/README.md)
+
 The theory review compares the mathematical mechanisms, identifies the conditions for a tenfold improvement, and gives exact bounds for several candidates on the public inputs. [Methods, proofs and comparison](theory.md)
 
 A classical elliptic curve coefficient exposed a factor in exact small examples, including one where all integer translations failed and a quadratic extension succeeded. On 132 balanced 72–104-bit semiprimes, an input-only rule selected a curve with the required two reduction types in every case. Computing the exact coefficient at these sizes remains open in this experiment. Forty fast folded substitutes yielded zero factors. [Coefficient, coverage, counterexamples and Rust checks](hasse104/README.md)
