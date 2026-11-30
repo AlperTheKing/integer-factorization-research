@@ -1,0 +1,53 @@
+{
+  "n": 45436805039,
+  "p": 4259,
+  "q": 10668421,
+  "order_after_M": 2129,
+  "arms": {
+    "operand": {
+      "stride": 45436805039,
+      "batch_gcd": 4259,
+      "proper_individual": [
+        4259
+      ],
+      "first_winning": {
+        "i": 1,
+        "j": 2,
+        "residue": 13878901257,
+        "gcd": 4259
+      }
+    },
+    "width": {
+      "stride": 48592007999,
+      "batch_gcd": 1,
+      "proper_individual": [],
+      "first_winning": null
+    },
+    "interval": {
+      "stride": 65,
+      "batch_gcd": 1,
+      "proper_individual": [],
+      "first_winning": null
+    }
+  },
+  "native_width": {
+    "n_hex": "9600000000000127aec00000000091b6b37",
+    "bits": 140,
+    "p": 147573952589676414947,
+    "q": 5534023222112865560477,
+    "ell": 73786976294838207473,
+    "proper": {
+      "operand": [
+        147573952589676414947
+      ],
+      "width": [],
+      "interval": []
+    }
+  },
+  "independent_finite_check": {
+    "settings": 40,
+    "point_pairs": 31560,
+    "proper": 27328,
+    "no_proper": 4232
+  }
+}

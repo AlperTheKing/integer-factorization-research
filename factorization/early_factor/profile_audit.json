@@ -1,0 +1,24 @@
+{
+  "inputs": 168,
+  "observed_leaves": 68,
+  "measurements": 672,
+  "source_sha256": {
+    "siqs_stages/confirmation_inputs.tsv.gz": "0df0e26c4554fc238ed24078fce4925b67ed54ef61c23d4880c11f648f10b5f2",
+    "siqs_selection/challenge_inputs.tsv.gz": "48432850d2e97fe2431da56123450f13826e6c380aee69096701609819fee4ab",
+    "siqs_selection/router_op.tsv": "ae7b8b3b26ce89459e35df3bee56daf9a81f99834b24db94c97c409c2bfa1df5",
+    "siqs_selection/challenge_routes.tsv": "58ae49d93f7fa64e25a89d62e5fbaf279f1e9bbcc36b028c97e30d52ad028799",
+    "siqs_stages/confirmation_0.tsv.gz": "1a869e6d1a1c97a263bf02805895902c12c524ed162712824277d9daeccf2ef3",
+    "siqs_selection/challenge_0.tsv.gz": "198fd3035403587275ee062715fb15b73ddc68142bad528cbc56956331a0e70b",
+    "siqs_stages/confirmation_1.tsv.gz": "14fdfef714f9d06838c11bc652f18a10b5ef3c31e30557e5e2e45cb55036f85a",
+    "siqs_selection/challenge_1.tsv.gz": "0faa9a21cc688a96f261b37f6d2395ec9c8c6687448ce355a0f8dc2a52b79f93",
+    "siqs_stages/confirmation_2.tsv.gz": "d0767a627c5b7de4010aafc9ddfe07574ad58454bfff676f0e64455daaf3a756",
+    "siqs_selection/challenge_2.tsv.gz": "14e3a0df34eb0e4eb78475aa93248f9dc4c002f0b894bb6646b2e05fa7d0fb9f",
+    "siqs_stages/confirmation_3.tsv.gz": "1399ac47bd29302cbb08390d48085cdba18aa53dbbcf003ec8c4b047bee73aa8",
+    "siqs_selection/challenge_3.tsv.gz": "a2512974e564c28220409b890e684086bbfba7e44cbb45a2d92625120e1a0472",
+    "power_dispatch/tifa_k_profile_calls.tsv.gz": "aeb02759fdd3e91187ebf45ea440628d991d6dea324851d42d662ee90fead739",
+    "power_dispatch/k_inputs.tsv.gz": "be3aed2e5bd27e1765d5a3f626bcd2cae70134de9b893e921449e75a06316d0f",
+    "power_dispatch/tifa_l_profile_calls.tsv.gz": "62bcaf905348b86b0f4be6d1f4746f9490e04052ad3b7cfb8f032ceed6e88ae0",
+    "power_dispatch/l_inputs.tsv.gz": "67715c651f651cead58fa1a0b869e901ead5456c5acf7c4bae32b1955643cba9"
+  },
+  "analysis_sha256": "c0a637a661ce2d212c69fa84abd042f942e90c3bd8818557db91b20b0a7d1114"
+}

@@ -1,0 +1,29 @@
+{
+  "counts": {
+    "oracle comparisons": 357,
+    "proper divisors": 150,
+    "misses": 207,
+    "saturated products in oracle": 3564,
+    "complete native checks": 24,
+    "A4": 148
+  },
+  "witnesses": {
+    "1": {
+      "n": 8371577,
+      "divisor": 4019
+    },
+    "2": {
+      "n": 8371577,
+      "divisor": 4019
+    },
+    "3": {
+      "n": 8371577,
+      "divisor": 4019
+    }
+  },
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/stride_check.py": "3f230110773216a7c8c3fc7965922fc0f16364eaabdafb8f22e0f8fd0fef79a6",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_stride/driver": "d3250ae8efc4599b1191ac018ef98519cdf02ece1d5143086a9aa287dc757d9b",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_stride/libstride.dylib": "7572206d17c1c5422180b7aa9f4f1df2535171f4d1f492f32c963d4deda7b236"
+  }
+}

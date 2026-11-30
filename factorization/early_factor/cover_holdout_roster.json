@@ -1,0 +1,141 @@
+{
+  "frozen_utc": "2026-11-30T22:56:48.970070+00:00",
+  "plan": {
+    "arms": {
+      "off": {
+        "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+        "env": {
+          "EARLY_FACTOR_MODE": "stock",
+          "FACTOR_STRIDE": "off",
+          "FACTOR_COVER": "off",
+          "SIQS_MAIN_Q9": "0",
+          "SIQS_MAIN_WORKERS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "dense65": {
+        "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+        "env": {
+          "EARLY_FACTOR_MODE": "stock",
+          "FACTOR_STRIDE": "off",
+          "FACTOR_COVER": "dense65",
+          "SIQS_MAIN_Q9": "0",
+          "SIQS_MAIN_WORKERS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "denseN": {
+        "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+        "env": {
+          "EARLY_FACTOR_MODE": "stock",
+          "FACTOR_STRIDE": "off",
+          "FACTOR_COVER": "denseN",
+          "SIQS_MAIN_Q9": "0",
+          "SIQS_MAIN_WORKERS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "primitive65": {
+        "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+        "env": {
+          "EARLY_FACTOR_MODE": "stock",
+          "FACTOR_STRIDE": "off",
+          "FACTOR_COVER": "primitive65",
+          "SIQS_MAIN_Q9": "0",
+          "SIQS_MAIN_WORKERS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "primitiveN": {
+        "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+        "env": {
+          "EARLY_FACTOR_MODE": "stock",
+          "FACTOR_STRIDE": "off",
+          "FACTOR_COVER": "primitiveN",
+          "SIQS_MAIN_Q9": "0",
+          "SIQS_MAIN_WORKERS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "scaled65": {
+        "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+        "env": {
+          "EARLY_FACTOR_MODE": "stock",
+          "FACTOR_STRIDE": "off",
+          "FACTOR_COVER": "scaled65",
+          "SIQS_MAIN_Q9": "0",
+          "SIQS_MAIN_WORKERS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "scaledN": {
+        "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+        "env": {
+          "EARLY_FACTOR_MODE": "stock",
+          "FACTOR_STRIDE": "off",
+          "FACTOR_COVER": "scaledN",
+          "SIQS_MAIN_Q9": "0",
+          "SIQS_MAIN_WORKERS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "primes65": {
+        "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+        "env": {
+          "EARLY_FACTOR_MODE": "stock",
+          "FACTOR_STRIDE": "off",
+          "FACTOR_COVER": "primes65",
+          "SIQS_MAIN_Q9": "0",
+          "SIQS_MAIN_WORKERS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "native": {
+        "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_factor/driver",
+        "env": {
+          "EARLY_FACTOR_MODE": "stock",
+          "FACTOR_STRIDE": "off",
+          "FACTOR_COVER": "off",
+          "SIQS_MAIN_Q9": "0",
+          "SIQS_MAIN_WORKERS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "msiqs_q9": {
+        "binary": "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/driver",
+        "env": {
+          "EARLY_FACTOR_MODE": "stock",
+          "FACTOR_STRIDE": "off",
+          "FACTOR_COVER": "off",
+          "SIQS_MAIN_Q9": "1",
+          "SIQS_MAIN_WORKERS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      },
+      "yama": {
+        "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_yama/driver",
+        "env": {
+          "EARLY_FACTOR_MODE": "stock",
+          "FACTOR_STRIDE": "off",
+          "FACTOR_COVER": "off",
+          "SIQS_MAIN_Q9": "0",
+          "SIQS_MAIN_WORKERS": "1",
+          "OMP_NUM_THREADS": "1"
+        }
+      }
+    },
+    "rotations": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "deadline_ns": 12000000000,
+    "sha256": {
+      "cover_holdout_bench.py": "1f472d1bf9fb4436121bb3437204ea9edc9f2e1114c30c206bdab93103da326b",
+      "cover_holdout_analysis.py": "a2a7d3f5cea4ff00770c81a1ec2471b9215dba29bbd7f45098f8301447f54f46",
+      "cover_holdout_protocol.md": "9a863608ae51979fc6949a983e90ceadb04d8f5ccac9ba40f9552d833544064b",
+      "cover_holdout_population.json": "a6e5bdbaf717321d51d668ec130809858486aa9d8ff64614951e1a98561ec377"
+    }
+  }
+}

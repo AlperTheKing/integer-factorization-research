@@ -1,0 +1,61 @@
+{
+  "counts": {
+    "oracle_comparisons": 1188,
+    "proper": 453,
+    "rescued": 30,
+    "saturated_rescue_executed": 37,
+    "complete_service_calls": 50,
+    "A4": 270
+  },
+  "witnesses": [
+    {
+      "n": "1594323",
+      "divisors": {
+        "1": 531441,
+        "2": 531441,
+        "3": 531441,
+        "4": 531441,
+        "5": 531441,
+        "6": 531441,
+        "7": 531441,
+        "8": 531441,
+        "9": 531441
+      }
+    },
+    {
+      "n": "721764577",
+      "divisors": {
+        "1": 32077,
+        "2": 32077,
+        "3": 32077,
+        "4": 32077,
+        "5": 32077,
+        "6": 32077,
+        "7": 32077,
+        "8": 32077,
+        "9": 32077
+      }
+    },
+    {
+      "n": "816677680610252334653245953411061175249719",
+      "divisors": {
+        "1": 0,
+        "2": 147573952589676414947,
+        "3": 0,
+        "4": 147573952589676414947,
+        "5": 0,
+        "6": 147573952589676414947,
+        "7": 0,
+        "8": 0,
+        "9": 0
+      }
+    }
+  ],
+  "hashes": {
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/primitive_check.py": "972240a99801c7f7042f025c34947ed3ad850bc0686b6c92fd01128c0157c1c7",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver": "8a2d01c37f720d574a691fdb1ce3f49405a954073e492fa369996329bfc074ef",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/libcover.dylib": "5246ce46634f37b5ded628e106ed1d62e232626305268c00494e7753cdeed378",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/primitive_math_pairs.rs": "89ec3115c91148bf06ed66df1a46f826da65e4dccf86e326a2a3f2cdaf9faada",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/primitive_math_degree.json": "fcecea5e177d451e83ac8677b3b30ef304f3a4c6f6cf7c891b7d09d7af89fd2a"
+  }
+}

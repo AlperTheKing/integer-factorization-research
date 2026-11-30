@@ -1,0 +1,168 @@
+{
+  "arms": {
+    "dense65": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+      "env": {
+        "EARLY_FACTOR_MODE": "stock",
+        "FACTOR_COVER": "dense65",
+        "FACTOR_STRIDE": "off",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    },
+    "denseN": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+      "env": {
+        "EARLY_FACTOR_MODE": "stock",
+        "FACTOR_COVER": "denseN",
+        "FACTOR_STRIDE": "off",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    },
+    "msiqs_q9": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/driver",
+      "env": {
+        "EARLY_FACTOR_MODE": "stock",
+        "FACTOR_COVER": "off",
+        "FACTOR_STRIDE": "off",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "1",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    },
+    "native": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_factor/driver",
+      "env": {
+        "EARLY_FACTOR_MODE": "stock",
+        "FACTOR_COVER": "off",
+        "FACTOR_STRIDE": "off",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    },
+    "off": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+      "env": {
+        "EARLY_FACTOR_MODE": "stock",
+        "FACTOR_COVER": "off",
+        "FACTOR_STRIDE": "off",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    },
+    "primes65": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+      "env": {
+        "EARLY_FACTOR_MODE": "stock",
+        "FACTOR_COVER": "primes65",
+        "FACTOR_STRIDE": "off",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    },
+    "primitive65": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+      "env": {
+        "EARLY_FACTOR_MODE": "stock",
+        "FACTOR_COVER": "primitive65",
+        "FACTOR_STRIDE": "off",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    },
+    "primitiveN": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+      "env": {
+        "EARLY_FACTOR_MODE": "stock",
+        "FACTOR_COVER": "primitiveN",
+        "FACTOR_STRIDE": "off",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    },
+    "scaled65": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+      "env": {
+        "EARLY_FACTOR_MODE": "stock",
+        "FACTOR_COVER": "scaled65",
+        "FACTOR_STRIDE": "off",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    },
+    "scaledN": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver",
+      "env": {
+        "EARLY_FACTOR_MODE": "stock",
+        "FACTOR_COVER": "scaledN",
+        "FACTOR_STRIDE": "off",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    },
+    "yama": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/early_yama/driver",
+      "env": {
+        "EARLY_FACTOR_MODE": "stock",
+        "FACTOR_COVER": "off",
+        "FACTOR_STRIDE": "off",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    }
+  },
+  "limit_ns": 12000000000,
+  "rotations": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cover_holdout_analysis.py": "a2a7d3f5cea4ff00770c81a1ec2471b9215dba29bbd7f45098f8301447f54f46",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cover_holdout_bench.py": "1f472d1bf9fb4436121bb3437204ea9edc9f2e1114c30c206bdab93103da326b",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cover_holdout_inputs.tsv.gz": "f18cb1de2f86074b7bebda435ff3ac1241a087589593dfb9222b13abfdd51900",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cover_holdout_labels.json": "1bd846a69f24b420d78f540479988fda1aa4d5450b49e8dfbeae9d7386c6fffd",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cover_holdout_population.json": "a6e5bdbaf717321d51d668ec130809858486aa9d8ff64614951e1a98561ec377",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cover_holdout_population.py": "1b552e03e8e024e68963ea1ae28a6bd1f3b6e340a8c3c0166de98279bc3f6645",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cover_holdout_protocol.md": "9a863608ae51979fc6949a983e90ceadb04d8f5ccac9ba40f9552d833544064b",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cover_holdout_roster.json": "87526f5242fd7ca5ba1fa69f6efc9d77115d488f9a37565c2eea67a450e214aa",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/native_build.json": "002ec4e3d38dce1e9efc09b8a0479fa29d8e32f7a1d32698fb13eea9f22a4b16",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/primitive_build.json": "77ea7c5efa73681c82613b2953de210179002de3a8dc6faa7eba80c6dfedc764",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/primitive_check.json": "f87efc26cafac25b09b7d75c5056764a7cc0ee7e4fa6077440c70634d47ad230",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/yama_build.json": "0056bddec9f97ade0235678dc44f297db1f2948367f36605b32633c25fe179c5",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/mainline_build.json": "920356d0c59ed0e509ce671f6c683038a4a3dfc91c37cc5334904a9591e62dbc",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/compare.py": "4227754aa89f539db564bb95603a114b16988153a6ad398334cd46a6b19d2ccd",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/compare_results.py": "84a254103fbe9cc1dee6fa20681d2da6f46db3497351f11ca7be683b913b85e8",
+    "/private/tmp/factor-power-dispatch/libdispatch_residual.dylib": "386c630ffe9aa1e43ae9bcdbecf153594d4dcdc1804df66f39558d801c2c83fc",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_factor/driver": "a6fe9f34bd2b7bb8a0fea4be27daf4051b2a81a6a27f09a831f8a0ab03b5f839",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_factor/libearly_gmpecm.dylib": "2a0b01ab311a519414a73d0ed8eca931b802fe982cd6b7c39019c08633f3e143",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/driver": "8a2d01c37f720d574a691fdb1ce3f49405a954073e492fa369996329bfc074ef",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_primitive/libcover.dylib": "5246ce46634f37b5ded628e106ed1d62e232626305268c00494e7753cdeed378",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_yama/driver": "b71805092f510bb627733a26ff4fff51aecda824f84e362cee4aa3feeb27848d",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_yama/libyama_auto.dylib": "0f25e6cf872457e9fe9e4d237d267575fb368c0c6e6f3114ee31fc4a0af9c52e",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/driver": "215331115b1f92308f4a1bdd578fd562f26438015c7fead50759a3d9a36f337d",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/libdeferred.dylib": "5383ba66531192e923e56d80e3539167e5fd15d20a713369db0fbba365bc961b",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/libfamily_roots.dylib": "d1f6d57c31fa362f4c774ab0c9a1a1cc49f80765dc086cdd50f80f941cd12e2d",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/libq9_siqs.dylib": "c8b26abdf2fd9cfe84addeacb3461cd77317213e58ac209a757e4e261ecb6444",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/libupstream_siqs.dylib": "67887c922b31a16c4bb8494a09d900b401306798dfb9f32e26d0d3802539c3d4",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/power-decomposition/libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "/private/tmp/qs-family-roots/q9/libdeferred.dylib": "5383ba66531192e923e56d80e3539167e5fd15d20a713369db0fbba365bc961b",
+    "/private/tmp/qs-family-roots/q9/libfamily_roots.dylib": "d1f6d57c31fa362f4c774ab0c9a1a1cc49f80765dc086cdd50f80f941cd12e2d",
+    "/private/tmp/qs-family-roots/q9/librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+    "/private/tmp/qs-family-roots/q9/retained.dylib": "6fe4793bedbe00066cd29bdd05e6fb13d0108b49f2d566e2d93129b8b8feb4a0"
+  }
+}

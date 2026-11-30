@@ -1,0 +1,95 @@
+{
+  "arms": {
+    "ecm_paired": [
+      "/private/tmp/factor-power-dispatch/stock_tifa/early_cross/driver",
+      {
+        "EARLY_FACTOR_MODE": "ecm",
+        "EARLY_TERMINAL": "paired",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    ],
+    "ecm_q9": [
+      "/private/tmp/factor-power-dispatch/stock_tifa/early_cross/driver",
+      {
+        "EARLY_FACTOR_MODE": "ecm",
+        "EARLY_TERMINAL": "q9",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    ],
+    "stock_paired": [
+      "/private/tmp/factor-power-dispatch/stock_tifa/early_cross/driver",
+      {
+        "EARLY_FACTOR_MODE": "stock",
+        "EARLY_TERMINAL": "paired",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    ],
+    "stock_q9": [
+      "/private/tmp/factor-power-dispatch/stock_tifa/early_cross/driver",
+      {
+        "EARLY_FACTOR_MODE": "stock",
+        "EARLY_TERMINAL": "q9",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    ],
+    "tifa": [
+      "/private/tmp/factor-power-dispatch/stock_tifa/driver",
+      {
+        "EARLY_FACTOR_MODE": "stock",
+        "EARLY_TERMINAL": "paired",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    ],
+    "yama": [
+      "/private/tmp/factor-power-dispatch/stock_tifa/early_yama/driver",
+      {
+        "EARLY_FACTOR_MODE": "stock",
+        "EARLY_TERMINAL": "paired",
+        "OMP_NUM_THREADS": "1",
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    ]
+  },
+  "deadline_ns": 12000000000,
+  "hashes": {
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cover_holdout_label.py": "291bee2f13f9d865cea49db3fd45f6363591c25b7e9197382da023484d6c08f6",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cross_analysis.py": "09d7de75d8040971f1cbffb0ebd41118c8f65aa08c66756960a1eee196c97e46",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cross_build.json": "21fdff731c562f61f697cc4fe6d32ffe40c359aec6db98e45906c9d0a6001ad4",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cross_check.json": "78deac27b77f8a140fb9198bb754377a3b0765b72381e484f64c7142b932e307",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cross_inputs.py": "afe5b0f8d1bd339401e404610b1362f116261e7c5baf34430df0f8ffaae4a5c9",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cross_inputs.tsv.gz": "7a47818b51356db11005c4cccc12086faf0b5135ecab5e66dad6101ffd024964",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cross_label.py": "d95ab689ebcc98286c6d50e3e7277275563e9271bc6d5e20bef53d7b9a7aeb45",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cross_population.json": "aff2e7ca3f24d0a0c78e0cfb47721e4a36c8d22de91b692aa722cbd224d8c23f",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cross_protocol.md": "342fbdc1352900303c535257333d308bcd3ee3f9f26078e8969eb61624027742",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cross_study.py": "69b7414d125aac5833598c6fbb78b3e7c0e28a299f773b6b08fbfa39459179da",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/yama_build.json": "0056bddec9f97ade0235678dc44f297db1f2948367f36605b32633c25fe179c5",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/yama_check.json": "1f18bb7b0134ba0b259c4eaaf162aab71eafd1fd21ea7aae951510bac480bcfd",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/compare.py": "4227754aa89f539db564bb95603a114b16988153a6ad398334cd46a6b19d2ccd",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/compare_results.py": "84a254103fbe9cc1dee6fa20681d2da6f46db3497351f11ca7be683b913b85e8",
+    "/private/tmp/factor-power-dispatch/libdispatch_residual.dylib": "386c630ffe9aa1e43ae9bcdbecf153594d4dcdc1804df66f39558d801c2c83fc",
+    "/private/tmp/factor-power-dispatch/stock_tifa/driver": "78e7958755ba15d2bc2dc73d0e8ae6cbbdeac4aa15aa1115e9bfcffc1de205ac",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_cross/driver": "503afee04627434d59e5731e493de662347a23653f895520e90f9a0a240243f5",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_cross/libdeferred.dylib": "5383ba66531192e923e56d80e3539167e5fd15d20a713369db0fbba365bc961b",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_cross/libearly_gmpecm.dylib": "2a0b01ab311a519414a73d0ed8eca931b802fe982cd6b7c39019c08633f3e143",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_cross/libfamily_roots.dylib": "d1f6d57c31fa362f4c774ab0c9a1a1cc49f80765dc086cdd50f80f941cd12e2d",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_cross/libq9_siqs.dylib": "c8b26abdf2fd9cfe84addeacb3461cd77317213e58ac209a757e4e261ecb6444",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_cross/librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_cross/libupstream_siqs.dylib": "67887c922b31a16c4bb8494a09d900b401306798dfb9f32e26d0d3802539c3d4",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_yama/driver": "b71805092f510bb627733a26ff4fff51aecda824f84e362cee4aa3feeb27848d",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_yama/libyama_auto.dylib": "0f25e6cf872457e9fe9e4d237d267575fb368c0c6e6f3114ee31fc4a0af9c52e",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_yama/thread_observer.dylib": "c0ff2b8a26dc45766fb704a398d9ad00e53ceed605f9a08ebbfb417899bdaede",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/power-decomposition/libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556"
+  }
+}

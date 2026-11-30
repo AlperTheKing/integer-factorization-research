@@ -1,0 +1,420 @@
+{
+  "requests": 21,
+  "A4": 77,
+  "PARI_fallbacks": 0,
+  "provider_tags": [
+    "M",
+    "Q"
+  ],
+  "forced_paired_recoveries": 1,
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cross_build.json": "21fdff731c562f61f697cc4fe6d32ffe40c359aec6db98e45906c9d0a6001ad4",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/family_yield/transfer_inputs.tsv": "d291da037b2e006a01432449eb351cd4046c48a5897b352baa4e017766fda873",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/confirmation_inputs.tsv.gz": "0df0e26c4554fc238ed24078fce4925b67ed54ef61c23d4880c11f648f10b5f2",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/cross_check.py": "4cfbb5490778efbd3cd7913bcf67e3ba5712eb768156f9472646813d98b1c384"
+  },
+  "rows": [
+    {
+      "id": "o-192-0",
+      "mode": "stock",
+      "terminal": "paired",
+      "service": "checked",
+      "A4": 6,
+      "fallbacks": 0,
+      "early": [
+        [
+          "9bfda623df8aa0ba8c8f5f612e3aca57223dab3616b2c1",
+          "pm1",
+          0,
+          "141ca9e07"
+        ]
+      ],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "o-192-0",
+      "mode": "stock",
+      "terminal": "q9",
+      "service": "checked",
+      "A4": 6,
+      "fallbacks": 0,
+      "early": [
+        [
+          "9bfda623df8aa0ba8c8f5f612e3aca57223dab3616b2c1",
+          "pm1",
+          0,
+          "141ca9e07"
+        ]
+      ],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "o-192-0",
+      "mode": "ecm",
+      "terminal": "paired",
+      "service": "checked",
+      "A4": 6,
+      "fallbacks": 0,
+      "early": [
+        [
+          "9bfda623df8aa0ba8c8f5f612e3aca57223dab3616b2c1",
+          "pm1",
+          0,
+          "141ca9e07"
+        ]
+      ],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "o-192-0",
+      "mode": "ecm",
+      "terminal": "q9",
+      "service": "checked",
+      "A4": 6,
+      "fallbacks": 0,
+      "early": [
+        [
+          "9bfda623df8aa0ba8c8f5f612e3aca57223dab3616b2c1",
+          "pm1",
+          0,
+          "141ca9e07"
+        ]
+      ],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "o-192-1",
+      "mode": "stock",
+      "terminal": "paired",
+      "service": "checked",
+      "A4": 4,
+      "fallbacks": 0,
+      "early": [
+        [
+          "474ffd04633550f9b5144ecbd308e3ce99ef8e1ed28771f5",
+          "pm1",
+          0,
+          "a81"
+        ],
+        [
+          "6ca04db6244dc950f3d6f5e23838f42fc172fe5fe2575",
+          "miss",
+          36,
+          "-"
+        ]
+      ],
+      "providers": [],
+      "outcomes": [
+        [
+          "6ca04db6244dc950f3d6f5e23838f42fc172fe5fe2575",
+          "paired"
+        ]
+      ]
+    },
+    {
+      "id": "o-192-1",
+      "mode": "stock",
+      "terminal": "q9",
+      "service": "checked",
+      "A4": 4,
+      "fallbacks": 0,
+      "early": [
+        [
+          "474ffd04633550f9b5144ecbd308e3ce99ef8e1ed28771f5",
+          "pm1",
+          0,
+          "a81"
+        ],
+        [
+          "6ca04db6244dc950f3d6f5e23838f42fc172fe5fe2575",
+          "miss",
+          36,
+          "-"
+        ]
+      ],
+      "providers": [
+        [
+          "6ca04db6244dc950f3d6f5e23838f42fc172fe5fe2575",
+          "M"
+        ]
+      ],
+      "outcomes": [
+        [
+          "6ca04db6244dc950f3d6f5e23838f42fc172fe5fe2575",
+          "external"
+        ]
+      ]
+    },
+    {
+      "id": "o-192-1",
+      "mode": "ecm",
+      "terminal": "paired",
+      "service": "checked",
+      "A4": 4,
+      "fallbacks": 0,
+      "early": [
+        [
+          "474ffd04633550f9b5144ecbd308e3ce99ef8e1ed28771f5",
+          "pm1",
+          0,
+          "a81"
+        ],
+        [
+          "6ca04db6244dc950f3d6f5e23838f42fc172fe5fe2575",
+          "ecm",
+          25,
+          "1e0b2a72e15141"
+        ]
+      ],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "o-192-1",
+      "mode": "ecm",
+      "terminal": "q9",
+      "service": "checked",
+      "A4": 4,
+      "fallbacks": 0,
+      "early": [
+        [
+          "474ffd04633550f9b5144ecbd308e3ce99ef8e1ed28771f5",
+          "pm1",
+          0,
+          "a81"
+        ],
+        [
+          "6ca04db6244dc950f3d6f5e23838f42fc172fe5fe2575",
+          "ecm",
+          25,
+          "1e0b2a72e15141"
+        ]
+      ],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "o-192-7",
+      "mode": "stock",
+      "terminal": "paired",
+      "service": "checked",
+      "A4": 3,
+      "fallbacks": 0,
+      "early": [],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "o-192-7",
+      "mode": "stock",
+      "terminal": "q9",
+      "service": "checked",
+      "A4": 3,
+      "fallbacks": 0,
+      "early": [],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "o-192-7",
+      "mode": "ecm",
+      "terminal": "paired",
+      "service": "checked",
+      "A4": 3,
+      "fallbacks": 0,
+      "early": [],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "o-192-7",
+      "mode": "ecm",
+      "terminal": "q9",
+      "service": "checked",
+      "A4": 3,
+      "fallbacks": 0,
+      "early": [],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "balanced198",
+      "mode": "stock",
+      "terminal": "paired",
+      "service": "checked",
+      "A4": 2,
+      "fallbacks": 0,
+      "early": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "miss",
+          68,
+          "-"
+        ]
+      ],
+      "providers": [],
+      "outcomes": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "paired"
+        ]
+      ]
+    },
+    {
+      "id": "balanced198",
+      "mode": "stock",
+      "terminal": "q9",
+      "service": "checked",
+      "A4": 2,
+      "fallbacks": 0,
+      "early": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "miss",
+          68,
+          "-"
+        ]
+      ],
+      "providers": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "Q"
+        ]
+      ],
+      "outcomes": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "external"
+        ]
+      ]
+    },
+    {
+      "id": "balanced198",
+      "mode": "ecm",
+      "terminal": "paired",
+      "service": "checked",
+      "A4": 2,
+      "fallbacks": 0,
+      "early": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "miss",
+          68,
+          "-"
+        ]
+      ],
+      "providers": [],
+      "outcomes": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "paired"
+        ]
+      ]
+    },
+    {
+      "id": "balanced198",
+      "mode": "ecm",
+      "terminal": "q9",
+      "service": "checked",
+      "A4": 2,
+      "fallbacks": 0,
+      "early": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "miss",
+          68,
+          "-"
+        ]
+      ],
+      "providers": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "Q"
+        ]
+      ],
+      "outcomes": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "external"
+        ]
+      ]
+    },
+    {
+      "id": "o-192-0",
+      "mode": "ecm",
+      "terminal": "q9",
+      "service": "driver",
+      "A4": 6,
+      "fallbacks": 0,
+      "early": [],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "o-192-1",
+      "mode": "ecm",
+      "terminal": "q9",
+      "service": "driver",
+      "A4": 4,
+      "fallbacks": 0,
+      "early": [],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "o-192-7",
+      "mode": "ecm",
+      "terminal": "q9",
+      "service": "driver",
+      "A4": 3,
+      "fallbacks": 0,
+      "early": [],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "balanced198",
+      "mode": "ecm",
+      "terminal": "q9",
+      "service": "driver",
+      "A4": 2,
+      "fallbacks": 0,
+      "early": [],
+      "providers": [],
+      "outcomes": []
+    },
+    {
+      "id": "balanced198",
+      "mode": "stock",
+      "terminal": "q9",
+      "service": "nosplit",
+      "A4": 2,
+      "fallbacks": 0,
+      "early": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "miss",
+          68,
+          "-"
+        ]
+      ],
+      "providers": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "Q"
+        ]
+      ],
+      "outcomes": [
+        [
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133",
+          "fallback"
+        ]
+      ]
+    }
+  ]
+}

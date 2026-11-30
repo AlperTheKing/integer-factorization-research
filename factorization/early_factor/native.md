@@ -1,0 +1,16 @@
+# Finite early-factor searches with a common complete solver
+
+The reference is the one-worker TIFA 0.5.2 general factorization service with the paired scalar sieve above its existing small-base cutoff. All four policies share one executable, its sieve archive, native trial division, perfect-power handling and recursive completion. They run A4 v2 on every distinct final factor and check exact reconstruction. The experimental hook inspects only finite early searches on current residuals of 65–256 bits, inclusive, that the native dispatcher already sends to Montgomery ECM. The decision repeats on recursively reached cofactors. Other calls continue using TIFA's existing schedule. [Native integration](native_build.py) · [Population and whole-service protocol](protocol.md)
+
+| `EARLY_FACTOR_MODE` | Search before a remaining SIQS call |
+|---|---|
+| `stock` or unset | Original TIFA schedule with its p−1 and Montgomery ECM plans. |
+| `skip` | Proceed to the previous SIQS fallback immediately. |
+| `pm1` | Use TIFA's own base-2 p−1 plan at B1=315 and B2=15,750. |
+| `ecm` | Run the same p−1 plan. On a miss run GMP-ECM 7.0.7's Suyama curves at σ=6,7,…, in that order. |
+
+For the independent curve family, the original TIFA level iterator decides **how many curves to try at each bound**. It receives the actual residual, original budget, original maximum target size and original level cost model. B2=50·B1 at every level. The stage bounds and curve counts agree on a fully exhausted residual. The curve arithmetic, curve family and setup costs differ. The original budget model estimates TIFA work, so it does not enforce equal elapsed time for the two libraries. Both start with the same p−1 test and preserve early stopping on a proper divisor. GMP-ECM's C adapter verifies exact divisibility and returns the divisor to TIFA's existing recursion. Lazy per-service setup constructs only the plans used by the active option. In the complete timing a warm-up on 3 precedes the request and does not initialize those plans. [Existing TIFA iterator and alternative schedule](native_schedule.h) · [GMP-ECM adapter](native_gmp.c) · [Full build receipt](native_build.json)
+
+The independent library is the GMP-ECM 7.0.7 source distributed by SageMath. For comparison its portable C build disables OpenMP, assembler REDC, explicit SSE2 and compiler loop/SLP vectorization. It uses the same installed GMP as the native solver. A private shared library exports one wrapper, avoiding a symbol collision between TIFA and GMP-ECM. No compiled upstream code is distributed here. [GMP-ECM upstream](https://gitlab.inria.fr/zimmerma/ecm) · [Source distribution](https://mirror.metanet.ch/sage/spkg/upstream/ecm/ecm-7.0.7.tar.gz)
+
+An untimed test passed 53 complete requests, including eight previously labeled ordinary integers, prime powers and products with repeated prime factors. All 242 final A4 checks had the expected outputs and all original products reconstructed. Both independent ECM families found actual factors, both exhausted their entire matching curve counts on the same two residuals, and shared p−1 hits returned the same factor. The diagnostic executable records the operand, provider, terminal stage, attempted curves and any proper divisor. [Complete checks and diagnostic events](native_check.json)

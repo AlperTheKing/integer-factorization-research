@@ -1,0 +1,126 @@
+{
+  "k": 32,
+  "dense": 1088,
+  "ray_count": 649,
+  "shell_counts": {
+    "32": 3,
+    "16": 2,
+    "10": 4,
+    "8": 4,
+    "6": 8,
+    "5": 4,
+    "4": 20,
+    "3": 20,
+    "2": 96,
+    "1": 488
+  },
+  "promotion_full": 144403552893600,
+  "promotion_reduced": 4512611027925,
+  "primitive_degrees": {
+    "32": 32,
+    "1": 1,
+    "2": 2,
+    "3": 2,
+    "4": 4,
+    "5": 4,
+    "6": 4,
+    "8": 8,
+    "10": 8,
+    "16": 16
+  },
+  "without_promotion_outer": 800,
+  "constant_stride": {
+    "stride": 65,
+    "upper": 2112,
+    "promotion": 13664210726543422424888848727718570240000,
+    "large_primes": 304,
+    "edges": 320,
+    "matched": 104,
+    "unmatched": 96,
+    "simple_terms": 255,
+    "min_terms": 200,
+    "compiled_terms": 201
+  },
+  "finite": {
+    "global_checks": 950,
+    "global_original_proper": 913,
+    "global_new_proper": 2,
+    "global_rescued_original": 351,
+    "global_repeated_prime_moduli": 330,
+    "scaled_checks": 950,
+    "scaled_original_proper": 913,
+    "scaled_new_proper": 2,
+    "scaled_rescued_original": 132,
+    "scaled_repeated_prime_moduli": 330
+  },
+  "rescued": [
+    {
+      "n": 721764577,
+      "mode": "global",
+      "saturated_rays": 649,
+      "dense_divisors": [
+        22501,
+        32077
+      ]
+    },
+    {
+      "n": 721764577,
+      "mode": "scaled",
+      "saturated_rays": 649,
+      "dense_divisors": [
+        22501,
+        32077
+      ]
+    },
+    {
+      "n": 721764577,
+      "mode": "classic255",
+      "saturated_terms": 255,
+      "dense_divisors": [
+        22501,
+        32077
+      ]
+    },
+    {
+      "n": 721764577,
+      "mode": "classic200",
+      "saturated_terms": 200,
+      "dense_divisors": [
+        22501,
+        32077
+      ]
+    },
+    {
+      "n": 1594323,
+      "mode": "global",
+      "saturated_rays": 649,
+      "dense_divisors": [
+        531441
+      ]
+    },
+    {
+      "n": 1594323,
+      "mode": "scaled",
+      "saturated_rays": 649,
+      "dense_divisors": [
+        531441
+      ]
+    },
+    {
+      "n": 1594323,
+      "mode": "classic255",
+      "saturated_terms": 255,
+      "dense_divisors": [
+        531441
+      ]
+    },
+    {
+      "n": 1594323,
+      "mode": "classic200",
+      "saturated_terms": 200,
+      "dense_divisors": [
+        531441
+      ]
+    }
+  ]
+}

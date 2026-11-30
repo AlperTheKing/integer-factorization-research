@@ -1,0 +1,20 @@
+{
+  "plans": 11,
+  "constructive_deletions": 5945,
+  "independent_pm1_check": {
+    "distinct_orders": 2745,
+    "p": 13711,
+    "residual_element": 5992,
+    "order_mod_p": 457,
+    "modulus": 187991521,
+    "original_product_gcd": 187991521,
+    "retained_product_gcd": 13711
+  },
+  "sha256": {
+    "/private/tmp/tifa104-release052-study/stock052/tifa_factor-0.5.2/lib/utils/src/mont_ecm.c": "f5347255772252375345141f6fc6948a1f440555bd51dc2e1945de1c9424830b",
+    "/private/tmp/tifa104-release052-study/stock052/tifa_factor-0.5.2/lib/utils/src/ecm_schedule.c": "3b3a7f0f4b034421b50cca14150751ae13bbdd4f9caf11abb1bd6aee05369641",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/wheel_support.py": "168ada664753550f040e5d9cac29c9891892299e83f18a15b23e736d30801a97",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/wheel_counts.tsv": "ac10954a7e9587bbfbc6eaf25d2fd1e4b61bc00ca5902a573ae5c3cecaa026e8",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/wheel_dropped.tsv": "caddd2f4a7de04e9575cb16ae10d886f824ef173bb3cb3b560af71da7ff3efbf"
+  }
+}

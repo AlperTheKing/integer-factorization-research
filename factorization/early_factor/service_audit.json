@@ -1,0 +1,19 @@
+{
+  "cases": 96,
+  "arms": 11,
+  "states": {
+    "ok": 4224
+  },
+  "a4": 22220,
+  "pari_fallbacks": 0,
+  "hashes": {
+    "service_pins.json": "f0a16bb90258a8f140bf85eb5a739bfacf25fcc73be60f3af20cdef5534fcb84",
+    "service_0.tsv.gz": "4fc96433e74288a0251129fca936fdea2698f5d22e93b7bbf293237f23768fae",
+    "service_1.tsv.gz": "c22f6fbede028dc80cfd4238edec1e439cb070e2e1b1851357a17b14f9a91d7e",
+    "service_2.tsv.gz": "f8b441c02dea32495b37c72aefe5c9277299a101ac0f7cba125b0286f99ed0c9",
+    "service_3.tsv.gz": "2d864b16f53749f8cde29c59b7b3b567d8779246e50df0da06f7884a6a759fe8",
+    "service_medians.tsv": "dfa4a66ad88dd01ac54fc3d9ecb4841fd6838720321fab754c42b74d66ba8157",
+    "service_summary.tsv": "d19f2e3623ffc4ed8754af8f7ba0426938610586abb8547dd7e73d519a10ce92",
+    "service_ratios.tsv": "acfb1f0c9b063c92314e467e30359d4f5da9c21df6a9aefe5a2c035c4a03d0a8"
+  }
+}

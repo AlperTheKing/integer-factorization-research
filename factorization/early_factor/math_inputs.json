@@ -1,0 +1,13 @@
+{
+  "factorization/early_factor/math_coverage.py": "66558d4f0a6890353c066d576d03276d47368cf46725530bf0fc32c41e94237c",
+  "factorization/early_factor/math_protocol.md": "74a474716e8b7171c87ec1a78d23b44d421bf80c9472ab9bd44ef3c57cf0a1a7",
+  "factorization/siqs_selection/challenge_inputs.tsv.gz": "48432850d2e97fe2431da56123450f13826e6c380aee69096701609819fee4ab",
+  "factorization/siqs_selection/challenge_medians.tsv": "3ce53ab55967747492d91706e94f8e3b31b1bfd536a7fbe8ae22cde15e2c60c2",
+  "factorization/siqs_selection/challenge_routes.tsv": "58ae49d93f7fa64e25a89d62e5fbaf279f1e9bbcc36b028c97e30d52ad028799",
+  "factorization/siqs_selection/router_op.tsv": "ae7b8b3b26ce89459e35df3bee56daf9a81f99834b24db94c97c409c2bfa1df5",
+  "factorization/siqs_stages/confirmation_0.tsv.gz": "1a869e6d1a1c97a263bf02805895902c12c524ed162712824277d9daeccf2ef3",
+  "factorization/siqs_stages/confirmation_1.tsv.gz": "14fdfef714f9d06838c11bc652f18a10b5ef3c31e30557e5e2e45cb55036f85a",
+  "factorization/siqs_stages/confirmation_2.tsv.gz": "d0767a627c5b7de4010aafc9ddfe07574ad58454bfff676f0e64455daaf3a756",
+  "factorization/siqs_stages/confirmation_3.tsv.gz": "1399ac47bd29302cbb08390d48085cdba18aa53dbbcf003ec8c4b047bee73aa8",
+  "factorization/siqs_stages/confirmation_inputs.tsv.gz": "0df0e26c4554fc238ed24078fce4925b67ed54ef61c23d4880c11f648f10b5f2"
+}

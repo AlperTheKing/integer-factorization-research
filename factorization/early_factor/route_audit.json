@@ -1,0 +1,19 @@
+{
+  "seed": "42919",
+  "inputs": 96,
+  "outputs": 672,
+  "old_trace_matches": 14,
+  "events": 1712,
+  "a4": 3535,
+  "fallbacks": 0,
+  "sha256": {
+    "route_audit.py": "10f0354bacb330cac83b4a0b75b1a09fb5b5051ac5df41760d3cb8b6fe19eb48",
+    "route_build.json": "076f579d7635721f57afb0730e658d1574c2cd7b2b4d10d3b9c751548e3b948b",
+    "inputs.tsv.gz": "04defc5444f38ecbd6b46fbd4533e85b83dbbecaa95c2d4c152671a02e911eeb",
+    "route_events.tsv.gz": "410ffb1a9cd6823f09b757b390c7914b9c972167d8c6ca0ded653eac2d2e460c",
+    "route_cases.tsv.gz": "c9dd7c5bf43c25d0af7f56ade0d42c4e483c5967b0bcfce7c5c5b6605f038398",
+    "route_totals.tsv": "8700d4109ff0204984dfe084f0209d2c999389fa6845edaf67a1c8028947201d",
+    "route_overlap.tsv": "a63e264c996923b690ad59a31be575f602a69d2b9e5621f47c2da82369c7b575",
+    "route_input_overlap.tsv": "a40f3d903b3211144d92cf5936ac6edc1d8e709d13101ef0a0d8fcda1112bb12"
+  }
+}

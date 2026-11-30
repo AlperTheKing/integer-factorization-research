@@ -1,0 +1,179 @@
+{
+  "cases": [
+    {
+      "id": "unit",
+      "program": "driver",
+      "n_hex": "1",
+      "verified_factors": "",
+      "a4_calls": 0,
+      "factor_calls": 0,
+      "fallbacks": 0
+    },
+    {
+      "id": "small_prime",
+      "program": "driver",
+      "n_hex": "3",
+      "verified_factors": "3^1",
+      "a4_calls": 1,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "mixed_repeats",
+      "program": "driver",
+      "n_hex": "309469284094080",
+      "verified_factors": "2^7,3^4,11^3,10001^2",
+      "a4_calls": 4,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "odd_repeated_composite",
+      "program": "driver",
+      "n_hex": "c09d21b020fd947ec2bd73d74ac93b",
+      "verified_factors": "f4243^3,f4261^3",
+      "a4_calls": 2,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "large_prime",
+      "program": "driver",
+      "n_hex": "7fffffffffffffffffffffffffffffff",
+      "verified_factors": "7fffffffffffffffffffffffffffffff^1",
+      "a4_calls": 1,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "upper_supported",
+      "program": "driver",
+      "n_hex": "c0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "verified_factors": "2^510,3^1",
+      "a4_calls": 2,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "over_width",
+      "program": "driver",
+      "n_hex": "168000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "verified_factors": "2^519,3^2,5^1",
+      "a4_calls": 3,
+      "factor_calls": 1,
+      "fallbacks": 1
+    },
+    {
+      "id": "o-192-0",
+      "program": "driver",
+      "n_hex": "bce5272f70b1dea1e6359d7fadfb31058376ad537f7c75b6",
+      "verified_factors": "2^1,5^1,1f^1,6f53^1,2e3fd^1,7c19108dea3213c57e210807fb45aeb2f776f7^1",
+      "a4_calls": 6,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "o-192-2",
+      "program": "driver",
+      "n_hex": "b31af81c1de9a49242ff1fb1e37a90f61dcb583c9a6d4ecb",
+      "verified_factors": "5^1,7^1,1d^1,61^1,509^1,31f7b^1,27f115^1,309812e847a4bff5a40d6a81376abd83^1",
+      "a4_calls": 8,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "o-196-3",
+      "program": "driver",
+      "n_hex": "a58d1a1d966b42e20d007b92c758052a1b8094815d6d2e80a",
+      "verified_factors": "2^1,7^2,49^1,3f65^1,38bf9cebe9^1,572d2f378ecf^1,13ce948a8fc3e907c552af^1",
+      "a4_calls": 7,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "o-200-6",
+      "program": "driver",
+      "n_hex": "aff8ed28e6ec0a692daee434aec34e195a2dc277ee7460bede",
+      "verified_factors": "2^1,b^1,1f^1,6b^1,1d5059c69dd62bd^1,56423c77014b6494b0dabc779ef6134d^1",
+      "a4_calls": 6,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "o-204-5",
+      "program": "driver",
+      "n_hex": "ec81a3934c619b257b583a4c7e1e47803f58eb0bd3820f679ad",
+      "verified_factors": "3^1,11^1,29^1,3d^1,e6b^1,182c3959^1,3fc7014d63df^1,948828348d69^1,269820682fcba7^1",
+      "a4_calls": 9,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "p-192-0",
+      "program": "driver",
+      "n_hex": "b2d61295247684179237f2272c395e9e329f28ee7d392a09",
+      "verified_factors": "b^1,236b^1,41e7^1,5da3^1,bc5d^1,67a81^1,105ce45b62acf218abb03878368d1^1",
+      "a4_calls": 7,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "p-196-1",
+      "program": "driver",
+      "n_hex": "ff4b25c62be58027f5f01f4644823f35197a61b63caacbb5b",
+      "verified_factors": "3^1,5^1,29^1,3630dd0299^1,1f6046061ecac089ca516bba48e3acc1805775^1",
+      "a4_calls": 5,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "p-200-2",
+      "program": "driver",
+      "n_hex": "d8b7897a2324028961ba950a5219b6cf33db646a4bfb99ef89",
+      "verified_factors": "ec2b8a7f7ee585cd7c5^1,eae9da26717f3907603a358bb48b0f5^1",
+      "a4_calls": 2,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "p-204-4",
+      "program": "driver",
+      "n_hex": "a56aa682e46c204961a84fe613ad07355b75808372a784dff07",
+      "verified_factors": "b^1,1f^1,483d^1,1db61^1,6e141^1,227282d6c13ce6dff01716f848b64dd0d41e7^1",
+      "a4_calls": 6,
+      "factor_calls": 1,
+      "fallbacks": 0
+    },
+    {
+      "id": "small_prime",
+      "program": "refusal_driver",
+      "n_hex": "3",
+      "verified_factors": "3^1",
+      "a4_calls": 1,
+      "factor_calls": 1,
+      "fallbacks": 1
+    },
+    {
+      "id": "mixed_repeats",
+      "program": "refusal_driver",
+      "n_hex": "309469284094080",
+      "verified_factors": "2^7,3^4,11^3,10001^2",
+      "a4_calls": 4,
+      "factor_calls": 1,
+      "fallbacks": 1
+    }
+  ],
+  "ordinary": 9,
+  "observed_helper_creations": 0,
+  "positive_observer_control": "MAIN_CREATE\tworker_probe",
+  "audited_input_sha256": "0df0e26c4554fc238ed24078fce4925b67ed54ef61c23d4880c11f648f10b5f2",
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/yama_check.py": "0f072987b04a7dafd805943da0c121b6eb7703812b36488cacd1c74330696aaf",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/yama_build.json": "0056bddec9f97ade0235678dc44f297db1f2948367f36605b32633c25fe179c5",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_yama/driver": "b71805092f510bb627733a26ff4fff51aecda824f84e362cee4aa3feeb27848d",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/mainline_threads.c": "fb8e579dbb148c17951c4dbe7b9adffc3b8a56604cf2a342e11b3761b42a6549",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_yama/thread_observer.dylib": "c0ff2b8a26dc45766fb704a398d9ad00e53ceed605f9a08ebbfb417899bdaede",
+    "/private/tmp/factor-power-dispatch/stock_tifa/early_yama/refusal.c": "9fc9f3ce1ed2715ad783f9ba63746d52f3878c66e51f532cf2e94bbb92c34948"
+  },
+  "a4_sha256": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae"
+}
