@@ -1,0 +1,74 @@
+{
+  "widths": [
+    96,
+    112,
+    128
+  ],
+  "seeds": [
+    319801,
+    319817,
+    319829,
+    319849
+  ],
+  "stream_size": 48,
+  "regimes": [
+    "balanced",
+    "mixed",
+    "shift"
+  ],
+  "thresholds": {
+    "96": 13,
+    "112": 14,
+    "128": 15
+  },
+  "prior": "16 nonbalanced outcomes at the start of each independent stream",
+  "primary": "equal stable balanced and 25%-balanced mixed streams; mean of per-input median complete times vs each fixed arm",
+  "stress": "separate 48-input streams with change at index 24; both directions by seed parity",
+  "interval": "4000 resamples of whole streams within width and regime; timing repeatability only for batch",
+  "build": {
+    "general.dylib": "9de2a3479ed98d45e1b1a98ea6a81b8d4e3d9997d9236491d25b76a7093d914e",
+    "sieve.dylib": "2c900cfd69a4c5b14a20793e9b20baf952c9ea5d36920fbbd1943f49eacf00b5",
+    "runner": "96ef6eb6d05a31b76a0538b060cabd43274ba197ebac58fb393760e4587aeee4",
+    "driver.c": "73559299d7cb556eb46b6e07f3886ca2f96792666177531ccfce393f0b8c4a6a",
+    "arms.cfg": "e9773184bb7fcf10ba52af4729535cff0c4de9694d1364832dfc88ca3423d323",
+    "history_switch.rs": "5bc0341848fe3b363d5ce9b2e7df9fda9feac4f16313e851cd59d44b88b98ab3",
+    "history_switch_build.py": "cb1be8feeaa89b02902eb4c60101aa22685500899d9fa8e2a18d308c15acce1a"
+  },
+  "study": "76272d7133f442c0481452c441e2e3f19c18cf3e77875791e1afbd5dc12537b9",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "training": "ad555cc7aeeb1731c32237b5ebcf420acd067f39864f73f292ee1f62783af7e8",
+  "manifest": "61fa060ae98674500d374e899bc378d580441a53c29cd9c635c7744f0ab9b593",
+  "serial_orders": [
+    [
+      "general",
+      "sieve",
+      "hybrid"
+    ],
+    [
+      "general",
+      "hybrid",
+      "sieve"
+    ],
+    [
+      "sieve",
+      "general",
+      "hybrid"
+    ],
+    [
+      "sieve",
+      "hybrid",
+      "general"
+    ],
+    [
+      "hybrid",
+      "general",
+      "sieve"
+    ],
+    [
+      "hybrid",
+      "sieve",
+      "general"
+    ]
+  ],
+  "batch": "1/6 concurrent streams, general and hybrid, 8 matched rounds"
+}

@@ -1,0 +1,45 @@
+{
+  "seeds": [
+    1038307,
+    1038331
+  ],
+  "shapes": [
+    "p20",
+    "p26",
+    "p32",
+    "balanced"
+  ],
+  "per_seed_shape": 64,
+  "modes": {
+    "G": "combined",
+    "S": "short",
+    "V": "four",
+    "Z": "combined"
+  },
+  "orders": [
+    "GSZV",
+    "SVGZ",
+    "VZSG",
+    "ZGVS"
+  ],
+  "repetitions": 4,
+  "software": {
+    "combined.dylib": "7a36977a17e9152e8bb9e92510f16c312a0892b655e98cf6f3cf6089493c399b",
+    "short.dylib": "105bab2f2bc7f61da944f339cae011ec9547c1236251fd4454b5a18dc3b32983",
+    "four.dylib": "cadd0197c15ce6b2fb5e79f81161a2e2639fcdac450383696dcd8dddcb983511",
+    "resident": "0f3de6c228499b936de84e0342742d31341f60a0b773f2d81a3e2a696d3985e4",
+    "resident.c": "142dd45a74ecaf240a8ef829553765a3de98828eacaf40d4ad8c8f3765af6318"
+  },
+  "native_build": "15d100a2503468d48afbecb6f0feb9836dd6d16b018e69de924b7057143a4152",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "source": "c8c99df8438b0e37cb9aeee14e9ec73ab4bfdcb6b0015c6e14378774fcf53d63",
+  "panel": "305b7a14c95e444cf9851452927610dfc57c821b2854561e6cfc69066e3a37a1",
+  "warm": [
+    "a5bd1f88da9d79a358e94729",
+    "8aaeb624dea8fcaa0dfe9933",
+    "b4c653f9b826106d3ff4303b",
+    "85a0940333f3b7045b51c219"
+  ],
+  "primary": "all 512 equal-shape general/3-curve ratio of means of per-input medians; 95% paired bootstrap stratifies by seed and shape",
+  "secondary": "seed and shape separately; general vs mirrored label, patched 4 vs 3, direct general vs patched 4"
+}

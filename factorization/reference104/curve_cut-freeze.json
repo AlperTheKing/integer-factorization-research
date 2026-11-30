@@ -1,0 +1,52 @@
+{
+  "build": {
+    "libs": {
+      "combined": "7a36977a17e9152e8bb9e92510f16c312a0892b655e98cf6f3cf6089493c399b",
+      "short": "105bab2f2bc7f61da944f339cae011ec9547c1236251fd4454b5a18dc3b32983",
+      "long": "d22f002d2822e6ae67fbbda8893cfad37bdce163919d2f975ce890d1f7f9cca7",
+      "sieve": "2c900cfd69a4c5b14a20793e9b20baf952c9ea5d36920fbbd1943f49eacf00b5",
+      "stock": "b1543618fc1e41d63e96c8481f161a10eeafbc7f4c06b9c30b2ad3413019ef12"
+    },
+    "engine": "e20c9836f6ec668b0eb3cd981155835f5a0acb021587d26b645cdf3ae9de0fc6",
+    "native": "3b3a7f0f4b034421b50cca14150751ae13bbdd4f9caf11abb1bd6aee05369641",
+    "upstream": "b8a4d5f525b2ed5aaaaf38cc2f5a2f0349f34558d52c78e84048cf53d1e58d1c",
+    "source": "2734d4a5bae70d9c755548228e9b29b5488a201a81c1956c606d83477170ddf4",
+    "rust": "6d23a37acb6bc6ea32a8409cf1d261e59bfcec3cc7b79338f2d7c484634f66d5",
+    "driver": "b10198b509ee411d93c93e3a686d05f9a7c809ccf7c979dee424344d65aa11b8"
+  },
+  "initial": "2ea6b58d7d9e9bdfd28da456a50fdd5d959a776c6c842563dbf82b8370a8e617",
+  "source": "60447c61b3b355989a4f9cd93b2c9a0ab571462b52ba82d671b10e2239189321",
+  "harness": "32252fe827316f8d5136f4230a53dfffa90a40ebc48437b56666be40588d1fc2",
+  "seeds": {
+    "test_a": 1016821,
+    "test_b": 1016843,
+    "warm": 1016861
+  },
+  "arms": [
+    "combined",
+    "short",
+    "long",
+    "sieve",
+    "stock"
+  ],
+  "eligible": [
+    "combined",
+    "short",
+    "long",
+    "sieve"
+  ],
+  "widths": [
+    96,
+    112,
+    128
+  ],
+  "four_shapes": [
+    "p20",
+    "p26",
+    "p32",
+    "balanced"
+  ],
+  "train_rule": "minimum complete per-input median mean per width across equally weighted shapes; ties by eligible order",
+  "primary": "general time / selected complete time; require positive ratio over one on both fresh mixtures and pooled paired interval above one for confirmation",
+  "secondary": "width, factor size, direct arms, stock, 2000 product-paired resamples stratified by width, shape and panel"
+}

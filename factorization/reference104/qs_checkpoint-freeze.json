@@ -1,0 +1,37 @@
+{
+  "seeds": [
+    1793301,
+    1793327,
+    1793351,
+    1793387
+  ],
+  "inputs": "592a4553ec3ab0f994ec73b87864cc1dc5d0c1df424d12368124092cfb2fbbfb",
+  "training": "5472cd86d07b76f2152377263a923744ba49d26213c8fe6510636ef32d05cde9",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "runner": "02ad29c8a305d43490f8df22ee78e1d7ad287991e0a705ce178e1be3f8925c1b",
+  "control": "9de2a3479ed98d45e1b1a98ea6a81b8d4e3d9997d9236491d25b76a7093d914e",
+  "study": "b12ad36a30cfcff61ce1bf04aa37745663b50d9507360e32d31d46423eea585c",
+  "build": {
+    "qs_checkpoint_build.py": "8d6e0f97f368cf7ae577a65cf94833fdf001e23f77b012fc9e4e898480a278c1",
+    "qs_checkpoint.h": "a4628c6a87bf5b254562ef198770fbede45086724023a49007a73cf4a70b0fe3",
+    "qs_checkpoint.c": "89cfaa416c3f731f573ab7ef3b8d645eee3602aad075f5d8f3af093d242e3581",
+    "qs_checkpoint.rs": "1951f61d31f3cb3d5d64fa0394378f66bcc7930ac45883d5634f5b7ab6d68964",
+    "libtifa-root-product.a": "b8a4d5f525b2ed5aaaaf38cc2f5a2f0349f34558d52c78e84048cf53d1e58d1c",
+    "runner": "02ad29c8a305d43490f8df22ee78e1d7ad287991e0a705ce178e1be3f8925c1b"
+  },
+  "widths": [
+    96,
+    112,
+    128
+  ],
+  "shapes": [
+    "p20",
+    "p26",
+    "p32",
+    "balanced"
+  ],
+  "fit": "best of first-progress rate quantiles 0.25, 0.50, 0.75 pooled on development; separate threshold per width, width-specific matched rate",
+  "primary": "paired full-service production reference over progress-gated service on holdout; compare also instrumented never, always and progress-independent hash gate",
+  "positions": "sum scanned coordinate counts up to completion of first native acceptance batch, including partial chunks",
+  "extra": "unchanged next whole ECM level after stock failure; resume same SIQS state on miss"
+}

@@ -1,0 +1,37 @@
+{
+  "rounds": 8,
+  "conditions": {
+    "G": [
+      "combined",
+      1
+    ],
+    "S": [
+      "short",
+      1
+    ],
+    "V": [
+      "combined",
+      6
+    ],
+    "Z": [
+      "short",
+      6
+    ]
+  },
+  "orders": [
+    "GSZV",
+    "SVGZ",
+    "VZSG",
+    "ZGVS"
+  ],
+  "scope": "all 512 shuffled each round; stride partition; one or six fresh processes; fixed services; full child setup exit and verification in timed process; parent audits after clock",
+  "source": "a6a74c3243f4f330f2b10e79d1a15a3b9b58461f106ebc5ea26837bd5da0077d",
+  "shared": "c8c99df8438b0e37cb9aeee14e9ec73ab4bfdcb6b0015c6e14378774fcf53d63",
+  "manifest": "305b7a14c95e444cf9851452927610dfc57c821b2854561e6cfc69066e3a37a1",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "binaries": {
+    "runner": "e20c9836f6ec668b0eb3cd981155835f5a0acb021587d26b645cdf3ae9de0fc6",
+    "combined.dylib": "7a36977a17e9152e8bb9e92510f16c312a0892b655e98cf6f3cf6089493c399b",
+    "short.dylib": "105bab2f2bc7f61da944f339cae011ec9547c1236251fd4454b5a18dc3b32983"
+  }
+}

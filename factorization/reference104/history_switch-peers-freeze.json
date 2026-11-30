@@ -1,0 +1,52 @@
+{
+  "methods": [
+    "general",
+    "sieve",
+    "hybrid",
+    "stock",
+    "curve",
+    "unbalanced",
+    "mainline",
+    "embedded",
+    "flint",
+    "pari"
+  ],
+  "design": [
+    0,
+    1,
+    9,
+    2,
+    8,
+    3,
+    7,
+    4,
+    6,
+    5
+  ],
+  "rounds": 10,
+  "seeds": [
+    319801,
+    319817
+  ],
+  "selection": "first two numerical seeds, both stable regimes, whole streams; secondary comparison",
+  "source": "a3f35836fa31fe4974c2b0242624f8d0c8632b56b2be9270c56a175016ab5761",
+  "base": "76272d7133f442c0481452c441e2e3f19c18cf3e77875791e1afbd5dc12537b9",
+  "panel": "61fa060ae98674500d374e899bc378d580441a53c29cd9c635c7744f0ab9b593",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "runners": {
+    "shape": "ff96065df00f80cf509af0ef83b1e4b02d38dc186f92ab75b91de57fb66c8337",
+    "dispatch": "59e8fec63466bd211bde9e36b2829556a9cccecacc88f05eab19bab5e0194a09",
+    "build": "96ef6eb6d05a31b76a0538b060cabd43274ba197ebac58fb393760e4587aeee4"
+  },
+  "libraries": {
+    "general": "9de2a3479ed98d45e1b1a98ea6a81b8d4e3d9997d9236491d25b76a7093d914e",
+    "sieve": "2c900cfd69a4c5b14a20793e9b20baf952c9ea5d36920fbbd1943f49eacf00b5",
+    "stock": "b1543618fc1e41d63e96c8481f161a10eeafbc7f4c06b9c30b2ad3413019ef12",
+    "curve": "3e6f4f445fa40f4a2f0ec3fd98b17e7dff01f2c22a2e1f9674ea25938813c9f8",
+    "unbalanced": "88f8c102a024c1a8c2cf3dc39f43598917c5bb71c54dab3b3367ece7f2133ce2",
+    "mainline": "7d5b0908ddd127776ef0999f7d585146a94b0d3d7e2814b9bdcd6c3a584c0a8f",
+    "embedded": "6fd1738629e54bec8b9bf866b11ca728b552583c698fbaf8db774255e61a63bc",
+    "flint": "d39cfc7e73ee7553cd97cc981e29d726a9a5a5d1d431669f85b9050e4c905390",
+    "pari": "f1cdc62d80ef873fe86a1af61b3020dd0497576729dc580365e3ee36111ee79f"
+  }
+}
