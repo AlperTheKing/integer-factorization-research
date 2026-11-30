@@ -1,0 +1,5 @@
+# Two workers on one integer
+
+Take the first four inputs at every width from each of the previously frozen M and N panels (32 integers). Compare stock, the previously retained scalar package and paired signed-half filling. Run each with one or two allowed TIFA workers. TIFA can elect to use one worker on small cofactors. The worker budget refers to the native TIFA options, including the caller. The outer host keeps its verification and fallback serial. Each extra SIQS worker needs its own polynomial, score buffers and any cached opposite half.
+
+Use six rotations, shifting a shuffled six-method order separately for each input so that every configuration occupies each position once per input. Randomize input order in each rotation. Reuse the full-vector, exact product, per-prime A4, post-warm-up clock and six-second censoring rules from the single-thread experiment. Use mean per-input medians and stratify the paired bootstrap by panel and exact bit width. Include achieved process CPU-to-wall time and peak resident memory for each configuration. This comparison measures latency for one integer. [Single-worker design](comparison.md)

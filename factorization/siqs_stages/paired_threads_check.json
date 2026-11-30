@@ -1,0 +1,29 @@
+{
+  "ids": [
+    "l-196-3",
+    "k-192-7",
+    "k-196-1",
+    "k-192-1"
+  ],
+  "validated_vectors": 16,
+  "A4": 72,
+  "paired": {
+    "pairs": 5503,
+    "used": 5500,
+    "discarded": 3,
+    "checked_bytes": 360644608,
+    "stock_chunks": 24371,
+    "stock_short": 12185,
+    "eligible_contexts": 4
+  },
+  "worker": {
+    "worker0_visits": 3,
+    "worker1_visits": 3,
+    "worker0_pairs": 2745,
+    "worker1_pairs": 2758,
+    "short_pos": 6093,
+    "short_neg": 6092,
+    "checked_short": 8,
+    "checked_short_bytes": 419424
+  }
+}

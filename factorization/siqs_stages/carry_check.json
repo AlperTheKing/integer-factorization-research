@@ -1,0 +1,23 @@
+{
+  "fixture": "1 paired collection with retry, 4 dependency extractions",
+  "exact": {
+    "moduli": 54,
+    "unit_matches": 289,
+    "dependencies": 667,
+    "productive": 251
+  },
+  "complete": {
+    "carry_requests": 64,
+    "carry_a4_calls": 352,
+    "carry_fallbacks": 0,
+    "stock_requests": 64,
+    "stock_a4_calls": 352,
+    "stock_fallbacks": 0
+  },
+  "sha256": {
+    "driver": "49f1c50399c2bde6ff087016c908479c74059c67dbdf7f115de0e95ffb253441",
+    "fixture": "e4419529462df1bbf1e2797669e293f012e83230be8c18dfff6b75fa1ec05c3c",
+    "carry_fixture.c": "25145893d5c7011fd1af027e14ba4a7e9e8170c219a018b506d6651bab7e961e",
+    "carry_check.py": "8b8ec659db146394d9db38bd0590fa2f3fc8d0b3ec95a6bdda9edfddfd4e6291"
+  }
+}

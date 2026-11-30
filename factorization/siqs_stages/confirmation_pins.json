@@ -1,0 +1,38 @@
+{
+  "arms": [
+    "stock",
+    "retained",
+    "paired",
+    "combined",
+    "crossover",
+    "msiqs_leaf",
+    "flint",
+    "pari"
+  ],
+  "limit": 6000000000,
+  "rotations": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/ordinary_flint.py": "4637ebbb74d70a06640521aaa456dc4944fe753b4aeb08097fbdfbc12cdb4d78",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/combined_build.json": "7365dac0dbeaf84082bfe1c45533595d87db4388b786fbfd711966bc1ff00d6f",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/comparison_pins.json": "33208cc9848c887b53efb4b7d58a52047f331747c5a8fc4a3f860b9e4a903267",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/confirmation.py": "6b2a1729230900970f793bd3a3b4f97745c6b01b77a81257032d1026cb8710a8",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/confirmation_inputs.tsv.gz": "0df0e26c4554fc238ed24078fce4925b67ed54ef61c23d4880c11f648f10b5f2",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/confirmation_population.json": "7aaa3112cd7c70916248fa07587cbb0166fd7ed3c5c84b683a22756cb8bc8ad1",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/confirmation_protocol.md": "45c84337c7824c4c7ec4ba387810753ec175ed5faef73eb1c4325e46e6e39ba6",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/external_leaf_build.json": "d8a23ea152f513289608c4d6ff12e039b5c5e5ac94defdfcd16b05f86da7fae6",
+    "/private/tmp/factor-power-dispatch/stock_tifa/combined/above/driver": "aa787d2c6eb9e032c024cfb592fda81ad4f58f0eb48e65dfdc5c5b7520cdb3dd",
+    "/private/tmp/factor-power-dispatch/stock_tifa/combined/all/driver": "e7e93cb8e08568c5e05fe37d83f283ee53ccf28d648af119a9d7f94b01682856",
+    "/private/tmp/factor-power-dispatch/stock_tifa/driver": "78e7958755ba15d2bc2dc73d0e8ae6cbbdeac4aa15aa1115e9bfcffc1de205ac",
+    "/private/tmp/factor-power-dispatch/stock_tifa/external_leaf/driver": "898d842b9ef7fe07b6b0498926e620d22e7cbbd836966bee04fc37d939187af0",
+    "/private/tmp/factor-power-dispatch/stock_tifa/external_leaf/libexternal_gmp_siqs.dylib": "480136f1438263809e80249543b7f52a610977b0fece1e615efcd0a81de57746",
+    "/private/tmp/factor-power-dispatch/stock_tifa/paired/tifafull": "c769fbce61f1477cc7d7f02327985d4df436b41c1f7e9e4111fe5b7823cdbba0",
+    "/private/tmp/factor-power-dispatch/stock_tifa/retained/driver": "cddffb7a63ee70a9970aa7df3788ab53fb1c9969b5120b00e13f8958bd12bf83",
+    "/private/tmp/factor-power-residue/driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae"
+  }
+}

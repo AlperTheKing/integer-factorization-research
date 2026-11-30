@@ -1,0 +1,21 @@
+{
+  "A4": 3520,
+  "fallbacks": 0,
+  "one_trace": 64,
+  "proper_cofactors": 29,
+  "siqs_calls": 29,
+  "siqs_inputs": 29,
+  "tags": {
+    "bern": 0,
+    "dense": 29,
+    "lp": 28,
+    "precheck": 17,
+    "recurse": 0,
+    "retry": 0,
+    "serial": 29,
+    "solve": 29,
+    "sparse": 0,
+    "threaded": 0
+  },
+  "validated_outputs": 640
+}

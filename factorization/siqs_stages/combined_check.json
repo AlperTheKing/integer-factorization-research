@@ -1,0 +1,32 @@
+{
+  "all": {
+    "verified_vectors": 128,
+    "a4_calls": 704,
+    "old_single_chunk_fills": 0,
+    "oracle": {
+      "pairs": 35263,
+      "used": 35248,
+      "discarded": 15,
+      "checked_bytes": 2303356184,
+      "stock_chunks": 24732,
+      "stock_short": 12366,
+      "eligible_contexts": 28
+    },
+    "binary": "e7e93cb8e08568c5e05fe37d83f283ee53ccf28d648af119a9d7f94b01682856"
+  },
+  "above": {
+    "verified_vectors": 128,
+    "a4_calls": 704,
+    "old_single_chunk_fills": 9730,
+    "oracle": {
+      "pairs": 30393,
+      "used": 30388,
+      "discarded": 5,
+      "checked_bytes": 1991835648,
+      "stock_chunks": 34462,
+      "stock_short": 12366,
+      "eligible_contexts": 11
+    },
+    "binary": "aa787d2c6eb9e032c024cfb592fda81ad4f58f0eb48e65dfdc5c5b7520cdb3dd"
+  }
+}

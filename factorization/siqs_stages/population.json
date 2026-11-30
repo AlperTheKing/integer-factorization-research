@@ -1,0 +1,19 @@
+{
+  "hex_digests": {
+    "m": "d60c0d9ad7969b00b95a784cd803309204451fe6a823a8d136165abfd10eeeec",
+    "n": "6535dbf3086bfc9c86d60b9541afa751c3ac271fa56878bc0e5927b1665418b3"
+  },
+  "inputs_per_width": 8,
+  "prior_count": 1932,
+  "seeds": {
+    "m": 3991889,
+    "n": 3992039
+  },
+  "source_hash": "61ecb2d16d1d06dfd854e68d1d4b9e6e86efd925a31a5ab61fc6640b47ae9afa",
+  "widths": [
+    192,
+    196,
+    200,
+    204
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "bootstrap": 5000,
+  "deadline_seconds_including_startup": 6,
+  "panel_seeds": {
+    "k": 3651017,
+    "l": 3651371
+  },
+  "rounds": 5,
+  "schedule": {
+    "k": "39ce723b90e8c967c95091b98a090c2209bb07ef4e8b360204c32ed4f3439b9d",
+    "l": "00edc48aa055a8f8e2866e67962c4a95a80d375bdf7ed7bd77b921fe986d6491"
+  },
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/k_inputs.tsv.gz": "be3aed2e5bd27e1765d5a3f626bcd2cae70134de9b893e921449e75a06316d0f",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/l_inputs.tsv.gz": "67715c651f651cead58fa1a0b869e901ead5456c5acf7c4bae32b1955643cba9",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_k_profile_calls.tsv.gz": "aeb02759fdd3e91187ebf45ea440628d991d6dea324851d42d662ee90fead739",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_l_profile_calls.tsv.gz": "62bcaf905348b86b0f4be6d1f4746f9490e04052ad3b7cfb8f032ceed6e88ae0",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_profile_audit.json": "a4b700428b63a66a29b0d32ad7a16641d70ce8f62842ef1b7a8eefa1cd821c3d",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_profile_design.json": "d75d44e698077e55633ea4ddd21b0892b1d4efa4d589041ed1ea25610119e004",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/build.json": "aff285e6c88d400c3f7ccc82b710eade4b1dc13bad3a45db21e7b0d67f7e92c6",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/measure.py": "961a42b12fd15ef1532892bd7e4fc6e648067a7faf861cefa5dab637db08c4ca",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/stages.h": "1d3d2f3cb05718010797dd33d84568029d74e596aedd47d3c178c3773d68a37e",
+    "/private/tmp/factor-power-dispatch/libdispatch_residual.dylib": "386c630ffe9aa1e43ae9bcdbecf153594d4dcdc1804df66f39558d801c2c83fc",
+    "/private/tmp/factor-power-dispatch/stock_tifa/driver": "78e7958755ba15d2bc2dc73d0e8ae6cbbdeac4aa15aa1115e9bfcffc1de205ac",
+    "/private/tmp/factor-power-dispatch/stock_tifa/internal_siqs/profile": "7ad4d679ffdaab11111f41ad867df9b54a33fffd394a5865bbb134a4817b9c09",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/power-decomposition/libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556"
+  }
+}

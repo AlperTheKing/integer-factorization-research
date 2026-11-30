@@ -1,0 +1,9 @@
+arm	n	mean_setup_ms	mean_setup_plus_request_ms	peak_MiB	all_rotations_at_most_16_MiB	all_rotations_at_most_32_MiB	all_rotations_at_most_40_MiB
+stock	64	4.282304	34.809911	39.25	57	63	64
+retained	64	4.285546	34.717442	39.3281	57	63	64
+paired	64	4.287589	33.070362	39.2344	57	63	64
+combined	64	4.285532	33.05235	39.2656	57	63	64
+crossover	64	4.295602	33.018467	39.2969	57	63	64
+msiqs_leaf	64	4.288436	33.872933	15.25	64	64	64
+flint	64	0.193649	81.716457	25.1875	61	64	64
+pari	64	4.260443	105.359411	13.5312	64	64	64

@@ -1,0 +1,64 @@
+{
+  "fixture_sha256": "34280429ac4767298e6256553f8a5de6dcc3c3363e95f97cce2ed526b356045b",
+  "build_sha256": "d692f5cdb55919398f279dbb1c2adbc81f56edeb7601aafff62962214cde248e",
+  "checker_sha256": "41d77134bd24ba2be2cbea99b62ec43942c2f79485358cc4fa89d46689556938",
+  "synthetic": {
+    "plus": 1431,
+    "minus": 1410,
+    "fallback_unit": 1741,
+    "fallback_nonunit": 1006
+  },
+  "actual_requests": 12,
+  "cases": {
+    "k-192-0": {
+      "matched": 262,
+      "duplicate": 0,
+      "plus": 122,
+      "minus": 140,
+      "fallback": 0,
+      "nonunit": 0,
+      "stock": 0,
+      "restored": 0
+    },
+    "k-192-3": {
+      "matched": 946,
+      "duplicate": 0,
+      "plus": 455,
+      "minus": 491,
+      "fallback": 0,
+      "nonunit": 0,
+      "stock": 0,
+      "restored": 0
+    },
+    "k-192-5": {
+      "matched": 0,
+      "duplicate": 0,
+      "plus": 0,
+      "minus": 0,
+      "fallback": 0,
+      "nonunit": 0,
+      "stock": 0,
+      "restored": 0
+    },
+    "k-192-6": {
+      "matched": 160,
+      "duplicate": 1,
+      "plus": 85,
+      "minus": 74,
+      "fallback": 0,
+      "nonunit": 0,
+      "stock": 0,
+      "restored": 0
+    }
+  },
+  "total_events": {
+    "matched": 1368,
+    "duplicate": 1,
+    "plus": 662,
+    "minus": 705,
+    "fallback": 0,
+    "nonunit": 0,
+    "stock": 0,
+    "restored": 0
+  }
+}

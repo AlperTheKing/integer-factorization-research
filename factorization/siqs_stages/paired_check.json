@@ -1,0 +1,22 @@
+{
+  "arithmetic": {
+    "cases": 3933,
+    "visible_bytes": 157320,
+    "repeated_variable_pair": 437
+  },
+  "ordinary_inputs": 64,
+  "checked_and_production_vectors": 128,
+  "A4": 704,
+  "native": {
+    "pairs": 35444,
+    "used": 35430,
+    "discarded": 14,
+    "checked_bytes": 2314828076,
+    "stock_chunks": 24732,
+    "stock_short": 12366,
+    "eligible_contexts": 28
+  },
+  "binary": "c769fbce61f1477cc7d7f02327985d4df436b41c1f7e9e4111fe5b7823cdbba0",
+  "check": "4e4f6408618269e7975f8108a8d40e1d54703fdb23c90081f2d0fd1962dbd1c3",
+  "unaltered_stock": "78e7958755ba15d2bc2dc73d0e8ae6cbbdeac4aa15aa1115e9bfcffc1de205ac"
+}

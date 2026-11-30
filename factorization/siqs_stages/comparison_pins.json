@@ -1,0 +1,36 @@
+{
+  "arms": {
+    "carry": "/private/tmp/factor-power-dispatch/stock_tifa/carry/driver",
+    "oriented": "/private/tmp/factor-power-dispatch/stock_tifa/oriented/driver",
+    "paired": "/private/tmp/factor-power-dispatch/stock_tifa/paired/tifafull",
+    "retained": "/private/tmp/factor-power-dispatch/stock_tifa/retained/driver",
+    "stock": "/private/tmp/factor-power-dispatch/stock_tifa/driver"
+  },
+  "limit_ns": 6000000000,
+  "rotations": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/k_inputs.tsv.gz": "be3aed2e5bd27e1765d5a3f626bcd2cae70134de9b893e921449e75a06316d0f",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/l_inputs.tsv.gz": "67715c651f651cead58fa1a0b869e901ead5456c5acf7c4bae32b1955643cba9",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_check.py": "ee9064d56c0d4ea36d956b7b59891ca829fd7eba2263f486da24189afbc53f23",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/compare.py": "4227754aa89f539db564bb95603a114b16988153a6ad398334cd46a6b19d2ccd",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/compare_results.py": "84a254103fbe9cc1dee6fa20681d2da6f46db3497351f11ca7be683b913b85e8",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/comparison.md": "36c81c1adc1b954652b5a0a639c3eb3c6c3cdeaeab2afd098b216da2739c8f7c",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/controls.json": "9742f98c548c1605b112a820df85b7db9fb15c31d2115bc32717a366b8300999",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/fresh_inputs.tsv.gz": "85ea0a30168e86e422a7b807b8a309bd7b2368dfae1d922323d1c6d03cde9d14",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/population.json": "81ed7f0a83e70b34c775d13a077854fe5c73c5b084a9b1693fe822d7e4ed8a51",
+    "/private/tmp/factor-power-dispatch/libdispatch_residual.dylib": "386c630ffe9aa1e43ae9bcdbecf153594d4dcdc1804df66f39558d801c2c83fc",
+    "/private/tmp/factor-power-dispatch/stock_tifa/carry/driver": "49f1c50399c2bde6ff087016c908479c74059c67dbdf7f115de0e95ffb253441",
+    "/private/tmp/factor-power-dispatch/stock_tifa/driver": "78e7958755ba15d2bc2dc73d0e8ae6cbbdeac4aa15aa1115e9bfcffc1de205ac",
+    "/private/tmp/factor-power-dispatch/stock_tifa/oriented/driver": "e6b08eab414d782afd78860d1541e8999983b31a3330e6a3f7cbc628efad5332",
+    "/private/tmp/factor-power-dispatch/stock_tifa/paired/tifafull": "c769fbce61f1477cc7d7f02327985d4df436b41c1f7e9e4111fe5b7823cdbba0",
+    "/private/tmp/factor-power-dispatch/stock_tifa/retained/driver": "cddffb7a63ee70a9970aa7df3788ab53fb1c9969b5120b00e13f8958bd12bf83",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/power-decomposition/libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556"
+  }
+}
