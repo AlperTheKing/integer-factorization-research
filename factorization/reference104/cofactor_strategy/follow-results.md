@@ -1,0 +1,21 @@
+# General fallback recovers the earlier loss
+
+The new one-worker policy averaged **492.0 µs** on 192 fresh semiprimes. Retained TIFA alone averaged **498.8 µs**. The prespecified speed ratio was **1.0138×**, with a paired 95% interval of **0.9877–1.0428**. Retained TIFA was quicker on panel i (ratio 0.9780) and slower on panel j (1.0488). This experiment supports replacing the older balanced-sieve policy on this mixture. A repeatable advantage over retained TIFA remains unconfirmed. [Paired ratios](follow-ratios.tsv) · [Blind times](follow-summary.tsv)
+
+| Product width | Learned sequence before retained TIFA | New policy, µs | Retained TIFA, µs | Retained time / new time (95% interval) |
+|---|---|---:|---:|---:|
+| 96 | Williams p+1, parameter 2/7 | 202.4 | 205.0 | 1.013 (0.965–1.078) |
+| 112 | ECM16, ECM sigma 19, Williams p+1 parameter 6/5, ECM12b | 447.4 | 464.5 | 1.038 (0.954–1.137) |
+| 128 | Go directly to retained TIFA | 826.2 | 826.8 | 1.001 (0.997–1.004) |
+
+All three widths selected exactly the same sequence with the full palette and with only CADO probes. At 128 bits, the complete-factorization policy is also identical to the retained TIFA control. Training gave a 1.052× ceiling for any fixed sequence from this menu against the retained fallback's search-only cost on these 128-bit training rows. That ceiling concerns the additive cost model for this portfolio and training set. [Full fit and bound](follow-full-fit.tsv) · [CADO-only plan](follow-cado.plan) · [Full plan](follow-full.plan)
+
+The original full sequence plus balanced sieve took 751.4 µs on the same fresh inputs. Its time divided by the new policy’s time was 1.527 (1.392–1.669). This contrast includes both changing the fallback and retraining the prefixes for that fallback. The unmodified one-worker TIFA reference took 529.4 µs, a 1.076× ratio to the new policy (1.048–1.108). On this panel the CADO-only copy of the *identical new policy* had the lowest observed scalar mean, 491.4 µs. The existing two-worker width switch remained faster at 369.1 µs. These wall-time measurements compare latency on one input. [All complete arms and CPU times](follow-summary.tsv)
+
+The initial experiment also permits a direct coverage check of the cross stages. Among 384 training inputs, fixed cross12 found the 12 moduli found by twin plus 19 more. Their union was all 31 successes achieved by the five cross probes together. Each of those 31 was solved by at least one of the seven CADO probes. On the original blind 192, cross12 found all four twin successes plus 15 more. Across the two experiments, none of the fits that allowed CADO selected a cross stage. [Original training probes](study-training.tsv.gz) · [Original blind calls](study-blind-calls.tsv.gz) · [Original results](study-results.md)
+
+### Reproduction
+
+The follow-up added three isolated retained-fallback measurements on each of the original 384 training moduli (1,152 measured probes). The planner's reserved TSV stage name `sieve` refers to this **retained TIFA general fallback** in follow-up training files. The two sealed schedules then ran in a four-repeat confirmation with seven complete arms. All 5,376 complete results matched both independent PARI labels. The Rust service calls A4 v2 on both factors in every complete arm. The two new panels were disjoint from the first confirmation, training and warm-ups. Machine-wide idle time was not instrumented. The native reference probe costs and new terminal costs came from separate training runs, so the additive training fit allows run-to-run timing variation. The reported ratios use only the fresh, paired end-to-end measurements. [Protocol](follow-protocol.md) · [Frozen inputs and binaries](follow-freeze.json) · [Sealed training policies](follow-seal.json) · [General-fallback build](follow-build.json) · [Runtime checks](follow-check.json)
+
+In a fresh copy of the experiment directory with the initial study’s artifacts and pinned native dependencies available, run `python3 -B follow_study.py pin`, `python3 -B follow_study.py train`, `python3 -B follow_study.py blind`, then `python3 -B follow_analyze.py`. To reproduce just the estimates from the archived calls, run the last command. [Complete timing records](follow-blind-calls.tsv.gz)

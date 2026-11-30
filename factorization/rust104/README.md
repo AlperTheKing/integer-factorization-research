@@ -42,9 +42,30 @@ The Rust kernel uses scalar integer arithmetic and no crates outside the standar
 
 ## Run on one number
 
-From this directory, set a target directory outside the source tree. `split` accepts a decimal semiprime below 2¹⁰⁴ with two 64-bit prime factors. It prints the factors in ascending order. With an optional worker count (1–32) it applies that many threads to one input. It uses the same bounded MPQS entry point as the measurement and reports an error if that budget yields no divisor or the returned pieces do not meet the supported domain.
+The decimal `split` command accepts a semiprime below 2¹⁰⁴ with two prime factors that fit in 64 bits and prints them in ascending order. It runs the bounded MPQS on 1–32 workers, verifies the product and checks both factors with A4 v2 in prime-first mode at the 2⁻¹²⁸ target. A probable-prime verdict triggers a deterministic word-size primality test. A failed check or an exhausted search returns an error. The timing tables above use the original word-size validator. The newer resident comparison checks each factor through the A4 library. [Resident comparison](../reference104/cofactor_strategy/engine.md)
+
+For in-process A4 checks on macOS or Linux, build the pinned bridge and set `A4PAIR_LIB` when running Cargo. The build records the library's directory in the executable's runtime search path. Keep the library there when running the command. Set `PRIMALITY_CHECKOUT` to the pinned source checkout and `GMP_PREFIX` to your GMP installation. Run both examples from this Rust project directory. [Pinned A4 release](https://github.com/AlperTheKing/fast-primality/tree/c2f7a3f89502dad6950535a50326cb00618bf7d9/speedup/anchor4/v2) · [Bridge build and source hashes](../reference104/pairproof/a4_build.py)
 
 ```sh
+export A4_BUILD=/tmp/asal-a4pair
+python3 ../reference104/pairproof/a4_build.py "$PRIMALITY_CHECKOUT" "$GMP_PREFIX" "$A4_BUILD"
+case "$(uname -s)" in
+  Darwin) export A4PAIR_LIB="$A4_BUILD/liba4pair.dylib" ;;
+  Linux)  export A4PAIR_LIB="$A4_BUILD/liba4pair.so" ;;
+esac
+export CARGO_TARGET_DIR=/tmp/asal-rust104-native
+export RUSTFLAGS='-C target-cpu=generic -C no-vectorize-loops -C no-vectorize-slp'
+cargo build --release --locked --offline
+"$CARGO_TARGET_DIR/release/factor104" split 3215464890731209977989 6
+# 55686534509 57742233721
+```
+
+When `A4PAIR_LIB` is unset during the Cargo build, Rust uses only its standard library. The decimal command launches the released A4 executable once with both factors. At run time it reads `A4V2_BIN` or looks up `a4v2` on the command search path. This mode also reports an error when the executable is missing.
+
+```sh
+unset A4PAIR_LIB
+make -C "$PRIMALITY_CHECKOUT/speedup/anchor4/v2" GMP_PREFIX="$GMP_PREFIX" target/a4v2
+export A4V2_BIN="$PRIMALITY_CHECKOUT/speedup/anchor4/v2/target/a4v2"
 export CARGO_TARGET_DIR=/tmp/asal-rust104-release
 export RUSTFLAGS='-C target-cpu=generic -C no-vectorize-loops -C no-vectorize-slp'
 cargo build --release --locked --offline
@@ -54,7 +75,7 @@ cargo build --release --locked --offline
 
 ## Reproduce the measurements
 
-Run from this directory. Export `PARI_LIBRARY` pointing to the PARI shared library to regenerate the public labels. Its SHA-256 is `b7f09325ae236a5990d80906f5343e10dd2c4bc265c896a3528e1e6e1f9bbde1` for the generated TSV. The primary timing binary SHA-256 was `baeb9ce207817424338ab9b55331e85a8f7a8840a1ebb56783851ded24b52e7d`. The normal decimal command was added after clocks and calls the same frozen factoring kernels. It returned the certified pair on each of 264 ordinary command invocations covering all 132 inputs at one and six workers. The external C baseline runs as a separate experiment. [C anchor runner](external_control.rs) · [Reference QA, independent of external C](reference.md)
+Run from this directory. Export `PARI_LIBRARY` pointing to the PARI shared library to regenerate the public labels. Its SHA-256 is `b7f09325ae236a5990d80906f5343e10dd2c4bc265c896a3528e1e6e1f9bbde1` for the generated TSV. The primary timing binary SHA-256 was `baeb9ce207817424338ab9b55331e85a8f7a8840a1ebb56783851ded24b52e7d`. The normal decimal command was added after clocks and calls the same frozen factoring kernels. On macOS, all 528 ordinary command invocations returned the certified pair. Each A4 build mode handled all 132 inputs at both one and six workers. The external C baseline runs as a separate experiment. [C anchor runner](external_control.rs) · [Reference QA, independent of external C](reference.md)
 
 ```sh
 cargo test --release --locked --offline

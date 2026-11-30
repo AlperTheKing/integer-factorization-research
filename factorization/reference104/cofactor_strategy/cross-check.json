@@ -1,0 +1,59 @@
+{
+  "inputs": 4897,
+  "calls": 24485,
+  "exhaustive_to": 4096,
+  "counts": {
+    "solo65": {
+      "even": 2048,
+      "miss": 1956,
+      "denominator": 459,
+      "left_endpoint": 434
+    },
+    "twin": {
+      "even": 2048,
+      "miss": 1855,
+      "denominator": 554,
+      "left_endpoint": 434,
+      "right_endpoint": 6
+    },
+    "cross1": {
+      "even": 2048,
+      "saturated": 1635,
+      "denominator": 554,
+      "miss": 217,
+      "left_endpoint": 434,
+      "right_endpoint": 6,
+      "batch": 3
+    },
+    "cross4": {
+      "even": 2048,
+      "saturated": 1674,
+      "denominator": 554,
+      "left_endpoint": 434,
+      "miss": 164,
+      "right_endpoint": 6,
+      "replay": 7,
+      "batch": 10
+    },
+    "cross12": {
+      "even": 2048,
+      "saturated": 1768,
+      "denominator": 554,
+      "left_endpoint": 434,
+      "miss": 53,
+      "right_endpoint": 6,
+      "replay": 27,
+      "batch": 7
+    }
+  },
+  "first_cross_only_examples": {
+    "replay": [
+      3711437,
+      2027
+    ],
+    "batch": [
+      14906244668500710053,
+      6521
+    ]
+  }
+}

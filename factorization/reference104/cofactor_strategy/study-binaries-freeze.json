@@ -1,0 +1,36 @@
+{
+  "hashes": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/plan.py": "9bc93fd9e4be5c01bfe7f6ebae3ca2439d6b63363d58813cede646f82ca0c5e9",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/study-corpus-freeze.json": "2db83a950596e6c6f2e8a154d4565782de268b4dbda4910b5e8bbc1b7e6d3d0b",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/study-inputs.tsv": "505620522da27b551372ff0fdb8e86af8d51c5db3695bcc8afc27821ee4f5e86",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/study-protocol.md": "aa81452a925f0eaa0d76c8ac479e947ab57b836bd45d3fa93afda10cfd74810e",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/study_run.py": "7dd76a66fdcfb033f90e6695968048c94d92321c452f04450680b76ca952fda5",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/study_setup.py": "0535b30f104d0eb4477ed798f684d3e07edb22975f7735b613597b8029ed6d40",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/inputs.tsv": "b20d1585eb3f395465e1101d80ba96c1f1ffc70e5fd0096e16b451d8e2fbd1b6",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/study.py": "5bae7ed0cebea71847ccdbc3f508a65670f8eaa56c2203d10a2b9343d8b09b81",
+    "/opt/homebrew/opt/gmp/lib/libgmp.10.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "/opt/homebrew/opt/libmpc/lib/libmpc.3.dylib": "1b3e3332ab858acc651ef52757cc37b6054a766e62bac7d0482545d5c3439ff0",
+    "/opt/homebrew/opt/mpfr/lib/libmpfr.6.dylib": "783c63a1eabe253aed197c1fa3ad5352ca0ac9796d0bc0950d7e296d1645a321",
+    "/private/tmp/asal-flint-dev/prefix/lib/libflint.25.0.dylib": "c80de11f3383c1d5cbe9fa9b1cc82a9c475e7bbfde5dfb7bf68f92a9f8781d7f",
+    "/private/tmp/cofactor-cross-01/libcross.dylib": "4c2c604891c5c36637d5fbc51bd34146d67b3a1929fc7adeefed5431dafab983",
+    "/private/tmp/cofactor-engine-01/engine-build.json": "be6a7e16174fa30ce2276e60d8309342ebffe3efb5e10302759cd89024b4c7f6",
+    "/private/tmp/cofactor-engine-01/runner": "cfb001b6e4eb15f3146b3318bdf7febb687be7af8781d5f0d522dc9fa0bd27fe",
+    "/private/tmp/cofactor-facul-01/libfaculbench.dylib": "5272526f4b1b40ad9052a77d8c1a2fdac65dff61b03882ebb5853d938181c564",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/parallel-ref-01/msiqs.dylib": "8a12c74709144b29e7cfd57b800109b0ce18684d743dad2d5c009ccbcc464bc5",
+    "/private/tmp/parallel-ref-01/retained.dylib": "4649d99da510f545db0c2907700d7557b997f435ca17b491b19d95c15dc0426b",
+    "/private/tmp/parallel-ref-01/stock.dylib": "4298d6e57a5a82fbcdaacab9468f6bdd0a480c684d033cca29286af65439a89c",
+    "/private/tmp/shape-race-build-01/libracenative.dylib": "a4a7b515676940febfdb4f09165de9e0c4487e0421b39c72b7b9a30c854bd8f4",
+    "/private/tmp/tifa104-tune-study/trained/grid/siqs.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013"
+  },
+  "machine": [
+    "Darwin",
+    "Alper-MacBook-Pro.local",
+    "27.2.0",
+    "Darwin Kernel Version 27.2.0: Wed Oct 28 21:51:24 PDT 2026; root:xnu-13432.41.4~62/RELEASE_ARM64_T6050",
+    "arm64"
+  ],
+  "reference_states": "same grid for all at 96, empty tuning directory at larger widths",
+  "stage_horizon": 4,
+  "validation": "Both reported factors checked against PARI labels; complete modes additionally call A4 v2 on both in the clock"
+}

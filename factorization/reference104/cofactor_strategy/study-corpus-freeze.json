@@ -1,0 +1,124 @@
+{
+  "arms": {
+    "cado": [
+      "cado"
+    ],
+    "cado_plan": [
+      "sequence",
+      "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/study-cado.plan"
+    ],
+    "cross12": [
+      "single",
+      "cross12"
+    ],
+    "cross_plan": [
+      "sequence",
+      "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/study-cross.plan"
+    ],
+    "flint1": [
+      "flint1"
+    ],
+    "full_plan": [
+      "sequence",
+      "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/study-full.plan"
+    ],
+    "full_race": [
+      "parallel",
+      "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/study-full.plan"
+    ],
+    "msiqs1": [
+      "msiqs1"
+    ],
+    "parifactor1": [
+      "parifactor1"
+    ],
+    "race": [
+      "race"
+    ],
+    "retained1": [
+      "retained1"
+    ],
+    "retained2": [
+      "retained2"
+    ],
+    "sieve": [
+      "sieve"
+    ],
+    "sieve2": [
+      "sieve2"
+    ],
+    "stock1": [
+      "stock1"
+    ],
+    "stock2": [
+      "stock2"
+    ],
+    "switch": [
+      "switch"
+    ],
+    "twin": [
+      "single",
+      "twin"
+    ]
+  },
+  "blind_repeats": 4,
+  "count": 192,
+  "hashes": {
+    "/Users/alper/Projects/AsalCheck/factorization/lp104/inputs.py": "d247371ba7ceab8eccf8e04849129d42ac53c21b8719a3de1c2be45bae109002",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/study-inputs.tsv": "505620522da27b551372ff0fdb8e86af8d51c5db3695bcc8afc27821ee4f5e86",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/study-protocol.md": "aa81452a925f0eaa0d76c8ac479e947ab57b836bd45d3fa93afda10cfd74810e",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/study_setup.py": "0535b30f104d0eb4477ed798f684d3e07edb22975f7735b613597b8029ed6d40",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/inputs.tsv": "b20d1585eb3f395465e1101d80ba96c1f1ffc70e5fd0096e16b451d8e2fbd1b6",
+    "/private/tmp/asal-cm-build/pari/lib/libpari.dylib": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002"
+  },
+  "horizon": 4,
+  "per_stratum": 8,
+  "seeds": {
+    "g": 914513,
+    "h": 914527
+  },
+  "shapes": [
+    "p20",
+    "p26",
+    "p32",
+    "balanced"
+  ],
+  "stages": {
+    "cado": [
+      "p1",
+      "pplus27",
+      "pplus65",
+      "ecm12a",
+      "ecm12b",
+      "ecm16",
+      "ecmsigma"
+    ],
+    "cross": [
+      "cross1",
+      "cross4",
+      "cross12",
+      "twin",
+      "solo65"
+    ],
+    "full": [
+      "p1",
+      "pplus27",
+      "pplus65",
+      "ecm12a",
+      "ecm12b",
+      "ecm16",
+      "ecmsigma",
+      "cross1",
+      "cross4",
+      "cross12",
+      "twin",
+      "solo65"
+    ]
+  },
+  "training_repeats": 3,
+  "widths": [
+    96,
+    112,
+    128
+  ]
+}

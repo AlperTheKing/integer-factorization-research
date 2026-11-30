@@ -1,0 +1,160 @@
+{
+  "runner_sha256": "e04eb095394b39d3de38a76ac62f28a7d6852fedfdd634c10308ffe1b77aaa44",
+  "a4_sha256": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "a4_bridge_sha256": "cd7d81a16441ccf4a39ee1fdc58dedcf5a28ea64ffd74c5f15435bab31548eb8",
+  "cases": {
+    "probe_general": {
+      "status": 0,
+      "winner_hit": [
+        [
+          "general",
+          "1"
+        ],
+        [
+          "general",
+          "1"
+        ]
+      ],
+      "a4_calls": []
+    },
+    "probe_retained": {
+      "status": 0,
+      "winner_hit": [
+        [
+          "retained",
+          "1"
+        ],
+        [
+          "retained",
+          "1"
+        ]
+      ],
+      "a4_calls": []
+    },
+    "empty": {
+      "status": 0,
+      "winner_hit": [
+        [
+          "retained1",
+          "0"
+        ],
+        [
+          "retained1",
+          "0"
+        ]
+      ],
+      "a4_calls": [
+        [
+          "b1517ec2d5fb",
+          2
+        ],
+        [
+          "dba12fae52d1",
+          2
+        ],
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ]
+    },
+    "direct": {
+      "status": 0,
+      "winner_hit": [
+        [
+          "retained1",
+          "0"
+        ],
+        [
+          "retained1",
+          "0"
+        ]
+      ],
+      "a4_calls": [
+        [
+          "b1517ec2d5fb",
+          2
+        ],
+        [
+          "dba12fae52d1",
+          2
+        ],
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ]
+    },
+    "real_miss_fallback": {
+      "status": 0,
+      "winner_hit": [
+        [
+          "retained1",
+          "0"
+        ]
+      ],
+      "a4_calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ]
+    },
+    "real_prefix": {
+      "status": 0,
+      "winner_hit": [
+        [
+          "ecm12a",
+          "1"
+        ]
+      ],
+      "a4_calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ]
+    },
+    "prefix_error": {
+      "status": -6,
+      "winner_hit": [],
+      "a4_calls": []
+    },
+    "a4_error": {
+      "status": -6,
+      "winner_hit": [],
+      "a4_calls": [
+        [
+          "d1b9d",
+          -1
+        ]
+      ]
+    },
+    "native_error_probe": {
+      "status": -6,
+      "winner_hit": [],
+      "a4_calls": []
+    },
+    "native_error_fallback": {
+      "status": -6,
+      "winner_hit": [],
+      "a4_calls": []
+    }
+  }
+}

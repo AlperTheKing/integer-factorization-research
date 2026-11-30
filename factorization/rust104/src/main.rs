@@ -1,5 +1,6 @@
 //! Complete scalar services for public semiprimes below 2^104 with word-size factors.
-#![forbid(unsafe_code)]
+#![cfg_attr(not(a4pair_native), forbid(unsafe_code))]
+#![cfg_attr(a4pair_native, deny(unsafe_code))]
 mod cli;
 mod curve;
 mod reference;

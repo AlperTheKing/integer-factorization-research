@@ -4,6 +4,7 @@ import hashlib
 import json
 import shutil
 import subprocess
+import sys
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -25,7 +26,15 @@ def main():
     for name in ("primality", "gmp", "out"):
         parser.add_argument(name, type=lambda s: Path(s).resolve())
     args = parser.parse_args()
-    args.out.mkdir(exist_ok=True)
+    if sys.platform == "darwin":
+        library = "liba4pair.dylib"
+        shared = ["-dynamiclib", "-Wl,-install_name,@rpath/" + library]
+    elif sys.platform.startswith("linux"):
+        library = "liba4pair.so"
+        shared = ["-D_GNU_SOURCE", "-fPIC", "-shared", "-Wl,-soname," + library]
+    else:
+        parser.error("this shared-library build supports macOS and Linux")
+    args.out.mkdir(exist_ok=True, parents=True)
     for rel, sha in PINS.items():
         src = args.primality / rel
         assert digest(src) == sha, src
@@ -41,9 +50,9 @@ def main():
         assert body.count(before) == 1
         body = body.replace(before, after)
     embedded.write_text(body)
-    output = args.out / "liba4pair.dylib"
+    output = args.out / library
     command = ["clang", "-O3", "-std=c11", "-fno-vectorize", "-fno-slp-vectorize",
-               "-fvisibility=hidden", "-dynamiclib", "-Wl,-install_name,@rpath/liba4pair.dylib",
+               "-fvisibility=hidden", *shared,
                "-I" + str(args.out / V2), "-I" + str(args.gmp / "include"),
                str(HERE / "a4_bridge.c"), "-L" + str(args.gmp / "lib"), "-lgmp", "-lm",
                "-o", str(output)]

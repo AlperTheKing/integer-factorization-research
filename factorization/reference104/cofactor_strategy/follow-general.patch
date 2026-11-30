@@ -1,0 +1,53 @@
+--- engine.rs
++++ follow_engine.rs
+@@ -370,16 +370,18 @@
+ }
+ 
+ fn main() {
+-    const HELP: &str = "runner MODE [STAGE|FILE]\nModes: probe STAGE, single STAGE, sequence FILE, parallel FILE, cado, sieve, sieve2, stock1, stock2, retained1, retained2, msiqs1, flint1, parifactor1, race, switch.\nStages: p1, pplus27, pplus65, ecm12a, ecm12b, ecm16, ecmsigma, default, tifa_ec, cross1, cross4, cross12, twin, solo65, sieve.\nstdin: hexadecimal odd distinct semiprimes, 72 to 128 bits, one per line. stdout: mode n p q wall_ns cpu_ns winner hit; integers n,p,q in hex. probe returns zero factors on miss.\nFILE: one row per bit width: width [stages ...].";
++    const HELP: &str = "runner MODE [STAGE|FILE]\nModes: probe STAGE, single STAGE, sequence FILE, sequence-general FILE, parallel FILE, cado, sieve, sieve2, stock1, stock2, retained1, retained2, msiqs1, flint1, parifactor1, race, switch.\nStages: p1, pplus27, pplus65, ecm12a, ecm12b, ecm16, ecmsigma, default, tifa_ec, cross1, cross4, cross12, twin, solo65, sieve.\nstdin: hexadecimal odd distinct semiprimes, 72 to 128 bits, one per line. stdout: mode n p q wall_ns cpu_ns winner hit; integers n,p,q in hex. probe returns zero factors on miss. probe general (alias retained) calls the retained single-worker general solver.\nFILE: one row per bit width: width [stages ...].";
+     let args: Vec<_> = std::env::args().skip(1).collect();
+     if args.is_empty() || args == ["--help"] {
+         println!("{HELP}");
+         return;
+     }
+     let mode = args[0].as_str();
++    let probe_retained = mode == "probe" && matches!(args.get(1).map(String::as_str), Some("retained" | "general"));
+     let plan = match (mode, args.len()) {
++        ("probe", 2) if probe_retained => Schedule::All(vec![]),
+         ("probe" | "single", 2) => Schedule::All(vec![Stage::new(&args[1])]),
+-        ("sequence" | "parallel", 2) => Schedule::load(&args[1]),
++        ("sequence" | "sequence-general" | "parallel", 2) => Schedule::load(&args[1]),
+         ("cado", 1) => Schedule::All(vec![Stage::new("default")]),
+         ("race" | "switch", 1) => Schedule::All(vec![Stage::new("tifa_ec")]),
+         ("sieve" | "sieve2", 1) => Schedule::All(vec![]),
+@@ -392,7 +394,12 @@
+         unsafe { solver_init(6, c"".as_ptr(), path.as_ptr()) };
+     }
+     let provider = control(mode);
+-    if let Some((engine, _)) = provider {
++    let preload = if mode == "sequence-general" || probe_retained {
++        Some(1)
++    } else {
++        provider.map(|(engine, _)| engine)
++    };
++    if let Some(engine) = preload {
+         let dir = setting("PAIRPROOF_REFERENCES", "/private/tmp/parallel-ref-01");
+         unsafe { solver_prepare(engine, dir.as_ptr()) };
+     }
+@@ -421,12 +428,14 @@
+         let input = Arc::new(Input::read(hex));
+         let stages = plan.stages(input.n);
+         let (pair, winner, hit) = match mode {
++            "probe" if probe_retained => (Some(reference(&input, 1, 1)), args[1].as_str(), true),
+             "probe" => match first_hit(&input, stages) {
+                 Some((p, i)) => (Some(p), stages[i].label.as_str(), true),
+                 None => (None, "miss", false),
+             },
+-            "single" | "sequence" | "cado" => match first_hit(&input, stages) {
++            "single" | "sequence" | "sequence-general" | "cado" => match first_hit(&input, stages) {
+                 Some((p, i)) => (Some(p), stages[i].label.as_str(), true),
++                None if mode == "sequence-general" => (Some(reference(&input, 1, 1)), "retained1", false),
+                 None => fallback(&input, 1),
+             },
+             "sieve" => fallback(&input, 1),

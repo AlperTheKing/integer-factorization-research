@@ -1,0 +1,10 @@
+rep	bits	slot	stage	resident_peak_bytes
+0	96	0	general	5636096
+0	112	0	general	5636096
+0	128	0	general	6078464
+1	96	0	general	5603328
+1	112	0	general	5668864
+1	128	0	general	6012928
+2	96	0	general	5603328
+2	112	0	general	5619712
+2	128	0	general	6012928
