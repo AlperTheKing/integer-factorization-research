@@ -1,0 +1,27 @@
+{
+  "cut": 156,
+  "widths": [
+    128,
+    144,
+    152,
+    160,
+    168,
+    176,
+    184,
+    192
+  ],
+  "seeds": [
+    815209,
+    815221
+  ],
+  "rounds": 4,
+  "config": "efb04f7bb03221183764df65df59421afaf58cba13c97924909603110b238228",
+  "exe": "5142064e2586d5cae0e6a8458592c3f99ce00799e9c502f683da18bc71c58c11",
+  "source": "1a268001d9c22fd25063349d4eedec6f7579cb4d49ce082db9f5d5d7a093a789",
+  "first": "406e6edc7dfb522afdfb9200ca1d81549e4849e08c99f5d843f7be21431aa45a",
+  "direct": "M: mainline; R: frozen selector; four rounds, within-input order balanced twice each",
+  "libs": {
+    "sieve": "2c900cfd69a4c5b14a20793e9b20baf952c9ea5d36920fbbd1943f49eacf00b5",
+    "mainline": "d727509ab9649d4edeba8fab704be36f425378f86895c01a181f0352577ca4f4"
+  }
+}

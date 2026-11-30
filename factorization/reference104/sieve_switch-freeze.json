@@ -1,0 +1,26 @@
+{
+  "binaries": {
+    "runner": "d9c4ce725a6d7a2353f27b155cdf006b23e2c4577799025a9275c04512917fd5",
+    "general.dylib": "9de2a3479ed98d45e1b1a98ea6a81b8d4e3d9997d9236491d25b76a7093d914e",
+    "sieve.dylib": "2c900cfd69a4c5b14a20793e9b20baf952c9ea5d36920fbbd1943f49eacf00b5",
+    "mainline.dylib": "d727509ab9649d4edeba8fab704be36f425378f86895c01a181f0352577ca4f4"
+  },
+  "study": "54fff875e10aa269f36caf501183a12b7be2a10f1e524cc0172636e7e50a8658",
+  "training": "95c6bcbd2e25c2dd4a8474be7ba53a8b0ce1008199ad5f09eb9bc098ff9ece93",
+  "widths": [
+    128,
+    144,
+    152,
+    160,
+    168,
+    176,
+    184,
+    192
+  ],
+  "seeds": [
+    750827,
+    750833
+  ],
+  "holdout_reps": 4,
+  "policy": "one switch between unconditional no-prepass TIFA and mainline msiqs, minimize mean relative time across training widths, using only N bit length on calls"
+}

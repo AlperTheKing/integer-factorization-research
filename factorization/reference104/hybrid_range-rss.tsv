@@ -1,0 +1,16 @@
+rep	engine	peak_process_bytes	inputs	fallbacks
+0	stock	28246016	10	0
+0	combined	26918912	10	0
+0	mainline	11665408	10	0
+0	embedded	11485184	10	0
+0	hybrid	13467648	10	0
+1	stock	28131328	10	0
+1	combined	26836992	10	0
+1	mainline	11730944	10	0
+1	embedded	11452416	10	0
+1	hybrid	13565952	10	0
+2	stock	28295168	10	0
+2	combined	26591232	10	0
+2	mainline	11747328	10	0
+2	embedded	11501568	10	0
+2	hybrid	13533184	10	0

@@ -1,0 +1,50 @@
+{
+  "seeds": {
+    "train": 669701,
+    "holdout": 669713,
+    "warm": 669743
+  },
+  "widths": [
+    96,
+    112,
+    128
+  ],
+  "shapes": [
+    "p20",
+    "p26",
+    "p32",
+    "balanced"
+  ],
+  "engines": [
+    "stock",
+    "combined",
+    "mainline",
+    "curve",
+    "unbalanced",
+    "flint",
+    "pari"
+  ],
+  "build": {
+    "binaries": {
+      "stock": "b1543618fc1e41d63e96c8481f161a10eeafbc7f4c06b9c30b2ad3413019ef12",
+      "combined": "7a36977a17e9152e8bb9e92510f16c312a0892b655e98cf6f3cf6089493c399b",
+      "mainline": "7d5b0908ddd127776ef0999f7d585146a94b0d3d7e2814b9bdcd6c3a584c0a8f",
+      "curve": "3e6f4f445fa40f4a2f0ec3fd98b17e7dff01f2c22a2e1f9674ea25938813c9f8",
+      "unbalanced": "88f8c102a024c1a8c2cf3dc39f43598917c5bb71c54dab3b3367ece7f2133ce2",
+      "flint": "d39cfc7e73ee7553cd97cc981e29d726a9a5a5d1d431669f85b9050e4c905390",
+      "pari": "f1cdc62d80ef873fe86a1af61b3020dd0497576729dc580365e3ee36111ee79f",
+      "runner": "ff96065df00f80cf509af0ef83b1e4b02d38dc186f92ab75b91de57fb66c8337"
+    },
+    "curve_archive": "8b513dcdbeb8db599e3779a6df5285defaad345d3913ddd6920616899c007e9a",
+    "combined_archive": "b8a4d5f525b2ed5aaaaf38cc2f5a2f0349f34558d52c78e84048cf53d1e58d1c",
+    "build": "eebd270279e616e060ba57e3ed93d9297f4859b7316d0d69882ad441ef6a75df",
+    "adapter": "b09780a297b8fc5c5b808b5609c3bfde301e79501478edcd6d27159094b59faa",
+    "common_driver": "cb1e5b29cb3d830def9086d4081c6dbf78c495ceef3da3dcf703600ed12cb1fb",
+    "common_adapter": "74a6573c951d17c9c5b11fb051970497deb35ec4a192b553bb0813a29c77a5a6",
+    "common_router": "af0a6885de49f5c078abdf5c45f8381d1c3704f4e1b931d1414d16c3eafb6f2c"
+  },
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "source": "32252fe827316f8d5136f4230a53dfffa90a40ebc48437b56666be40588d1fc2",
+  "design": "8 products per cell per panel, two disjoint panels; true shape hidden; seven Latin rotations train, eight holdout; fixed select minimum mean by only total width with four shapes weighted equally",
+  "clocks": "full mpz pair, FLINT proven prime checks and product; incomplete work charged to FLINT fallback; each invocation warms a separate certified product"
+}

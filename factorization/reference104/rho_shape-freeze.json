@@ -1,0 +1,13 @@
+{
+  "rho_shape-protocol.json": "53081e3a54d0c34e7c97a42772f7b7db16b35cde810063c16f67e30f26c88d0b",
+  "rho_shape-confirmation.json": "975753a043ef4673952f7a2035518f7f4419e902d3b115886f6c79e99efed106",
+  "rho_shape.rs": "93923958959b34f9d6dbf3427f44fe92a85f0ac761f296c248278f7cde2fceee",
+  "rho_shape_build.py": "7d105bd8cbdc2eb5b843ab3ab402f35311172fe04a9b95089c71d8a75b3eab00",
+  "rho_shape_check.py": "86b168d58bc098cf2515dbdf3784c58b234883cddf83fff363cf416d38a376b4",
+  "rho_shape_study.py": "99448c50d221bc31b1d0c6fbb3498ff8893281c6c9a558c6d0b843975dc04400",
+  "build.json": "f780c653373dbc69361bd6db8105a832c2ac7d3604262218043fab7162a885ae",
+  "siqs.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "hybrid_shape-inputs.tsv": "2ea6b58d7d9e9bdfd28da456a50fdd5d959a776c6c842563dbf82b8370a8e617",
+  "hybrid_shape-policy.cfg": "45c4b15c6249a598cd582387220db199f359a3f1458529704502cd38e5a79ce0",
+  "shape_budget-inputs.tsv": "5472cd86d07b76f2152377263a923744ba49d26213c8fe6510636ef32d05cde9"
+}

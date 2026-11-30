@@ -1,0 +1,61 @@
+{
+  "fixed": [
+    "combined",
+    "budget30",
+    "budget45",
+    "budget67",
+    "unbalanced"
+  ],
+  "log_spacing": {
+    "combined": "0.2",
+    "budget30": "0.299069756244244",
+    "budget45": "0.447213595499958",
+    "budget67": "0.668740304976422",
+    "unbalanced": "1"
+  },
+  "train_manifest": "2ea6b58d7d9e9bdfd28da456a50fdd5d959a776c6c842563dbf82b8370a8e617",
+  "confirmations": {
+    "confirm_a": 670903,
+    "confirm_b": 670913,
+    "warm": 670927
+  },
+  "build": {
+    "arms": [
+      "stock",
+      "combined",
+      "budget30",
+      "budget45",
+      "budget67",
+      "unbalanced",
+      "curve"
+    ],
+    "budgets": {
+      "combined": "0.2",
+      "budget30": "0.299069756244244",
+      "budget45": "0.447213595499958",
+      "budget67": "0.668740304976422",
+      "unbalanced": "1"
+    },
+    "binaries": {
+      "stock": "b1543618fc1e41d63e96c8481f161a10eeafbc7f4c06b9c30b2ad3413019ef12",
+      "combined": "7a36977a17e9152e8bb9e92510f16c312a0892b655e98cf6f3cf6089493c399b",
+      "budget30": "af2815d037938f88d1b070eff26275aea40995340def890fbf99fece7024f0fe",
+      "budget45": "984674d2da0db98408291f471f23adba30f318cea099ff50891f32d95c566075",
+      "budget67": "77475636ff59e3fc20bc1068b0f53deab5f0362915f25306029fca3aec2dc04e",
+      "unbalanced": "88f8c102a024c1a8c2cf3dc39f43598917c5bb71c54dab3b3367ece7f2133ce2",
+      "curve": "3e6f4f445fa40f4a2f0ec3fd98b17e7dff01f2c22a2e1f9674ea25938813c9f8"
+    },
+    "runner": "235e79ce0b854adb9f1d1f748c84399227d9b1698d84fde806f5fcc82531d144",
+    "fixed_source": "41785da1bec66c873dfae0e2339ae059f95b0440a588fa2a82f95e8b2ffca390",
+    "archive": "b8a4d5f525b2ed5aaaaf38cc2f5a2f0349f34558d52c78e84048cf53d1e58d1c",
+    "adapter": "74a6573c951d17c9c5b11fb051970497deb35ec4a192b553bb0813a29c77a5a6",
+    "driver": "4f96d29ae4ffde79784382e4fcbd09ffed1c19e25161f4abf94240f4d9a07fa6",
+    "build": "34b757116b5606564872d4be4aeb0a4110ad727a7894b1345246ea297fe76ea8"
+  },
+  "study": "5407e5d93fbaecddd4914b6bedadd9b21e3c5d2e065f772b88fab112e8d8f181",
+  "harness": "32252fe827316f8d5136f4230a53dfffa90a40ebc48437b56666be40588d1fc2",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "criterion": "smallest mean of all four equally weighted shapes at each width among five fixed budgets on original development panel alone",
+  "primary": "direct width-only service / combined general full call on both independent confirmation panels; all-width, all-four-shape mean; 8 per cell per panel",
+  "secondary": "per width and per shape, unchanged stock and one ECM curve controls; intervals are input-paired and stratified"
+}

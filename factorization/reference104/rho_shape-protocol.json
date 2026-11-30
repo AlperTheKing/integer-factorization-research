@@ -1,0 +1,8 @@
+{
+  "control": "Retained TIFA 0.5.2 general hint; prior N-only hybrid uses the retained general service at 96 and 112 bits, and one Edwards curve followed by the same retained service at 128 bits.",
+  "inputs": "Use only training rows at seed 669701 of hybrid_shape-inputs.tsv to fit. Shared independent confirmation panels 670903 and 670913 of shape_budget-inputs.tsv with seed 670927 warmup. 8 certified products per 3 widths and 4 hidden shapes per panel.",
+  "candidate": "A scalar Brent walk f(x)=x^2+1, x0=2, one fixed anchor for each consecutive block of 1,2,4,... transitions. Charge every transition, group at most 64 differences per gcd with per-difference recovery on saturation. On a miss execute the retained general TIFA service. Compare fixed transition budgets 511,2047,8191 and bypass.",
+  "selection": "For each total bit width select minimum mean per-input median completion time on training only among bypass and the three fixed budgets, with the 4 shapes equally weighted. Break ties toward minimum budget. Freeze before viewing confirmation times.",
+  "confirmation": "Two independent panels; preserve all complete output checks, repay selection and completion clocks at ordinary entry. First comparison is selected vs retained and prior width-only hybrid, stratified by width and shape. Inspect individual budgets on held-out inputs descriptively. No tuning on confirmation outcomes.",
+  "repetitions": "Counterbalanced rotating arm order, 6 rotations in training, 6 in each confirmation, seeded permutation within width, separate excluded warmup item at every subprocess entry. Primary pooled uncertainty resamples matched inputs separately within every width/shape."
+}

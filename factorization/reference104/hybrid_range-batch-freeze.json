@@ -1,0 +1,36 @@
+{
+  "arms": [
+    "combined",
+    "mainline",
+    "embedded",
+    "hybrid"
+  ],
+  "rounds": 8,
+  "panel": "id 0 of each seed and width",
+  "counts": [
+    1,
+    6
+  ],
+  "load": "longest predicted jobs first to least-loaded shard, common training lookup for all engines, rotate order inside ties",
+  "cost_us": {
+    "112": 1026.5960000000005,
+    "128": 2622.935000000001,
+    "144": 8019.6719206412445,
+    "152": 13473.15863908159,
+    "160": 22635.090999999982,
+    "168": 39992.43862526889,
+    "176": 70659.98308537409,
+    "180": 93922.86900000005,
+    "184": 122931.91350233927,
+    "192": 210596.53661964115
+  },
+  "source": "7abc834ac683278ca816db30811c234b6b761efb2db9ba7757a4bd3e6189b3d1",
+  "policy": "c0938600ca69501dbd0d10a476e2aa39b1f20b88cdf559fad9edbff762e5319f",
+  "binaries": {
+    "stock": "0f77054329d2c27f67650ba9ecb8c97b5dee64c3c0ffe7879ef8bd013a7059df",
+    "combined": "9de2a3479ed98d45e1b1a98ea6a81b8d4e3d9997d9236491d25b76a7093d914e",
+    "mainline": "d727509ab9649d4edeba8fab704be36f425378f86895c01a181f0352577ca4f4",
+    "embedded": "6fd1738629e54bec8b9bf866b11ca728b552583c698fbaf8db774255e61a63bc"
+  },
+  "runner": "ac6d5e29214f9e758eaedbf0742c78d8c95090fcb0308dd9706982fc7291d9e8"
+}

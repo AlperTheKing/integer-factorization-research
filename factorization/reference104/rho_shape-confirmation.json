@@ -1,0 +1,6 @@
+{
+  "amendment": "One input of panel A (670903, width 96, p20, index 0) was used in a CLI integration smoke test before fitting. Exclude panel A in full. Use original unseen panel B=670913 and new unseen panel C=671379 on the identical generator, weights and cell sizes. No confirmation outcome in B or C was consulted to choose any parameter.",
+  "warm": 670927,
+  "prior": "hybrid_shape-policy.cfg from the previous seven-way training comparison",
+  "extra_control": "Compare with the separately trained continuous-ECM-budget policy in addition to the frozen prior and retained direct engine if its configuration is available. Run all seven confirmation arms in seven cyclic orders when this control is present so every arm occupies every slot."
+}

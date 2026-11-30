@@ -1,0 +1,58 @@
+{
+  "engines": [
+    "stock",
+    "combined",
+    "mainline",
+    "embedded"
+  ],
+  "train": [
+    112,
+    120,
+    128,
+    140,
+    160,
+    180,
+    200
+  ],
+  "test": [
+    112,
+    128,
+    144,
+    152,
+    160,
+    168,
+    176,
+    180,
+    184,
+    192
+  ],
+  "seeds": [
+    550177,
+    550189,
+    550193
+  ],
+  "per_width": 12,
+  "train_per_width": 8,
+  "training_rounds": 2,
+  "holdout_rounds": 4,
+  "policy": "single switch, midpoint between neighboring sampled training widths; minimize equal-width mean slowdown against best training arm; prefer constant on exact ties",
+  "interface": "same GMP N only, exact FLINT primality and product verification, FLINT recovery inside clock, general TIFA, one thread, built-in SIQS settings, empty tuning dir",
+  "bins": {
+    "runner": "ac6d5e29214f9e758eaedbf0742c78d8c95090fcb0308dd9706982fc7291d9e8",
+    "stock.dylib": "0f77054329d2c27f67650ba9ecb8c97b5dee64c3c0ffe7879ef8bd013a7059df",
+    "combined.dylib": "9de2a3479ed98d45e1b1a98ea6a81b8d4e3d9997d9236491d25b76a7093d914e",
+    "mainline.dylib": "d727509ab9649d4edeba8fab704be36f425378f86895c01a181f0352577ca4f4",
+    "embedded.dylib": "6fd1738629e54bec8b9bf866b11ca728b552583c698fbaf8db774255e61a63bc"
+  },
+  "sources": {
+    "hybrid_range.rs": "7446ef603a9c4a730d8cc6cdec0213cb6f387a47eb38ec526acd54e0117bebff",
+    "hybrid_range_service.c": "cb1e5b29cb3d830def9086d4081c6dbf78c495ceef3da3dcf703600ed12cb1fb",
+    "hybrid_range_adapter.c": "74a6573c951d17c9c5b11fb051970497deb35ec4a192b553bb0813a29c77a5a6",
+    "hybrid_range_build.py": "245e3688361b6956b0214c23f7cf52cb8d9686b4d7f418fda936450911d9c6a7",
+    "hybrid_range_study.py": "d3428841915109ea2164af00236429ea4f15745a2326f36e4f923c249a71d733"
+  },
+  "stock_combined_archives": [
+    "8f021c9d91c8d80e8f86dbde6031d258242f500bb1a386be13afefaf30195f34",
+    "b8a4d5f525b2ed5aaaaf38cc2f5a2f0349f34558d52c78e84048cf53d1e58d1c"
+  ]
+}
