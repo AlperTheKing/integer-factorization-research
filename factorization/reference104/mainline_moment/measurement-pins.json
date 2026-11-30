@@ -1,0 +1,20 @@
+{
+  "/Users/alper/Projects/AsalCheck/factorization/reference104/mainline_moment/benchmark.py": "08a3e7600660c942fb6dcaa68bf1cfaef91fa96b6b8268d7d926c04b93767a3c",
+  "/Users/alper/Projects/AsalCheck/factorization/reference104/mainline_moment/inputs.tsv": "f81f2e67ad4848fe9485ec3d8b83f367c7c7741727c45e2309810353c0b88123",
+  "/Users/alper/Projects/AsalCheck/factorization/reference104/mainline_moment/protocol.md": "ae22ef1db0da2af5d26c0629ec8937b1d0d08b03f67a119b1c88ebaca6ab668c",
+  "/Users/alper/Projects/AsalCheck/factorization/reference104/wider_sign/study.py": "6fe5bfde398c8f26b6e6f59bf8099ac59d08ee5534490bbfe42e1d2d80a4ffd9",
+  "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "/private/tmp/parallel-ref-01/msiqs.dylib": "8a12c74709144b29e7cfd57b800109b0ce18684d743dad2d5c009ccbcc464bc5",
+  "/private/tmp/qs-mainline-moment/log/retained.dylib": "2aec7a12a5c38e496d98aba94d4317b972a49a4a2fbbe44326e9974c5fef0977",
+  "/private/tmp/qs-mainline-moment/native-build.json": "f63362482234cfefcb98a245a7bca296e50a01e8c987d4b5785796aa3ac49bc9",
+  "/private/tmp/qs-mainline-moment/positive/retained.dylib": "09cac6aa0ed3d8900819c331a981521a2cf6cc3dbfb075565260b62b58cadf79",
+  "/private/tmp/qs-mainline-moment/quarter/retained.dylib": "1aa9799c4073c340b69a45cff7da513826ff522bf10cb35d8355a7f13c003cf8",
+  "/private/tmp/qs-mainline-moment/stock/retained.dylib": "efb8478f072f80e7ebf414fa6aa2614dcff44da7b57002d5efbfa1f2c74b6941",
+  "/private/tmp/qs-mainline-msieve/retained.dylib": "a8de9a9b74b5f82a8f283bbb70b46611cd92d28484f6b049210cbcb0973856cf",
+  "/private/tmp/qs-widersign-moment/balanced/retained.dylib": "b13cb94339d2d78fbb5d7b1981674f9edca636fe721bd7cbb1b7f1d8fb23e706",
+  "/private/tmp/qs-widersign-runner/runner": "5a117ff37bf13c97c3e8b7fd73673850323227e7824e44e1a1c2831ab41980fc",
+  "/private/tmp/qs-widersign-runner/runner-build.json": "985a870a48fa73c419afe2b7c38e22f95fa20b2a2b2e7271c2c2f4717a54ac1e",
+  "/private/tmp/qs-widersign/balanced/m0/retained.dylib": "59964d837315de36bd8f26ef7d1a59b19aedb2eebbe28e0619d3571469489258",
+  "/private/tmp/qs-widersign/balanced/m3/retained.dylib": "e592506318a2ce8f5d0427e20b54cc3f8a2a22a5bb27dd0b3706b33fdbefefcc",
+  "/private/tmp/qs-widersign/general/m0/retained.dylib": "21ed805afbf7297a649c428a836b47bdd435b3c6ab32f16a193b95df6b354f29"
+}

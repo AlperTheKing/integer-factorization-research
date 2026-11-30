@@ -1,0 +1,78 @@
+{
+  "disjoint_inputs": 801,
+  "class_counts": {
+    "144/positive": 252,
+    "144/negative": 29,
+    "168/positive": 249,
+    "168/negative": 23,
+    "192/positive": 216,
+    "192/negative": 32
+  },
+  "boundary_checks": 54,
+  "dispatch": [
+    {
+      "n_hex": "a55db50073cb9bf18667df4e2ba9cd58f2b7",
+      "cap": 1,
+      "rust_calls": [
+        [
+          144,
+          851,
+          6,
+          -1
+        ]
+      ],
+      "A4": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "n_hex": "a55db50073cb9bf18667df4e2ba9cd58f2b7",
+      "cap": 2,
+      "rust_calls": [
+        [
+          144,
+          851,
+          6,
+          -1
+        ]
+      ],
+      "A4": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "n_hex": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "cap": 1,
+      "rust_calls": [
+        [
+          144,
+          851,
+          6,
+          191
+        ]
+      ],
+      "A4": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "n_hex": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "cap": 2,
+      "rust_calls": [
+        [
+          144,
+          851,
+          6,
+          191
+        ]
+      ],
+      "A4": [
+        "2",
+        "2"
+      ]
+    }
+  ]
+}

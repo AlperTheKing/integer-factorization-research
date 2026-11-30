@@ -1,0 +1,7 @@
+# Cost of the two final A4 checks
+
+Use the exact mainline panel of 120 measured generated semiprimes at 144, 168 and 192 bits. Check the stored product and prove both labels independently with PARI outside all clocks. Parse each prime into a GMP integer before measuring. Load the same A4 v2 library used for the factorization study and warm it with the six separate panel warmups. The resident Rust process calls the actual `a4pair_mpz` symbol, first on the smaller factor and then on the larger factor, using one thread. Collect both individual return statuses and one monotonic wall interval for the pair.
+
+Repeat nine times over all 120 inputs. At rotation r and position i select panel index (13r + 37i) modulo 120 on even rotations and (13r − 37i) modulo 120 on odd rotations. The stride 37 is coprime to 120. Buffer all raw timings and write them after the last interval. Use a median across rotations for each modulus, then the arithmetic mean across moduli. Compare this mean against the mean of paired input medians for the complete mainline signed quarter-moment service at each worker cap. The latter includes factor search, product validation and the two final A4 calls. Report the resulting fraction by width and input group.
+
+The numerator comes from a separate resident process over the same labels and has its own cache state and A4 random choices. Its ratio to complete wall time estimates verification cost on these fixtures. [Rust worker](a4_cost.rs) · [Replay and aggregation](a4_cost.py)

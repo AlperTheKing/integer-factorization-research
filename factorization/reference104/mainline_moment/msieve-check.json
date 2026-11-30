@@ -1,0 +1,106 @@
+{
+  "source_tar": "c5fcbaaff266a43aa8bca55239d5b087d3e3f138d1a95d75b776c04ce4d93bb4",
+  "static_archive": "ba29aec78a707b316ddb32924647eb9cc6a6555a83a7f8116361bdadf9cd67d2",
+  "source_origin": "https://sourceforge.net/projects/msieve/files/msieve/Msieve%20v1.53/msieve153_src.tar.gz/download",
+  "adapter": "d9c21e91ec40a833f11de5226111f902ea92ae69166823bc37790cec016b22aa",
+  "library": "a8de9a9b74b5f82a8f283bbb70b46611cd92d28484f6b049210cbcb0973856cf",
+  "make": [
+    "make",
+    "all",
+    "CC=clang",
+    "OPT_FLAGS=-O3 -std=gnu11 -fPIC -DNDEBUG -fno-vectorize -fno-slp-vectorize -I/opt/homebrew/opt/gmp/include -include sys/time.h",
+    "MACHINE_FLAGS=",
+    "WARN_FLAGS=",
+    "LDFLAGS=-L/opt/homebrew/opt/gmp/lib",
+    "SVN_VERSION=release153",
+    "-j1"
+  ],
+  "link": [
+    "clang",
+    "-O3",
+    "-std=gnu11",
+    "-fPIC",
+    "-DNDEBUG",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-I/opt/homebrew/opt/gmp/include",
+    "-include",
+    "sys/time.h",
+    "-dynamiclib",
+    "-Wl,-exported_symbol,_parallel_factor",
+    "-I/private/tmp/qs-msieve153-source/msieve-1.53/include",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/mainline_moment/msieve.c",
+    "/private/tmp/qs-msieve153-source/msieve-1.53/libmsieve.a",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "-lgmp",
+    "-lz",
+    "-lm",
+    "-lpthread",
+    "-o",
+    "/private/tmp/qs-mainline-msieve/retained.dylib"
+  ],
+  "smoke": [
+    {
+      "workers": 1,
+      "n": "c622e8a558384f3f69d21d9097b634d6f",
+      "p": "3353aa6409331f25f",
+      "q": "3dc3be93b1a691ef1",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "workers": 1,
+      "n": "ab525b85e5f20688f3ee1d578670726f4517aa45",
+      "p": "af545d4a8a05818e48a9",
+      "q": "fa25eb67edb5fbe3ca3d",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "workers": 1,
+      "n": "92c50d714bf661280b3a8319d12ddf38fcc71a14ad054379",
+      "p": "97f18ac001a0439864ced953",
+      "q": "f74873a44aae1904522bfa83",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "workers": 2,
+      "n": "c622e8a558384f3f69d21d9097b634d6f",
+      "p": "3353aa6409331f25f",
+      "q": "3dc3be93b1a691ef1",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "workers": 2,
+      "n": "ab525b85e5f20688f3ee1d578670726f4517aa45",
+      "p": "af545d4a8a05818e48a9",
+      "q": "fa25eb67edb5fbe3ca3d",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "workers": 2,
+      "n": "92c50d714bf661280b3a8319d12ddf38fcc71a14ad054379",
+      "p": "97f18ac001a0439864ced953",
+      "q": "f74873a44aae1904522bfa83",
+      "a4": [
+        2,
+        2
+      ]
+    }
+  ],
+  "runner": "5a117ff37bf13c97c3e8b7fd73673850323227e7824e44e1a1c2831ab41980fc",
+  "a4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae"
+}

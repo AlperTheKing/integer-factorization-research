@@ -1,0 +1,26 @@
+{
+  "calls": 1080,
+  "statuses": {
+    "2,2": 1080
+  },
+  "scope": {
+    "bits": "all",
+    "group": "all",
+    "cases": 120,
+    "a4_pair_us": "72.968",
+    "quarter_1w_complete": 120,
+    "quarter_1w_us": "88625.104",
+    "a4_pct_1w": "0.0823",
+    "quarter_2w_complete": 120,
+    "quarter_2w_us": "49700.466",
+    "a4_pct_2w": "0.1468"
+  },
+  "a4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "panel": "f81f2e67ad4848fe9485ec3d8b83f367c7c7741727c45e2309810353c0b88123",
+  "independent_pari_prime_labels": 252,
+  "clocks": "Rust Instant monotonic wall time",
+  "binary": "eaa5c5e8eddf0da77baf3b91b499d309ad390760902578061cfe65f9d6ba66bc",
+  "rust": "ac85dcf2fbf3f63868bd03cb6819b8d6be02d6cb593517e0c1b1f2ef9fd331c3",
+  "factorization_times": "d4982a16ed9d6263ab892dc34521097049c557b17add86fd2b8f876b418bf239",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)"
+}

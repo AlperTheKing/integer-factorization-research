@@ -1,0 +1,11 @@
+{
+  "/Users/alper/Projects/AsalCheck/factorization/reference104/mainline_moment/inputs.tsv": "f81f2e67ad4848fe9485ec3d8b83f367c7c7741727c45e2309810353c0b88123",
+  "/Users/alper/Projects/AsalCheck/factorization/reference104/mainline_moment/rust_comparison.py": "5331ff2e1c9b1ebc5ef7e65f3a76d6e66943d467aa6e1aea3a436e7fbc703978",
+  "/Users/alper/Projects/AsalCheck/factorization/reference104/mainline_moment/rust_protocol.md": "c60cdd608683f01c1230006f27ab63179ce91f1c7145c9e4c69d5ba2dfc8d312",
+  "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "/private/tmp/qs-mainline-moment/quarter/retained.dylib": "1aa9799c4073c340b69a45cff7da513826ff522bf10cb35d8355a7f13c003cf8",
+  "/private/tmp/qs-mainline-moment/stock/retained.dylib": "efb8478f072f80e7ebf414fa6aa2614dcff44da7b57002d5efbfa1f2c74b6941",
+  "/private/tmp/qs-mainline-rust/quarter/retained.dylib": "43ccab284f70e042f883eb52166d8b6f5a2e6923fbc5c2e460e9264ba4f84785",
+  "/private/tmp/qs-widersign-moment/balanced/retained.dylib": "b13cb94339d2d78fbb5d7b1981674f9edca636fe721bd7cbb1b7f1d8fb23e706",
+  "/private/tmp/qs-widersign-runner/runner": "5a117ff37bf13c97c3e8b7fd73673850323227e7824e44e1a1c2831ab41980fc"
+}

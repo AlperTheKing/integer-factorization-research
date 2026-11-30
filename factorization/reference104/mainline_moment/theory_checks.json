@@ -1,0 +1,28 @@
+{
+  "dyadic_moduli": 1020,
+  "negative_real_penalty": 1.2080321333398865,
+  "negative_scale": 2.6807812257822423,
+  "odd_moduli": {
+    "inert": 510,
+    "ramified": 186,
+    "selected_in_A": 90,
+    "split": 438
+  },
+  "physical_positions": 4080,
+  "positive_scale": 1.5553661061499175,
+  "raw_uniform_r1": 1.7196642832097,
+  "sign_stride_counts": {
+    "False_1": 48,
+    "False_2": 6,
+    "True_1": 42,
+    "True_2": 6
+  },
+  "two_scores": {
+    "1": 2.2252649200391765,
+    "2": 0.3615689990772838,
+    "3": 0.3615689990772838,
+    "5": 0.7529056258383906,
+    "6": 0.3615689990772838,
+    "7": 0.3615689990772838
+  }
+}
