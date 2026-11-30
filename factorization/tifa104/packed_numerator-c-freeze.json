@@ -1,0 +1,25 @@
+{
+  "seeds": [
+    484501,
+    484523
+  ],
+  "policy": "balanced",
+  "primary": "base/x on third panel; lower 95% >1 confirms",
+  "secondary": "stock/x directly; one and six independent-worker batches only after primary confirmation",
+  "locked": "no changes to timed archives or policy after the two-panel factorial",
+  "scalar_rounds": "all six arm order permutations",
+  "binaries": {
+    "stock": "d793e4c4d4d8571005b2453a19d25edc32bc4b0b95d9e37adaae6808bf7cb208",
+    "base": "f679de275af63d5af1e649701319323e085743120e3cac25271e899cb7b167ab",
+    "x": "c2189282aa795354e0cd31541437064c7e6dbf6e75a7ead3729d164c233c92a7"
+  },
+  "sources": {
+    "packed_numerator_confirm.py": "73858e7a30b94e01f5b8754b20acda2a0e59dce2523f64db25c3f6837e6d648e",
+    "packed_numerator_study.py": "d3d96f14f2c223d3eb735e7dc5023c8c1b1a11f444e64115a580d112312879d4",
+    "tune_study.py": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6",
+    "fill_runs_study.py": "fecdb1111c024de299bc831a5cb9f7c60c7ad2d120e419a68f9a90c3c533ef40",
+    "packed_numerator_build.py": "1d0f125216054c6a4e5590728e16bc4cd342969214311aeadc998152fe6d5f28"
+  },
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002"
+}

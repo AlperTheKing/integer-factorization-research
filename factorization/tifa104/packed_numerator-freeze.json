@@ -1,0 +1,53 @@
+{
+  "seeds": {
+    "a": [
+      484411,
+      484427
+    ],
+    "b": [
+      484433,
+      484447
+    ]
+  },
+  "panels_disjoint": true,
+  "arms": [
+    "base",
+    "x",
+    "y",
+    "xy"
+  ],
+  "policies": [
+    "default",
+    "balanced"
+  ],
+  "rounds": "four rotations plus the four reversals per arm/panel/hint",
+  "primary": "X over base and XY over Y at 72-104 on both panels for each separately fixed hint",
+  "secondary": "other paired factorial contrasts, per-input medians and paired stratified 95% input bootstrap",
+  "conditional": "a candidate beating both base and Y with lower 95% ratio >1 on both independent panels in the same hint is checked for 1/6-worker batch throughput and directly against matched stock in that hint; prefer XY if both pass",
+  "binaries": {
+    "base-default": "0b3b114b669daa1f23ec35455f2a5a5f8fdfc178a5e9556f7eff579f771d5a08",
+    "x-default": "464bdcb91c3a5fd915afe605afaf79d858d335f306b5bad585e28f9083a17804",
+    "y-default": "1300bdb0991d681926f3e61aab942e3e9877fa8d2e1c85dd936d4931f69698c0",
+    "xy-default": "dac5c74128753f6f8f98b407d7cd4b1c9e4b279308a9eb2769e97916e86c8e63",
+    "stock052-default": "c639737dec1f205004399db05e676a0800c12c8b2f0b9e4394d463edf8f55939",
+    "base-balanced": "f679de275af63d5af1e649701319323e085743120e3cac25271e899cb7b167ab",
+    "x-balanced": "c2189282aa795354e0cd31541437064c7e6dbf6e75a7ead3729d164c233c92a7",
+    "y-balanced": "3d6016277181ce83dfdb18eccfdf62744ce8278370ebde9cace04788c2694308",
+    "xy-balanced": "dd43aacd2ca666625627dd65cc1ff774429ef1c965e5bbc85171402ece9d9987",
+    "stock052-balanced": "d793e4c4d4d8571005b2453a19d25edc32bc4b0b95d9e37adaae6808bf7cb208"
+  },
+  "source": {
+    "packed_numerator_study.py": "d3d96f14f2c223d3eb735e7dc5023c8c1b1a11f444e64115a580d112312879d4",
+    "packed_numerator.rs": "6d2d768e76dd9c9998e1958a428d4116791d4f15c4b7910cbc30a61cdadc409d",
+    "packed_numerator_build.py": "1d0f125216054c6a4e5590728e16bc4cd342969214311aeadc998152fe6d5f28",
+    "packed_numerator_bridge.c": "8fc2b152cfbd0a11d17646460ae29cbf49c0998441d499bbf8225852f7555513",
+    "packed_numerator_test.c": "281f50f69cdaabb96afa1ac4fa7de75d1d68cbd7e3ec158e5b30393080057b32",
+    "packed_extract_build.py": "bcb863edbe628bcaa66017994d594bd921a9dfb4bca829d229e27dd900b83cc8",
+    "packed_extract.rs": "db9f73026a67a7db7ce5d0f10e0ba7d9189ec49ffa0d84435146103e088f11a7",
+    "tune_study.py": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6",
+    "bench.py": "5a000c1402fa079dca5a7b071ab604ea92aa39483cf00ddc15932b57969544af",
+    "fill_runs_study.py": "fecdb1111c024de299bc831a5cb9f7c60c7ad2d120e419a68f9a90c3c533ef40"
+  },
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002"
+}

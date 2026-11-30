@@ -1,4 +1,4 @@
-"""Summarize matched stock vs packed-root TIFA 0.5.2 calls across four experiments."""
+"""Summarize matched stock vs packed-root TIFA 0.5.2 calls across five experiments."""
 import csv
 import gzip
 from collections import defaultdict
@@ -13,6 +13,7 @@ STUDIES = (
     ('shared_scale', 'ab', 'shared_scale-cases.tsv.gz', 'stock', 'combined', 6),
     ('dependency_order', 'ab', 'dependency_order-cases.tsv.gz', 'stock', 'combined', 6),
     ('packed_extract', 'ab', 'packed_extract-cases.tsv.gz', 'stock', 'combined', 8),
+    ('packed_numerator-c', '', 'packed_numerator-c-cases.tsv.gz', 'stock', 'base', 6),
 )
 
 
@@ -37,7 +38,7 @@ def collect():
                 panel = row.get('panel', '')
                 n = labels[panel, row['seed'], row['id']]
                 assert n.bit_length() == int(row['bits'])
-                times[panel, row['policy'], n][row['arm']].append(int(row['wall_ns']))
+                times[panel, row.get('policy') or row['hint'], n][row['arm']].append(int(row['wall_ns']))
         for (panel, policy, n), arms in times.items():
             assert all(len(arms[a]) == repeats for a in (stock, combined))
             name = f'{study}-{panel}' if panel else study
@@ -57,13 +58,16 @@ def record(writer, policy, name, cases):
 
 def main():
     panels = collect()
+    general_inputs = set().union(*(cases.keys() for (hint, _), cases in panels.items() if hint == 'default'))
     for (hint, name), cases in panels.items():
-        if hint == 'balanced':
+        if hint == 'balanced' and name == 'packed_numerator-c':
+            assert cases.keys().isdisjoint(general_inputs)
+        elif hint == 'balanced':
             assert cases.keys() == panels['default', name].keys()
     writer = csv.writer(sys.stdout, delimiter='\t', lineterminator='\n')
     writer.writerow(['input_hint', 'panel', 'inputs', 'stock_us', 'combined_us',
                      'stock_over_combined', 'combined_wins'])
-    for policy, expected in [('default', 7), ('balanced', 5)]:
+    for policy, expected in [('default', 7), ('balanced', 6)]:
         selected = [(name, cases) for (hint, name), cases in panels.items() if hint == policy]
         assert len(selected) == expected
         pooled = {}
