@@ -1,0 +1,259 @@
+{
+  "exe_sha256": "5040a67f467eb705f380b973e619c5c27c76ac509b35a9dae8cd31488c58193a",
+  "A4_sha256": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "checks": [
+    {
+      "label": "native",
+      "mode": "stock1",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 47750,
+      "a4_ns": 112500
+    },
+    {
+      "label": "native",
+      "mode": "stock2",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 43458,
+      "a4_ns": 106333
+    },
+    {
+      "label": "native",
+      "mode": "retained1",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 170708,
+      "a4_ns": 109125
+    },
+    {
+      "label": "native",
+      "mode": "retained2",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 38667,
+      "a4_ns": 99916
+    },
+    {
+      "label": "native",
+      "mode": "msiqs1",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 31875,
+      "a4_ns": 89333
+    },
+    {
+      "label": "native",
+      "mode": "msiqs2",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 28375,
+      "a4_ns": 83167
+    },
+    {
+      "label": "native",
+      "mode": "flint1",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 525000,
+      "a4_ns": 79834
+    },
+    {
+      "label": "native",
+      "mode": "flint2",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 498000,
+      "a4_ns": 82458
+    },
+    {
+      "label": "native",
+      "mode": "qsieve1",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 466417,
+      "a4_ns": 74417
+    },
+    {
+      "label": "native",
+      "mode": "qsieve2",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 461291,
+      "a4_ns": 75917
+    },
+    {
+      "label": "native",
+      "mode": "parifactor1",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 165875,
+      "a4_ns": 77125
+    },
+    {
+      "label": "reversed",
+      "mode": "retained1",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 5584,
+      "a4_ns": 486041,
+      "calls": [
+        [
+          61,
+          1
+        ],
+        [
+          1461501637330902918203684832716283019653785059327,
+          2
+        ]
+      ]
+    },
+    {
+      "label": "delay_provider",
+      "mode": "retained1",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 11135250,
+      "a4_ns": 484417,
+      "calls": [
+        [
+          61,
+          1
+        ],
+        [
+          1461501637330902918203684832716283019653785059327,
+          2
+        ]
+      ]
+    },
+    {
+      "label": "delay_a4",
+      "mode": "retained1",
+      "A4": [
+        1,
+        2
+      ],
+      "nested_ok": true,
+      "factor_ns": 4291,
+      "a4_ns": 15616083,
+      "calls": [
+        [
+          61,
+          1
+        ],
+        [
+          1461501637330902918203684832716283019653785059327,
+          2
+        ]
+      ]
+    },
+    {
+      "label": "composite_p",
+      "mode": "retained1",
+      "failed": true,
+      "reason": "retained1 8fffffffffffffffffffffffffffffffb7ffffff7: request failed (code -3, A4 0/2)",
+      "calls": [
+        [
+          9,
+          0
+        ],
+        [
+          1461501637330902918203684832716283019653785059327,
+          2
+        ]
+      ]
+    },
+    {
+      "label": "composite_q",
+      "mode": "retained1",
+      "failed": true,
+      "reason": "retained1 b6ffffffffffffffffffffffffffffffa47fffff49: request failed (code -3, A4 1/0)",
+      "calls": [
+        [
+          61,
+          1
+        ],
+        [
+          4384504911992708754611054498148849058961355177981,
+          0
+        ]
+      ]
+    },
+    {
+      "label": "equal",
+      "mode": "retained1",
+      "failed": true,
+      "reason": "retained1 3ffffffffffffffffffff000000000000000000001: request failed (code -2, A4 -1/-1)",
+      "calls": []
+    },
+    {
+      "label": "wrong_product",
+      "mode": "retained1",
+      "failed": true,
+      "reason": "retained1 3cffffffffffffffffffffffffffffffe17fffffc3: request failed (code -2, A4 -1/-1)",
+      "calls": []
+    },
+    {
+      "label": "error",
+      "mode": "retained1",
+      "failed": true,
+      "reason": "retained1 3cffffffffffffffffffffffffffffffe17fffffc3: request failed (code 0, A4 -1/-1)",
+      "calls": []
+    },
+    {
+      "label": "a4_error",
+      "mode": "retained1",
+      "failed": true,
+      "reason": "retained1 3cffffffffffffffffffffffffffffffe17fffffc3: request failed (code -3, A4 -1/-1)",
+      "calls": [
+        [
+          61,
+          -1
+        ],
+        [
+          1461501637330902918203684832716283019653785059327,
+          -1
+        ]
+      ]
+    }
+  ]
+}

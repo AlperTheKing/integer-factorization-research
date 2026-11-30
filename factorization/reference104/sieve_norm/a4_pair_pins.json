@@ -1,0 +1,97 @@
+{
+  "pins": {
+    "/private/tmp/pairproof-a4-01/speedup/anchor4/v2/a4v2.c": "daaa17e026d82af895bb46ea4c214c8f5348cc37c4e9bd6da9df0e44da900071",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/qs-norm-a4-order/challenger.c": "5c00ba80535d50ea609b939297e25da573588ab31ce77fb7279fcb5190f70cd7",
+    "/private/tmp/qs-norm-a4-order/clone/speedup/anchor4/v2/a4v2.c": "6bc807119d0537389527ec27a734ffd3e1837f37ce9f4a62d89a215992f981f3",
+    "/private/tmp/qs-norm-a4-order/liba4default.dylib": "9b40e797d200d7ebdb43af9ffdd701936d01947d807756a666c705e427574545",
+    "/private/tmp/qs-norm-a4-order/timer.dylib": "b91b83fdcef54e4e4b3794178c87490e996e29f6a19b88199de55190140b3ee3",
+    "/private/tmp/qs-norm-a4-order/timer.c": "82514b935d6a3f9422e91c9ad3d9362dc80aa566b72facf22b6b9969def44bee",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/sieve_norm/a4_pair_compare.py": "a62bf695072ef3b9add4e94a134bb8a4d7aa25a8eca45dbda0235ecd1a43b930",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/sieve_norm/inputs.tsv": "65d8052a55208169b35fc28f7087671ba3b9e18cf141d8907f5c2e75d9103d57",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/sieve_norm/panel.py": "630a334db624510f48b10647e94d6ae6d2130914284cb057b4b450042f788003",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/a4_bridge.c": "cd7d81a16441ccf4a39ee1fdc58dedcf5a28ea64ffd74c5f15435bab31548eb8",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/a4-build.json": "c9447da464ad18a827703cf64993201fde3b674c82e39a3dcf6d0410346cf753",
+    "/private/tmp/pairproof-a4-01/a4-build.json": "c9447da464ad18a827703cf64993201fde3b674c82e39a3dcf6d0410346cf753"
+  },
+  "commands": [
+    [
+      "clang",
+      "-O3",
+      "-std=c11",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "-fvisibility=hidden",
+      "-dynamiclib",
+      "-Wl,-install_name,@rpath/liba4default.dylib",
+      "-I/private/tmp/qs-norm-a4-order/clone/speedup/anchor4/v2",
+      "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+      "/private/tmp/qs-norm-a4-order/challenger.c",
+      "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+      "-lgmp",
+      "-lm",
+      "-o",
+      "/private/tmp/qs-norm-a4-order/liba4default.dylib"
+    ],
+    [
+      "clang",
+      "-std=c11",
+      "-O3",
+      "-dynamiclib",
+      "-fPIC",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+      "/private/tmp/qs-norm-a4-order/timer.c",
+      "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+      "-lgmp",
+      "-o",
+      "/private/tmp/qs-norm-a4-order/timer.dylib"
+    ]
+  ],
+  "revision": "c2f7a3f89502dad6950535a50326cb00618bf7d9",
+  "release_hash_matches_archive": true,
+  "small_checks": {
+    "prime_first": {
+      "2,97": [
+        1,
+        1
+      ],
+      "9,15": [
+        0,
+        0
+      ]
+    },
+    "default": {
+      "2,97": [
+        1,
+        1
+      ],
+      "9,15": [
+        0,
+        0
+      ]
+    },
+    "sqft3": {
+      "2,97": [
+        1,
+        1
+      ],
+      "9,15": [
+        0,
+        0
+      ]
+    },
+    "mr64": {
+      "2,97": [
+        1,
+        1
+      ],
+      "9,15": [
+        0,
+        0
+      ]
+    }
+  },
+  "repeats": 7
+}

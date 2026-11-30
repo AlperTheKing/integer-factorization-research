@@ -1,0 +1,70 @@
+{
+  "builds": {
+    "stock": {
+      "command": [
+        "clang",
+        "-DSIQS_TIMING",
+        "-DSIQS_TIMING_MIN_BITS=128",
+        "-D_POSIX_C_SOURCE=200809L",
+        "-DNATIVE_MODEL=0",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-falign-loops=32",
+        "-DMAINLINE",
+        "-I/private/tmp/qs-mainline-moment/stock/src",
+        "-DPSIQS",
+        "-pthread",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/sieve_norm/profile_driver.c",
+        "/private/tmp/qs-mainline-moment/stock/src/siqs.c",
+        "/private/tmp/qs-mainline-moment/stock/src/lanczos.c",
+        "/private/tmp/qs-mainline-moment/stock/src/tinyecm64.c",
+        "/private/tmp/qs-mainline-moment/stock/src/pr32_iter.c",
+        "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+        "-lgmp",
+        "-lm",
+        "-lpthread",
+        "-o",
+        "/private/tmp/qs-sieve-norm-profile/stock"
+      ],
+      "sha256": "9fbf832eeab8536e58b5ee49324ab54f59c2e8b0e6812caeeadfc7f6ddbb7bd1"
+    },
+    "quarter": {
+      "command": [
+        "clang",
+        "-DSIQS_TIMING",
+        "-DSIQS_TIMING_MIN_BITS=128",
+        "-D_POSIX_C_SOURCE=200809L",
+        "-DNATIVE_MODEL=3",
+        "-O3",
+        "-DNDEBUG",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-falign-loops=32",
+        "-DMAINLINE",
+        "-I/private/tmp/qs-mainline-moment/quarter/src",
+        "-DPSIQS",
+        "-pthread",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/sieve_norm/profile_driver.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/siqs.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/lanczos.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/tinyecm64.c",
+        "/private/tmp/qs-mainline-moment/quarter/src/pr32_iter.c",
+        "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+        "-lgmp",
+        "-lm",
+        "-lpthread",
+        "-o",
+        "/private/tmp/qs-sieve-norm-profile/quarter"
+      ],
+      "sha256": "08061eabe0b9309b816d91d89199474d08aafbc5e9174e44817ce7d475c7b216"
+    }
+  },
+  "panel": "83aa026600ffd770cfc050ddb37e4edbf8d92e8fca00166c69a4203f3ca1448f",
+  "A4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae"
+}

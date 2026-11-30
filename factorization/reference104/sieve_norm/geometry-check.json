@@ -1,0 +1,549 @@
+{
+  "word_masks_checked": 13312,
+  "records": [
+    {
+      "bits": "144",
+      "n": "b20ea7ab806396c97bfa1096880fe7ca70c7",
+      "p_hex": "d0e3e5efa5d316e9a5",
+      "q_hex": "da36a3f754f98f2cfb",
+      "cap": 1,
+      "mode": "shape",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "144",
+      "n": "b20ea7ab806396c97bfa1096880fe7ca70c7",
+      "p_hex": "d0e3e5efa5d316e9a5",
+      "q_hex": "da36a3f754f98f2cfb",
+      "cap": 1,
+      "mode": "flat",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "144",
+      "n": "b20ea7ab806396c97bfa1096880fe7ca70c7",
+      "p_hex": "d0e3e5efa5d316e9a5",
+      "q_hex": "da36a3f754f98f2cfb",
+      "cap": 1,
+      "mode": "qa_shape",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 956,
+      "polys": 32,
+      "cells": 770048,
+      "native": 369,
+      "selected": 325,
+      "added": 19,
+      "lost": 63,
+      "raw": 0,
+      "biased": 32,
+      "flat": 0
+    },
+    {
+      "bits": "144",
+      "n": "b20ea7ab806396c97bfa1096880fe7ca70c7",
+      "p_hex": "d0e3e5efa5d316e9a5",
+      "q_hex": "da36a3f754f98f2cfb",
+      "cap": 1,
+      "mode": "qa_flat",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 947,
+      "polys": 32,
+      "cells": 770048,
+      "native": 369,
+      "selected": 369,
+      "added": 0,
+      "lost": 0,
+      "raw": 0,
+      "biased": 32,
+      "flat": 32
+    },
+    {
+      "bits": "144",
+      "n": "b20ea7ab806396c97bfa1096880fe7ca70c7",
+      "p_hex": "d0e3e5efa5d316e9a5",
+      "q_hex": "da36a3f754f98f2cfb",
+      "cap": 2,
+      "mode": "shape",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "144",
+      "n": "b20ea7ab806396c97bfa1096880fe7ca70c7",
+      "p_hex": "d0e3e5efa5d316e9a5",
+      "q_hex": "da36a3f754f98f2cfb",
+      "cap": 2,
+      "mode": "flat",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "144",
+      "n": "b20ea7ab806396c97bfa1096880fe7ca70c7",
+      "p_hex": "d0e3e5efa5d316e9a5",
+      "q_hex": "da36a3f754f98f2cfb",
+      "cap": 2,
+      "mode": "qa_shape",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 1024,
+      "polys": 32,
+      "cells": 770048,
+      "native": 329,
+      "selected": 284,
+      "added": 16,
+      "lost": 61,
+      "raw": 0,
+      "biased": 32,
+      "flat": 0
+    },
+    {
+      "bits": "144",
+      "n": "b20ea7ab806396c97bfa1096880fe7ca70c7",
+      "p_hex": "d0e3e5efa5d316e9a5",
+      "q_hex": "da36a3f754f98f2cfb",
+      "cap": 2,
+      "mode": "qa_flat",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 992,
+      "polys": 32,
+      "cells": 770048,
+      "native": 329,
+      "selected": 329,
+      "added": 0,
+      "lost": 0,
+      "raw": 0,
+      "biased": 32,
+      "flat": 32
+    },
+    {
+      "bits": "168",
+      "n": "a88e97aa03ff3c3a0b2cc34291e8a844c77982de67",
+      "p_hex": "c29a61a27e37d1cc90bcb",
+      "q_hex": "ddbc88d131b92f8ef5c55",
+      "cap": 1,
+      "mode": "shape",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "168",
+      "n": "a88e97aa03ff3c3a0b2cc34291e8a844c77982de67",
+      "p_hex": "c29a61a27e37d1cc90bcb",
+      "q_hex": "ddbc88d131b92f8ef5c55",
+      "cap": 1,
+      "mode": "flat",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "168",
+      "n": "a88e97aa03ff3c3a0b2cc34291e8a844c77982de67",
+      "p_hex": "c29a61a27e37d1cc90bcb",
+      "q_hex": "ddbc88d131b92f8ef5c55",
+      "cap": 1,
+      "mode": "qa_shape",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 3227,
+      "polys": 32,
+      "cells": 901120,
+      "native": 473,
+      "selected": 456,
+      "added": 23,
+      "lost": 40,
+      "raw": 0,
+      "biased": 32,
+      "flat": 0
+    },
+    {
+      "bits": "168",
+      "n": "a88e97aa03ff3c3a0b2cc34291e8a844c77982de67",
+      "p_hex": "c29a61a27e37d1cc90bcb",
+      "q_hex": "ddbc88d131b92f8ef5c55",
+      "cap": 1,
+      "mode": "qa_flat",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 3210,
+      "polys": 32,
+      "cells": 901120,
+      "native": 473,
+      "selected": 473,
+      "added": 0,
+      "lost": 0,
+      "raw": 0,
+      "biased": 32,
+      "flat": 32
+    },
+    {
+      "bits": "168",
+      "n": "a88e97aa03ff3c3a0b2cc34291e8a844c77982de67",
+      "p_hex": "c29a61a27e37d1cc90bcb",
+      "q_hex": "ddbc88d131b92f8ef5c55",
+      "cap": 2,
+      "mode": "shape",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "168",
+      "n": "a88e97aa03ff3c3a0b2cc34291e8a844c77982de67",
+      "p_hex": "c29a61a27e37d1cc90bcb",
+      "q_hex": "ddbc88d131b92f8ef5c55",
+      "cap": 2,
+      "mode": "flat",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "168",
+      "n": "a88e97aa03ff3c3a0b2cc34291e8a844c77982de67",
+      "p_hex": "c29a61a27e37d1cc90bcb",
+      "q_hex": "ddbc88d131b92f8ef5c55",
+      "cap": 2,
+      "mode": "qa_shape",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 3456,
+      "polys": 32,
+      "cells": 901120,
+      "native": 498,
+      "selected": 476,
+      "added": 19,
+      "lost": 41,
+      "raw": 0,
+      "biased": 32,
+      "flat": 0
+    },
+    {
+      "bits": "168",
+      "n": "a88e97aa03ff3c3a0b2cc34291e8a844c77982de67",
+      "p_hex": "c29a61a27e37d1cc90bcb",
+      "q_hex": "ddbc88d131b92f8ef5c55",
+      "cap": 2,
+      "mode": "qa_flat",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 3360,
+      "polys": 32,
+      "cells": 901120,
+      "native": 498,
+      "selected": 498,
+      "added": 0,
+      "lost": 0,
+      "raw": 0,
+      "biased": 32,
+      "flat": 32
+    },
+    {
+      "bits": "192",
+      "n": "866f1034b318f2840920261d67d0c8b001b8c6c592737577",
+      "p_hex": "9b0d6cba820e7200fee2c6e9",
+      "q_hex": "ddf5237d25d279ad86215d5f",
+      "cap": 1,
+      "mode": "shape",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "192",
+      "n": "866f1034b318f2840920261d67d0c8b001b8c6c592737577",
+      "p_hex": "9b0d6cba820e7200fee2c6e9",
+      "q_hex": "ddf5237d25d279ad86215d5f",
+      "cap": 1,
+      "mode": "flat",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "192",
+      "n": "866f1034b318f2840920261d67d0c8b001b8c6c592737577",
+      "p_hex": "9b0d6cba820e7200fee2c6e9",
+      "q_hex": "ddf5237d25d279ad86215d5f",
+      "cap": 1,
+      "mode": "qa_shape",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 16143,
+      "polys": 32,
+      "cells": 1343488,
+      "native": 336,
+      "selected": 302,
+      "added": 16,
+      "lost": 50,
+      "raw": 0,
+      "biased": 32,
+      "flat": 0
+    },
+    {
+      "bits": "192",
+      "n": "866f1034b318f2840920261d67d0c8b001b8c6c592737577",
+      "p_hex": "9b0d6cba820e7200fee2c6e9",
+      "q_hex": "ddf5237d25d279ad86215d5f",
+      "cap": 1,
+      "mode": "qa_flat",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 15968,
+      "polys": 32,
+      "cells": 1343488,
+      "native": 336,
+      "selected": 336,
+      "added": 0,
+      "lost": 0,
+      "raw": 0,
+      "biased": 32,
+      "flat": 32
+    },
+    {
+      "bits": "192",
+      "n": "866f1034b318f2840920261d67d0c8b001b8c6c592737577",
+      "p_hex": "9b0d6cba820e7200fee2c6e9",
+      "q_hex": "ddf5237d25d279ad86215d5f",
+      "cap": 2,
+      "mode": "shape",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "192",
+      "n": "866f1034b318f2840920261d67d0c8b001b8c6c592737577",
+      "p_hex": "9b0d6cba820e7200fee2c6e9",
+      "q_hex": "ddf5237d25d279ad86215d5f",
+      "cap": 2,
+      "mode": "flat",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "192",
+      "n": "866f1034b318f2840920261d67d0c8b001b8c6c592737577",
+      "p_hex": "9b0d6cba820e7200fee2c6e9",
+      "q_hex": "ddf5237d25d279ad86215d5f",
+      "cap": 2,
+      "mode": "qa_shape",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 16416,
+      "polys": 32,
+      "cells": 1343488,
+      "native": 334,
+      "selected": 292,
+      "added": 13,
+      "lost": 55,
+      "raw": 0,
+      "biased": 32,
+      "flat": 0
+    },
+    {
+      "bits": "192",
+      "n": "866f1034b318f2840920261d67d0c8b001b8c6c592737577",
+      "p_hex": "9b0d6cba820e7200fee2c6e9",
+      "q_hex": "ddf5237d25d279ad86215d5f",
+      "cap": 2,
+      "mode": "qa_flat",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 16384,
+      "polys": 32,
+      "cells": 1343488,
+      "native": 334,
+      "selected": 334,
+      "added": 0,
+      "lost": 0,
+      "raw": 0,
+      "biased": 32,
+      "flat": 32
+    },
+    {
+      "bits": "144",
+      "n": "8e4b50dd54f74e3c0b64fcc741263cc52253",
+      "p_hex": "9c4102a6825bf8616f",
+      "q_hex": "e92101c1a1ec59935d",
+      "cap": 1,
+      "mode": "shape",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "144",
+      "n": "8e4b50dd54f74e3c0b64fcc741263cc52253",
+      "p_hex": "9c4102a6825bf8616f",
+      "q_hex": "e92101c1a1ec59935d",
+      "cap": 1,
+      "mode": "flat",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "144",
+      "n": "8e4b50dd54f74e3c0b64fcc741263cc52253",
+      "p_hex": "9c4102a6825bf8616f",
+      "q_hex": "e92101c1a1ec59935d",
+      "cap": 1,
+      "mode": "qa_shape",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 976,
+      "polys": 32,
+      "cells": 770048,
+      "native": 362,
+      "selected": 319,
+      "added": 22,
+      "lost": 65,
+      "raw": 0,
+      "biased": 32,
+      "flat": 0
+    },
+    {
+      "bits": "144",
+      "n": "8e4b50dd54f74e3c0b64fcc741263cc52253",
+      "p_hex": "9c4102a6825bf8616f",
+      "q_hex": "e92101c1a1ec59935d",
+      "cap": 1,
+      "mode": "qa_flat",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 969,
+      "polys": 32,
+      "cells": 770048,
+      "native": 362,
+      "selected": 362,
+      "added": 0,
+      "lost": 0,
+      "raw": 0,
+      "biased": 32,
+      "flat": 32
+    },
+    {
+      "bits": "144",
+      "n": "8e4b50dd54f74e3c0b64fcc741263cc52253",
+      "p_hex": "9c4102a6825bf8616f",
+      "q_hex": "e92101c1a1ec59935d",
+      "cap": 2,
+      "mode": "shape",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "144",
+      "n": "8e4b50dd54f74e3c0b64fcc741263cc52253",
+      "p_hex": "9c4102a6825bf8616f",
+      "q_hex": "e92101c1a1ec59935d",
+      "cap": 2,
+      "mode": "flat",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "bits": "144",
+      "n": "8e4b50dd54f74e3c0b64fcc741263cc52253",
+      "p_hex": "9c4102a6825bf8616f",
+      "q_hex": "e92101c1a1ec59935d",
+      "cap": 2,
+      "mode": "qa_shape",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 1088,
+      "polys": 32,
+      "cells": 770048,
+      "native": 365,
+      "selected": 330,
+      "added": 20,
+      "lost": 55,
+      "raw": 0,
+      "biased": 32,
+      "flat": 0
+    },
+    {
+      "bits": "144",
+      "n": "8e4b50dd54f74e3c0b64fcc741263cc52253",
+      "p_hex": "9c4102a6825bf8616f",
+      "q_hex": "e92101c1a1ec59935d",
+      "cap": 2,
+      "mode": "qa_flat",
+      "a4": [
+        2,
+        2
+      ],
+      "attempts": 1056,
+      "polys": 32,
+      "cells": 770048,
+      "native": 365,
+      "selected": 365,
+      "added": 0,
+      "lost": 0,
+      "raw": 0,
+      "biased": 32,
+      "flat": 32
+    }
+  ]
+}

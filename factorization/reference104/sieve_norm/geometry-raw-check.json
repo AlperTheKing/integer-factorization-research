@@ -1,0 +1,46 @@
+[
+  {
+    "bits": "144",
+    "n": "b20ea7ab806396c97bfa1096880fe7ca70c7",
+    "p_hex": "d0e3e5efa5d316e9a5",
+    "q_hex": "da36a3f754f98f2cfb",
+    "cap": 1,
+    "mode": "qa_flat",
+    "a4": [
+      2,
+      2
+    ],
+    "attempts": 947,
+    "polys": 32,
+    "cells": 770048,
+    "native": 369,
+    "selected": 369,
+    "added": 0,
+    "lost": 0,
+    "raw": 32,
+    "biased": 0,
+    "flat": 32
+  },
+  {
+    "bits": "144",
+    "n": "b20ea7ab806396c97bfa1096880fe7ca70c7",
+    "p_hex": "d0e3e5efa5d316e9a5",
+    "q_hex": "da36a3f754f98f2cfb",
+    "cap": 1,
+    "mode": "qa_shape",
+    "a4": [
+      2,
+      2
+    ],
+    "attempts": 956,
+    "polys": 32,
+    "cells": 770048,
+    "native": 369,
+    "selected": 325,
+    "added": 19,
+    "lost": 63,
+    "raw": 32,
+    "biased": 0,
+    "flat": 0
+  }
+]
