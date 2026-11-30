@@ -1,0 +1,11 @@
+{
+  "field_limit": 251,
+  "fields_with_an_odd_prime_order": 50,
+  "order_field_pairs": 71,
+  "primitive_roots": 910,
+  "zero_exponents": 910,
+  "nonzero_square_exponents": 20598,
+  "nonsquare_exponents": 20598,
+  "all_exponent_checks": 42106,
+  "wrong_order_example": {"field":7,"claimed":3,"element":3,"order":6,"k":2,"theta_element":1,"theta_power":5,"predicted":6}
+}

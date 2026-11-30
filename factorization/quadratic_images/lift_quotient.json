@@ -1,0 +1,9 @@
+{
+  "counts": {
+    "gao_integer_vectors": 20500,
+    "flat_representatives": 1696,
+    "checked_finite_kernels": 212,
+    "HH_inverse_pairs": 14924
+  },
+  "checker_sha256": "45652d0ee9d1d75144a07b33dfd9a1ef231f40e76471581c4277e7bed6ef1b4c"
+}

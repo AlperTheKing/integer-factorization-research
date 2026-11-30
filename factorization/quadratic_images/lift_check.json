@@ -1,0 +1,10 @@
+{
+  "prime_powers": 31,
+  "translated_images": 13801,
+  "HH_fixtures": 216,
+  "actual_index_values": 96526,
+  "hashes": {
+    "lift_check.py": "2eb8a531674ab7ec0bb1ce777a8546da28ed467363ea9d3364f09312f1fa057e",
+    "lift_sizes.tsv": "7068b5eb71d4826134da000925fe44377b348016ba8d004aac9d4d688d23a6e4"
+  }
+}

@@ -1,6 +1,6 @@
 # Integer factorization research
 
-This project searches for the fastest complete integer factorization on each measured class of inputs. It compares new methods, tuned implementations and hybrids that can choose a method from the input alone. A tenfold or larger gain is an aspirational research target. Smaller reproducible gains count, with their input range and reference implementation stated.
+This project searches for the fastest complete integer factorization on each measured class of inputs. It compares new methods, tuned implementations and hybrids that can choose a method from the input alone. The aim is a substantial improvement on strong references. Small timing differences are recorded with their population and uncertainty. A speed claim for a new method requires a complete factorization comparison.
 
 ## Study design
 
@@ -9,6 +9,8 @@ The experiments cover uniformly sampled integers, products of three primes, and 
 The standalone MPQS uses Rust's standard library. A second implementation integrates scalar Rust kernels into TIFA's C library and shares its GMP arithmetic with the stock control. The kernel benchmarks use a generic Rust CPU target, disable loop and SLP vectorization, and start with one thread. Parallel experiments either distribute sieve polynomials for one integer or assign independent integers to workers.
 
 ## Mathematical combinations
+
+Two residue-known lattice constructions produce the same family of candidate indices after a computable translation. Their joint local indices describe a parabola. To narrow that curve we examined early quadratic-sieve relations and exact divisor sums. On 80 balanced 72–128-bit semiprimes, the first usable relation supported on positive primes through 61 arrived at a median 95.86% of the candidate count to the ordinary first split. A separate weighted multiplication experiment recovered the divisor count and two power sums on every integer from 2 to 10,000. The cost of obtaining those sums on ordinary large inputs remains open here. [Lattice identities and structured inputs](factorization/quadratic_images/README.md) · [Frozen relation streams](factorization/quadratic_images/siqs_prefix_rank.md) · [Weighted divisor counts and prior work](factorization/divisor_moments/README.md)
 
 We tested whether one factoring method can provide arithmetic information another can reuse. In the first construction, an odd-order test identifies different quadratic-sieve labels, opening a new square dependency. Explicit examples split composite numbers. We proved that without a merger the operation preserves the original dependency space and prime-factor signs. Across 132 ordinary 72–104-bit semiprimes the entire dictionary of 16,385 labels had no mergers for the studied exponent family. A complete bounded prototype averaged 533.7 µs against 208.4 µs for retained TIFA on 66 inputs. In the second construction, a sieve root resolves the sign of an elliptic-curve point. The example 63,143 splits, but a broader unsigned search already finds its factor, and the specified 132-input catalog produced no regular signed collision. [Strengths and limitations of the methods, proofs and benchmark](factorization/independent/odd_projection/README.md) · [Elliptic-curve construction and controls](factorization/independent/method_fusion/elliptic_sign.md)
 

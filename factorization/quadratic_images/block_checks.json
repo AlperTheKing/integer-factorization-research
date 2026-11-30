@@ -1,0 +1,58 @@
+[
+  {
+    "primes": [
+      3,
+      5
+    ],
+    "local_sizes": [
+      2,
+      4
+    ],
+    "full_translation_minimum": 8,
+    "independent_translations_checked": 3375,
+    "global_reflection_minimum": 8,
+    "reflected_representatives_and_translations_checked": 60
+  },
+  {
+    "primes": [
+      5,
+      7
+    ],
+    "local_sizes": [
+      4,
+      5
+    ],
+    "full_translation_minimum": 20,
+    "independent_translations_checked": 42875,
+    "global_reflection_minimum": 16,
+    "reflected_representatives_and_translations_checked": 140
+  },
+  {
+    "primes": [
+      7,
+      11
+    ],
+    "local_sizes": [
+      5,
+      8
+    ],
+    "full_translation_minimum": 40,
+    "independent_translations_checked": 456533,
+    "global_reflection_minimum": 30,
+    "reflected_representatives_and_translations_checked": 308
+  },
+  {
+    "primes": [
+      5,
+      13
+    ],
+    "local_sizes": [
+      4,
+      10
+    ],
+    "full_translation_minimum": 40,
+    "independent_translations_checked": 274625,
+    "global_reflection_minimum": 40,
+    "reflected_representatives_and_translations_checked": 274625
+  }
+]

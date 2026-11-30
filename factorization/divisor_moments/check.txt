@@ -1,0 +1,6 @@
+interval=2..=10000 matched_divisor_moment_triples=9999
+proper_off_diagonal_pairs_0_1_2_more=[1254, 2612, 766, 5367]
+distinct_prime_semiprimes=2600
+n=12 moments=Moments { count: 6, sum: 28, sum_squares: 210 } decoded=Some([(2, 6), (3, 4)])
+n=77 moments=Moments { count: 4, sum: 96, sum_squares: 6100 } decoded=Some([(7, 11)])
+n=144 moments=Moments { count: 15, sum: 403, sum_squares: 31031 } decoded=None
