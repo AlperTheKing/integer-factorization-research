@@ -1,0 +1,59 @@
+{
+  "route": "efb04f7bb03221183764df65df59421afaf58cba13c97924909603110b238228",
+  "panel": "817cb09cd2ed48fd9bde2dc43b0f28b1cba64382595028837a7f8df030e8fcf7",
+  "weights": "0ce598f51cf867310bd5bbbd3faf1815d3bd40ed0cd1965433b43eacf48fac29",
+  "source": "11ad7be7af06cce5c4352a8573399f78a3b9f23eddf49a1f2aeb4f31c6b8127d",
+  "rounds": 4,
+  "order": "four Williams orders, input-balanced positions and preceding modes, no retuning",
+  "latin": [
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      3
+    ],
+    [
+      2,
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ]
+  ],
+  "widths": [
+    128,
+    144,
+    152,
+    160,
+    168,
+    176,
+    184,
+    192
+  ],
+  "labels": {
+    "sieve": "S",
+    "mainline": "M",
+    "embedded": "E",
+    "hybrid": "R"
+  },
+  "libs": {
+    "sieve": "2c900cfd69a4c5b14a20793e9b20baf952c9ea5d36920fbbd1943f49eacf00b5",
+    "mainline": "d727509ab9649d4edeba8fab704be36f425378f86895c01a181f0352577ca4f4",
+    "embedded": "6fd1738629e54bec8b9bf866b11ca728b552583c698fbaf8db774255e61a63bc"
+  },
+  "programs": {
+    "runner": "59e8fec63466bd211bde9e36b2829556a9cccecacc88f05eab19bab5e0194a09",
+    "resident": "37a4c75bf0f95d74845d61f0f649dd7a9f5bad513dcd3a27c1a464c4baad3b8f"
+  }
+}

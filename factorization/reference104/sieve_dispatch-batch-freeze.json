@@ -1,0 +1,61 @@
+{
+  "source": "395e9bae88ce5320b2070c32fe0f5280f3c31c146dddba9ec38e4e281a153b26",
+  "resident_freeze": "8d16f4ba184b29e2c82ac38a2a53b1862e2a638d955a19589e97633639d41bc1",
+  "expected_inputs": [
+    "976a967b351026f42b04c92852cbeb43",
+    "80454c7d976f09b485c54f64dda98a9b",
+    "d2fd4b40b7617fadcff3cdb4b24a5cf768d1",
+    "9ac80c593d7c6aa523d2cc5b6aa61993d317",
+    "8e7e6a249fba278f5b8bdfbc62af7ee2755575",
+    "81bf63128256af9b9a8deee4e1793a2565a3f9",
+    "976a0e8977c655a0958075b0139dd63e38487d93",
+    "8d4c1c8fb0428f0a10e0adb7b1fb40ef94caa837",
+    "89383f322d9842d2c2c77d0e9cbdcb10e1aca36197",
+    "c1d28956547f7e0ec66235ec3be573773c1b33bd05",
+    "863ccbbd8c05540feb4610d01e88b5662f06d1919151",
+    "9278abecd5ff1670e8a58a3c86c85e025920e318a971",
+    "a5d55e8ea8bd31f1c582936255187a65e2306b0fb4d28d",
+    "875669536f4e37f0224cdd97c68d2683e65c7c364c33a1",
+    "899e676b0c946d47075deb4508bca20896a95232ae3ed935",
+    "80149595ade8e4f7cb85db8f9bf19412877442dda8541ad9",
+    "accdf70cf8d7508e9e3a1386ec308c8f",
+    "99835b33c28fff4972bf5ea18fd0adbf",
+    "9f63a3c2e98157d2928eee73363445a3a05d",
+    "8a7eb952c60dc15d4fb835c6e3a9a6218439",
+    "bd68924ccd8d6aca02155e34b51fa0b8b1cb8b",
+    "c43da0b8880b2ca811a1fc9293cac19464c159",
+    "8c06cfd7a2c1872f387741aa5d425cc38383c209",
+    "9b7a3ff64f02f87c3e758cbb3be3393f577f8939",
+    "e26e6008ecbba585bed57edc4fa7d5516096e8ab49",
+    "a016fa9a32ff487916a3d1cc35da98340022a70583",
+    "945266535c0956ac8b64026ca5f6dadc1e30b3387ae7",
+    "87bca58ffb71e9c822610c5456f2aae6c071ff544b9d",
+    "94e7726664f8a468591f12c8cfef6b56dbb2f719c38e8f",
+    "89f742cf224ea245818906235eadfc7bd2955f08c4860b",
+    "8c2c2653c764774a3d8921a5c3c54ea3553093cd5fcb9cb7",
+    "9284392643ca2253defb549188239438ed460ef5d290a2a1"
+  ],
+  "rounds": 8,
+  "workers": [
+    1,
+    6
+  ],
+  "arms": [
+    "sieve",
+    "mainline",
+    "embedded",
+    "hybrid"
+  ],
+  "weights": {
+    "128": 2316.0552500000003,
+    "144": 6764.510083333334,
+    "152": 12453.683666666666,
+    "160": 27112.52733333333,
+    "168": 43446.058666666664,
+    "176": 69836.33291666667,
+    "184": 123349.19408333334,
+    "192": 227174.36416666667
+  },
+  "selection": "first two ids at each seed and width in the pinned confirmation panel",
+  "scheduling": "longest predicted first to least-loaded worker; rotate ties; total wall includes scheduling, process launch, input/output, and exit"
+}
