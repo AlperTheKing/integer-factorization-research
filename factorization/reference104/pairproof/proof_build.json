@@ -1,0 +1,52 @@
+{
+  "commands": [
+    [
+      "clang",
+      "-std=c11",
+      "-O3",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "-I/private/tmp/asal-flint-dev/prefix/include",
+      "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+      "-c",
+      "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/proof_bridge.c",
+      "-o",
+      "/private/tmp/pairproof-final-01/proof_bridge.o"
+    ],
+    [
+      "rustc",
+      "--edition=2021",
+      "--crate-type=cdylib",
+      "-C",
+      "opt-level=3",
+      "-C",
+      "panic=abort",
+      "-C",
+      "target-cpu=generic",
+      "-C",
+      "no-vectorize-loops",
+      "-C",
+      "no-vectorize-slp",
+      "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/proof.rs",
+      "-C",
+      "link-arg=/private/tmp/pairproof-final-01/proof_bridge.o",
+      "-L",
+      "native=/private/tmp/asal-flint-dev/prefix/lib",
+      "-l",
+      "flint",
+      "-C",
+      "link-arg=-Wl,-install_name,@rpath/libpairproof.dylib",
+      "-C",
+      "link-arg=-Wl,-rpath,/private/tmp/asal-flint-dev/prefix/lib",
+      "-o",
+      "/private/tmp/pairproof-final-01/libpairproof.dylib"
+    ]
+  ],
+  "hashes": {
+    "proof.rs": "4196b09ddfa4023410f9dd2132987a615c2e10ff569f4b5134b72a830bcc9674",
+    "proof_bridge.c": "ee08834c2527120cf011b45f5501fb3fa72f0f66e6cd25f5c05cddac332fdb59",
+    "proof_build.py": "faa83a7d0ded4049637fe88cfa11353f320df6816752d2a9d8ce1b4748ff991e",
+    "libflint.dylib": "c80de11f3383c1d5cbe9fa9b1cc82a9c475e7bbfde5dfb7bf68f92a9f8781d7f",
+    "libpairproof.dylib": "1675201b404795fa804059d5bcf3fe3286a97a3d372197cb011a3eadc5e69329"
+  }
+}

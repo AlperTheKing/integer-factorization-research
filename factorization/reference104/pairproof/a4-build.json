@@ -1,0 +1,29 @@
+{
+  "revision": "c2f7a3f89502dad6950535a50326cb00618bf7d9",
+  "input_hashes": {
+    "speedup/anchor4/v2/a4v2.c": "805b098077f7a8a2de7b4630105233f1c1fee938dba2dda0465b63b5a338db83",
+    "speedup/anchor4/v2/primes_gap.h": "4065aca97c27b601123e4a58ce5ee5d813d0e4d39a6bd087605dc09068b740a3",
+    "grhprime/notes/frobenius/sqft3_fast.c": "d978dd0340c40b111fdcde67d27b85cb22db657cff2dfd079a3635f4817a8151"
+  },
+  "embedded_sha256": "daaa17e026d82af895bb46ea4c214c8f5348cc37c4e9bd6da9df0e44da900071",
+  "bridge_sha256": "cd7d81a16441ccf4a39ee1fdc58dedcf5a28ea64ffd74c5f15435bab31548eb8",
+  "library_sha256": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "command": [
+    "clang",
+    "-O3",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-fvisibility=hidden",
+    "-dynamiclib",
+    "-Wl,-install_name,@rpath/liba4pair.dylib",
+    "-I/private/tmp/pairproof-a4-01/speedup/anchor4/v2",
+    "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/a4_bridge.c",
+    "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+    "-lgmp",
+    "-lm",
+    "-o",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib"
+  ]
+}

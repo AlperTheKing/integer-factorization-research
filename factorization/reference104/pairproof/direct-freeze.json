@@ -1,0 +1,42 @@
+{
+  "arms": [
+    [
+      "flint",
+      "native"
+    ],
+    [
+      "pari",
+      "native"
+    ],
+    [
+      "retained1",
+      "pari_guard"
+    ],
+    [
+      "retained1",
+      "candidate"
+    ],
+    [
+      "retained1",
+      "flint"
+    ],
+    [
+      "retained2",
+      "pari_guard"
+    ],
+    [
+      "switch",
+      "pari_guard"
+    ]
+  ],
+  "reps": 4,
+  "hashes": {
+    "/private/tmp/pairproof-study-01/inputs.tsv": "b20d1585eb3f395465e1101d80ba96c1f1ffc70e5fd0096e16b451d8e2fbd1b6",
+    "/private/tmp/pairproof-direct-01/runner": "15dcda25086a80926e8cb9cb45359bf7395fc30d8db1b0775af48a6cda789087",
+    "/private/tmp/pairproof-solvers-01/runner": "741acd4b7240a3ca358cad94e696fb4b725103f5ba4a4b846c18916bda84152a",
+    "/private/tmp/pairproof-final-01/libpairproof.dylib": "1675201b404795fa804059d5bcf3fe3286a97a3d372197cb011a3eadc5e69329",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/direct_study.py": "6d17f7e9b66b02ec1e1f519de0da618c929d707463892eadb97131a43c2c4ea0",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/study.py": "5bae7ed0cebea71847ccdbc3f508a65670f8eaa56c2203d10a2b9343d8b09b81",
+    "/private/tmp/tifa104-tune-study/trained/grid/siqs.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "FLINT 7ba1360cd9a71a7a3e226c267dd713ab30e1d410": {
+    "src/fmpz_factor/factor.c": "1090f5080b43fc616793178d9a6328c6d92dec3749a74bdaab170c4cd07f2a40",
+    "src/fmpz_factor/factor_no_trial.c": "0b71614e44666968157770e648eea7091f0846707e72a544869b6fc54c102469",
+    "src/fmpz_factor/factor_smooth.c": "81f1f6501d6db582001f288702a51fd5cf772243ff2997e8b465c709a5689530",
+    "src/fmpz_factor/extend_factor_ui.c": "feb2d2633bf23aa97665c90e764de22fc78d9daa7d4644f4d38ce0b098b452da"
+  },
+  "PARI 2.19.1": {
+    "src/basemath/ifactor1.c": "67f8f7dcb99631ab348c982113c4fcf5b4486472776a421c0bced48875f2f798",
+    "src/basemath/prime.c": "0cc7767dde907ff945be7f112db875032c24655f028684ef651f1c8a8a998563",
+    "src/functions/default/factor_proven": "034f9f71e99bfc189fded0a3adcbf20fe0496a7233c76c7ed8e96f1637825a94"
+  },
+  "TIFA 0.5.2": {
+    "lib/algo/include/prime_cert.h": "9a9f547bff68d698909be294bace80b7fd0b95a4ab0d40059d13087ae0ae4892",
+    "lib/algo/include/tifa_factor.h": "70df807507c113b99b9a270bbef8b55ad013f179273600fd2d8d2c8ae20e3c41"
+  },
+  "direct control artifacts": {
+    "solver_pari.c": "ef9662c9fbc0385cb9090505161a895d8c34aa3bfbea04e30b946c49533b79a1",
+    "solver_native.c": "3630c7af3a5f2b38846d48f2aa20e9a58f0e46fe590b3f259970f1233345aa88",
+    "direct_policy.c": "a5d9c80f5585e445d807242f510e25c32a20f1040d1b7f48e2e146c8e5e5426c",
+    "direct.rs": "df2d9862c795ddb786d6412a0ee1e092da95dcde1d49d210432a5383557b2e61",
+    "direct_build.py": "2b2c9130c5f0387756eabdbcaa4b982585b3ed0d12f107f4bd0617685eea95e9",
+    "libpari.a": "bf9659ca44d7e30402f7ab1c00b59289c69934a1c6ca052480a7163d008ee66f",
+    "libflint.dylib": "c80de11f3383c1d5cbe9fa9b1cc82a9c475e7bbfde5dfb7bf68f92a9f8781d7f",
+    "libgmp.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "runner": "15dcda25086a80926e8cb9cb45359bf7395fc30d8db1b0775af48a6cda789087"
+  }
+}

@@ -1,0 +1,17 @@
+# Direct native proven-factor controls
+
+The two resident single-thread controls return a product of two distinct proven primes using each factoring library's own guarantee. The Rust caller checks both exponents through the shared native bridge, decodes and sorts the returned factors, checks proper distinctness, and verifies that checked 128-bit multiplication recovers the input. It requests no second primality proof. Wall and process CPU time include input conversion, the native factorization and its proof, decoding the factors, and multiplication. Process startup, library configuration, reading the next line and writing results are outside the per-request clock. There is no cross-input factor cache in the driver. [Rust caller](direct.rs) · [Policy selection](direct_policy.c) · [Shared factor bridges](solver_native.c)
+
+**FLINT.** The public function `fmpz_factor` computes a complete factorization with proven prime factors. In the pinned FLINT source it strips prime powers and sends remaining multilimbed inputs to `fmpz_factor_no_trial`, which calls `fmpz_is_prime`, processes powers recursively and requests `proved=1` when factoring a smooth part. Tentative divisors from the quadratic sieve are processed recursively. The one-word finishing routine uses FLINT's word factorization. Partial factorization APIs have separate guarantees. [FLINT documentation](https://flintlib.org/doc/fmpz_factor/factor.html) · [Pinned recursive factoring source](https://github.com/flintlib/flint/blob/7ba1360cd9a71a7a3e226c267dd713ab30e1d410/src/fmpz_factor/factor_no_trial.c)
+
+**PARI.** The runner starts the pinned 2.19.1 single-engine library, leaves the private prime table empty, keeps automatic insertion disabled, sets `factor_proven=1` and calls the full `factorint(n,0)` interface. Under these conditions the documented result has proven factors. In this version `src/basemath/ifactor1.c` first calls `BPSW_psp_nosmalldiv` in `ifac_isprime`. When `factor_proven` is set, a surviving large factor must also pass `BPSW_isprime`, the proof stage used by the public `isprime` implementation in `src/basemath/prime.c`. The default setting is zero and permits large probable-prime factors. The manuals explicitly exclude a requested partial factorization and user-supplied entries in the private prime table from the general proof guarantee. [PARI factorization defaults](https://pari.math.u-bordeaux.fr/dochtml/html/GP_defaults.html) · [PARI factoring manual](https://pari.math.u-bordeaux.fr/dochtml/ref-stable/Basic_number_theory.html)
+
+**TIFA.** In the 0.5.2 release, `prime_cert.h` specifies that the ordinary `tifa_factor` call uses Baillie–PSW and the separate `tifa_prove_prime` API generates primality certificates. The matched stock-certificate control already pays for the latter. Returned values from the ordinary TIFA call need that additional proof for the same output guarantee. [Stock TIFA proof adapter](check_tifa.c) · [Source and binary hashes](direct-pins.json)
+
+The native factor bridges are compiled from the same local sources with the same scalar compiler switches and linked against the same libraries as the matched solver. Every source, library and executable has a recorded SHA-256 hash. All 12 warmup products from the previous panel were checked against their labels under both controls. To build and run, use the solver build directory containing `solver-build.json` and a fresh output path.
+
+~~~sh
+python3 -B direct_build.py "$SOLVER_BUILD" "$DIRECT"
+"$DIRECT/runner" flint < inputs.hex
+"$DIRECT/runner" pari < inputs.hex
+~~~

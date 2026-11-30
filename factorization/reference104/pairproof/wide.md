@@ -1,0 +1,14 @@
+# Wider cofactors after a bounded small-prime search
+
+Each process receives a single hexadecimal positive integer at a time. Running without a validator argument selects A4 at the 128-bit false-accept target. It generates the 309 primes through 2,047 once at startup. On each input it scans those primes in ascending order with GMP's divisibility test. Once it finds a divisor it computes the exact quotient, checks that the factors are distinct, and applies the chosen primality policy to both. The supplied small primes are an input-independent list. The runner never receives the factor size, the divisor, the expected cofactor, or a hint about its primality. The largest accepted input representation is 4,096 hexadecimal digits. [Common trial division and exact quotient](wide_native.c) · [Rust driver](wide.rs)
+
+This experiment models a complete factorization of a product having a small, discoverable prime and a potentially very large complementary prime. It also reports detected composite cofactors. The case of two primes both larger than 2,047 is explicitly outside the solver's range. Inputs with no eligible small divisor, including repeated primes as a sole split, produce the two absent-factor fields and `-1 -1` statuses. Finding a divisor and a composite cofactor produces a proper split with a zero cofactor verdict. Neither outcome qualifies as a complete two-prime answer.
+
+The output fields are policy, modulus, divisor, quotient, elapsed nanoseconds, process CPU nanoseconds, and the separate verifier statuses for the divisor and quotient. Status 0 means composite, 1 means proven prime, and 2 means probable prime. In particular, the trial division independently establishes primality of the small tabulated divisor even when the chosen MR or SQFT returns a probable-prime verdict for it. The `a4_exact` policy retains A4's proven-prime and composite decisions and supplies FLINT's exact `fmpz_is_prime` when A4 returns probable prime. The `pari` and `flint` policies use exact public primality APIs for both candidates. No large-prime factorization fallback is hidden in the trial-divisor scan. [Wide primality adapter for single-thread PARI](wide_pari.c)
+
+The timer includes hexadecimal conversion, allocation, trial division, exact division, both factor decisions and conversion of the resulting factors to hexadecimal. It excludes process startup, one-time sieve and library setup, reading input and writing output. The truth labels are checked outside the solver. All policies perform exactly the same extraction work. Timing and the interpretation of probable-prime and exact conclusions remain separate. The driver uses a generic Rust CPU target, disables loop and SLP vectorization in the local code, and links the pinned GMP, FLINT and single-engine PARI libraries. [Build script](wide_build.py)
+
+~~~sh
+python3 -B wide_build.py "$FLINT" "$PARI_SINGLE" "$GMP" "$MPFR" "$WIDE"
+A4PAIR_LIB="$A4_LIB" "$WIDE/runner" a4
+~~~

@@ -1,0 +1,36 @@
+{
+  "command": [
+    "clang",
+    "-O3",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-dynamiclib",
+    "-Wl,-install_name,@rpath/libstockproof.dylib",
+    "-Wl,-exported_symbol,_stockproof_prime",
+    "-Wl,-exported_symbol,_stockproof_audit",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/check_tifa.c",
+    "/private/tmp/tifa104-release052-study/stock052/build/lib/libtifa.a",
+    "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+    "-I/private/tmp/tifa104-release052-study/stock052/build",
+    "-I/private/tmp/tifa104-release052-study/stock052/tifa_factor-0.5.2/lib/algo/include",
+    "-I/private/tmp/tifa104-release052-study/stock052/tifa_factor-0.5.2/lib/data/include",
+    "-I/private/tmp/tifa104-release052-study/stock052/tifa_factor-0.5.2/lib/utils/include",
+    "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+    "-lgmp",
+    "-lm",
+    "-lpthread",
+    "-I/private/tmp/asal-flint-dev/prefix/include",
+    "-I/opt/homebrew/Cellar/mpfr/4.2.2/include",
+    "-L/private/tmp/asal-flint-dev/prefix/lib",
+    "-lflint",
+    "-o",
+    "/private/tmp/pairproof-stock-01/libstockproof.dylib"
+  ],
+  "sha256": {
+    "libtifa.a": "8f021c9d91c8d80e8f86dbde6031d258242f500bb1a386be13afefaf30195f34",
+    "check_tifa.c": "a37aaf04af6ab75c3d075f24f70ac68f22b990f1697e898ec792eb435144626d",
+    "check_tifa_build.py": "ed4f0088ebb6924376b47d7da7b67e14ea620fdaa6be2fa6a339aa1c448fdf7f",
+    "libstockproof.dylib": "cc3a879b990fbe0acaac8f4fca459e12283ffed09b1d661e124a29adbf2dd280"
+  }
+}

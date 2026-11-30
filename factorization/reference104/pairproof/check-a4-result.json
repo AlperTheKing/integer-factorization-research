@@ -1,0 +1,136 @@
+{
+  "distinct_integers": 1221,
+  "calls": 1222,
+  "totals": [
+    {
+      "sample": "fixture",
+      "status": 0,
+      "calls": 21
+    },
+    {
+      "sample": "fixture",
+      "status": 1,
+      "calls": 9
+    },
+    {
+      "sample": "fixture",
+      "status": 2,
+      "calls": 4
+    },
+    {
+      "sample": "timed",
+      "status": 0,
+      "calls": 384
+    },
+    {
+      "sample": "timed",
+      "status": 1,
+      "calls": 96
+    },
+    {
+      "sample": "timed",
+      "status": 2,
+      "calls": 672
+    },
+    {
+      "sample": "warm",
+      "status": 0,
+      "calls": 12
+    },
+    {
+      "sample": "warm",
+      "status": 1,
+      "calls": 3
+    },
+    {
+      "sample": "warm",
+      "status": 2,
+      "calls": 21
+    }
+  ],
+  "counts": [
+    {
+      "sample": "fixture",
+      "role": "value",
+      "isprime": 0,
+      "status": 0,
+      "calls": 21
+    },
+    {
+      "sample": "fixture",
+      "role": "value",
+      "isprime": 1,
+      "status": 1,
+      "calls": 9
+    },
+    {
+      "sample": "fixture",
+      "role": "value",
+      "isprime": 1,
+      "status": 2,
+      "calls": 4
+    },
+    {
+      "sample": "timed",
+      "role": "n",
+      "isprime": 0,
+      "status": 0,
+      "calls": 384
+    },
+    {
+      "sample": "timed",
+      "role": "p",
+      "isprime": 1,
+      "status": 1,
+      "calls": 96
+    },
+    {
+      "sample": "timed",
+      "role": "p",
+      "isprime": 1,
+      "status": 2,
+      "calls": 288
+    },
+    {
+      "sample": "timed",
+      "role": "q",
+      "isprime": 1,
+      "status": 2,
+      "calls": 384
+    },
+    {
+      "sample": "warm",
+      "role": "n",
+      "isprime": 0,
+      "status": 0,
+      "calls": 12
+    },
+    {
+      "sample": "warm",
+      "role": "p",
+      "isprime": 1,
+      "status": 1,
+      "calls": 3
+    },
+    {
+      "sample": "warm",
+      "role": "p",
+      "isprime": 1,
+      "status": 2,
+      "calls": 9
+    },
+    {
+      "sample": "warm",
+      "role": "q",
+      "isprime": 1,
+      "status": 2,
+      "calls": 12
+    }
+  ],
+  "hashes": {
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "inputs.tsv": "b20d1585eb3f395465e1101d80ba96c1f1ffc70e5fd0096e16b451d8e2fbd1b6",
+    "check-a4-calls.tsv.gz": "bb12365a0c540e5395d33a1ef5814354bc3cd7f9a67ac1c932baebb1119e798a",
+    "check_a4.py": "b496fd39c3c32c24e46009ff666ee07dd1ba89d8f4b2af73f6822f82348fffde"
+  }
+}

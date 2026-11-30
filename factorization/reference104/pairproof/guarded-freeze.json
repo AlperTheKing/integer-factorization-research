@@ -1,0 +1,33 @@
+{
+  "hashes": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/race_join-inputs.tsv": "8fcdaf0513620ca71c7ad93848e541fa3eec2ed7ffccc30a60981db1b64a4370",
+    "/private/tmp/pairproof-study-01/inputs.tsv": "b20d1585eb3f395465e1101d80ba96c1f1ffc70e5fd0096e16b451d8e2fbd1b6",
+    "/private/tmp/pairproof-guarded-01/runner": "5925c25313b629b8b3ab22d697c78e247a4144fb3bf9ba7785ae08cfae31d7aa",
+    "/private/tmp/pairproof-final-01/libpairproof.dylib": "1675201b404795fa804059d5bcf3fe3286a97a3d372197cb011a3eadc5e69329",
+    "/private/tmp/pairproof-stock-01/libstockproof.dylib": "cc3a879b990fbe0acaac8f4fca459e12283ffed09b1d661e124a29adbf2dd280",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/tifa104-tune-study/trained/grid/siqs.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/study.py": "5bae7ed0cebea71847ccdbc3f508a65670f8eaa56c2203d10a2b9343d8b09b81",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/guarded_study.py": "46b5c77b3ad9805af81949acee82145b042e39838077924b1ca26326e348587e",
+    "/private/tmp/parallel-ref-01/msiqs.dylib": "8a12c74709144b29e7cfd57b800109b0ce18684d743dad2d5c009ccbcc464bc5",
+    "/private/tmp/parallel-ref-01/retained.dylib": "4649d99da510f545db0c2907700d7557b997f435ca17b491b19d95c15dc0426b",
+    "/private/tmp/parallel-ref-01/stock.dylib": "4298d6e57a5a82fbcdaacab9468f6bdd0a480c684d033cca29286af65439a89c"
+  },
+  "engines": [
+    "retained1",
+    "retained2",
+    "switch",
+    "replay"
+  ],
+  "proofs": [
+    "a4_guard",
+    "mr_guard",
+    "sqft_guard",
+    "gmp_mr_guard",
+    "openssl_guard",
+    "stock_guard",
+    "a4"
+  ],
+  "reps": 4,
+  "question": "Does A4 retain an advantage when small conclusive cases skip every probabilistic test?"
+}

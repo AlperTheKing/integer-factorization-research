@@ -1,0 +1,36 @@
+{
+  "inputs": 6864,
+  "prime": 1448,
+  "forced_inconclusive": 13,
+  "categories": {
+    "small": 4096,
+    "random-prime": 241,
+    "uniform-odd": 252,
+    "confirmation-factor": 600,
+    "strong-pseudoprime": 9,
+    "boundary": 835,
+    "smooth-neighbour": 84,
+    "prime-power": 180,
+    "prime-square-neighbour": 70,
+    "constructed-product": 168,
+    "boundary-prime": 9,
+    "carmichael": 20,
+    "confirmation-product": 300
+  },
+  "stock_routes": {
+    "3": 4971,
+    "1": 1501,
+    "0": 392
+  },
+  "direct_sides": "Constructed splits 511845, 82-112 bit splits 4841, unscreened sides 8180, prime decisions [1020, 1015], composite decisions [3067, 2795]",
+  "hashes": {
+    "libpairproof.dylib": "1675201b404795fa804059d5bcf3fe3286a97a3d372197cb011a3eadc5e69329",
+    "libstockproof.dylib": "cc3a879b990fbe0acaac8f4fca459e12283ffed09b1d661e124a29adbf2dd280",
+    "libpari.dylib": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002",
+    "libflint.25.0.dylib": "c80de11f3383c1d5cbe9fa9b1cc82a9c475e7bbfde5dfb7bf68f92a9f8781d7f",
+    "race_join-inputs.tsv": "8fcdaf0513620ca71c7ad93848e541fa3eec2ed7ffccc30a60981db1b64a4370",
+    "check-corpus.tsv.gz": "67624bb1dbf5917d9d22872a24747c7075462d0ad22964aff084240828adea40",
+    "check.py": "36f3bed2f5cc862b36307c998251098691121ff6fcd2bd67ae01bf4aa1e739ce",
+    "check_split.rs": "47f1269f7dffba313475c41f3a96e647b5bac67af6c2b9cac4408c5bec437e20"
+  }
+}

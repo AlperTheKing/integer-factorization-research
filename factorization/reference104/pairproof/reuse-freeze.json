@@ -1,0 +1,25 @@
+{
+  "hashes": {
+    "/private/tmp/pairproof-study-01/wide-inputs.tsv": "a38aad18e73f913885120826e7da5e54686e09737e500da808694698a97508cd",
+    "/private/tmp/pairproof-reuse-01/runner": "07d5fa40044160e315c2bfdaa2f22433cbaf264e38ce7dd969dcb8d2151a7480",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/reuse_study.py": "a76020d153cf20a97649038b27c97fced9adc3ba456a5d8551bf8d2c2f2f1b7a",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/study.py": "5bae7ed0cebea71847ccdbc3f508a65670f8eaa56c2203d10a2b9343d8b09b81",
+    "/private/tmp/pairproof-reuse-01/reuse-build.json": "be1b8fcb13633922ed96ee25e8a950de734d3576da8f595c7f6acea055364c9a"
+  },
+  "sample": {
+    "512": 16,
+    "1024": 16,
+    "2048": 16,
+    "4096": 8,
+    "8192": 6
+  },
+  "arms": [
+    "a4",
+    "sqft128",
+    "gmp_mr128",
+    "openssl"
+  ],
+  "reps": 3,
+  "inference": "paired cofactor-width comparisons; OpenSSL changes to 128 rounds above 2048 bits"
+}

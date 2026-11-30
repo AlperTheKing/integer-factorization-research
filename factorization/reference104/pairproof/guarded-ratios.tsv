@@ -1,0 +1,55 @@
+scope	candidate	reference	inputs	ratio	lo95	hi95
+fresh384	replay.a4_guard	replay.mr_guard	384	2.92246	2.81058	3.03220
+fresh384	replay.a4_guard	replay.sqft_guard	384	1.53931	1.47486	1.60147
+fresh384	replay.a4_guard	replay.gmp_mr_guard	384	2.88105	2.77119	2.98679
+fresh384	replay.a4_guard	replay.openssl_guard	384	2.77411	2.66445	2.87968
+fresh384	replay.a4_guard	replay.stock_guard	384	3.05013	2.62724	3.53667
+fresh384	replay.a4_guard	replay.a4	384	3.46067	3.35641	3.56656
+fresh384	retained1.a4_guard	retained1.mr_guard	384	1.05703	1.05187	1.06238
+fresh384	retained1.a4_guard	retained1.sqft_guard	384	1.01523	1.01166	1.01868
+fresh384	retained1.a4_guard	retained1.gmp_mr_guard	384	1.05782	1.05288	1.06285
+fresh384	retained1.a4_guard	retained1.openssl_guard	384	1.06220	1.05674	1.06774
+fresh384	retained1.a4_guard	retained1.stock_guard	384	1.06377	1.04847	1.08170
+fresh384	retained1.a4_guard	retained1.a4	384	1.08474	1.07822	1.09144
+fresh384	switch.a4_guard	switch.mr_guard	384	1.09169	1.08598	1.09754
+fresh384	switch.a4_guard	switch.sqft_guard	384	1.02538	1.02199	1.02885
+fresh384	switch.a4_guard	switch.gmp_mr_guard	384	1.08481	1.07913	1.09048
+fresh384	switch.a4_guard	switch.openssl_guard	384	1.07792	1.07285	1.08300
+fresh384	switch.a4_guard	switch.stock_guard	384	1.09061	1.06998	1.11612
+fresh384	switch.a4_guard	switch.a4	384	1.11758	1.11008	1.12543
+previous288	replay.a4_guard	replay.mr_guard	288	2.97501	2.85163	3.10402
+previous288	replay.a4_guard	replay.sqft_guard	288	1.60740	1.53596	1.68408
+previous288	replay.a4_guard	replay.gmp_mr_guard	288	2.90756	2.78972	3.03111
+previous288	replay.a4_guard	replay.openssl_guard	288	2.83025	2.71226	2.95753
+previous288	replay.a4_guard	replay.stock_guard	288	2.97397	2.52348	3.47850
+previous288	replay.a4_guard	replay.a4	288	3.44593	3.33156	3.57139
+previous288	retained1.a4_guard	retained1.mr_guard	288	1.06143	1.05463	1.06864
+previous288	retained1.a4_guard	retained1.sqft_guard	288	1.01944	1.01580	1.02350
+previous288	retained1.a4_guard	retained1.gmp_mr_guard	288	1.06117	1.05526	1.06789
+previous288	retained1.a4_guard	retained1.openssl_guard	288	1.05443	1.04826	1.06133
+previous288	retained1.a4_guard	retained1.stock_guard	288	1.05987	1.04464	1.07781
+previous288	retained1.a4_guard	retained1.a4	288	1.07635	1.06879	1.08516
+previous288	switch.a4_guard	switch.mr_guard	288	1.07419	1.06786	1.08125
+previous288	switch.a4_guard	switch.sqft_guard	288	1.02010	1.01715	1.02352
+previous288	switch.a4_guard	switch.gmp_mr_guard	288	1.07723	1.07130	1.08377
+previous288	switch.a4_guard	switch.openssl_guard	288	1.06992	1.06416	1.07622
+previous288	switch.a4_guard	switch.stock_guard	288	1.07901	1.05865	1.10253
+previous288	switch.a4_guard	switch.a4	288	1.11013	1.10128	1.11938
+needs wide check	replay.a4_guard	replay.mr_guard	280	3.05093	2.96013	3.13896
+needs wide check	replay.a4_guard	replay.sqft_guard	280	1.59929	1.54777	1.65034
+needs wide check	replay.a4_guard	replay.gmp_mr_guard	280	2.99605	2.90749	3.08041
+needs wide check	replay.a4_guard	replay.openssl_guard	280	2.89531	2.80578	2.98295
+needs wide check	replay.a4_guard	replay.stock_guard	280	3.12710	2.79830	3.47814
+needs wide check	replay.a4_guard	replay.a4	280	1.49374	1.46664	1.52080
+needs wide check	retained1.a4_guard	retained1.mr_guard	280	1.29261	1.23199	1.37842
+needs wide check	retained1.a4_guard	retained1.sqft_guard	280	1.08729	1.06753	1.11436
+needs wide check	retained1.a4_guard	retained1.gmp_mr_guard	280	1.29138	1.23201	1.37430
+needs wide check	retained1.a4_guard	retained1.openssl_guard	280	1.27006	1.21428	1.34743
+needs wide check	retained1.a4_guard	retained1.stock_guard	280	1.31151	1.23172	1.42454
+needs wide check	retained1.a4_guard	retained1.a4	280	1.06924	1.05418	1.08993
+needs wide check	switch.a4_guard	switch.mr_guard	280	1.36688	1.30430	1.44700
+needs wide check	switch.a4_guard	switch.sqft_guard	280	1.09875	1.08056	1.12123
+needs wide check	switch.a4_guard	switch.gmp_mr_guard	280	1.36041	1.29899	1.43821
+needs wide check	switch.a4_guard	switch.openssl_guard	280	1.32592	1.26987	1.39530
+needs wide check	switch.a4_guard	switch.stock_guard	280	1.39766	1.30611	1.51591
+needs wide check	switch.a4_guard	switch.a4	280	1.09140	1.07551	1.11110

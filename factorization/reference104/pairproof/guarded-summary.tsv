@@ -1,0 +1,225 @@
+scope	engine	proof	inputs	wall_us	cpu_us
+all	retained1	a4_guard	672	519.3936	519.4308
+all	retained1	mr_guard	672	550.0084	550.1228
+all	retained1	sqft_guard	672	528.2549	528.3661
+all	retained1	gmp_mr_guard	672	550.1830	550.2894
+all	retained1	openssl_guard	672	549.9441	549.9993
+all	retained1	stock_guard	672	551.6347	551.7165
+all	retained1	a4	672	561.5123	561.6362
+all	retained2	a4_guard	672	389.1721	591.4955
+all	retained2	mr_guard	672	419.5670	621.7336
+all	retained2	sqft_guard	672	399.2913	601.6689
+all	retained2	gmp_mr_guard	672	418.4608	620.0625
+all	retained2	openssl_guard	672	416.0910	618.0201
+all	retained2	stock_guard	672	421.0989	623.0923
+all	retained2	a4	672	430.3580	632.4680
+all	switch	a4_guard	672	370.1514	632.9978
+all	switch	mr_guard	672	401.1914	675.8624
+all	switch	sqft_guard	672	378.6716	644.6711
+all	switch	gmp_mr_guard	672	400.2879	674.2478
+all	switch	openssl_guard	672	397.6672	670.5707
+all	switch	stock_guard	672	401.7689	671.1801
+all	switch	a4	672	412.4399	694.5662
+all	replay	a4_guard	672	16.2398	16.6057
+all	replay	mr_guard	672	47.8252	48.1719
+all	replay	sqft_guard	672	25.4711	25.8497
+all	replay	gmp_mr_guard	672	46.9718	47.3527
+all	replay	openssl_guard	672	45.4410	45.7760
+all	replay	stock_guard	672	49.0043	49.3579
+all	replay	a4	672	56.0981	56.4754
+fresh384	retained1	a4_guard	384	513.5574	513.6328
+fresh384	retained1	mr_guard	384	542.8463	542.9440
+fresh384	retained1	sqft_guard	384	521.3793	521.5052
+fresh384	retained1	gmp_mr_guard	384	543.2523	543.3750
+fresh384	retained1	openssl_guard	384	545.5018	545.5586
+fresh384	retained1	stock_guard	384	546.3079	546.4336
+fresh384	retained1	a4	384	557.0786	557.1719
+fresh384	retained2	a4_guard	384	385.4205	583.7956
+fresh384	retained2	mr_guard	384	414.4914	611.8932
+fresh384	retained2	sqft_guard	384	394.4657	592.2370
+fresh384	retained2	gmp_mr_guard	384	414.0744	611.1224
+fresh384	retained2	openssl_guard	384	411.7430	609.4440
+fresh384	retained2	stock_guard	384	417.7095	615.7057
+fresh384	retained2	a4	384	426.4116	624.3359
+fresh384	switch	a4_guard	384	357.7623	611.9388
+fresh384	switch	mr_guard	384	390.5664	657.2357
+fresh384	switch	sqft_guard	384	366.8431	624.4909
+fresh384	switch	gmp_mr_guard	384	388.1047	653.1393
+fresh384	switch	openssl_guard	384	385.6376	650.1510
+fresh384	switch	stock_guard	384	390.1808	652.0026
+fresh384	switch	a4	384	399.8288	674.0000
+fresh384	replay	a4_guard	384	16.2612	16.6172
+fresh384	replay	mr_guard	384	47.5228	47.8841
+fresh384	replay	sqft_guard	384	25.0311	25.4062
+fresh384	replay	gmp_mr_guard	384	46.8495	47.2201
+fresh384	replay	openssl_guard	384	45.1105	45.4805
+fresh384	replay	stock_guard	384	49.5989	49.9557
+fresh384	replay	a4	384	56.2749	56.6484
+96	retained1	a4_guard	224	164.1535	164.5022
+96	retained1	mr_guard	224	163.1413	163.5357
+96	retained1	sqft_guard	224	164.6690	165.0491
+96	retained1	gmp_mr_guard	224	164.3262	164.7299
+96	retained1	openssl_guard	224	163.9236	164.2746
+96	retained1	stock_guard	224	163.9131	164.2701
+96	retained1	a4	224	217.4235	217.7991
+96	retained2	a4_guard	224	163.8617	164.2522
+96	retained2	mr_guard	224	164.1955	164.5491
+96	retained2	sqft_guard	224	164.2818	164.6094
+96	retained2	gmp_mr_guard	224	163.5445	163.9397
+96	retained2	openssl_guard	224	164.0934	164.4152
+96	retained2	stock_guard	224	164.1212	164.5290
+96	retained2	a4	224	217.4688	217.8795
+96	switch	a4_guard	224	132.5238	207.3013
+96	switch	mr_guard	224	132.2398	206.3348
+96	switch	sqft_guard	224	132.1798	206.2054
+96	switch	gmp_mr_guard	224	132.7611	207.0000
+96	switch	openssl_guard	224	133.0782	207.4442
+96	switch	stock_guard	224	132.4195	207.0781
+96	switch	a4	224	187.5082	292.9598
+96	replay	a4_guard	224	1.4236	1.8036
+96	replay	mr_guard	224	1.4222	1.7679
+96	replay	sqft_guard	224	1.4223	1.8170
+96	replay	gmp_mr_guard	224	1.4214	1.7656
+96	replay	openssl_guard	224	1.4242	1.7321
+96	replay	stock_guard	224	1.4264	1.7589
+96	replay	a4	224	53.3806	53.7277
+conclusive small	retained1	a4_guard	392	711.4826	711.4043
+conclusive small	retained1	mr_guard	392	711.6155	711.6594
+conclusive small	retained1	sqft_guard	392	711.0560	711.0574
+conclusive small	retained1	gmp_mr_guard	392	712.1353	712.1161
+conclusive small	retained1	openssl_guard	392	715.5396	715.4388
+conclusive small	retained1	stock_guard	392	711.0217	710.9885
+conclusive small	retained1	a4	392	771.2992	771.3635
+conclusive small	retained2	a4_guard	392	523.0562	802.9005
+conclusive small	retained2	mr_guard	392	523.6991	803.0918
+conclusive small	retained2	sqft_guard	392	524.0561	803.6237
+conclusive small	retained2	gmp_mr_guard	392	522.7263	801.4681
+conclusive small	retained2	openssl_guard	392	523.3768	802.5880
+conclusive small	retained2	stock_guard	392	522.5961	801.8980
+conclusive small	retained2	a4	392	581.2418	860.7934
+conclusive small	switch	a4_guard	392	492.4375	857.3240
+conclusive small	switch	mr_guard	392	493.5124	859.0051
+conclusive small	switch	sqft_guard	392	493.0105	858.1658
+conclusive small	switch	gmp_mr_guard	392	492.8827	858.3520
+conclusive small	switch	openssl_guard	392	493.2915	858.1429
+conclusive small	switch	stock_guard	392	490.1287	853.8151
+conclusive small	switch	a4	392	551.9441	945.6276
+conclusive small	replay	a4_guard	392	1.4399	1.8061
+conclusive small	replay	mr_guard	392	1.4424	1.7691
+conclusive small	replay	sqft_guard	392	1.4439	1.8265
+conclusive small	replay	gmp_mr_guard	392	1.4284	1.7755
+conclusive small	replay	openssl_guard	392	1.4635	1.7768
+conclusive small	replay	stock_guard	392	1.4528	1.8048
+conclusive small	replay	a4	392	56.7339	57.1186
+112	retained1	a4_guard	224	401.1363	401.3170
+112	retained1	mr_guard	224	433.0481	433.2031
+112	retained1	sqft_guard	224	410.5599	410.8147
+112	retained1	gmp_mr_guard	224	433.6387	433.8661
+112	retained1	openssl_guard	224	430.3699	430.6272
+112	retained1	stock_guard	224	420.9955	421.2433
+112	retained1	a4	224	437.3941	437.6652
+112	retained2	a4_guard	224	325.6076	468.3973
+112	retained2	mr_guard	224	358.8909	501.0670
+112	retained2	sqft_guard	224	334.3215	476.0424
+112	retained2	gmp_mr_guard	224	356.1780	497.9844
+112	retained2	openssl_guard	224	355.7234	497.8036
+112	retained2	stock_guard	224	346.1681	488.4308
+112	retained2	a4	224	364.1372	506.6585
+112	switch	a4_guard	224	300.8300	551.4018
+112	switch	mr_guard	224	335.2096	620.1897
+112	switch	sqft_guard	224	308.4245	568.1138
+112	switch	gmp_mr_guard	224	332.8633	616.8929
+112	switch	openssl_guard	224	330.1463	610.9420
+112	switch	stock_guard	224	322.6923	595.1920
+112	switch	a4	224	340.6753	618.1473
+112	replay	a4_guard	224	18.8163	19.2321
+112	replay	mr_guard	224	53.5735	53.8996
+112	replay	sqft_guard	224	28.7283	29.1205
+112	replay	gmp_mr_guard	224	50.8679	51.3147
+112	replay	openssl_guard	224	50.6555	50.9821
+112	replay	stock_guard	224	40.1959	40.6183
+112	replay	a4	224	55.9754	56.4040
+needs wide check	retained1	a4_guard	280	250.4690	250.6679
+needs wide check	retained1	mr_guard	280	323.7583	323.9714
+needs wide check	retained1	sqft_guard	280	272.3333	272.5982
+needs wide check	retained1	gmp_mr_guard	280	323.4498	323.7321
+needs wide check	retained1	openssl_guard	280	318.1104	318.3839
+needs wide check	retained1	stock_guard	280	328.4929	328.7357
+needs wide check	retained1	a4	280	267.8108	268.0179
+needs wide check	retained2	a4_guard	280	201.7342	295.5286
+needs wide check	retained2	mr_guard	280	273.7821	367.8321
+needs wide check	retained2	sqft_guard	280	224.6207	318.9321
+needs wide check	retained2	gmp_mr_guard	280	272.4892	366.0946
+needs wide check	retained2	openssl_guard	280	265.8910	359.6250
+needs wide check	retained2	stock_guard	280	279.0028	372.7643
+needs wide check	retained2	a4	280	219.1207	312.8125
+needs wide check	switch	a4_guard	280	198.9507	318.9411
+needs wide check	switch	mr_guard	280	271.9421	419.4625
+needs wide check	switch	sqft_guard	280	218.5971	345.7786
+needs wide check	switch	gmp_mr_guard	280	270.6552	416.5018
+needs wide check	switch	openssl_guard	280	263.7932	407.9696
+needs wide check	switch	stock_guard	280	278.0652	415.4911
+needs wide check	switch	a4	280	217.1340	343.0804
+needs wide check	replay	a4_guard	280	36.9596	37.3250
+needs wide check	replay	mr_guard	280	112.7611	113.1357
+needs wide check	replay	sqft_guard	280	59.1092	59.4821
+needs wide check	replay	gmp_mr_guard	280	110.7327	111.1607
+needs wide check	replay	openssl_guard	280	107.0094	107.3750
+needs wide check	replay	stock_guard	280	115.5764	115.9321
+needs wide check	replay	a4	280	55.2081	55.5750
+128	retained1	a4_guard	224	992.8910	992.4732
+128	retained1	mr_guard	224	1053.8357	1053.6295
+128	retained1	sqft_guard	224	1009.5358	1009.2344
+128	retained1	gmp_mr_guard	224	1052.5841	1052.2723
+128	retained1	openssl_guard	224	1055.5388	1055.0960
+128	retained1	stock_guard	224	1069.9955	1069.6362
+128	retained1	a4	224	1029.7193	1029.4442
+128	retained2	a4_guard	224	678.0469	1141.8371
+128	retained2	mr_guard	224	735.6147	1199.5848
+128	retained2	sqft_guard	224	699.2707	1164.3549
+128	retained2	gmp_mr_guard	224	735.6600	1198.2634
+128	retained2	openssl_guard	224	728.4563	1191.8415
+128	retained2	stock_guard	224	753.0074	1216.3170
+128	retained2	a4	224	709.4681	1172.8661
+128	switch	a4_guard	224	677.1003	1140.2902
+128	switch	mr_guard	224	736.1249	1201.0625
+128	switch	sqft_guard	224	695.4103	1159.6942
+128	switch	gmp_mr_guard	224	735.2394	1198.8504
+128	switch	openssl_guard	224	729.7772	1193.3259
+128	switch	stock_guard	224	750.1949	1211.2701
+128	switch	a4	224	709.1361	1172.5915
+128	replay	a4_guard	224	28.4794	28.7812
+128	replay	mr_guard	224	88.4798	88.8482
+128	replay	sqft_guard	224	46.2628	46.6116
+128	replay	gmp_mr_guard	224	88.6262	88.9777
+128	replay	openssl_guard	224	84.2431	84.6138
+128	replay	stock_guard	224	105.3907	105.6964
+128	replay	a4	224	58.9385	59.2946
+previous288	retained1	a4_guard	288	527.1751	527.1615
+previous288	retained1	mr_guard	288	559.5578	559.6944
+previous288	retained1	sqft_guard	288	537.4223	537.5139
+previous288	retained1	gmp_mr_guard	288	559.4240	559.5087
+previous288	retained1	openssl_guard	288	555.8671	555.9201
+previous288	retained1	stock_guard	288	558.7371	558.7604
+previous288	retained1	a4	288	567.4240	567.5885
+previous288	retained2	a4_guard	288	394.1742	601.7622
+previous288	retained2	mr_guard	288	426.3345	634.8542
+previous288	retained2	sqft_guard	288	405.7255	614.2448
+previous288	retained2	gmp_mr_guard	288	424.3094	631.9826
+previous288	retained2	openssl_guard	288	421.8885	629.4549
+previous288	retained2	stock_guard	288	425.6181	632.9410
+previous288	retained2	a4	288	435.6199	643.3108
+previous288	switch	a4_guard	288	386.6701	661.0764
+previous288	switch	mr_guard	288	415.3582	700.6979
+previous288	switch	sqft_guard	288	394.4428	671.5781
+previous288	switch	gmp_mr_guard	288	416.5323	702.3924
+previous288	switch	openssl_guard	288	413.7067	697.7969
+previous288	switch	stock_guard	288	417.2198	696.7500
+previous288	switch	a4	288	429.2546	721.9878
+previous288	replay	a4_guard	288	16.2112	16.5903
+previous288	replay	mr_guard	288	48.2284	48.5556
+previous288	replay	sqft_guard	288	26.0578	26.4410
+previous288	replay	gmp_mr_guard	288	47.1349	47.5295
+previous288	replay	openssl_guard	288	45.8816	46.1701
+previous288	replay	stock_guard	288	48.2115	48.5608
+previous288	replay	a4	288	55.8625	56.2448

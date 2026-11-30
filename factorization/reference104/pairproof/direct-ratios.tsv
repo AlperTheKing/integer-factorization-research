@@ -1,0 +1,7 @@
+scope	candidate	reference	inputs	ratio	lo95	hi95
+all	retained1.pari_guard	flint.native	384	3.02873	2.82415	3.26047
+all	retained1.pari_guard	pari.native	384	3.69382	3.46166	3.94069
+all	retained1.pari_guard	retained1.candidate	384	0.89565	0.86776	0.92313
+all	retained1.pari_guard	retained1.flint	384	0.92322	0.89852	0.94845
+all	retained1.pari_guard	retained2.pari_guard	384	0.78718	0.77456	0.79894
+all	retained1.pari_guard	switch.pari_guard	384	0.74602	0.72775	0.76527

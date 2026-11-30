@@ -1,5 +1,7 @@
 # Integer factorization research
 
+The current A4 factor-checking drivers accept recovered factors at a configurable output guarantee. The default uses the released high-confidence A4 v2 decision, with an explicit option for an exact proof. [Benchmarks, supported populations and usage](reference104/pairproof/README.md)
+
 The modified TIFA implementation cut the mean per-input median from 220.498 to 198.517 µs in a matched balanced-input comparison on 132 new semiprimes. [Implementation, holdout and worker throughput](tifa104/README.md)
 
 The theory review compares the mathematical mechanisms, identifies the conditions for a tenfold improvement, and gives exact bounds for several candidates on the public inputs. [Methods, proofs and comparison](theory.md)
