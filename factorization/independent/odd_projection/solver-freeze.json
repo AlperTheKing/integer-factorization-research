@@ -1,0 +1,46 @@
+{
+  "arms": [
+    0,
+    1,
+    63,
+    45045
+  ],
+  "orders": [
+    [
+      0,
+      1,
+      3,
+      2
+    ],
+    [
+      1,
+      2,
+      0,
+      3
+    ],
+    [
+      2,
+      3,
+      1,
+      0
+    ],
+    [
+      3,
+      0,
+      2,
+      1
+    ]
+  ],
+  "sample": "two lowest (seed,id) at each width 72..104 from archived input table",
+  "positions": "4 multipliers 1,3,5,190; 512 coordinates on each side of ceil(sqrt(kN)); all rows included",
+  "iterations": "four repetitions for each input, one of each Williams order; order shifted across cases, inputs shuffled each round; paired means of medians",
+  "hashes": {
+    "matched_new-inputs.tsv": "0303161751b35316cfde18f9545703be0d06d6037cb8c255c50628313ce23bf2",
+    "combined.dylib": "9de2a3479ed98d45e1b1a98ea6a81b8d4e3d9997d9236491d25b76a7093d914e",
+    "siqs.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "runner": "de40f0534e7140630e903922a996ab59b8aae00aa769f16055785595b1247f60",
+    "solver.c": "a153d0430d52ac42fcfd8d007826291c72940682645464eac1e66e144b87d720",
+    "solver.rs": "096f60ec440e4225b01a0322198fb96f44c43d576f8d3feaf48dc2d4b9af324f",
+    "solver_study.py": "ec776ef066ad0bc3299cfdd22411e4b72e72c3dc39336288f2ee8db107ee0dbd"
+  }
+}

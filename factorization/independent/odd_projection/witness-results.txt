@@ -1,0 +1,108 @@
+N=647866397 M=31 depth=6
+row 1 x=25454 rhs=39719 factors={39719: 1} gcd_x=1 gcd_rhs=1 rhs_square=false
+row 2 x=25455 rhs=90628 factors={2: 2, 139: 1, 163: 1} gcd_x=1 gcd_rhs=1 rhs_square=false
+row 3 x=25456 rhs=141539 factors={141539: 1} gcd_x=1 gcd_rhs=1 rhs_square=false
+row 4 x=25457 rhs=192452 factors={2: 2, 13: 1, 3701: 1} gcd_x=1 gcd_rhs=1 rhs_square=false
+row 5 x=25458 rhs=243367 factors={243367: 1} gcd_x=1 gcd_rhs=1 rhs_square=false
+row 6 x=25459 rhs=294284 factors={2: 2, 73571: 1} gcd_x=1 gcd_rhs=1 rhs_square=false
+merged [73571, 243367] residue=78734973
+summary M=1 subsets=63 parity_closed=0 productive=0
+dependency M=31 mask=48 X=179737619 Y=392816676 gcd_minus=9239 gcd_plus=70123
+summary M=31 subsets=63 parity_closed=1 productive=1
+factor_pair 9239 70123
+unit_control e=1 first=none
+control labels e=1 signed_gcds=90 proper=0
+control x e=1 signed_gcds=42 proper=0
+control raw_union e=1 signed_gcds=240 proper=0
+control normalized_x e=1 signed_gcds=42 proper=0
+control raw_and_normalized e=1 signed_gcds=342 proper=0
+unit_control e=2 first=none
+control labels e=2 signed_gcds=90 proper=0
+control x e=2 signed_gcds=42 proper=0
+control raw_union e=2 signed_gcds=240 proper=0
+control normalized_x e=2 signed_gcds=42 proper=0
+control raw_and_normalized e=2 signed_gcds=342 proper=0
+unit_control e=31 first=none
+control labels e=31 signed_gcds=90 proper=0
+control x e=31 signed_gcds=42 proper=0
+control raw_union e=31 signed_gcds=240 proper=0
+control normalized_x e=31 signed_gcds=42 proper=2 first=gcd(25458^31-323945928^31,N)=9239
+control raw_and_normalized e=31 signed_gcds=342 proper=2 first=gcd(25458^31-323945928^31,N)=9239
+unit_control e=62 first=none
+control labels e=62 signed_gcds=90 proper=0
+control x e=62 signed_gcds=42 proper=0
+control raw_union e=62 signed_gcds=240 proper=0
+control normalized_x e=62 signed_gcds=42 proper=0
+control raw_and_normalized e=62 signed_gcds=342 proper=0
+equal_power_control all d<=M and all two-parts tested_exponents=47 proper=0
+unequal_power_control one_and_M first=none
+unequal_power_control two_parts first=gcd(13^62+25457^31,N)=70123
+unequal_power_control through_M first=gcd(243367^6+163^5,N)=9239
+pminus1 base=2 first_B=31 gcd=70123
+fermat_x=39681 position=14228
+N=1978237 M=13 depth=6
+row 1 x=1407 rhs=1412 factors={2: 2, 353: 1} gcd_x=1 gcd_rhs=1 rhs_square=false
+row 2 x=1408 rhs=4227 factors={3: 1, 1409: 1} gcd_x=1 gcd_rhs=1 rhs_square=false
+row 3 x=1409 rhs=7044 factors={2: 2, 3: 1, 587: 1} gcd_x=1 gcd_rhs=1 rhs_square=false
+row 4 x=1410 rhs=9863 factors={7: 1, 1409: 1} gcd_x=1 gcd_rhs=1 rhs_square=false
+row 5 x=1411 rhs=12684 factors={2: 2, 3: 1, 7: 1, 151: 1} gcd_x=1 gcd_rhs=1 rhs_square=false
+row 6 x=1412 rhs=15507 factors={3: 2, 1723: 1} gcd_x=1 gcd_rhs=1 rhs_square=false
+merged [151, 1723] residue=1411711
+summary M=1 subsets=63 parity_closed=0 productive=0
+dependency M=13 mask=58 X=1719299 Y=1735971 gcd_minus=521 gcd_plus=3797
+summary M=13 subsets=63 parity_closed=1 productive=1
+factor_pair 521 3797
+unit_control e=1 first=none
+control labels e=1 signed_gcds=72 proper=0
+control x e=1 signed_gcds=42 proper=0
+control raw_union e=1 signed_gcds=182 proper=1 first=gcd(151^1+1412^1,N)=521
+control normalized_x e=1 signed_gcds=42 proper=0
+control raw_and_normalized e=1 signed_gcds=306 proper=1 first=gcd(151^1+1412^1,N)=521
+unit_control e=2 first=none
+control labels e=2 signed_gcds=72 proper=0
+control x e=2 signed_gcds=42 proper=0
+control raw_union e=2 signed_gcds=182 proper=1 first=gcd(151^2-1412^2,N)=521
+control normalized_x e=2 signed_gcds=42 proper=0
+control raw_and_normalized e=2 signed_gcds=306 proper=1 first=gcd(151^2-1412^2,N)=521
+unit_control e=4 first=none
+control labels e=4 signed_gcds=72 proper=1 first=gcd(151^4+1409^4,N)=521
+control x e=4 signed_gcds=42 proper=1 first=gcd(1409^4+1412^4,N)=521
+control raw_union e=4 signed_gcds=182 proper=3 first=gcd(151^4+1409^4,N)=521
+control normalized_x e=4 signed_gcds=42 proper=0
+control raw_and_normalized e=4 signed_gcds=306 proper=3 first=gcd(151^4+1409^4,N)=521
+unit_control e=8 first=none
+control labels e=8 signed_gcds=72 proper=1 first=gcd(151^8-1409^8,N)=521
+control x e=8 signed_gcds=42 proper=1 first=gcd(1409^8-1412^8,N)=521
+control raw_union e=8 signed_gcds=182 proper=3 first=gcd(151^8-1409^8,N)=521
+control normalized_x e=8 signed_gcds=42 proper=0
+control raw_and_normalized e=8 signed_gcds=306 proper=3 first=gcd(151^8-1409^8,N)=521
+unit_control e=13 first=none
+control labels e=13 signed_gcds=72 proper=0
+control x e=13 signed_gcds=42 proper=0
+control raw_union e=13 signed_gcds=182 proper=6 first=gcd(3^13-1407^13,N)=3797
+control normalized_x e=13 signed_gcds=42 proper=1 first=gcd(1410^13-989823^13,N)=521
+control raw_and_normalized e=13 signed_gcds=306 proper=11 first=gcd(3^13-1407^13,N)=3797
+unit_control e=26 first=none
+control labels e=26 signed_gcds=72 proper=2 first=gcd(3^26+7^26,N)=521
+control x e=26 signed_gcds=42 proper=1 first=gcd(1410^26+1412^26,N)=3797
+control raw_union e=26 signed_gcds=182 proper=8 first=gcd(3^26+7^26,N)=521
+control normalized_x e=26 signed_gcds=42 proper=1 first=gcd(1410^26-989823^26,N)=521
+control raw_and_normalized e=26 signed_gcds=306 proper=14 first=gcd(3^26+7^26,N)=521
+unit_control e=52 first=gcd(1411^52+1,N)=521
+control labels e=52 signed_gcds=72 proper=8 first=gcd(3^52-7^52,N)=521
+control x e=52 signed_gcds=42 proper=4 first=gcd(1^52+1411^52,N)=521
+control raw_union e=52 signed_gcds=182 proper=17 first=gcd(1^52+1411^52,N)=521
+control normalized_x e=52 signed_gcds=42 proper=3 first=gcd(1408^52+1410^52,N)=521
+control raw_and_normalized e=52 signed_gcds=306 proper=27 first=gcd(1^52+1411^52,N)=521
+unit_control e=104 first=gcd(1411^104-1,N)=521
+control labels e=104 signed_gcds=72 proper=8 first=gcd(3^104-7^104,N)=521
+control x e=104 signed_gcds=42 proper=4 first=gcd(1^104-1411^104,N)=521
+control raw_union e=104 signed_gcds=182 proper=17 first=gcd(1^104-1411^104,N)=521
+control normalized_x e=104 signed_gcds=42 proper=3 first=gcd(1408^104-1410^104,N)=521
+control raw_and_normalized e=104 signed_gcds=306 proper=27 first=gcd(1^104-1411^104,N)=521
+equal_power_control all d<=M and all two-parts tested_exponents=34 proper=127
+unequal_power_control one_and_M first=none
+unequal_power_control two_parts first=gcd(1407^2+151^1,N)=521
+unequal_power_control through_M first=gcd(1407^2+151^1,N)=521
+pminus1 base=2 first_B=13 gcd=521
+fermat_x=2159 position=753

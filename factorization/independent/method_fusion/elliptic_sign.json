@@ -1,0 +1,40 @@
+{
+  "witness": {
+    "n": 63143,
+    "row_root": 625,
+    "multiplier": 6,
+    "square_part": 41,
+    "squareclass": 7,
+    "elliptic_x": 2,
+    "sqrt_d_mod_n": 36977,
+    "x3": 56,
+    "y3_p": 419,
+    "y3_q": 55407,
+    "gcd_minus": 233,
+    "gcd_plus": 271
+  },
+  "small": {
+    "inputs": 1540,
+    "attached_rows": 1416,
+    "inputs_with_rows": 750,
+    "unrestricted_x_inputs": 714,
+    "attached_x_inputs": 80,
+    "sign_splits": 1,
+    "signed_row_events": 1,
+    "extra_vs_attached_x": 1,
+    "extra_vs_unrestricted_x": 0
+  },
+  "wide": {
+    "inputs": 132,
+    "t_low": 2,
+    "t_high": 256,
+    "scalar_low": 1,
+    "scalar_high": 12,
+    "excluded_rational_starts": 3,
+    "pairs_per_input": 36288,
+    "complete_pairs": 4790016,
+    "proper_x_gcd_pairs": 0,
+    "saturated_x_pairs": 0,
+    "touched_inputs": 0
+  }
+}
