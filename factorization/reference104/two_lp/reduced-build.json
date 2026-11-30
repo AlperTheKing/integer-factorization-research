@@ -1,0 +1,145 @@
+{
+  "builds": {
+    "one_half": {
+      "wrapping_command": [
+        "clang",
+        "-O3",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-DREDUCED_MOUNT=2",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/two_lp/reduced_mount.c",
+        "/private/tmp/qs-twolp-reduced/one_half/reduced_core.dylib",
+        "-o",
+        "/private/tmp/qs-twolp-reduced/one_half/retained.dylib"
+      ],
+      "wrapper": "a0f16bb0589b8745b9eea20e5d31ee6757557a59526ab960fc81a28a471da017",
+      "core": "8955751dbb2e5ce317b119c39728198db5a5c9621f0acf02819fe55a00978f21",
+      "selector": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661"
+    },
+    "two_half": {
+      "wrapping_command": [
+        "clang",
+        "-O3",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-DREDUCED_MOUNT=3",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/two_lp/reduced_mount.c",
+        "/private/tmp/qs-twolp-reduced/two_half/reduced_core.dylib",
+        "-o",
+        "/private/tmp/qs-twolp-reduced/two_half/retained.dylib"
+      ],
+      "wrapper": "fa9fe32feffe905fffb1309542b14ace66f4481c78066eefc775f402b7c2dfd5",
+      "core": "8955751dbb2e5ce317b119c39728198db5a5c9621f0acf02819fe55a00978f21",
+      "selector": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661"
+    },
+    "one_threequarters": {
+      "wrapping_command": [
+        "clang",
+        "-O3",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-DREDUCED_MOUNT=4",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/two_lp/reduced_mount.c",
+        "/private/tmp/qs-twolp-reduced/one_threequarters/reduced_core.dylib",
+        "-o",
+        "/private/tmp/qs-twolp-reduced/one_threequarters/retained.dylib"
+      ],
+      "wrapper": "5dc7fc1f6e4a1f41fef2f28151c9ce4fe73acc83dc1961ed8edb17e39fa4b5f3",
+      "core": "8955751dbb2e5ce317b119c39728198db5a5c9621f0acf02819fe55a00978f21",
+      "selector": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661"
+    },
+    "two_threequarters": {
+      "wrapping_command": [
+        "clang",
+        "-O3",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-DREDUCED_MOUNT=5",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/two_lp/reduced_mount.c",
+        "/private/tmp/qs-twolp-reduced/two_threequarters/reduced_core.dylib",
+        "-o",
+        "/private/tmp/qs-twolp-reduced/two_threequarters/retained.dylib"
+      ],
+      "wrapper": "374afeda444944fbb8c1e206497ae90c4af1f8fc4c6bbe4c9befe2cb3f116cd9",
+      "core": "8955751dbb2e5ce317b119c39728198db5a5c9621f0acf02819fe55a00978f21",
+      "selector": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661"
+    },
+    "two_half_k2": {
+      "wrapping_command": [
+        "clang",
+        "-O3",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-DREDUCED_MOUNT=6",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/two_lp/reduced_mount.c",
+        "/private/tmp/qs-twolp-reduced/two_half_k2/reduced_core.dylib",
+        "-o",
+        "/private/tmp/qs-twolp-reduced/two_half_k2/retained.dylib"
+      ],
+      "wrapper": "8b1e77c91de9e03cfc63178f77645aa8c7040ced0a549d0db0a69f4effc6ed88",
+      "core": "8955751dbb2e5ce317b119c39728198db5a5c9621f0acf02819fe55a00978f21",
+      "selector": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661"
+    }
+  },
+  "command": [
+    "clang",
+    "-Dparallel_factor=reduced_original",
+    "-Wl,-exported_symbol,_reduced_factor",
+    "-Wl,-exported_symbol,_reduced_setup",
+    "-Wl,-install_name,@loader_path/reduced_core.dylib",
+    "-DNATIVE_MODEL=3",
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+    "-dynamiclib",
+    "-falign-loops=32",
+    "-DMAINLINE",
+    "-I/private/tmp/qs-mainline-moment/quarter/src",
+    "-DPSIQS",
+    "-pthread",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/parallel_ref.c",
+    "/private/tmp/qs-twolp-reduced/reduced_core.c",
+    "/private/tmp/qs-mainline-moment/quarter/src/lanczos.c",
+    "/private/tmp/qs-mainline-moment/quarter/src/tinyecm64.c",
+    "/private/tmp/qs-mainline-moment/quarter/src/pr32_iter.c",
+    "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+    "/private/tmp/qs-twolp-reduced/librust_quarter.dylib",
+    "-lgmp",
+    "-lm",
+    "-lpthread",
+    "-o",
+    "/private/tmp/qs-twolp-reduced/reduced_core.dylib"
+  ],
+  "original": "6dd0f4bc1fbcff69994b1ad067cef6bfd266759119312402ce3e5a3acda05c67",
+  "source": "175b30b773a0fa0f1f75569d37d1e083f21e0d3655c5dff6f2011e895fb4284e",
+  "core": "8955751dbb2e5ce317b119c39728198db5a5c9621f0acf02819fe55a00978f21",
+  "inputs": {
+    "reduced_build.py": "cfe752ec2256a8596bf2769fb6d17134c324627471d6eac1f7473262c2ed657d",
+    "reduced_entry.h": "9b3b9f8a2ed513edf21ffeacc5578c5c5e3ba4782c6b7912600adb941dafb285",
+    "reduced_policy.h": "fee468419f020f9d43d881c11b0613037221ea698029179e2bca80ebcfeea43f",
+    "reduced_mount.c": "99b127d3f3f0332f9a06597e9f35d96127964d39e347f799fba926d5a0886617"
+  }
+}

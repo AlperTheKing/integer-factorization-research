@@ -1,0 +1,161 @@
+{
+  "builds": {
+    "third_full": {
+      "command": [
+        "clang",
+        "-O3",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-DREDUCED_MOUNT=0",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "/private/tmp/qs-twolp-interval/interval_mount.c",
+        "/private/tmp/qs-twolp-interval/third_full/interval_core.dylib",
+        "-o",
+        "/private/tmp/qs-twolp-interval/third_full/retained.dylib"
+      ],
+      "dso": "18fde5f22becdb71650d914f6455c495b66792871da13dabc02fb8be6e4cef6a",
+      "selector": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+      "core": "cd9c8f7c4bf339039857c66be6f7813ab5a58cba860ed05f3bb94194fd73d9fa"
+    },
+    "quarter_full": {
+      "command": [
+        "clang",
+        "-O3",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-DREDUCED_MOUNT=1",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "/private/tmp/qs-twolp-interval/interval_mount.c",
+        "/private/tmp/qs-twolp-interval/quarter_full/interval_core.dylib",
+        "-o",
+        "/private/tmp/qs-twolp-interval/quarter_full/retained.dylib"
+      ],
+      "dso": "68ef78c4a97de9803433d1d9d77587a2962ebfe5120a4d2129a97f4be259d0a4",
+      "selector": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+      "core": "cd9c8f7c4bf339039857c66be6f7813ab5a58cba860ed05f3bb94194fd73d9fa"
+    },
+    "third_scaled": {
+      "command": [
+        "clang",
+        "-O3",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-DREDUCED_MOUNT=2",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "/private/tmp/qs-twolp-interval/interval_mount.c",
+        "/private/tmp/qs-twolp-interval/third_scaled/interval_core.dylib",
+        "-o",
+        "/private/tmp/qs-twolp-interval/third_scaled/retained.dylib"
+      ],
+      "dso": "2de9dcabcdea7b2d4deec4b9eac561d901617652f05eab5524a4eae65fe44341",
+      "selector": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+      "core": "cd9c8f7c4bf339039857c66be6f7813ab5a58cba860ed05f3bb94194fd73d9fa"
+    },
+    "quarter_scaled": {
+      "command": [
+        "clang",
+        "-O3",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-DREDUCED_MOUNT=3",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "/private/tmp/qs-twolp-interval/interval_mount.c",
+        "/private/tmp/qs-twolp-interval/quarter_scaled/interval_core.dylib",
+        "-o",
+        "/private/tmp/qs-twolp-interval/quarter_scaled/retained.dylib"
+      ],
+      "dso": "361a103604716822b952000201d4a3fc6bb8a61ed3878a00182b3e032d6c5684",
+      "selector": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+      "core": "cd9c8f7c4bf339039857c66be6f7813ab5a58cba860ed05f3bb94194fd73d9fa"
+    },
+    "half_scaled": {
+      "command": [
+        "clang",
+        "-O3",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-DREDUCED_MOUNT=4",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "/private/tmp/qs-twolp-interval/interval_mount.c",
+        "/private/tmp/qs-twolp-interval/half_scaled/interval_core.dylib",
+        "-o",
+        "/private/tmp/qs-twolp-interval/half_scaled/retained.dylib"
+      ],
+      "dso": "d26f896546813e5a1e6082e13eee8c34d9589484c86fc96014cecbdf48568140",
+      "selector": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+      "core": "cd9c8f7c4bf339039857c66be6f7813ab5a58cba860ed05f3bb94194fd73d9fa"
+    },
+    "one_third_scaled": {
+      "command": [
+        "clang",
+        "-O3",
+        "-std=c11",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "-dynamiclib",
+        "-DREDUCED_MOUNT=5",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "/private/tmp/qs-twolp-interval/interval_mount.c",
+        "/private/tmp/qs-twolp-interval/one_third_scaled/interval_core.dylib",
+        "-o",
+        "/private/tmp/qs-twolp-interval/one_third_scaled/retained.dylib"
+      ],
+      "dso": "d1133c2e36bcbb452834b0e939781e7d462838ad0723f0fd9aa3893aae3bf6e8",
+      "selector": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+      "core": "cd9c8f7c4bf339039857c66be6f7813ab5a58cba860ed05f3bb94194fd73d9fa"
+    }
+  },
+  "command": [
+    "clang",
+    "-Dparallel_factor=interval_original",
+    "-Wl,-exported_symbol,_interval_factor",
+    "-Wl,-exported_symbol,_interval_setup",
+    "-Wl,-install_name,@loader_path/interval_core.dylib",
+    "-DNATIVE_MODEL=3",
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+    "-dynamiclib",
+    "-falign-loops=32",
+    "-DMAINLINE",
+    "-I/private/tmp/qs-mainline-moment/quarter/src",
+    "-DPSIQS",
+    "-pthread",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/parallel_ref.c",
+    "/private/tmp/qs-twolp-interval/interval_core.c",
+    "/private/tmp/qs-mainline-moment/quarter/src/lanczos.c",
+    "/private/tmp/qs-mainline-moment/quarter/src/tinyecm64.c",
+    "/private/tmp/qs-mainline-moment/quarter/src/pr32_iter.c",
+    "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+    "/private/tmp/qs-twolp-interval/librust_quarter.dylib",
+    "-lgmp",
+    "-lm",
+    "-lpthread",
+    "-o",
+    "/private/tmp/qs-twolp-interval/interval_core.dylib"
+  ],
+  "core": "cd9c8f7c4bf339039857c66be6f7813ab5a58cba860ed05f3bb94194fd73d9fa",
+  "base": "175b30b773a0fa0f1f75569d37d1e083f21e0d3655c5dff6f2011e895fb4284e",
+  "source": "fabecb51bd989fe545d12f27807f096772b6d563d9903999d678162cc986b233",
+  "generation": "8c123be705b6400edf2b8f39c2449b91db31aa4afa065cfbe4fbb4a9186e6eaa",
+  "policy": "6baede9bc13b057aa7a07975b86245168609aafba802146f8e7fd151bbaed21c"
+}

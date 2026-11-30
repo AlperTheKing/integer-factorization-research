@@ -1,0 +1,145 @@
+repeat	bits	workers	arm	peak_rss_bytes	host_busy_pct	requested	returned	status	diagnostic
+0	144	1	one_threequarters	4849664	5.14	13	13	0	none
+0	144	1	two_half	4931584	6.122	13	13	0	none
+0	144	1	two	5226496	6.882	13	13	0	none
+0	144	1	two_threequarters	4980736	8.148	13	13	0	none
+0	144	1	signed_tifa	5865472		13	13	0	none
+0	144	1	one	4980736	11.422	13	13	0	none
+0	144	1	one_half	4718592	5.597	13	13	0	none
+0	144	1	two_half_k2	5079040	5.621	13	13	0	none
+0	144	2	one	5275648		13	13	0	none
+0	144	2	two_threequarters	5242880		13	13	0	none
+0	144	2	one_threequarters	5144576		13	13	0	none
+0	144	2	one_half	4964352		13	13	0	none
+0	144	2	two_half_k2	5373952		13	13	0	none
+0	144	2	signed_tifa	6176768		13	13	0	none
+0	144	2	two	5685248	10.507	13	13	0	none
+0	144	2	two_half	5095424	9.829	13	13	0	none
+0	168	2	one_threequarters	6946816	10.39	13	13	0	none
+0	168	2	two	8077312	10.646	13	13	0	none
+0	168	2	signed_tifa	10764288	10.084	13	13	0	none
+0	168	2	one	7471104	9.894	13	13	0	none
+0	168	2	two_threequarters	7471104	10.7	13	13	0	none
+0	168	2	two_half_k2	7159808	10.702	13	13	0	none
+0	168	2	one_half	5980160	10.932	13	13	0	none
+0	168	2	two_half	6455296	10.381	13	13	0	none
+0	168	1	one_threequarters	6275072	6.897	13	13	0	none
+0	168	1	signed_tifa	10027008	5.706	13	13	0	none
+0	168	1	one_half	5652480	5.8	13	13	0	none
+0	168	1	two_half	6094848	5.895	13	13	0	none
+0	168	1	one	6864896	6.022	13	13	0	none
+0	168	1	two	7585792	5.979	13	13	0	none
+0	168	1	two_half_k2	6569984	6.186	13	13	0	none
+0	168	1	two_threequarters	6914048	5.96	13	13	0	none
+0	192	1	two_threequarters	10321920	6.263	13	13	0	none
+0	192	1	one_threequarters	8699904	5.81	13	13	0	none
+0	192	1	two_half_k2	9289728	5.869	13	13	0	none
+0	192	1	one_half	7110656	6.52	13	13	0	none
+0	192	1	two	14876672	6.79	13	13	0	none
+0	192	1	one	14057472	6.363	13	13	0	none
+0	192	1	signed_tifa	25673728	5.905	13	13	0	none
+0	192	1	two_half	8503296	6.156	13	13	0	none
+0	192	2	one_half	7684096	11.429	13	13	0	none
+0	192	2	two_half_k2	9961472	10.503	13	13	0	none
+0	192	2	two	15106048	10.91	13	13	0	none
+0	192	2	two_threequarters	10895360	10.054	13	13	0	none
+0	192	2	signed_tifa	24985600	10.864	13	13	0	none
+0	192	2	one_threequarters	9568256	10.945	13	13	0	none
+0	192	2	two_half	9224192	10.42	13	13	0	none
+0	192	2	one	13926400	10.705	13	13	0	none
+1	144	2	two_threequarters	5324800	9.766	13	13	0	none
+1	144	2	two	5685248	9.556	13	13	0	none
+1	144	2	one_threequarters	5193728	8.904	13	13	0	none
+1	144	2	signed_tifa	6275072	9.6	13	13	0	none
+1	144	2	one_half	5029888		13	13	0	none
+1	144	2	two_half_k2	5357568		13	13	0	none
+1	144	2	one	5308416		13	13	0	none
+1	144	2	two_half	5144576		13	13	0	none
+1	144	1	two_threequarters	5062656	9.516	13	13	0	none
+1	144	1	two	5193728	5.656	13	13	0	none
+1	144	1	two_half_k2	5029888	5.382	13	13	0	none
+1	144	1	one	4997120	6.481	13	13	0	none
+1	144	1	one_half	4669440		13	13	0	none
+1	144	1	two_half	4931584		13	13	0	none
+1	144	1	signed_tifa	5881856	6.021	13	13	0	none
+1	144	1	one_threequarters	4915200	5.761	13	13	0	none
+1	168	1	two_threequarters	7045120	5.751	13	13	0	none
+1	168	1	one_threequarters	6324224	6.967	13	13	0	none
+1	168	1	one	6897664	8.02	13	13	0	none
+1	168	1	two_half_k2	6455296	6.139	13	13	0	none
+1	168	1	two	7651328	6.486	13	13	0	none
+1	168	1	signed_tifa	10059776	5.769	13	13	0	none
+1	168	1	one_half	5636096	5.987	13	13	0	none
+1	168	1	two_half	6127616	5.78	13	13	0	none
+1	168	2	two_half_k2	7127040	10.862	13	13	0	none
+1	168	2	two_threequarters	7503872	10.597	13	13	0	none
+1	168	2	one_threequarters	6897664		13	13	0	none
+1	168	2	two_half	6389760	10.534	13	13	0	none
+1	168	2	one_half	6045696	9.827	13	13	0	none
+1	168	2	signed_tifa	10682368		13	13	0	none
+1	168	2	one	7487488	10.261	13	13	0	none
+1	168	2	two	8175616	10.052	13	13	0	none
+1	192	2	two_half_k2	9945088	10.937	13	13	0	none
+1	192	2	one	13991936	10.957	13	13	0	none
+1	192	2	two_half	9273344	10.692	13	13	0	none
+1	192	2	signed_tifa	25018368	10.799	13	13	0	none
+1	192	2	two_threequarters	11010048	11.091	13	13	0	none
+1	192	2	one_threequarters	9551872	10.848	13	13	0	none
+1	192	2	one_half	7618560	10.817	13	13	0	none
+1	192	2	two	15171584	11.318	13	13	0	none
+1	192	1	two_threequarters	10207232	6.189	13	13	0	none
+1	192	1	one	14024704	6.911	13	13	0	none
+1	192	1	signed_tifa	25624576	6.053	13	13	0	none
+1	192	1	one_half	7127040	5.907	13	13	0	none
+1	192	1	two_half_k2	9338880	6.183	13	13	0	none
+1	192	1	two_half	8470528	6.017	13	13	0	none
+1	192	1	one_threequarters	8732672	5.874	13	13	0	none
+1	192	1	two	14958592	6.312	13	13	0	none
+2	144	1	signed_tifa	5881856	5.978	13	13	0	none
+2	144	1	two	5177344	5.605	13	13	0	none
+2	144	1	one	4980736		13	13	0	none
+2	144	1	one_threequarters	4931584		13	13	0	none
+2	144	1	two_threequarters	4997120		13	13	0	none
+2	144	1	two_half_k2	5079040	5.714	13	13	0	none
+2	144	1	two_half	4898816		13	13	0	none
+2	144	1	one_half	4702208		13	13	0	none
+2	144	2	two_half_k2	5292032		13	13	0	none
+2	144	2	two	5750784		13	13	0	none
+2	144	2	signed_tifa	6193152		13	13	0	none
+2	144	2	two_half	5128192		13	13	0	none
+2	144	2	one_half	4947968		13	13	0	none
+2	144	2	one	5275648	8.415	13	13	0	none
+2	144	2	one_threequarters	5111808	8.844	13	13	0	none
+2	144	2	two_threequarters	5341184	10.506	13	13	0	none
+2	168	2	one_half	6012928	10.394	13	13	0	none
+2	168	2	one_threequarters	6963200	12.014	13	13	0	none
+2	168	2	two	8110080	10.917	13	13	0	none
+2	168	2	one	7487488	10.088	13	13	0	none
+2	168	2	signed_tifa	10747904	10.888	13	13	0	none
+2	168	2	two_threequarters	7454720	10.446	13	13	0	none
+2	168	2	two_half_k2	7110656	11.384	13	13	0	none
+2	168	2	two_half	6438912		13	13	0	none
+2	168	1	two_half	6029312	8.622	13	13	0	none
+2	168	1	two	7651328	6.12	13	13	0	none
+2	168	1	two_threequarters	7028736	6.166	13	13	0	none
+2	168	1	one_half	5668864	5.596	13	13	0	none
+2	168	1	one_threequarters	6242304		13	13	0	none
+2	168	1	two_half_k2	6471680	6.731	13	13	0	none
+2	168	1	one	6782976	5.944	13	13	0	none
+2	168	1	signed_tifa	10076160	6.008	13	13	0	none
+2	192	1	one_half	7159808	5.908	13	13	0	none
+2	192	1	two	14942208	5.981	13	13	0	none
+2	192	1	two_threequarters	10289152	6.848	13	13	0	none
+2	192	1	signed_tifa	25755648	6.198	13	13	0	none
+2	192	1	two_half	8470528	6.096	13	13	0	none
+2	192	1	one	14041088	6.224	13	13	0	none
+2	192	1	two_half_k2	9437184	6.748	13	13	0	none
+2	192	1	one_threequarters	8732672	5.945	13	13	0	none
+2	192	2	two_threequarters	10993664	10.651	13	13	0	none
+2	192	2	one_threequarters	9568256	10.818	13	13	0	none
+2	192	2	one	14008320	10.989	13	13	0	none
+2	192	2	two	15106048	10.926	13	13	0	none
+2	192	2	two_half	9191424	10.525	13	13	0	none
+2	192	2	signed_tifa	25067520	10.853	13	13	0	none
+2	192	2	one_half	7667712	9.23	13	13	0	none
+2	192	2	two_half_k2	10092544	10.673	13	13	0	none

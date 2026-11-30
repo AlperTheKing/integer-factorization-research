@@ -1,0 +1,13 @@
+{
+  "analysis_at_measurement": "5b9e5af466c5d82d2f1a74345085afae95b39e6db33fc4cc3b13a20f36cc48ae",
+  "analysis_final": "63a6f240f6aa18d165f9a0cada398f1c1fb3b0e7b98defcfc7724c80a5f5ccb0",
+  "change": "Optional host-busy readings: omit empty values and report coverage. The frozen ratio and scaling calculations are unchanged.",
+  "raw_and_summary": {
+    "reduced_calls.tsv.gz": "7856b404769388b94ddd2b9ee7eceda1d72e2222935288397e41107ddcc78b99",
+    "reduced_blocks.tsv": "522a19bffea354881c7c1ca47a6eea3d7ba7425e259446213ef9b252db4afb2c",
+    "reduced_summary.tsv": "ac4589aa2c48034dee8f7f53ff38b1cd921bcd18d5c2ad55e6b3a749627b3a45",
+    "reduced_ratios.tsv": "00ebda691de297363e9e6e914168d131510cb7328ddbaf3ce3349877b8fd70bf",
+    "reduced_scaling.tsv": "b62689dc9394fe4afd683d5b98795349a73bc5f6274393b8213c18ae2951e5a0"
+  },
+  "all_other_measurement_pins_checked": true
+}

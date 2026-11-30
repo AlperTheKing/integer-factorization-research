@@ -1,0 +1,11 @@
+{
+  "inputs": "140cc70775f5bebf1ab1d3ad36218b0c52dff13bd7beec16ee89d4f1625473fe",
+  "generator": "fafd515b5982a657c7af377a25e1d021b4ac97b51daebfe094f45a4927efb530",
+  "protocol": "0cb5607cc9849a689d727175c5aa0e93b925d5c4494d79c36c59562aa8dd898b",
+  "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002",
+  "distinct_certified_factors": 84,
+  "distinct_inputs": 42,
+  "measured_inputs": 36,
+  "historical_manifest_count": 104,
+  "distinct_historical_moduli_at_these_widths": 3018
+}

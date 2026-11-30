@@ -1,0 +1,65 @@
+{
+  "full_scratch": "/private/tmp/qs-twolp-capture/final20",
+  "raw_archives": {
+    "capture_rows.tsv.gz": "f1e8677d89729baaf04f454b3ae0cd9745284e7467ae9d629fc079822e5b3934",
+    "capture_polynomials.tsv.gz": "56b4a2f949d49b3bd7c5906793ec72fc45248aa92db7f741cd429e60a25d45ea",
+    "capture_bases.tsv": "f4b6974185766f4f98b2863f1eaa2fa1978a49b948c2844cf042f83fca3af62c",
+    "capture_streams.tsv": "3b5480ce9ec5f8039025fcb07e9837bf9447b75bc7693bc7ce170a69e963b0e5"
+  },
+  "scratch_extension_sha256": "d43b882cda574b13eb2913524b604fdabb97c6bfa4608235e88fc0013b886f74",
+  "traced_build": {
+    "files": {
+      "/private/tmp/qs-twolp/two/native_main.c": "e3467492a72fefbb390c279facf5758eb29502dfa82a921c11a8bb94e6ce9e0f",
+      "/private/tmp/qs-twolp/two/retained.dylib": "f09c12a83d6d5e8f168628df4b4cab9d95a8e52d9d3d9c1634c2215656d6f235",
+      "/private/tmp/qs-twolp-capture/librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+      "/private/tmp/qs-twolp-capture/capture.c": "57ae4ec5269e973377ccf5a2d868a4daed0bb2b6a28d0c460b8c2ca38569df69",
+      "/private/tmp/qs-twolp-capture/retained.dylib": "9fae1fd1b39b43cb6dbffc983dbc1cf32851163c5ee6b27da12370510f6a6b6f",
+      "/Users/alper/Projects/AsalCheck/factorization/reference104/two_lp/capture_native.h": "9b6f002e164797cd11f50dcbf9b305e3bab35f4ff2d733a604e6c9b560d3fc12",
+      "/Users/alper/Projects/AsalCheck/factorization/reference104/two_lp/capture_build.py": "f2b64189b76554f4f8f68921499eb58198f2007f1ae4367890fdd3815f905fd8"
+    },
+    "command": [
+      "clang",
+      "-DNATIVE_MODEL=3",
+      "-Wl,-exported_symbol,_native_choice",
+      "-O3",
+      "-DNDEBUG",
+      "-std=c11",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+      "-dynamiclib",
+      "-Wl,-exported_symbol,_parallel_factor",
+      "-falign-loops=32",
+      "-DMAINLINE",
+      "-I/private/tmp/qs-mainline-moment/quarter/src",
+      "-DPSIQS",
+      "-pthread",
+      "/Users/alper/Projects/AsalCheck/factorization/reference104/parallel_ref.c",
+      "/private/tmp/qs-twolp-capture/capture.c",
+      "/private/tmp/qs-mainline-moment/quarter/src/lanczos.c",
+      "/private/tmp/qs-mainline-moment/quarter/src/tinyecm64.c",
+      "/private/tmp/qs-mainline-moment/quarter/src/pr32_iter.c",
+      "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+      "/private/tmp/qs-mainline-rust/quarter/librust_quarter.dylib",
+      "-lgmp",
+      "-lm",
+      "-lpthread",
+      "-o",
+      "/private/tmp/qs-twolp-capture/retained.dylib"
+    ]
+  },
+  "raw_generation_source": "396ddbc57d76f409f16d780011c4a52108b9a089139504fa37c93fdbf8badee4",
+  "compact_builder": "8c5f62e1762bcfd6d21e1d9cbdfa9d0acf4ac9d65a6986c7fa2a92eee268de27",
+  "runner": "5a117ff37bf13c97c3e8b7fd73673850323227e7824e44e1a1c2831ab41980fc",
+  "panel": "65d8052a55208169b35fc28f7087671ba3b9e18cf141d8907f5c2e75d9103d57",
+  "rejected_inside_R_verified_as_primes_above_L": 1122128,
+  "full_evaluations": 1326388,
+  "public_graph_rows": 181004,
+  "streams": 20,
+  "public_files": {
+    "capture_graph.tsv.gz": "9f4f9cd41b47e429b9b9355205ca53aed419f9d5b5386c6cd780e2d684a5a32b",
+    "capture_ranges.tsv": "868a1edd5441c88004424ce1b264bc8401a73367061c41c9df5b9a89b0151479",
+    "capture_witnesses.tsv": "fe6f2d4d655a06e52483ba04e0690bb9ea9dc11bed30f8cf3db90d12b8cd9876",
+    "capture_streams.tsv": "3b5480ce9ec5f8039025fcb07e9837bf9447b75bc7693bc7ce170a69e963b0e5"
+  }
+}

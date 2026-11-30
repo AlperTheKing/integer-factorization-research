@@ -1,0 +1,108 @@
+{
+  "raw_capture": "f1e8677d89729baaf04f454b3ae0cd9745284e7467ae9d629fc079822e5b3934",
+  "streams": "3b5480ce9ec5f8039025fcb07e9837bf9447b75bc7693bc7ce170a69e963b0e5",
+  "tapes": {
+    "bbdedd4191066c2c360b3b9f3e53255e13df": {
+      "rows": 18873,
+      "encoded_nonzero": 18623,
+      "sha256": "f251c5d2c6a3dd7e9801f966f7ace2c518c44cd7506729d4939193d79223ad86"
+    },
+    "c3dd1834fabad6da283c528993af418f7863": {
+      "rows": 20021,
+      "encoded_nonzero": 19800,
+      "sha256": "7f4f689f436f74c0df907c272c3b1b3a1a5c18a290ba45d04ef0a31a0373ea0c"
+    },
+    "9cfe4508389c10bec29239796e5a70a56c03": {
+      "rows": 19500,
+      "encoded_nonzero": 19259,
+      "sha256": "c32fbcab6a623f9f774987c90386de94bac2fb118657625d1be03273a8d16c7d"
+    },
+    "dee62a672a5b3db3ef6ad89cdefe4c10e57d": {
+      "rows": 20755,
+      "encoded_nonzero": 20487,
+      "sha256": "e8f2b00df06466b6bfbbed101a29c8bd50ff9c6c814b650d86bf48acb0b1612f"
+    },
+    "924b369773c450ac94e9c729b0ec4be0b4cdad9": {
+      "rows": 35100,
+      "encoded_nonzero": 34634,
+      "sha256": "dcf951fe95c56ed65045dcfcbdde38d4caf300f2c42e7a53b2ab46d814c59a84"
+    },
+    "8993908b36f1cfbae316225b007c34d1f0eed2f": {
+      "rows": 33632,
+      "encoded_nonzero": 33129,
+      "sha256": "ec2ee54420837e15ff251e4105221192dd4c970c38af33ee5ca5b6735bdbf933"
+    },
+    "8308a4a9ef347dc1a6cb4f6d60eb2f0b51967d9": {
+      "rows": 31551,
+      "encoded_nonzero": 31153,
+      "sha256": "23e851dd8a33238d3323cb773281204f178c6079ad01ba2ce383702e795a57ee"
+    },
+    "8efe40a9f5eb3e67e1099bf94772cb37aa2893b": {
+      "rows": 31332,
+      "encoded_nonzero": 30960,
+      "sha256": "ffb0b15dbaa4bd7fd3e851ec92304d55cce065880fe38de0eb7a244d4618cd69"
+    },
+    "a57c9a4a8ec59bfa6626fdcb146380e44ee901020b": {
+      "rows": 55732,
+      "encoded_nonzero": 54928,
+      "sha256": "898267ec1aae7fc7d49b9ecf572f2b3df349f7f426d24ff52c131a8a714e613c"
+    },
+    "e1368698924e50ee26d1a4e43ea2b861e5f49d670f": {
+      "rows": 51873,
+      "encoded_nonzero": 50983,
+      "sha256": "115fe7964f076951b3a4627f0be9b4d8f54400a09b5eec6d3f3c3b963be147da"
+    },
+    "aa6ba5cd736ac07e50e56f18c149af7bcbcc8e26a7": {
+      "rows": 61327,
+      "encoded_nonzero": 60369,
+      "sha256": "be22c36146175c3e1333f013308530fef8aa1394d7ef419bb50c6ef65d0fde0a"
+    },
+    "c128ebbc4d188db2ae5c5df0e70914b71d3cc34001": {
+      "rows": 55524,
+      "encoded_nonzero": 54559,
+      "sha256": "1f41ac7d54edc9ac116427a5ecf1c30fff5cc6e62965c5419514c2d7864d39c5"
+    },
+    "8129625c6cd3d9757673b3a24a8b665588081ba598f53": {
+      "rows": 86607,
+      "encoded_nonzero": 85277,
+      "sha256": "b02b2a5519f7844d1cd0b1826e2e4deeaa053f87564603313d6f3c825e8525f8"
+    },
+    "ba2a285d37685667bd1d786f2513d13c9d0c63de3988d": {
+      "rows": 92159,
+      "encoded_nonzero": 90737,
+      "sha256": "942c38b65a91d91363752d6f02b8dbe778188e1e2c3fd860e2bf2af6278dbaaf"
+    },
+    "b4aa4d5baf8d7fff9f3a4f12a38d0e2d38ed9e423ba37": {
+      "rows": 92477,
+      "encoded_nonzero": 90876,
+      "sha256": "663c39a0d40e7e9939791a08c9c847ef6a80d23ac8b09f0fe9840cc303f7e2c2"
+    },
+    "9e9a80c3aebd252f390b1a15f9e2c1260d6e5998c4131": {
+      "rows": 81105,
+      "encoded_nonzero": 79824,
+      "sha256": "dfb6b555c1dc56dccdadeb6006953dc08d3ad4b9270fc29fc6cc90c7980bb8c0"
+    },
+    "8f4c04896579eb59e8689875c9759d32cf3b7cbed8563d23": {
+      "rows": 128068,
+      "encoded_nonzero": 125509,
+      "sha256": "3a5ee885e035bbb4a4aa8dde8384427aff346362431331ad5406050b5d2f5b6c"
+    },
+    "ba78a6384490a7d4fe26bfe556dab50cc7009d4c5e7206b1": {
+      "rows": 132202,
+      "encoded_nonzero": 129598,
+      "sha256": "22176b1bc2684ae78569bee5ea85d6b73c5da67698de3c07a896569e58daeb38"
+    },
+    "95f653e262ae44f42932b21afd4f6a84a2a3f6cc30381f49": {
+      "rows": 140658,
+      "encoded_nonzero": 137597,
+      "sha256": "c742660a095e332986e840750b817bd3055f47feee3cc6efda34a441d3d27105"
+    },
+    "8a949a5bb67e970605a974f2d1e0e5c026e14657e3c686ff": {
+      "rows": 137892,
+      "encoded_nonzero": 134830,
+      "sha256": "7af9912ff4ff6f07fa90d1c79ecbd5275a0c6445d63dd86e98173f9c02767251"
+    }
+  },
+  "unsigned_word_format": "little-endian u64, stream order given by tapes keys",
+  "archive": "f9c63410b3a7b6a38e60f54e6e1c468e7d7790b5b9965e5e03e3b76254d28988"
+}

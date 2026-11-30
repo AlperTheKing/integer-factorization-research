@@ -1,0 +1,181 @@
+repeat	bits	workers	arm	peak_rss_bytes	host_busy_pct	requested	returned	status	diagnostic
+0	144	1	one_third_scaled	4456448	5.319	9	9	0	none
+0	144	1	quarter_scaled	4571136		9	9	0	none
+0	144	1	signed_tifa	5832704		9	9	0	none
+0	144	1	one	4833280		9	9	0	none
+0	144	1	half_scaled	4751360		9	9	0	none
+0	144	1	two_half	4718592		9	9	0	none
+0	144	1	stock_msiqs	4571136		9	9	0	none
+0	144	1	third_scaled	4636672	6.706	9	9	0	none
+0	144	1	quarter_full	4636672	6.878	9	9	0	none
+0	144	1	third_full	4685824	5.986	9	9	0	none
+0	144	2	third_scaled	4849664	8.466	9	9	0	none
+0	144	2	one	5160960		9	9	0	none
+0	144	2	half_scaled	5029888		9	9	0	none
+0	144	2	quarter_scaled	4800512		9	9	0	none
+0	144	2	two_half	5013504		9	9	0	none
+0	144	2	quarter_full	4882432		9	9	0	none
+0	144	2	one_third_scaled	4767744	9.058	9	9	0	none
+0	144	2	stock_msiqs	4882432	8.333	9	9	0	none
+0	144	2	third_full	4898816		9	9	0	none
+0	144	2	signed_tifa	6176768		9	9	0	none
+0	168	2	third_scaled	5718016		9	9	0	none
+0	168	2	half_scaled	6176768		9	9	0	none
+0	168	2	stock_msiqs	6930432	9.979	9	9	0	none
+0	168	2	quarter_scaled	5439488	9.404	9	9	0	none
+0	168	2	one_third_scaled	5341184	9.302	9	9	0	none
+0	168	2	one	7356416	10.099	9	9	0	none
+0	168	2	quarter_full	5619712	9.363	9	9	0	none
+0	168	2	two_half	6324224	11.092	9	9	0	none
+0	168	2	third_full	5783552	14.107	9	9	0	none
+0	168	2	signed_tifa	10387456	9.873	9	9	0	none
+0	168	1	signed_tifa	9879552	5.891	9	9	0	none
+0	168	1	stock_msiqs	6406144	6.101	9	9	0	none
+0	168	1	two_half	5898240	6.112	9	9	0	none
+0	168	1	half_scaled	5947392	6.186	9	9	0	none
+0	168	1	third_scaled	5423104	6.07	9	9	0	none
+0	168	1	third_full	5423104	6.118	9	9	0	none
+0	168	1	quarter_scaled	5210112	7.167	9	9	0	none
+0	168	1	one_third_scaled	5029888	5.861	9	9	0	none
+0	168	1	one	6782976		9	9	0	none
+0	168	1	quarter_full	5308416	5.886	9	9	0	none
+0	192	1	one	14008320	5.935	9	9	0	none
+0	192	1	quarter_full	6488064	6.03	9	9	0	none
+0	192	1	one_third_scaled	6127616	6.161	9	9	0	none
+0	192	1	stock_msiqs	13631488	6.325	9	9	0	none
+0	192	1	two_half	8503296	6.003	9	9	0	none
+0	192	1	third_scaled	7061504	6.616	9	9	0	none
+0	192	1	signed_tifa	25247744	6.097	9	9	0	none
+0	192	1	quarter_scaled	6422528	5.884	9	9	0	none
+0	192	1	half_scaled	8421376	5.986	9	9	0	none
+0	192	1	third_full	7192576	7.63	9	9	0	none
+0	192	2	signed_tifa	24887296	10.721	9	9	0	none
+0	192	2	one_third_scaled	6488064	9.995	9	9	0	none
+0	192	2	quarter_scaled	6717440	14.854	9	9	0	none
+0	192	2	two_half	9240576	10.658	9	9	0	none
+0	192	2	third_full	7618560	10.179	9	9	0	none
+0	192	2	quarter_full	6930432	10.532	9	9	0	none
+0	192	2	stock_msiqs	13598720	11.292	9	9	0	none
+0	192	2	one	13959168	10.818	9	9	0	none
+0	192	2	half_scaled	9043968	10.699	9	9	0	none
+0	192	2	third_scaled	7372800	9.485	9	9	0	none
+1	144	2	third_scaled	4849664	8.995	9	9	0	none
+1	144	2	quarter_full	4866048	8.582	9	9	0	none
+1	144	2	signed_tifa	6127616	10.127	9	9	0	none
+1	144	2	stock_msiqs	4816896		9	9	0	none
+1	144	2	one_third_scaled	4767744		9	9	0	none
+1	144	2	one	5210112		9	9	0	none
+1	144	2	two_half	5013504		9	9	0	none
+1	144	2	third_full	4915200		9	9	0	none
+1	144	2	half_scaled	4997120		9	9	0	none
+1	144	2	quarter_scaled	4833280		9	9	0	none
+1	144	1	one_third_scaled	4505600	9.171	9	9	0	none
+1	144	1	half_scaled	4833280	5.306	9	9	0	none
+1	144	1	third_full	4767744	6.207	9	9	0	none
+1	144	1	two_half	4767744		9	9	0	none
+1	144	1	quarter_scaled	4620288		9	9	0	none
+1	144	1	stock_msiqs	4620288		9	9	0	none
+1	144	1	signed_tifa	5898240		9	9	0	none
+1	144	1	one	4849664		9	9	0	none
+1	144	1	third_scaled	4636672	5.878	9	9	0	none
+1	144	1	quarter_full	4653056	5.882	9	9	0	none
+1	168	1	half_scaled	5898240	5.828	9	9	0	none
+1	168	1	quarter_full	5259264	5.939	9	9	0	none
+1	168	1	stock_msiqs	6406144	6.114	9	9	0	none
+1	168	1	signed_tifa	9846784	6.676	9	9	0	none
+1	168	1	one	6766592	10.075	9	9	0	none
+1	168	1	two_half	5996544		9	9	0	none
+1	168	1	third_full	5472256	5.839	9	9	0	none
+1	168	1	one_third_scaled	5079040	5.815	9	9	0	none
+1	168	1	quarter_scaled	5193728	5.82	9	9	0	none
+1	168	1	third_scaled	5455872	6.04	9	9	0	none
+1	168	2	one_third_scaled	5308416		9	9	0	none
+1	168	2	quarter_scaled	5439488	9.389	9	9	0	none
+1	168	2	third_full	5783552	10.231	9	9	0	none
+1	168	2	third_scaled	5652480	9.692	9	9	0	none
+1	168	2	signed_tifa	10354688	10.048	9	9	0	none
+1	168	2	quarter_full	5652480	10.54	9	9	0	none
+1	168	2	half_scaled	6225920	10.05	9	9	0	none
+1	168	2	stock_msiqs	6897664	9.951	9	9	0	none
+1	168	2	one	7340032	9.677	9	9	0	none
+1	168	2	two_half	6324224	9.952	9	9	0	none
+1	192	2	two_half	9420800	11.917	9	9	0	none
+1	192	2	half_scaled	9011200	10.948	9	9	0	none
+1	192	2	third_full	7553024	9.516	9	9	0	none
+1	192	2	stock_msiqs	13631488	10.727	9	9	0	none
+1	192	2	quarter_full	6963200	9.104	9	9	0	none
+1	192	2	third_scaled	7405568	9.638	9	9	0	none
+1	192	2	one	13942784	10.703	9	9	0	none
+1	192	2	quarter_scaled	6668288	10.005	9	9	0	none
+1	192	2	signed_tifa	25034752	10.822	9	9	0	none
+1	192	2	one_third_scaled	6438912	9.979	9	9	0	none
+1	192	1	quarter_full	6488064	6.387	9	9	0	none
+1	192	1	third_full	7143424	5.949	9	9	0	none
+1	192	1	half_scaled	8404992	7.496	9	9	0	none
+1	192	1	two_half	8470528	6.545	9	9	0	none
+1	192	1	signed_tifa	25214976	6.138	9	9	0	none
+1	192	1	one_third_scaled	6127616	6.419	9	9	0	none
+1	192	1	third_scaled	6930432	6.319	9	9	0	none
+1	192	1	one	14024704	5.891	9	9	0	none
+1	192	1	quarter_scaled	6422528	6.002	9	9	0	none
+1	192	1	stock_msiqs	13680640	5.807	9	9	0	none
+2	144	1	half_scaled	4767744		9	9	0	none
+2	144	1	third_full	4702208		9	9	0	none
+2	144	1	one_third_scaled	4538368		9	9	0	none
+2	144	1	stock_msiqs	4521984		9	9	0	none
+2	144	1	signed_tifa	5816320		9	9	0	none
+2	144	1	quarter_full	4669440		9	9	0	none
+2	144	1	quarter_scaled	4636672	5.964	9	9	0	none
+2	144	1	one	4800512	4.73	9	9	0	none
+2	144	1	third_scaled	4685824	6.273	9	9	0	none
+2	144	1	two_half	4816896	5.714	9	9	0	none
+2	144	2	half_scaled	5029888	8.75	9	9	0	none
+2	144	2	two_half	5046272		9	9	0	none
+2	144	2	stock_msiqs	4784128		9	9	0	none
+2	144	2	third_scaled	4866048		9	9	0	none
+2	144	2	signed_tifa	6160384		9	9	0	none
+2	144	2	one_third_scaled	4734976		9	9	0	none
+2	144	2	one	5160960		9	9	0	none
+2	144	2	quarter_full	4849664	8.943	9	9	0	none
+2	144	2	quarter_scaled	4800512	9.053	9	9	0	none
+2	144	2	third_full	4915200		9	9	0	none
+2	168	2	third_scaled	5701632		9	9	0	none
+2	168	2	stock_msiqs	6979584		9	9	0	none
+2	168	2	third_full	5816320	10.016	9	9	0	none
+2	168	2	two_half	6291456	9.768	9	9	0	none
+2	168	2	signed_tifa	10420224	10.513	9	9	0	none
+2	168	2	one	7323648	9.286	9	9	0	none
+2	168	2	quarter_scaled	5439488	9.15	9	9	0	none
+2	168	2	quarter_full	5586944		9	9	0	none
+2	168	2	half_scaled	6193152		9	9	0	none
+2	168	2	one_third_scaled	5341184	10.714	9	9	0	none
+2	168	1	two_half	6012928	5.962	9	9	0	none
+2	168	1	quarter_full	5275648	5.855	9	9	0	none
+2	168	1	one_third_scaled	5029888	5.734	9	9	0	none
+2	168	1	third_scaled	5390336	6.455	9	9	0	none
+2	168	1	stock_msiqs	6471680	5.832	9	9	0	none
+2	168	1	one	6782976	5.961	9	9	0	none
+2	168	1	signed_tifa	9879552	5.596	9	9	0	none
+2	168	1	third_full	5488640	5.95	9	9	0	none
+2	168	1	quarter_scaled	5160960	6.011	9	9	0	none
+2	168	1	half_scaled	5914624	6.094	9	9	0	none
+2	192	1	third_scaled	7012352	6.61	9	9	0	none
+2	192	1	quarter_scaled	6340608	6.308	9	9	0	none
+2	192	1	stock_msiqs	13697024	6.057	9	9	0	none
+2	192	1	one	14041088	5.889	9	9	0	none
+2	192	1	signed_tifa	25280512	5.882	9	9	0	none
+2	192	1	half_scaled	8372224	5.855	9	9	0	none
+2	192	1	two_half	8486912	6.113	9	9	0	none
+2	192	1	one_third_scaled	6144000	6.772	9	9	0	none
+2	192	1	quarter_full	6537216	6.245	9	9	0	none
+2	192	1	third_full	7176192	6.223	9	9	0	none
+2	192	2	quarter_full	6897664	9.992	9	9	0	none
+2	192	2	third_scaled	7323648	9.848	9	9	0	none
+2	192	2	stock_msiqs	13549568	9.747	9	9	0	none
+2	192	2	one_third_scaled	6471680	10.087	9	9	0	none
+2	192	2	half_scaled	9011200	11.149	9	9	0	none
+2	192	2	quarter_scaled	6684672	9.615	9	9	0	none
+2	192	2	one	13991936	11.62	9	9	0	none
+2	192	2	third_full	7651328	10.782	9	9	0	none
+2	192	2	two_half	9207808	10.518	9	9	0	none
+2	192	2	signed_tifa	24936448	10.626	9	9	0	none

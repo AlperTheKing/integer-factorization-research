@@ -1,0 +1,35 @@
+[
+  {
+    "block": 1,
+    "found": 2539,
+    "rows": 6294,
+    "unresolved_queries": 2106,
+    "gcd_one": 386,
+    "proper": 471,
+    "saturated": 1228,
+    "invalid_partner": 0,
+    "square_edges": 63
+  },
+  {
+    "block": 17,
+    "found": 2535,
+    "rows": 6294,
+    "unresolved_queries": 2106,
+    "gcd_one": 378,
+    "proper": 475,
+    "saturated": 1220,
+    "invalid_partner": 0,
+    "square_edges": 63
+  },
+  {
+    "block": 512,
+    "found": 2224,
+    "rows": 6294,
+    "unresolved_queries": 2106,
+    "gcd_one": 195,
+    "proper": 418,
+    "saturated": 966,
+    "invalid_partner": 0,
+    "square_edges": 63
+  }
+]
