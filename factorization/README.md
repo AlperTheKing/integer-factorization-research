@@ -1,5 +1,7 @@
 # Integer factorization research
 
+A signed quadratic sieve at 132–192 bits averaged 46.66 ms versus 53.04 ms for mainline msiqs on sign-selected balanced products. Unfiltered balanced products averaged 37.37 and 36.94 ms respectively. A second experiment jointly changed the real-size and small-prime scores and measured both single-worker and two-worker performance. [Complete experiments and bounds](reference104/wider_sign/README.md)
+
 A quadratic-sieve multiplier chosen from either sign reduced complete single-worker time by 10.3% and 21.0% on two independent 48-product samples whose modulus favored the negative sign. On the unfiltered balanced samples the reductions were 1.8% and 4.5%. Each complete request sends both factors through A4 v2. [Matched controls, parallel results, proof and benchmark data](reference104/dyadic_family/README.md)
 
 An unrestricted dependency census found factors in the early sieve intervals of all sixteen balanced 120-bit inputs across two panels. The measured native setup, earliest productive fills and A4 checks give a 5.15× optimistic ratio on the original eight. [Exact arithmetic, scalar controls and parallel matrix measurements](reference104/mirror_interval/README.md)

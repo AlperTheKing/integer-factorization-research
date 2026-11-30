@@ -1,0 +1,377 @@
+{
+  "same_root": [
+    {
+      "a": 5,
+      "b": 12,
+      "factor": 7,
+      "n": 119,
+      "rows": [
+        {
+          "k": 1,
+          "parity": 2,
+          "u": 13,
+          "value": 50
+        },
+        {
+          "k": -1,
+          "parity": 2,
+          "u": 13,
+          "value": 288
+        }
+      ],
+      "u": 13
+    },
+    {
+      "a": 8,
+      "b": 15,
+      "factor": 7,
+      "n": 161,
+      "rows": [
+        {
+          "k": 1,
+          "parity": 2,
+          "u": 17,
+          "value": 128
+        },
+        {
+          "k": -1,
+          "parity": 2,
+          "u": 17,
+          "value": 450
+        }
+      ],
+      "u": 17
+    }
+  ],
+  "summary": [
+    {
+      "beats_both_single": 1,
+      "budget": 8,
+      "extra_vs_halves": 2,
+      "inputs": 210,
+      "loses_to_some_single": 49,
+      "negative": 41,
+      "overlap_nonzero": 3,
+      "pooled_halves": 78,
+      "pooled_only_vs_positive": 17,
+      "positive": 99,
+      "positive_only_vs_pooled": 38,
+      "separate_halves": 76,
+      "units_only": "full 31-smooth congruences"
+    },
+    {
+      "beats_both_single": 2,
+      "budget": 16,
+      "extra_vs_halves": 5,
+      "inputs": 210,
+      "loses_to_some_single": 41,
+      "negative": 75,
+      "overlap_nonzero": 14,
+      "pooled_halves": 131,
+      "pooled_only_vs_positive": 19,
+      "positive": 136,
+      "positive_only_vs_pooled": 24,
+      "separate_halves": 126,
+      "units_only": "full 31-smooth congruences"
+    },
+    {
+      "beats_both_single": 0,
+      "budget": 32,
+      "extra_vs_halves": 11,
+      "inputs": 210,
+      "loses_to_some_single": 19,
+      "negative": 129,
+      "overlap_nonzero": 75,
+      "pooled_halves": 181,
+      "pooled_only_vs_positive": 22,
+      "positive": 170,
+      "positive_only_vs_pooled": 11,
+      "separate_halves": 170,
+      "units_only": "full 31-smooth congruences"
+    }
+  ],
+  "witnesses": {
+    "16-19673": {
+      "independent": {
+        "negative": {
+          "nonempty_subsets": 1,
+          "productive": 0
+        },
+        "pooled": {
+          "nonempty_subsets": 31,
+          "productive": 1
+        },
+        "positive": {
+          "nonempty_subsets": 63,
+          "productive": 0
+        }
+      },
+      "negative_half": [
+        {
+          "k": -1,
+          "parity": 64,
+          "u": 10,
+          "value": 19773
+        }
+      ],
+      "positive_half": [
+        {
+          "k": 1,
+          "parity": 64,
+          "u": 141,
+          "value": 208
+        },
+        {
+          "k": 1,
+          "parity": 2,
+          "u": 145,
+          "value": 1352
+        },
+        {
+          "k": 1,
+          "parity": 609,
+          "u": 128,
+          "value": -3289
+        },
+        {
+          "k": 1,
+          "parity": 2113,
+          "u": 115,
+          "value": -6448
+        }
+      ],
+      "summary": {
+        "a": 13,
+        "b_minus": 3,
+        "b_plus": 2,
+        "budget": 16,
+        "cross_dimension": 1,
+        "left_rank": 4,
+        "left_rows": 4,
+        "n": 19673,
+        "negative_split": 0,
+        "p": 103,
+        "peeled_split": 0,
+        "pooled_rank": 4,
+        "pooled_split": 1,
+        "positive_split": 0,
+        "q": 191,
+        "right_rank": 1,
+        "right_rows": 1
+      },
+      "witness": {
+        "factor": 103,
+        "rows": [
+          {
+            "k": 1,
+            "parity": 64,
+            "u": 141,
+            "value": 208
+          },
+          {
+            "k": -1,
+            "parity": 64,
+            "u": 10,
+            "value": 19773
+          }
+        ],
+        "x": 1410,
+        "y": 2028
+      }
+    },
+    "16-24257": {
+      "independent": {
+        "negative": {
+          "nonempty_subsets": 31,
+          "productive": 0
+        },
+        "pooled": {
+          "nonempty_subsets": 511,
+          "productive": 2
+        },
+        "positive": {
+          "nonempty_subsets": 63,
+          "productive": 0
+        }
+      },
+      "negative_half": [
+        {
+          "k": -1,
+          "parity": 352,
+          "u": 14,
+          "value": 24453
+        },
+        {
+          "k": -1,
+          "parity": 1126,
+          "u": 25,
+          "value": 24882
+        },
+        {
+          "k": -1,
+          "parity": 66,
+          "u": 27,
+          "value": 24986
+        },
+        {
+          "k": -1,
+          "parity": 128,
+          "u": 40,
+          "value": 25857
+        }
+      ],
+      "positive_half": [
+        {
+          "k": 1,
+          "parity": 81,
+          "u": 151,
+          "value": -1456
+        },
+        {
+          "k": 1,
+          "parity": 66,
+          "u": 161,
+          "value": 1664
+        },
+        {
+          "k": 1,
+          "parity": 1104,
+          "u": 164,
+          "value": 2639
+        },
+        {
+          "k": 1,
+          "parity": 1089,
+          "u": 135,
+          "value": -6032
+        },
+        {
+          "k": 1,
+          "parity": 194,
+          "u": 177,
+          "value": 7072
+        }
+      ],
+      "summary": {
+        "a": 13,
+        "b_minus": 1,
+        "b_plus": 5,
+        "budget": 16,
+        "cross_dimension": 2,
+        "left_rank": 5,
+        "left_rows": 5,
+        "n": 24257,
+        "negative_split": 0,
+        "p": 127,
+        "peeled_split": 0,
+        "pooled_rank": 7,
+        "pooled_split": 1,
+        "positive_split": 0,
+        "q": 191,
+        "right_rank": 4,
+        "right_rows": 4
+      },
+      "witness": {
+        "factor": 191,
+        "rows": [
+          {
+            "k": 1,
+            "parity": 66,
+            "u": 161,
+            "value": 1664
+          },
+          {
+            "k": -1,
+            "parity": 66,
+            "u": 27,
+            "value": 24986
+          }
+        ],
+        "x": 4347,
+        "y": 6448
+      }
+    },
+    "8-19673": {
+      "independent": {
+        "negative": {
+          "nonempty_subsets": 1,
+          "productive": 0
+        },
+        "pooled": {
+          "nonempty_subsets": 15,
+          "productive": 1
+        },
+        "positive": {
+          "nonempty_subsets": 15,
+          "productive": 0
+        }
+      },
+      "negative_half": [
+        {
+          "k": -1,
+          "parity": 64,
+          "u": 10,
+          "value": 19773
+        }
+      ],
+      "positive_half": [
+        {
+          "k": 1,
+          "parity": 64,
+          "u": 141,
+          "value": 208
+        },
+        {
+          "k": 1,
+          "parity": 2,
+          "u": 145,
+          "value": 1352
+        },
+        {
+          "k": 1,
+          "parity": 609,
+          "u": 128,
+          "value": -3289
+        }
+      ],
+      "summary": {
+        "a": 13,
+        "b_minus": 3,
+        "b_plus": 2,
+        "budget": 8,
+        "cross_dimension": 1,
+        "left_rank": 3,
+        "left_rows": 3,
+        "n": 19673,
+        "negative_split": 0,
+        "p": 103,
+        "peeled_split": 0,
+        "pooled_rank": 3,
+        "pooled_split": 1,
+        "positive_split": 0,
+        "q": 191,
+        "right_rank": 1,
+        "right_rows": 1
+      },
+      "witness": {
+        "factor": 103,
+        "rows": [
+          {
+            "k": 1,
+            "parity": 64,
+            "u": 141,
+            "value": 208
+          },
+          {
+            "k": -1,
+            "parity": 64,
+            "u": 10,
+            "value": 19773
+          }
+        ],
+        "x": 1410,
+        "y": 2028
+      }
+    }
+  }
+}

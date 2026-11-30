@@ -1,0 +1,337 @@
+{
+  "a4_sha256": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "distinct_moduli": 2372,
+  "distinct_pari_proven_factors": 4744,
+  "followup": {
+    "labels": {
+      "background": 384,
+      "distinct_moduli": 525,
+      "frequency_cells": 6,
+      "groups": {
+        "disagreement": 32,
+        "unconditional": 40,
+        "warm": 6
+      },
+      "panel": 78,
+      "screened": 519,
+      "seeds": [
+        1176011,
+        1176037
+      ],
+      "verified_signed_choices": 1050,
+      "widths": [
+        132,
+        160,
+        192
+      ]
+    },
+    "measurements": {
+      "by_service": {
+        "balanced0/cap1": {
+          "expected": 216,
+          "failed": 0,
+          "rss_receipts": 9,
+          "succeeded": 216,
+          "warm_expected": 9,
+          "warm_failed": 0
+        },
+        "balanced0/cap2": {
+          "expected": 216,
+          "failed": 0,
+          "rss_receipts": 9,
+          "succeeded": 216,
+          "warm_expected": 9,
+          "warm_failed": 0
+        },
+        "balanced3/cap1": {
+          "expected": 216,
+          "failed": 0,
+          "rss_receipts": 9,
+          "succeeded": 216,
+          "warm_expected": 9,
+          "warm_failed": 0
+        },
+        "balanced3/cap2": {
+          "expected": 216,
+          "failed": 0,
+          "rss_receipts": 9,
+          "succeeded": 216,
+          "warm_expected": 9,
+          "warm_failed": 0
+        },
+        "moment/cap1": {
+          "expected": 216,
+          "failed": 0,
+          "rss_receipts": 9,
+          "succeeded": 216,
+          "warm_expected": 9,
+          "warm_failed": 0
+        },
+        "moment/cap2": {
+          "expected": 216,
+          "failed": 0,
+          "rss_receipts": 9,
+          "succeeded": 216,
+          "warm_expected": 9,
+          "warm_failed": 0
+        },
+        "msiqs/cap1": {
+          "expected": 216,
+          "failed": 0,
+          "rss_receipts": 9,
+          "succeeded": 216,
+          "warm_expected": 9,
+          "warm_failed": 0
+        },
+        "msiqs/cap2": {
+          "expected": 216,
+          "failed": 0,
+          "rss_receipts": 9,
+          "succeeded": 216,
+          "warm_expected": 9,
+          "warm_failed": 0
+        },
+        "yama_auto/cap1": {
+          "expected": 216,
+          "failed": 0,
+          "rss_receipts": 9,
+          "succeeded": 216,
+          "warm_expected": 9,
+          "warm_failed": 0
+        },
+        "yama_auto/cap2": {
+          "expected": 216,
+          "failed": 0,
+          "rss_receipts": 9,
+          "succeeded": 216,
+          "warm_expected": 9,
+          "warm_failed": 0
+        },
+        "yama_siqs/cap1": {
+          "expected": 216,
+          "failed": 0,
+          "rss_receipts": 9,
+          "succeeded": 216,
+          "warm_expected": 9,
+          "warm_failed": 0
+        },
+        "yama_siqs/cap2": {
+          "expected": 216,
+          "failed": 0,
+          "rss_receipts": 9,
+          "succeeded": 216,
+          "warm_expected": 9,
+          "warm_failed": 0
+        }
+      },
+      "calls": 2592,
+      "children_with_peak_rss": 108,
+      "endpoints_by_status": {
+        "2,2": 2592
+      },
+      "failure_records": 0,
+      "failures": [],
+      "nonzero_child_statuses": 0,
+      "pin_records": 13,
+      "primary_blocks": 108,
+      "retry_blocks": 0
+    }
+  },
+  "main": {
+    "labels": {
+      "background": 960,
+      "distinct_moduli": 1847,
+      "frequency_cells": 10,
+      "groups": {
+        "negative": 64,
+        "third": 32,
+        "unconditional": 88,
+        "warm": 10
+      },
+      "panel": 194,
+      "screened": 1805,
+      "seeds": [
+        1174019,
+        1174057
+      ],
+      "verified_signed_choices": 1847,
+      "widths": [
+        132,
+        144,
+        160,
+        176,
+        192
+      ]
+    },
+    "measurements": {
+      "by_service": {
+        "balanced0/cap1": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "balanced0/cap2": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "balanced1/cap1": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "balanced1/cap2": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "balanced3/cap1": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "balanced3/cap2": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "flint/cap1": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "flint/cap2": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "general0/cap1": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "general0/cap2": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "general3/cap1": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "general3/cap2": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "msiqs/cap1": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "msiqs/cap2": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "pari/cap1": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "qsieve/cap1": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "qsieve/cap2": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "stock/cap1": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        },
+        "stock/cap2": {
+          "expected": 552,
+          "failed": 0,
+          "rss_receipts": 15,
+          "succeeded": 552,
+          "warm_expected": 15,
+          "warm_failed": 0
+        }
+      },
+      "calls": 10488,
+      "children_with_peak_rss": 285,
+      "endpoints_by_status": {
+        "2,2": 10488
+      },
+      "failure_records": 0,
+      "failures": [],
+      "nonzero_child_statuses": 0,
+      "pin_records": 12,
+      "primary_blocks": 285,
+      "retry_blocks": 0
+    }
+  },
+  "raw_a4_factor_status": {
+    "2": 4744
+  }
+}

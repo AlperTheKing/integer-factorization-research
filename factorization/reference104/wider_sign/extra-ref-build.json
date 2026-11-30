@@ -1,0 +1,68 @@
+{
+  "revision": "dd5868b72079cff56db12672eb454fead6c4ef55",
+  "upstream_lock_sha256": "cd5b2440c5f64ad33b33592dbb604c16e58feecddf6c6a3ec337afe9accce60b",
+  "wide_sha256": "0ce5da8ecb62bcd8ec8b7ea19f69a51275e91299be594ea5cc6ef7819e16cd03",
+  "portable_guards": {
+    "wide-0.7.33/src/f32x4_.rs": 30,
+    "wide-0.7.33/src/f64x2_.rs": 27,
+    "wide-0.7.33/src/i16x8_.rs": 33,
+    "wide-0.7.33/src/i32x4_.rs": 23,
+    "wide-0.7.33/src/i64x2_.rs": 13,
+    "wide-0.7.33/src/i8x16_.rs": 23,
+    "wide-0.7.33/src/u16x8_.rs": 17,
+    "wide-0.7.33/src/u32x4_.rs": 19,
+    "wide-0.7.33/src/u64x2_.rs": 11,
+    "wide-0.7.33/src/u8x16_.rs": 15
+  },
+  "rustflags": "-C target-cpu=generic -C no-vectorize-loops -C no-vectorize-slp",
+  "outputs": {
+    "siqs": "850535ca1dec33513026c57c481e51c26a35b0fcbbc4e3078e635428ad206db3",
+    "auto": "e1acc1145e01a383e69270ca2aaec7a373f414ff98d3b8951f0d1066d6e5a3f0"
+  },
+  "commands": {
+    "siqs": [
+      "clang",
+      "-O3",
+      "-std=c11",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "-dynamiclib",
+      "-Wl,-exported_symbol,_parallel_factor",
+      "-DYAMA_AUTO=0",
+      "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+      "/Users/alper/Projects/AsalCheck/factorization/reference104/wider_sign/extra_ref.c",
+      "/private/tmp/qs-widersign-extra/target/release/libyamaquasi.a",
+      "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+      "-lgmp",
+      "-framework",
+      "Security",
+      "-framework",
+      "CoreFoundation",
+      "-liconv",
+      "-o",
+      "/private/tmp/qs-widersign-extra/retained.dylib"
+    ],
+    "auto": [
+      "clang",
+      "-O3",
+      "-std=c11",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "-dynamiclib",
+      "-Wl,-exported_symbol,_parallel_factor",
+      "-DYAMA_AUTO=1",
+      "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+      "/Users/alper/Projects/AsalCheck/factorization/reference104/wider_sign/extra_ref.c",
+      "/private/tmp/qs-widersign-extra/target/release/libyamaquasi.a",
+      "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+      "-lgmp",
+      "-framework",
+      "Security",
+      "-framework",
+      "CoreFoundation",
+      "-liconv",
+      "-o",
+      "/private/tmp/qs-widersign-extra/auto/retained.dylib"
+    ]
+  }
+}

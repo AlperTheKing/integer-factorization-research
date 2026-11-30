@@ -1,0 +1,77 @@
+{
+  "stock1": "132 and 192 bits; sorted checked factors",
+  "stock2": "132 and 192 bits; sorted checked factors",
+  "retained1": "132 and 192 bits; sorted checked factors",
+  "retained2": "132 and 192 bits; sorted checked factors",
+  "msiqs1": "132 and 192 bits; sorted checked factors",
+  "msiqs2": "132 and 192 bits; sorted checked factors",
+  "flint1": "132 and 192 bits; sorted checked factors",
+  "flint2": "132 and 192 bits; sorted checked factors",
+  "qsieve1": "132 and 192 bits; sorted checked factors",
+  "qsieve2": "132 and 192 bits; sorted checked factors",
+  "parifactor1": "132 and 192 bits; sorted checked factors",
+  "inject_reversed": {
+    "accepted": true,
+    "A4_calls": [
+      [
+        61,
+        1
+      ],
+      [
+        1461501637330902918203684832716283019653785059327,
+        2
+      ]
+    ]
+  },
+  "inject_msiqs_cap": {
+    "accepted": true,
+    "A4_calls": [
+      [
+        61,
+        1
+      ],
+      [
+        1461501637330902918203684832716283019653785059327,
+        2
+      ]
+    ]
+  },
+  "inject_composite": {
+    "accepted": false,
+    "A4_calls": [
+      [
+        9,
+        0
+      ],
+      [
+        1461501637330902918203684832716283019653785059327,
+        2
+      ]
+    ]
+  },
+  "inject_same": {
+    "accepted": false,
+    "A4_calls": []
+  },
+  "inject_wrong_product": {
+    "accepted": false,
+    "A4_calls": []
+  },
+  "inject_error": {
+    "accepted": false,
+    "A4_calls": []
+  },
+  "inject_a4_error": {
+    "accepted": false,
+    "A4_calls": [
+      [
+        61,
+        -1
+      ],
+      [
+        1461501637330902918203684832716283019653785059327,
+        -1
+      ]
+    ]
+  }
+}
