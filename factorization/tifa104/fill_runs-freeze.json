@@ -1,0 +1,52 @@
+{
+  "seeds": [
+    441817,
+    441823
+  ],
+  "metrics": "ratio of means of per-input wall medians, paired width-stratified 95% bootstrap",
+  "primary": "expanded/fixed, expanded/power8, expanded/both at 72-104 bits; unadjusted paired intervals",
+  "secondary": [
+    [
+      "stock052",
+      "expanded"
+    ],
+    [
+      "stock052",
+      "fixed"
+    ],
+    [
+      "stock052",
+      "power8"
+    ],
+    [
+      "stock052",
+      "both"
+    ],
+    [
+      "fixed",
+      "both"
+    ],
+    [
+      "power8",
+      "both"
+    ]
+  ],
+  "scalar": "five rotations and their reversals; one thread, shared balanced hint and grid",
+  "batches": "ten counterbalanced orders for 132 numbers, fresh one or six workers",
+  "memory": "four fresh-process Darwin high-water marks per arm, separately from timed calls",
+  "sha256": {
+    "stock052": "d793e4c4d4d8571005b2453a19d25edc32bc4b0b95d9e37adaae6808bf7cb208",
+    "expanded": "dc135cda8005d4da09bf3ea4164cd05d4e7a928da9a7d6d5f7c6571aedb10d88",
+    "fixed": "527ca4a1efd7b818d1ab554ab2cbfd670aa3b41a9bc89e949fe1cfe42f319f21",
+    "power8": "40e018b9403794d1dc0d280358dc9e20243b9be1fe542b801cb9067248e2f988",
+    "both": "d6baf4f7df4d725f2fe3374cdc714bd9c3bc93c317b19805a10cf659d5931c4e",
+    "oracle": "36cfa131e8478be648b6b05012be3bd0a66ba6edb7ec8b44edab199a0abf5c42",
+    "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002",
+    "study": "051bfe010f59e81d8bcf90763bab143b0c0fbfe443090cb677dd994c2a09f4f1",
+    "rust": "eff1df83bd19ee1f53e5081739787dd728fb0bce5b9242f14c13767a2bcf2113",
+    "builder": "6ebd7f29587325cb588fcc50102c61407ae1b77905f33c7c304d2b522f42c985",
+    "bench": "5a000c1402fa079dca5a7b071ab604ea92aa39483cf00ddc15932b57969544af",
+    "measure": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6"
+  }
+}
