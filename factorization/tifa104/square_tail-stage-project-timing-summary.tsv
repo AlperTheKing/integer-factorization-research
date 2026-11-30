@@ -1,0 +1,2 @@
+inputs	repetitions	complete_us	mark_us	complete_div_mark	ci_lo	ci_hi	marks_faster
+40	8	83.3427625	96.8614875	0.860432403539126	0.839431644773744	0.883650548329303	2

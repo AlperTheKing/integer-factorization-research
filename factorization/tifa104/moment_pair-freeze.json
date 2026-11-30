@@ -1,0 +1,46 @@
+{
+  "seeds": {
+    "a": 525101,
+    "b": 525137
+  },
+  "rows_per_width": 20,
+  "widths": [
+    100,
+    101,
+    102,
+    103,
+    104
+  ],
+  "hints": [
+    "default",
+    "balanced"
+  ],
+  "arms": [
+    "stock",
+    "combined",
+    "pair"
+  ],
+  "selection": "t=1/4 top-two native KS, sorted ties by k, true finite base, exact 2-adic model",
+  "primary": "combined/pair mean per-input median wall ratio, default, on EACH panel",
+  "branch": "throughput only if both primary lower 95% bounds exceed 1",
+  "rounds": "all six arm orders per panel and hint, reversed panel B",
+  "sources": {
+    "moment_pair.rs": "da0d65430d3c39ebb64dea446a3dc37cb74d054280a6ad6f13424f67a96b236e",
+    "moment_pair_build.py": "2e3c7c01d5076ac3ff2cd3e5541169289fa5f4779327350eb65f85a618354789",
+    "moment_pair_study.py": "8391763c94d3168c1b1b3a867625c558a28138d80e303e145a0a13266aa3ff5a",
+    "tune_study.py": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6",
+    "base_moment_oracle.py": "23faa66eb8f54d21b36d878da768780c70bb087520bac6d65f630d0ff1ff6a54",
+    "inputs.py": "d247371ba7ceab8eccf8e04849129d42ac53c21b8719a3de1c2be45bae109002"
+  },
+  "artifacts": {
+    "stock-default": "242da6a6a676051ffa582dbc3f1d6e7c232f3ad8c1d381f10fb6c73aef02f09b",
+    "stock-balanced": "8ffbe20aabf2cdbbbab99ee23847ce8c1de11ba4387d4b634d687bc7c809d826",
+    "combined-default": "c4958e6f4c442eb51ee67c893ea5e4ff2c293276252778d5d2a5c891893a4844",
+    "combined-balanced": "c0053878306155dbfc60ce2aa7c54eb94bf0c8aa99bb1b1981b7d7c689e5fc26",
+    "pair-default": "fa1e815c8a09d872b1d7f3226d4a3749e189ba029edc313b28258086cb48bdb6",
+    "pair-balanced": "9ce847e6e29cf22fbebdac29f77ea1eb8f8f023ad3efa641649aceac00248c99",
+    "observer-balanced": "5f5e65b930f435cab29e6016f655e60988c4578575431151eb9298d6fdc5772b"
+  },
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002"
+}

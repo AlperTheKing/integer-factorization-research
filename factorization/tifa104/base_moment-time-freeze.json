@@ -1,0 +1,10 @@
+{
+  "rounds": 8,
+  "shuffle_seed": 605013,
+  "service": "f1418cbfedc263cb79bace4ab67ad0fa7fd4e1467a021c35632cc5bfcd523087",
+  "study": "463db4cc9f140f56cc33ff6354fac6e79f8a08179efb68dd2cc690ed78ad0d0a",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "cells": 3957,
+  "order": "four independently shuffled orders, each followed by its reversal",
+  "scope": "single-thread balanced hint, native KS scoring paid for all cells, per-input actual k verified"
+}

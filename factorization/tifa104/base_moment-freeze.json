@@ -1,0 +1,30 @@
+{
+  "seeds": {
+    "a": [
+      517019,
+      517043
+    ],
+    "b": [
+      517049,
+      517067
+    ]
+  },
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "arms": {
+    "stock-default": "242da6a6a676051ffa582dbc3f1d6e7c232f3ad8c1d381f10fb6c73aef02f09b",
+    "stock-balanced": "8ffbe20aabf2cdbbbab99ee23847ce8c1de11ba4387d4b634d687bc7c809d826",
+    "combined-default": "c4958e6f4c442eb51ee67c893ea5e4ff2c293276252778d5d2a5c891893a4844",
+    "combined-balanced": "c0053878306155dbfc60ce2aa7c54eb94bf0c8aa99bb1b1981b7d7c689e5fc26",
+    "candidate-default": "08cf97ab77b8da0702285f8c87e66a6207450b1be157a02b20e31e420f7e2d28",
+    "candidate-balanced": "fed68738887e3e014c4c7e185c906be8fbd54db87a960bdec435e0a4c2561e9d"
+  },
+  "source": {
+    "base_moment.rs": "f8a729b21f65a4666b79ce6bcf6f4d7faee4101b1cbbcac70b7c5cda52976a66",
+    "base_moment_build.py": "e24a5252215dbaa18729bbf1fd2e50598fd766117000a239b3204d9ef47d7edc",
+    "base_moment_study.py": "4b1bed984847e7298abc270c671d1e07482a1506485a9168b0b93dca0b863bdd"
+  },
+  "table": "307f7cdc3b3dd2598c6979103ca551726b0b60c4f6be9f14eafec3a6d6e0fd12",
+  "score": "quarter moment of the first size_base-1 odd split or ramified primes, minus log(k)/8; ordinary choice if unsupported",
+  "primary": "general-hint complete-call paired time, candidate vs combined on each of two disjoint 132-input panels; all six orders",
+  "diagnostic": "enumerate every admissible k on both panels, count physically filled sieve positions through full solution under balanced hint; no pooling relations between runs"
+}

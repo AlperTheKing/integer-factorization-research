@@ -1,0 +1,48 @@
+{
+  "seeds": {
+    "a": [
+      501307,
+      501311
+    ],
+    "b": [
+      501317,
+      501341
+    ]
+  },
+  "mode": [
+    "stock",
+    "combined",
+    "reset",
+    "period"
+  ],
+  "hints": [
+    "default",
+    "balanced"
+  ],
+  "prefix_period_maximum": "floor(physical width/4)",
+  "additional_table_bytes": 0,
+  "primary": "combined/period, complete general-hint calls on each panel",
+  "secondary": "balanced, without scatter vs exclusive reset, stock, RSS and exact signed score bytes",
+  "orders": "four rotations and reversals at each hint, reverse panel order",
+  "sources": {
+    "period_fill_study.py": "53085c9c8bed33e0f0fbd4cd925a5f1a20f3ec43f0c354ef344c47eff2a19e85",
+    "period_fill_build.py": "4567b72a50ea4033d81463172c163e0c37db702413b2e3d3eca0aa666038f6a5",
+    "period_fill.rs": "febea636e6ccf8a2cad5a95277c354a743a791b3c5cf7386a3916bfc780ee1eb",
+    "bench.py": "5a000c1402fa079dca5a7b071ab604ea92aa39483cf00ddc15932b57969544af",
+    "tune_study.py": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6",
+    "fill_runs_study.py": "fecdb1111c024de299bc831a5cb9f7c60c7ad2d120e419a68f9a90c3c533ef40"
+  },
+  "binaries": {
+    "stock-default": "242da6a6a676051ffa582dbc3f1d6e7c232f3ad8c1d381f10fb6c73aef02f09b",
+    "stock-balanced": "8ffbe20aabf2cdbbbab99ee23847ce8c1de11ba4387d4b634d687bc7c809d826",
+    "combined-default": "c4958e6f4c442eb51ee67c893ea5e4ff2c293276252778d5d2a5c891893a4844",
+    "combined-balanced": "c0053878306155dbfc60ce2aa7c54eb94bf0c8aa99bb1b1981b7d7c689e5fc26",
+    "reset-default": "4cd60ae3354adaf184e220c9409c1fcf811b764a58b3f2fce4310813fb78967a",
+    "reset-balanced": "2f8cf791d5acdd1435a02504866782e044e9f981012c666d76d23f70fecc932c",
+    "period-default": "68a3a00cb72e43d8c245ce888b09396c92aede947c81d52bb7f289bcff11deb9",
+    "period-balanced": "2a968f21f8e6381885eb630bbd086fb15a1931a8128fe626e280a53beefb1d20",
+    "checked-balanced": "9ab0d30cc91720d23cb6d6cb5808cda117ef587b8348e70a22ad288e77266904"
+  },
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002"
+}
