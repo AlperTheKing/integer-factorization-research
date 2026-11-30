@@ -1,0 +1,35 @@
+{
+  "arms": [
+    "hybrid",
+    "brent",
+    "refined",
+    "brent_refined",
+    "stock_refined",
+    "brent_stock",
+    "tree",
+    "pari"
+  ],
+  "caps": [
+    1,
+    2
+  ],
+  "hashes": {
+    "c_inputs.tsv.gz": "e4419f0de8e8ac03379d58647fbe27b19357c6b1771a63fa61366f931bee7434",
+    "d_inputs.tsv.gz": "eb892a79858e0cccec2fbc1e6199634ef40c8a79dc3c26fc3c4cb86301782dfc",
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "librefined.dylib": "796a8f69f56ca5ce1a8022fffdabeae4e3a4bbe6085264be51d232d04d7e9a6d",
+    "librefined_stock.dylib": "95c7ba3e3f8cf2f8c8226d8f3300568d0323a92930b89bc8ccf4fe1403090926",
+    "libresidual_brent.dylib": "4c628de1b16d09802275427f761cdf10d7af56aab974c59d8757cb5ee081bf25",
+    "libsequence.dylib": "7dad4a6810e60ebbff1f8eae0a87445d4b6af8852ed1adbd341b52727a8bae53",
+    "refined_run.py": "23fe0500a7573adb9addc25c0d29fc9d1e90a5e94cd527a0bbd36086104a4a2e",
+    "refinement_panels.py": "fb40379de866c16154382a416259b0278441ccb5b19f2e61e14467217e373cd3",
+    "refinement_protocol.md": "2abcc06ac3fcc7e5f8876dd3f361e689b6b1253bf6d3f8536dee48561d4f77bb",
+    "run.py": "8c6d3a6a228558e2b9a9844702a1c411b606a5375e24fe22b7865f32c07a4ce3"
+  },
+  "rotations": 3,
+  "valuation_build": "1260c9976182cb5cc318e2bb734deecff7aba919ae07ac2647a2bdd6de946e49"
+}

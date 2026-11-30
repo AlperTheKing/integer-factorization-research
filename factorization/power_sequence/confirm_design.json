@@ -1,0 +1,46 @@
+{
+  "arms": [
+    "broad_full_brent",
+    "refined",
+    "brent8k",
+    "ecmwide",
+    "pari",
+    "brent",
+    "gcd16_brent",
+    "mapped_prefix",
+    "mapped_whole",
+    "broad_full"
+  ],
+  "caps": [
+    1
+  ],
+  "formal_per_cell": 8,
+  "hashes": {
+    "a_inputs.tsv.gz": "67d63a8119e719d2c9c76032dc68c9cb515cae6dbab6f02019b7339c00a55134",
+    "b_inputs.tsv.gz": "6d2e95e474e0e02b206ac5a501e7026316ddec0bbd8685f69a1cf672eb918bf1",
+    "broad_image_build.json": "273a8c864b6429d681b1c28bfcb594e77e169a56f1787163c8e084ed1a827822",
+    "broad_panels.py": "13070454d071ecce5289d3df93fb700352f0c03d6f3ea15aac8631746e4fa26c",
+    "c_inputs.tsv.gz": "e4419f0de8e8ac03379d58647fbe27b19357c6b1771a63fa61366f931bee7434",
+    "confirm.py": "59a2172e863f83670177296de45be50b453886a8d14cb8b57eed77a4550a3e94",
+    "confirm_protocol.md": "7683cd7ed28dd2440b048919933eaf5cc9091db8071d0234b1d9ebef96919ebf",
+    "d_inputs.tsv.gz": "eb892a79858e0cccec2fbc1e6199634ef40c8a79dc3c26fc3c4cb86301782dfc",
+    "e_inputs.tsv.gz": "d1cff49e0be9b24fbc8a16c0a2ac7071f98affbdc2ad65bfa427640130e949a2",
+    "f_inputs.tsv.gz": "241df7271ca4f83ca6b4d25a17f3c61753eba39d02339f88872cee05ab930652",
+    "first_inputs.tsv.gz": "a1336f729db7b416812ab1cd150d0c88c2cff5585547b405e685d725fd62f71c",
+    "panels.py": "da585d0064b692f448df064ae7c58f321f6a7d47fd5f1bf42335b689c43ab7fc",
+    "repeat_inputs.tsv.gz": "bcbc480f5f6a1a7fecbfd73213bcc1a88716336cf27be27aaad6f5b443978c5d",
+    "route1_inputs.tsv.gz": "77c7c2ecba5cd6bc28c6d1c571d96f91355e4ff38c567024c47a893e0ccfb80f",
+    "route2_inputs.tsv.gz": "e288fba90d1d7412531e65207215cc8a6ecab0f5dba07209f1162d2cbd37bc45",
+    "run.py": "8c6d3a6a228558e2b9a9844702a1c411b606a5375e24fe22b7865f32c07a4ce3",
+    "witness1_inputs.tsv.gz": "85a3cab33a8748a9f269209b3e30197008ea8218e72d88becd8ddeacc01ee02d",
+    "witness2_inputs.tsv.gz": "b01b1e297c0eccd7a3c377dee0737496a97580f520e4198052eb6e36b24ccd01"
+  },
+  "paired_bootstrap": 10000,
+  "prior_moduli": 1596,
+  "rotations": 3,
+  "seeds": {
+    "g": 3182177,
+    "h": 3182441
+  },
+  "warm_per_cell": 1
+}

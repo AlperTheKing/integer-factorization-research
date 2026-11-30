@@ -1,0 +1,41 @@
+{
+  "arms": [
+    "broad_full_brent",
+    "refined",
+    "brent8k",
+    "ecmwide",
+    "pari",
+    "brent",
+    "gcd16_brent",
+    "mapped_prefix",
+    "mapped_whole",
+    "broad_full"
+  ],
+  "caps": [
+    1
+  ],
+  "hashes": {
+    "broad_image_build.json": "273a8c864b6429d681b1c28bfcb594e77e169a56f1787163c8e084ed1a827822",
+    "broad_sequence_build.json": "a81b1fbc3a2646cbdea1ff7c4476bba9e00ad2c9434119a3c49efb677cf82541",
+    "confirm_design.json": "e33663b48262e32aa3c1c4cdd9f55c4647d38c96d2d26616268d9005762c3e5a",
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "g_inputs.tsv.gz": "51ab87ffbb35a4e693dcf7354d39bba4ae082b3214cc0d9607f06181c4a6ede6",
+    "h_inputs.tsv.gz": "91e3e8dc1c34f76e168ff7d4edf41801b3d6ad8dbcf385680a55490f3397bb5e",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libbroad.dylib": "a33b28f722f362a9dfc061fa16e9a8b1ae778c7bc878da478feb04d8c3648558",
+    "libbroad_sequence.dylib": "3237faf80754be09900e90fca39fa0db9e8fc639aa347ed9568960b6958a0723",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "libmapped_prime.dylib": "7f3fea80a75c7846f0744939b6acd3f2e98fd6d7509dfce53aba057e6f853eff",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "librefined.dylib": "796a8f69f56ca5ce1a8022fffdabeae4e3a4bbe6085264be51d232d04d7e9a6d",
+    "libsequence.dylib": "7dad4a6810e60ebbff1f8eae0a87445d4b6af8852ed1adbd341b52727a8bae53",
+    "libwide_batch.dylib": "00b22c5c812af8b51ba9452066972d3a6fd82a459f5ed3005ef17bd9202bda8e",
+    "libwide_ref.dylib": "76647b255e45ecfa0d5c9e5341008928046b88dd3b8ab5faceffd122ddd7155b",
+    "mapped_prime_build.json": "4143259cd22dc4356926d8c6fa7a60f372bde7cc89a919a04cc2c7895d2b84c1",
+    "mapped_prime_generation.json": "b5124b00fc22af795730482b585b71c181bc78d692afdd5758fc1450a03cf4bc",
+    "primorial-28.limbs": "3d9243fb86d690834264d977e475e831256bf144dbcdfbd15771fcfe45fae068",
+    "valuation_build.json": "1260c9976182cb5cc318e2bb734deecff7aba919ae07ac2647a2bdd6de946e49"
+  },
+  "rotations": 3
+}

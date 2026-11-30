@@ -1,0 +1,17 @@
+{
+  "seed": 429193,
+  "distinct_inputs": 104,
+  "orders": 2,
+  "different_successful_divisors": 33,
+  "patterns": {
+    "0/0,0": 25,
+    "0/0,1": 11,
+    "0/1,-2": 68,
+    "1/0,0": 25,
+    "1/0,1": 2,
+    "1/1,-2": 77
+  },
+  "decisions_sha256": "73df59e05967c162541d4d6d417b3338608b67553fb2732793918adfef7f4046",
+  "source_sha256": "1faab80bdf05744f671dc44fe62209633870a79fa56deccc6a1937295549b19c",
+  "sequence_library_sha256": "7dad4a6810e60ebbff1f8eae0a87445d4b6af8852ed1adbd341b52727a8bae53"
+}

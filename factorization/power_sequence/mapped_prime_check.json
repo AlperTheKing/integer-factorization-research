@@ -1,0 +1,21 @@
+{
+  "inputs": 18,
+  "original_and_mapped_output_checks": 72,
+  "inplace_checks": 30,
+  "rejected_file_fixtures": 13,
+  "mapped_span_bytes": [
+    51632240,
+    48420976
+  ],
+  "logical_limb_bytes": [
+    51632040,
+    48405984
+  ],
+  "file_sha256": "3d9243fb86d690834264d977e475e831256bf144dbcdfbd15771fcfe45fae068",
+  "sha256": {
+    "mapped_prime_check.py": "7b2c0f6f7752c1839c86171873c91e9365e9e1cf994fee27068f845697e9245c",
+    "libmapped_prime.dylib": "7f3fea80a75c7846f0744939b6acd3f2e98fd6d7509dfce53aba057e6f853eff",
+    "libwide_ref.dylib": "76647b255e45ecfa0d5c9e5341008928046b88dd3b8ab5faceffd122ddd7155b",
+    "libwide_batch.dylib": "00b22c5c812af8b51ba9452066972d3a6fd82a459f5ed3005ef17bd9202bda8e"
+  }
+}

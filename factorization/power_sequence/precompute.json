@@ -1,0 +1,13 @@
+{
+  "known_degree_wall_s": 0.11996070900931954,
+  "known_degree_cpu_s": 0.11962599999999998,
+  "extension_wall_s": 0.07353079100721516,
+  "extension_cpu_s": 0.07342200000000002,
+  "total_wall_s": 0.1934915000165347,
+  "total_cpu_s": 0.193048,
+  "peak_RSS_native_units": 39567360,
+  "host_RSS_unit": "bytes on macOS",
+  "payload_bytes": 557790,
+  "table_sha256": "9ceac9e1275973ad32277e3c2a33fa9e0dbdc5d81cd5b19977e61e863f11a3be",
+  "algebra_sha256": "e2269cd1a43504db5a5b6c6e863d2878a6d4262526a8866a6b319b3d1196f92c"
+}

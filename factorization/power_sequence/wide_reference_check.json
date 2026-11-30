@@ -1,0 +1,26 @@
+{
+  "trial_limit": 65535,
+  "oracle_checks": {
+    "smallest_oracle": 1037,
+    "whole_gcd_oracle": 1037,
+    "composite_small_gcd": 5,
+    "batch16_or_original_brent": 14,
+    "alias": 3
+  },
+  "stock_checks": {
+    "mode0_proper": 10,
+    "mode0_miss": 4,
+    "mode1_proper": 10,
+    "mode1_miss": 4
+  },
+  "native_prefix_limb_bytes": 12536,
+  "batch_dso_initialized_limb_bytes": 11760,
+  "sha256": {
+    "libwide_ref.dylib": "76647b255e45ecfa0d5c9e5341008928046b88dd3b8ab5faceffd122ddd7155b",
+    "libwide_ref_check16.dylib": "7bec4664b75075c30f04c1b91944d5dbf25fc7254ba2c5f8c56ed31382541eff",
+    "libwide_batch.dylib": "00b22c5c812af8b51ba9452066972d3a6fd82a459f5ed3005ef17bd9202bda8e",
+    "libwide_batch_check16.dylib": "6e269634cb081186207daa0347e4cde21e0ef39d7ba8458f0d330892428970cc",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "wide_reference_check.py": "785cc3f68633b6daec23af3b88e20cff6baa47007b5381db17b0c433bb6b37c8"
+  }
+}

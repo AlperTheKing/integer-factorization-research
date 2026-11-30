@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "image_elements": 26879,
+    "color_entries": 224167,
+    "wheels_audited": 120,
+    "coverage": 254,
+    "above": 10,
+    "small": 1024,
+    "nonunit": 16,
+    "invalid": 3
+  },
+  "input_cases": 1307,
+  "bound_edge_prime": 268435399,
+  "sha256": {
+    "libbroad.dylib": "a33b28f722f362a9dfc061fa16e9a8b1ae778c7bc878da478feb04d8c3648558",
+    "broad_image_check.py": "8476a002cdf35a4285aa763f4256483b3a6e214ab385d4d545df6ff6f2f5e687"
+  }
+}

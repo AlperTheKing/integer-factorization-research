@@ -1,0 +1,10 @@
+reference	candidate	n	ratio	low95	high95	candidate_wins
+refined	broad_full_brent	32	94.578717	36.9999	201.577137	30
+brent8k	broad_full_brent	32	49.597879	24.330031	90.65529	30
+ecmwide	broad_full_brent	32	61.938794	19.032966	156.820584	31
+pari	broad_full_brent	32	109.871662	52.708113	210.923984	31
+brent	broad_full_brent	32	94.282535	36.918998	200.679459	30
+gcd16_brent	broad_full_brent	32	94.660296	37.198846	201.40131	30
+mapped_prefix	broad_full_brent	32	174.465086	104.4083	272.967143	32
+mapped_whole	broad_full_brent	32	307.198876	191.611741	475.606793	32
+broad_full	broad_full_brent	32	1.017229	0.871492	1.229297	22

@@ -1,0 +1,21 @@
+{
+  "cases": 32,
+  "alias_variants": 3,
+  "null_checks": 3,
+  "oracle_routes": {
+    "invalid": 6,
+    "ineligible": 3,
+    "direct-small": 4,
+    "root-miss": 2,
+    "degree-limit": 1,
+    "Brent-factor": 2,
+    "stripped-residual": 13,
+    "Brent-miss": 1
+  },
+  "seed": 417713,
+  "sha256": {
+    "libresidual_brent.dylib": "4c628de1b16d09802275427f761cdf10d7af56aab974c59d8757cb5ee081bf25",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "residual_brent_check.py": "4e5f30688c0e62bc7d451f9d0a9e436e70cc5af470df9d22e6f00da3732e18cc"
+  }
+}

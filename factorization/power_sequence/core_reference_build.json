@@ -1,0 +1,33 @@
+{
+  "command": [
+    "clang",
+    "-std=c11",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-fPIC",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-bundle",
+    "-bundle_loader",
+    "/private/tmp/factor-power-residue/driver",
+    "-I/private/tmp/asal-flint-dev/prefix/include",
+    "-I/private/tmp/tifa104-pari-paired-lib/include",
+    "-I/opt/homebrew/opt/gmp/include",
+    "-L/private/tmp/asal-flint-dev/prefix/lib",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/core_reference.c",
+    "-lgmp",
+    "-o",
+    "/private/tmp/factor-power-sequence/libcore_reference.dylib"
+  ],
+  "sha256": {
+    "core_reference.c": "d37c6144449589503f4f8138889439870af63c33944541e9088c25f61172b6c1",
+    "core_reference_build.py": "113b6999b280fd291c156150a81cc3145f1935e6cd7c5d31d6c4f3d62e3f8c45",
+    "libcore_reference.dylib": "fd6823342aa58a8c9fcda2114b805bcc320bbe4287306153e3a6ef7e477d5371",
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921"
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)\nTarget: arm64-apple-darwin27.2.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "PARI": "resolve from the initialized single-engine parent executable"
+}

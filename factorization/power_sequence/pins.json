@@ -1,0 +1,28 @@
+{
+  "arms": [
+    "image",
+    "brent",
+    "hybrid",
+    "reverse",
+    "tree",
+    "pari"
+  ],
+  "caps": [
+    1,
+    2
+  ],
+  "hashes": {
+    "a_inputs.tsv.gz": "67d63a8119e719d2c9c76032dc68c9cb515cae6dbab6f02019b7339c00a55134",
+    "b_inputs.tsv.gz": "6d2e95e474e0e02b206ac5a501e7026316ddec0bbd8685f69a1cf672eb918bf1",
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "libsequence.dylib": "7dad4a6810e60ebbff1f8eae0a87445d4b6af8852ed1adbd341b52727a8bae53",
+    "panels.py": "da585d0064b692f448df064ae7c58f321f6a7d47fd5f1bf42335b689c43ab7fc",
+    "protocol.md": "87799e44505906fa81f31ca7ce104f528327802619d04eabbc357c88f46b583c",
+    "run.py": "8c6d3a6a228558e2b9a9844702a1c411b606a5375e24fe22b7865f32c07a4ce3"
+  },
+  "rotations": 3
+}

@@ -1,0 +1,32 @@
+{
+  "arms": [
+    "complete",
+    "original",
+    "brent8k",
+    "core"
+  ],
+  "caps": [
+    1
+  ],
+  "hashes": {
+    "completion_protocol.md": "911a319091158ac953d009d4cf5a5a4e0f37b7571855f8878b0392f9acbe9014",
+    "completion_run.py": "9116e94e5bd1a1aba63c347a1f2d64f1be33efa892afc80c1291f66e0056bd36",
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "e_inputs.tsv.gz": "d1cff49e0be9b24fbc8a16c0a2ac7071f98affbdc2ad65bfa427640130e949a2",
+    "f_inputs.tsv.gz": "241df7271ca4f83ca6b4d25a17f3c61753eba39d02339f88872cee05ab930652",
+    "g_inputs.tsv.gz": "51ab87ffbb35a4e693dcf7354d39bba4ae082b3214cc0d9607f06181c4a6ede6",
+    "h_inputs.tsv.gz": "91e3e8dc1c34f76e168ff7d4edf41801b3d6ad8dbcf385680a55490f3397bb5e",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libbroad.dylib": "a33b28f722f362a9dfc061fa16e9a8b1ae778c7bc878da478feb04d8c3648558",
+    "libbroad_sequence.dylib": "3237faf80754be09900e90fca39fa0db9e8fc639aa347ed9568960b6958a0723",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "libcomplete_sequence.dylib": "0aca2b930e84dcaa885dee593e2a64d9ce9d5f500d7a8231f385cba5bba3c33d",
+    "libcore_reference.dylib": "fd6823342aa58a8c9fcda2114b805bcc320bbe4287306153e3a6ef7e477d5371",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "libprime_tail.dylib": "a0851c8cc71c8df2dc8ea7c2ab7366d52368872e2e9a4f523b15ca1c4a484972",
+    "libwide_ref.dylib": "76647b255e45ecfa0d5c9e5341008928046b88dd3b8ab5faceffd122ddd7155b",
+    "run.py": "8c6d3a6a228558e2b9a9844702a1c411b606a5375e24fe22b7865f32c07a4ce3"
+  },
+  "rotations": 3
+}

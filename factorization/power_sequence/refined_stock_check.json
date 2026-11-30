@@ -1,0 +1,34 @@
+{
+  "seed": 429193,
+  "inputs": 56,
+  "orders": 2,
+  "patterns": {
+    "0/0,0,-2": 17,
+    "0/0,1,0": 8,
+    "0/0,1,1": 2,
+    "0/1,-2,-2": 29,
+    "1/-2,0,-2": 18,
+    "1/-2,1,0": 29,
+    "1/-2,1,1": 9
+  },
+  "sample_substitutions": [
+    {
+      "bits": 238,
+      "mode": 1,
+      "d": "0x1b",
+      "c": "0x3fffffb"
+    }
+  ],
+  "known_m60_fixture": {
+    "d": 65537,
+    "c": 67108859,
+    "returned": 0
+  },
+  "sha256": {
+    "refined_check.py": "3e9c87ad7e98690e7357c39afe6ba214a55ce8bf54e657cb0addaf4fc0f7c5b6",
+    "librefined_stock.dylib": "95c7ba3e3f8cf2f8c8226d8f3300568d0323a92930b89bc8ccf4fe1403090926",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "libresidual_brent.dylib": "4c628de1b16d09802275427f761cdf10d7af56aab974c59d8757cb5ee081bf25"
+  }
+}

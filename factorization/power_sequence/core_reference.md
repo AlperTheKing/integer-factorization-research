@@ -1,0 +1,18 @@
+# Stock PARI squarefree kernel as a divisor probe
+
+Given a positive integer `n`, call the scalar PARI integer function `core(n)` to obtain the unique squarefree `u` with `n/u` a square. Compute `s₀ = u / gcd(u, n/u)`. A prime of exponent one occurs in `u` and is absent from `n/u`. A prime of higher odd exponent occurs in both, and a prime of even exponent is absent from `u`. Thus `s₀` is exactly the product of the primes occurring once. For `n = s·b^k` with `k ≥ 2`, squarefree `s` and `gcd(s,b) = 1`, it recovers `s` for every degree, including odd degrees, every base and any multiplier size. [PARI function definition](https://pari.math.u-bordeaux.fr/dochtml/html-stable/Arithmetic_functions.html#core)
+
+Mode zero returns `s₀` when proper. If `s₀ = 1` and `1 < u < n`, it returns `u`. For a nontrivial square it can return its square root. Squarefree inputs give a miss. The adapter writes to the output only on a hit, and reports invalid mode, nonpositive input, null pointer or a PARI error separately. The production driver attempts a probe only on eligible inputs after its exact-power stage, verifies a reported split, completes the entire factorization, checks the product and calls A4 once per distinct final prime. [Adapter](core_reference.c) · [Common driver](../power_decomposition/residue_driver.patch)
+
+PARI 2.19.1 `src/basemath/ifactor1.c` implements `core` with valuation extraction and a small-prime product gcd. Composite residuals can reach `ifac_core`, which advances PARI's integer factorization engine, skipping parts already known to have even multiplicity or to be squares. Its time and workspace count as online search resources. The pinned host uses PARI's default probable-prime tests internally and independently applies A4 to the final primes. Only the scalar integer is submitted. Setup uses the already initialized single-engine PARI in the host executable. The adapter allocates fresh stack temporaries per call, restores the stack on completion and requires no offline tables. The host owns initialization and shutdown. [PARI source release](https://pari.math.u-bordeaux.fr/pub/pari/unix/pari-2.19.1.tar.gz) · [PARI factoring engine](https://pari.math.u-bordeaux.fr/dochtml/html-stable/Arithmetic_functions.html#factorint) · [Build receipt](core_reference_build.json)
+
+The pinned FLINT integer headers expose full and smooth-part factorization. They offer no standalone squarefree-kernel extractor for an unfactored multiprecision integer. FLINT's polynomial squarefree decomposition operates on a different input type. [FLINT integer factorization interface](https://flintlib.org/doc/fmpz_factor/index.html)
+
+The independent oracle constructs prime-exponent vectors, reconstructs the input, and selects the expected divisor by reading the exponents. It checks every integer through 4,096, larger odd- and even-multiplicity examples, stack restoration, output aliasing and invalid arguments. A second test loads the built module into the pinned driver at both worker caps. The two workers can participate in the common completion stage. PARI `core` itself runs serially. [Checks](core_reference_check.py) · [Check receipt](core_reference_check.json)
+
+~~~sh
+python3 -B factorization/power_sequence/core_reference_build.py
+python3 -B factorization/power_sequence/core_reference_check.py
+~~~
+
+Use `res1` with `RESIDUE_LIB=/private/tmp/factor-power-sequence/libcore_reference.dylib`. The macOS build links a loadable module against the pinned main executable, which statically contains PARI. The Linux shared-object branch requires an executable exporting the same PARI symbols and has not been exercised.

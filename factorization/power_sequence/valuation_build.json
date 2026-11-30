@@ -1,0 +1,39 @@
+{
+  "wheels": 126,
+  "scalar_array_bytes": 709010,
+  "wheel_source_sha": "38b70ea7f520f0ff811e4f1742ccf60778a9683d90eb54784cab32fc2c160a0e",
+  "bound_counts": {
+    "268435455": 92,
+    "16777215": 16,
+    "1048575": 12,
+    "131071": 6
+  },
+  "command": [
+    "rustc",
+    "--edition=2021",
+    "--crate-type=cdylib",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "panic=abort",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "-L",
+    "native=/opt/homebrew/opt/gmp/lib",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/valuation.rs",
+    "-o",
+    "/private/tmp/power-sequence/libvaluation.dylib"
+  ],
+  "compiler": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "sha256": {
+    "valuation.rs": "a085d8e8a7fd6344557a3036fcbb5bad605ca9ed86067e339b4d8e385be650b6",
+    "valuation_build.py": "9683abd63fdd405b7037529c14036b684736c5b7ce601fc2bcac20763c54cb5e",
+    "residue_oracle.py": "1ae2803ae25a3db7fe56bda0f3f786a30ac8fd221e3eb8e7120b15707098c0e4",
+    "libgmp.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "libvaluation.dylib": "20f76a06a42b3526cbaa7af885dbf67b9ce797e1a5eb1075712875b89f7eb4af"
+  }
+}

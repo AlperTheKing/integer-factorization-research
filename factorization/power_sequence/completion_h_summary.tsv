@@ -1,0 +1,5 @@
+family	method	n	setup_ms	peak_MiB	wall_us	search_us	cpu_us
+large-base	complete	32	6.13967	9.10938	390.24478	63.84772	389.71875
+large-base	original	32	5.33121	9.75	1657.62506	682.31641	1655.4375
+large-base	brent8k	32	4.81929	8.85938	15370.36328	15012.586	15356.25
+large-base	core	32	4.97492	15.64062	51630.875	51267.04422	51586.25

@@ -1,0 +1,4 @@
+family	baseline	candidate	n	ratio	low95	high95
+above28	original	complete	8	0.991001	0.984329	0.993229
+prime-degree	original	complete	8	0.911483	0.861074	0.92797
+uniform	original	complete	8	1.000561	1.000098	1.001463

@@ -1,0 +1,26 @@
+{
+  "table": {
+    "image_elements": 26548,
+    "color_entries": 57316,
+    "wheels_audited": 18
+  },
+  "patterns": {
+    "0/0,0,-2": 12,
+    "0/0,1,-2": 26,
+    "0/1,-2,-2": 118,
+    "1/0,0,0": 8,
+    "1/0,0,1": 4,
+    "1/0,1,-2": 26,
+    "1/1,-2,-2": 118
+  },
+  "decisions": 312,
+  "last_bounded_prime": 268435399,
+  "first_prime_above_bound": 268435459,
+  "sha256": {
+    "libbroad.dylib": "a33b28f722f362a9dfc061fa16e9a8b1ae778c7bc878da478feb04d8c3648558",
+    "libprime_tail.dylib": "a0851c8cc71c8df2dc8ea7c2ab7366d52368872e2e9a4f523b15ca1c4a484972",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "libcomplete_sequence.dylib": "0aca2b930e84dcaa885dee593e2a64d9ce9d5f500d7a8231f385cba5bba3c33d",
+    "complete_check.py": "94d716819042c1558655126f7514209e4b84fc9ae937f05cc05178a153669046"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "checks": {
+    "small": 26529,
+    "known-primitive": 635,
+    "no-small-factor": 127,
+    "nonunits": 126,
+    "large-direct": 1,
+    "large-skipped": 1,
+    "edge": 8,
+    "null": 3
+  },
+  "certificates": 3152,
+  "cases": 27430,
+  "maximum_input_bits": 9888,
+  "sha256": {
+    "libvaluation.dylib": "20f76a06a42b3526cbaa7af885dbf67b9ce797e1a5eb1075712875b89f7eb4af",
+    "valuation_check.py": "78b2afc2df35416aec9a560b184104e703ab2ecb74adc4d9f6e514f3cb99d705"
+  }
+}

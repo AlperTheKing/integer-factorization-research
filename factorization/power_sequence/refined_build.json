@@ -1,0 +1,38 @@
+{
+  "command": [
+    "rustc",
+    "--edition=2021",
+    "--crate-type=cdylib",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "panic=abort",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "-L",
+    "native=/opt/homebrew/opt/gmp/lib",
+    "/private/tmp/factor-power-sequence/refined_provider.rs",
+    "-o",
+    "/private/tmp/factor-power-sequence/librefined.dylib"
+  ],
+  "compiler": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "providers": {
+    "image": "/private/tmp/power-decomposition/libpp_hidden.dylib",
+    "brent": "/private/tmp/factor-power-classical/libclassical.dylib",
+    "refine": "/private/tmp/power-sequence/libvaluation.dylib"
+  },
+  "sha256": {
+    "refined_build.py": "0c254e0f80653d35a2eab1bb04cf6c335ca3d4a641dbee1fb96942cb8551c858",
+    "sequence.rs": "0ff0e2301edd0cf90997fea36103fef3034a81cde2aab3c9475add8f0a30c83d",
+    "refined.rs": "cc6b06a4af0bedc7e713958c47385256fcb00bc13983b927140e73a777e8b0a4",
+    "refined_provider.rs": "3ba9d042a65fcc7267855cfbfeac00505619c2b79a6973ef91adfc8c42a9caf9",
+    "librefined.dylib": "796a8f69f56ca5ce1a8022fffdabeae4e3a4bbe6085264be51d232d04d7e9a6d",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "libvaluation.dylib": "20f76a06a42b3526cbaa7af885dbf67b9ce797e1a5eb1075712875b89f7eb4af"
+  }
+}

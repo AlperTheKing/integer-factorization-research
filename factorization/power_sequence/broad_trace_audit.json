@@ -1,0 +1,22 @@
+{
+  "compared_timed_requests": 2592,
+  "native_instrumented_agreements": {
+    "e/broad_full": 96,
+    "e/broad_modest": 96,
+    "f/broad_full": 96,
+    "f/broad_modest": 96
+  },
+  "per_input_mode_rows": 432,
+  "sha256": {
+    "broad_image.rs": "8e6fb03aaffddca743bbac094536f08c99b0120eaf6fa59751be312e74cf0314",
+    "broad_tables.rs": "9ceac9e1275973ad32277e3c2a33fa9e0dbdc5d81cd5b19977e61e863f11a3be",
+    "broad_trace.py": "6bcad049957d3cec0b87527f2f3ca66e012c7691f3b597a92e2086253167bba2",
+    "broad_trace.rs": "286819934b2a16434999bf618a73c7824a22bcff2ad29862ef0de8b9276758f2",
+    "e_calls.tsv.gz": "03670b010bcabe64b59f67a7790a3721001d35f06a95207a56fde694e960cc8e",
+    "e_inputs.tsv.gz": "d1cff49e0be9b24fbc8a16c0a2ac7071f98affbdc2ad65bfa427640130e949a2",
+    "f_calls.tsv.gz": "9bda4e2b1a5e5c9f0f82efb7ba8c68cd07eb5b7eee6df12030cba46a440f7521",
+    "f_inputs.tsv.gz": "241df7271ca4f83ca6b4d25a17f3c61753eba39d02339f88872cee05ab930652",
+    "libbroad.dylib": "a33b28f722f362a9dfc061fa16e9a8b1ae778c7bc878da478feb04d8c3648558",
+    "libbroad_trace.dylib": "06e53a55ec1242094fdf2365b4e1d181deff12de9cb851572ed6d558e8ebf2bc"
+  }
+}

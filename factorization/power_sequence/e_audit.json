@@ -1,0 +1,10 @@
+{
+  "checked_counts": {
+    "warm_requests": 3024,
+    "warm_A4": 31836,
+    "formal_requests": 6048,
+    "formal_A4": 63336
+  },
+  "distinct_labels": 450,
+  "distinct_inputs": 108
+}

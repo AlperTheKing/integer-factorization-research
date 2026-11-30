@@ -1,0 +1,32 @@
+{
+  "command": [
+    "rustc",
+    "--edition=2021",
+    "--crate-type=cdylib",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "panic=abort",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/sequence.rs",
+    "-o",
+    "/private/tmp/factor-power-sequence/libsequence.dylib"
+  ],
+  "compiler": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "providers": {
+    "image": "/private/tmp/power-decomposition/libpp_hidden.dylib",
+    "brent": "/private/tmp/factor-power-classical/libclassical.dylib"
+  },
+  "sha256": {
+    "sequence.rs": "0ff0e2301edd0cf90997fea36103fef3034a81cde2aab3c9475add8f0a30c83d",
+    "sequence_build.py": "37b1c083f0691e05fa551ae9a7040c1ab367c0a6ea202d6260fdf5e584628846",
+    "libsequence.dylib": "7dad4a6810e60ebbff1f8eae0a87445d4b6af8852ed1adbd341b52727a8bae53",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "command": [
+    "clang",
+    "-I/Users/alper/Projects/AsalCheck/factorization/power_sequence",
+    "-I/Users/alper/Projects/AsalCheck/factorization/power_decomposition",
+    "-O3",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-I/private/tmp/asal-flint-dev/prefix/include",
+    "-I/private/tmp/tifa104-pari-paired-lib/include",
+    "-I/opt/homebrew/opt/gmp/include",
+    "/private/tmp/factor-power-sequence/smooth28/driver.c",
+    "/Users/alper/Projects/AsalCheck/factorization/power_decomposition/pari_stage.c",
+    "/private/tmp/tifa104-pari-paired-lib/lib/libpari.a",
+    "-L/private/tmp/asal-flint-dev/prefix/lib",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "-lflint",
+    "-lgmp",
+    "-lpthread",
+    "-lm",
+    "-o",
+    "/private/tmp/factor-power-sequence/smooth28/driver_smooth28"
+  ],
+  "sha256": {
+    "flint_smooth28_build.py": "4ddb21b2d0096aa89192dd6226489c4fa2ec53be1bab10ab6026592a3ceafd3e",
+    "flint_smooth28.h": "1a082c50313f1227d3e8972cf50f2c0de5c740b7a5004b01e66585ec784efa2a",
+    "driver_smooth28": "a4a74ee640554607999a3c3f3e8da491dec09a9ee41865c42632e5506474694d",
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921"
+  },
+  "shared_source_sha256": "d083866cd1b27882cb7642a95ba582b640f91e3b8e045870ed4c05261f648b91",
+  "generated_header_sha256": "037dbc9279286c7e53a7ef02b1bd27dc766d58730af23101c67e0de8b1d21d57",
+  "smoke_vectors": 3
+}

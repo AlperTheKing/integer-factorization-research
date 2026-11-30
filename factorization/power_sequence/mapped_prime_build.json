@@ -1,0 +1,60 @@
+{
+  "commands": [
+    [
+      "clang",
+      "-O3",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "-I/private/tmp/asal-flint-dev/prefix/include",
+      "-I/private/tmp/tifa104-pari-paired-lib/include",
+      "-I/opt/homebrew/opt/gmp/include",
+      "-L/private/tmp/asal-flint-dev/prefix/lib",
+      "-L/opt/homebrew/opt/gmp/lib",
+      "-I/private/tmp/factor-power-sequence",
+      "/Users/alper/Projects/AsalCheck/factorization/power_sequence/mapped_prime_generate.c",
+      "-lgmp",
+      "-o",
+      "/private/tmp/factor-power-sequence/mapped_prime_generate"
+    ],
+    [
+      "clang",
+      "-O3",
+      "-std=c11",
+      "-Wall",
+      "-Wextra",
+      "-Werror",
+      "-fno-vectorize",
+      "-fno-slp-vectorize",
+      "-I/private/tmp/asal-flint-dev/prefix/include",
+      "-I/private/tmp/tifa104-pari-paired-lib/include",
+      "-I/opt/homebrew/opt/gmp/include",
+      "-L/private/tmp/asal-flint-dev/prefix/lib",
+      "-L/opt/homebrew/opt/gmp/lib",
+      "-I/private/tmp/factor-power-sequence",
+      "-dynamiclib",
+      "-fPIC",
+      "-DMAPPED_PRIME_FILE=\"/private/tmp/factor-power-sequence/primorial-28.limbs\"",
+      "/Users/alper/Projects/AsalCheck/factorization/power_sequence/mapped_prime.c",
+      "-lflint",
+      "-lgmp",
+      "-lpthread",
+      "-o",
+      "/private/tmp/factor-power-sequence/libmapped_prime.dylib"
+    ]
+  ],
+  "sha256": {
+    "mapped_prime_build.py": "9575a801896df8edb106421872dbd7781d565f2e7fd9cb59e5b5b6d88f7c03c6",
+    "wide_reference.c": "68f17ac8b22149271d8dde0dbd02524546d08254058236e7d6b728f5c18b9d55",
+    "mapped_prime.c": "f89447cc66275ce5bfa09dddef9d571dea168dbe4788bc7fa331c00814026a74",
+    "mapped_prime_table.h": "6208b7a9f259db169dad6ab779f5defd6bc71b9b4be7c333741279fa7bb20b69",
+    "mapped_prime_generate.c": "c6c06e76ba8591fe3628330d5c696754dc76381c607b5c634cb0cb4a5b7a22ad",
+    "mapped_prime_search.inc": "880b1ad5b47ddee8136a7330fe85512d74a9d2ccc1704e69072e78fa6ed303f2",
+    "mapped_prime_generate": "56d96360a67440376bffa3f4cc154976c6a3aed6feab447e90ba21b7bda35568",
+    "libmapped_prime.dylib": "7f3fea80a75c7846f0744939b6acd3f2e98fd6d7509dfce53aba057e6f853eff"
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)\nTarget: arm64-apple-darwin27.2.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin"
+}

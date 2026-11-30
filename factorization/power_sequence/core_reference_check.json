@@ -1,0 +1,16 @@
+{
+  "direct_oracle_inputs": 4105,
+  "exhaustive_range": [
+    1,
+    4096
+  ],
+  "full_driver_inputs_per_cap": 9,
+  "worker_caps": [
+    1,
+    2
+  ],
+  "final_a4_calls": 124,
+  "DSO_sha256": "fd6823342aa58a8c9fcda2114b805bcc320bbe4287306153e3a6ef7e477d5371",
+  "driver_sha256": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+  "stock_archive_sha256": "bf9659ca44d7e30402f7ab1c00b59289c69934a1c6ca052480a7163d008ee66f"
+}

@@ -1,0 +1,26 @@
+{
+  "seed": 429193,
+  "inputs": 76,
+  "modes": 3,
+  "multiple_different_hits": 27,
+  "observed_statuses": {
+    "0/-2,0,0": 18,
+    "0/-2,0,1": 1,
+    "0/-2,1,-2": 57,
+    "1/-2,0,0": 18,
+    "1/-2,0,1": 1,
+    "1/-2,1,-2": 57,
+    "2/0,0,0": 18,
+    "2/0,0,1": 1,
+    "2/0,1,-2": 7,
+    "2/1,-2,-2": 50
+  },
+  "decisions_sha256": "ea8483214354eea5563972ba1e0212fc987644bb40e710d560af89134750e97b",
+  "sha256": {
+    "broad_sequence_check.py": "1a0b672925f9d1b3c2a1fe9e067c831e2a68c7136f3999c5103d0d22846a0328",
+    "libbroad_sequence.dylib": "3237faf80754be09900e90fca39fa0db9e8fc639aa347ed9568960b6958a0723",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "libbroad.dylib": "a33b28f722f362a9dfc061fa16e9a8b1ae778c7bc878da478feb04d8c3648558"
+  }
+}

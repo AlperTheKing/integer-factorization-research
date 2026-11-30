@@ -1,0 +1,15 @@
+{
+  "a4_calls": {
+    "formal": 25236,
+    "warm": 12600
+  },
+  "family_bootstrap_draws": 256,
+  "generated_inputs": 84,
+  "mixture_bootstrap_draws": 5000,
+  "paired_order_checks": 1008,
+  "proven_distinct_prime_labels": 363,
+  "requests": {
+    "formal": 2016,
+    "warm": 1008
+  }
+}

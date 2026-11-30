@@ -1,0 +1,4 @@
+family	baseline	candidate	n	ratio	low95	high95
+large-base	original	complete	32	1.239651	0.995779	1.543039
+large-base	brent8k	complete	32	61.644492	35.341847	94.573576
+large-base	core	complete	32	137.099151	75.647191	224.945459

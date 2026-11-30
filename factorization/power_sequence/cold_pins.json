@@ -1,0 +1,61 @@
+{
+  "arm_tokens": {
+    "broad_full_brent": [
+      "res2",
+      "libbroad_sequence.dylib"
+    ],
+    "layered": [
+      "resimage",
+      "libbroad_sequence.dylib"
+    ],
+    "mapped_gcd": [
+      "res2",
+      "libmapped_prime.dylib"
+    ],
+    "mapped_prefix": [
+      "res1",
+      "libmapped_prime.dylib"
+    ],
+    "pari": [
+      "parifull",
+      "libpp_hidden.dylib"
+    ]
+  },
+  "cap": 1,
+  "cases": [
+    "e-above28-2-0",
+    "e-composite-multiplier-2-0",
+    "e-large-base-2-0",
+    "e-uniform-2-0",
+    "f-above28-2-0",
+    "f-composite-multiplier-2-0",
+    "f-large-base-2-0",
+    "f-uniform-2-0"
+  ],
+  "hashes": {
+    "broad_image_build.json": "273a8c864b6429d681b1c28bfcb594e77e169a56f1787163c8e084ed1a827822",
+    "broad_pins.json": "348dd05edbc352baa426007ae89724dd40dc8d95d1e0994b52a4b4114ab90295",
+    "cold.py": "4ad66483d5d0eff3e40177936f35bb16febaaa808e5be21fcc4936d6587af43c",
+    "cold_protocol.md": "072326e406ba7f597840385befa41d42b5d6448c0f61802989852e888ed861e1",
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "e_calls.tsv.gz": "03670b010bcabe64b59f67a7790a3721001d35f06a95207a56fde694e960cc8e",
+    "e_inputs.tsv.gz": "d1cff49e0be9b24fbc8a16c0a2ac7071f98affbdc2ad65bfa427640130e949a2",
+    "f_calls.tsv.gz": "9bda4e2b1a5e5c9f0f82efb7ba8c68cd07eb5b7eee6df12030cba46a440f7521",
+    "f_inputs.tsv.gz": "241df7271ca4f83ca6b4d25a17f3c61753eba39d02339f88872cee05ab930652",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libbroad.dylib": "a33b28f722f362a9dfc061fa16e9a8b1ae778c7bc878da478feb04d8c3648558",
+    "libbroad_sequence.dylib": "3237faf80754be09900e90fca39fa0db9e8fc639aa347ed9568960b6958a0723",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "libmapped_prime.dylib": "7f3fea80a75c7846f0744939b6acd3f2e98fd6d7509dfce53aba057e6f853eff",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "mapped_prime_build.json": "4143259cd22dc4356926d8c6fa7a60f372bde7cc89a919a04cc2c7895d2b84c1",
+    "precompute.py": "d39b41c21a9fb3ce9240456f1bf62b58f4a5d0b6b5a2b6b325fb3243939bc73c"
+  },
+  "primorial_sha256": "3d9243fb86d690834264d977e475e831256bf144dbcdfbd15771fcfe45fae068",
+  "rotations": [
+    0,
+    1,
+    2
+  ]
+}

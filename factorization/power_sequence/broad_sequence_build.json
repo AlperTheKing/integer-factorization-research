@@ -1,0 +1,37 @@
+{
+  "command": [
+    "rustc",
+    "--edition=2021",
+    "--crate-type=cdylib",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "panic=abort",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "/private/tmp/factor-power-sequence/broad_sequence_provider.rs",
+    "-o",
+    "/private/tmp/factor-power-sequence/libbroad_sequence.dylib"
+  ],
+  "compiler": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "providers": {
+    "image": "/private/tmp/power-decomposition/libpp_hidden.dylib",
+    "brent": "/private/tmp/factor-power-classical/libclassical.dylib",
+    "broad": "/private/tmp/factor-power-sequence/libbroad.dylib"
+  },
+  "sha256": {
+    "broad_sequence_build.py": "4a938d5190ec4088fe88d84914253c8c1d8e68c49bc273e4cb265c7cab60edbb",
+    "sequence.rs": "0ff0e2301edd0cf90997fea36103fef3034a81cde2aab3c9475add8f0a30c83d",
+    "refined.rs": "cc6b06a4af0bedc7e713958c47385256fcb00bc13983b927140e73a777e8b0a4",
+    "broad_sequence.rs": "28bf1bfcd59401f1632d4fd815db4803a9b2957f6d2dfcbe647597b21e49df09",
+    "broad_sequence_provider.rs": "625bbf43b27deb6e50d0143e54f8ee89cd37992661df47339f2003031e0ed1dd",
+    "libbroad_sequence.dylib": "3237faf80754be09900e90fca39fa0db9e8fc639aa347ed9568960b6958a0723",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "libbroad.dylib": "a33b28f722f362a9dfc061fa16e9a8b1ae778c7bc878da478feb04d8c3648558"
+  }
+}

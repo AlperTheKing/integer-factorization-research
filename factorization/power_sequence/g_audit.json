@@ -1,0 +1,20 @@
+{
+  "counts": {
+    "warm_requests": 120,
+    "warm_A4": 360,
+    "formal_requests": 960,
+    "formal_A4": 2880
+  },
+  "coverage_uniform_5_96": 78,
+  "possible_degrees": 92,
+  "measured_covered": 30,
+  "measured_inputs": 32,
+  "coverage_by_width": {
+    "21": 7,
+    "23": 8,
+    "25": 8,
+    "27": 7
+  },
+  "fastest_other": "broad_full",
+  "fastest_conventional": "brent8k"
+}

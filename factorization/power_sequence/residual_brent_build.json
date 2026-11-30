@@ -1,0 +1,32 @@
+{
+  "command": [
+    "clang",
+    "-O3",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-dynamiclib",
+    "-fPIC",
+    "-I/private/tmp/asal-flint-dev/prefix/include",
+    "-I/private/tmp/tifa104-pari-paired-lib/include",
+    "-I/opt/homebrew/opt/gmp/include",
+    "-L/private/tmp/asal-flint-dev/prefix/lib",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "-DRESIDUAL_CLASSICAL_DEFAULT=\"/private/tmp/factor-power-classical/libclassical.dylib\"",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/residual_brent.c",
+    "-lgmp",
+    "-lpthread",
+    "-o",
+    "/private/tmp/factor-power-sequence/libresidual_brent.dylib"
+  ],
+  "provider": "/private/tmp/factor-power-classical/libclassical.dylib",
+  "sha256": {
+    "residual_brent.c": "28e0961387f60b66904326da77f3ec6f4e76edcae4d9b554774b4f7017db79cc",
+    "residual_brent_build.py": "edc7152637c673ea22d91d0aaefa695c2dc343234186051a152907e3bba24397",
+    "libresidual_brent.dylib": "4c628de1b16d09802275427f761cdf10d7af56aab974c59d8757cb5ee081bf25",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c"
+  }
+}
