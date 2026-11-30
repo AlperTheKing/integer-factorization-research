@@ -6,6 +6,8 @@ Sharing rows does sometimes reveal a divisor early. The longest shared prefix pr
 
 ## How much can changing the order save?
 
+Small integer multiples of roots from distinct families can also coincide modulo one factor. In a separate calculation this produced four verified splits across the 66 inputs, including one before any square dependency yielded a factor in the four observed prefixes. [Exact witnesses and scope of the measured fallback cost](scaled_collisions.md)
+
 Two separate public panels contained 33 inputs each, one per width. For every input we reconstructed the accepted signed integer relations for the first four distinct multipliers in classical score order. Rank 1 uses the full previously recorded trajectory. Ranks 2–4 stop at native completion or 128 polynomials. Each selected prefix is charged the full number of physical positions in all of its polynomials. The offline optimizer knows the prime labels and the best stopping points and pays no setup cost. The work measure below counts positions; the measured service above includes setup, selection and factor recovery. [Native traces and limits](trace.md)
 
 | Public seed | Positions through rank 1's first useful polynomial | Minimum using the best single family in hindsight | Minimum with any pair | Minimum with any of the four families |
