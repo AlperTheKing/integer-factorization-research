@@ -1,0 +1,20 @@
+{
+  "requests": 192,
+  "decisions": 276,
+  "forced_rejections": 12,
+  "invalid_fields": 24,
+  "methods": [
+    "direct",
+    "parifull",
+    "flint",
+    "pari",
+    "rust0",
+    "rust1"
+  ],
+  "sha256": {
+    "driver": "d5c97abfef72ce50babf5407b586df11a6ec9bcb54d637649ab8cc0a5396f022",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "driver_check.py": "dd351bbfc9e5d951c5cf5efcf8b24e586f84bddf2c58e27ed0dce1de3a958057"
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "positive_control": {
+    "dispatches": 1,
+    "signals": 4,
+    "unresolved_callers": 0
+  },
+  "replays": [
+    {
+      "panel": "first",
+      "cap": 1,
+      "method": "direct",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "first",
+      "cap": 1,
+      "method": "parifull",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "first",
+      "cap": 1,
+      "method": "flint",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "first",
+      "cap": 1,
+      "method": "pari",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "first",
+      "cap": 1,
+      "method": "rust0",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "first",
+      "cap": 1,
+      "method": "rust1",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "first",
+      "cap": 2,
+      "method": "direct",
+      "inputs": 185,
+      "dispatches": 326,
+      "signals": 654,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "first",
+      "cap": 2,
+      "method": "parifull",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "first",
+      "cap": 2,
+      "method": "flint",
+      "inputs": 185,
+      "dispatches": 326,
+      "signals": 654,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "first",
+      "cap": 2,
+      "method": "pari",
+      "inputs": 185,
+      "dispatches": 326,
+      "signals": 654,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "first",
+      "cap": 2,
+      "method": "rust0",
+      "inputs": 185,
+      "dispatches": 326,
+      "signals": 654,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "first",
+      "cap": 2,
+      "method": "rust1",
+      "inputs": 185,
+      "dispatches": 326,
+      "signals": 654,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "repeat",
+      "cap": 1,
+      "method": "direct",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "repeat",
+      "cap": 1,
+      "method": "parifull",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "repeat",
+      "cap": 1,
+      "method": "flint",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "repeat",
+      "cap": 1,
+      "method": "pari",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "repeat",
+      "cap": 1,
+      "method": "rust0",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "repeat",
+      "cap": 1,
+      "method": "rust1",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "repeat",
+      "cap": 2,
+      "method": "direct",
+      "inputs": 185,
+      "dispatches": 379,
+      "signals": 760,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "repeat",
+      "cap": 2,
+      "method": "parifull",
+      "inputs": 185,
+      "dispatches": 0,
+      "signals": 0,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "repeat",
+      "cap": 2,
+      "method": "flint",
+      "inputs": 185,
+      "dispatches": 379,
+      "signals": 760,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "repeat",
+      "cap": 2,
+      "method": "pari",
+      "inputs": 185,
+      "dispatches": 379,
+      "signals": 760,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "repeat",
+      "cap": 2,
+      "method": "rust0",
+      "inputs": 185,
+      "dispatches": 379,
+      "signals": 760,
+      "unresolved_callers": 0
+    },
+    {
+      "panel": "repeat",
+      "cap": 2,
+      "method": "rust1",
+      "inputs": 185,
+      "dispatches": 379,
+      "signals": 760,
+      "unresolved_callers": 0
+    }
+  ],
+  "sha256": {
+    "pool_probe.c": "c57ccba53d104d2e1c01b377e0d51b44218e813b4db2c9b1fb0c1844c8aa2799",
+    "pool_positive.c": "ef3c28f53dd7820a29e79cfed6254b494c75e4b84523dc8e952f3459d7f1aa0e",
+    "pool_check.py": "750a70180b0819f41065fd8c69f01bf9ef8446077ebcd54b133c5cc3071875e3",
+    "pool_positive": "47d35ac52ec099296ccc503d7e76e58455fb14fcaef215890cacc1b478d08aa2",
+    "pool_probe.dylib": "1b86664a4c3ef5eefda1ff1266552073d85b1a087271b75fa1619975798597fd",
+    "driver": "d5c97abfef72ce50babf5407b586df11a6ec9bcb54d637649ab8cc0a5396f022"
+  }
+}

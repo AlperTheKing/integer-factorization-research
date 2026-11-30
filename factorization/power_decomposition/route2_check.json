@@ -1,0 +1,47 @@
+{
+  "a4_calls": {
+    "formal": 21360,
+    "warm": 5460
+  },
+  "bootstrap_draws": 5000,
+  "generated_inputs": 185,
+  "prime_labels": 358,
+  "requests": {
+    "formal": 8880,
+    "warm": 2220
+  },
+  "routes_implied_by_verified_exponent": {
+    "formal/1/hflint/FLINT": 360,
+    "formal/1/hflint/PARI": 380,
+    "formal/1/hgmp/FLINT": 360,
+    "formal/1/hgmp/PARI": 380,
+    "formal/1/hpari/FLINT": 360,
+    "formal/1/hpari/PARI": 380,
+    "formal/1/hrust/FLINT": 360,
+    "formal/1/hrust/PARI": 380,
+    "formal/2/hflint/FLINT": 360,
+    "formal/2/hflint/PARI": 380,
+    "formal/2/hgmp/FLINT": 360,
+    "formal/2/hgmp/PARI": 380,
+    "formal/2/hpari/FLINT": 360,
+    "formal/2/hpari/PARI": 380,
+    "formal/2/hrust/FLINT": 360,
+    "formal/2/hrust/PARI": 380,
+    "warm/1/hflint/FLINT": 90,
+    "warm/1/hflint/PARI": 95,
+    "warm/1/hgmp/FLINT": 90,
+    "warm/1/hgmp/PARI": 95,
+    "warm/1/hpari/FLINT": 90,
+    "warm/1/hpari/PARI": 95,
+    "warm/1/hrust/FLINT": 90,
+    "warm/1/hrust/PARI": 95,
+    "warm/2/hflint/FLINT": 90,
+    "warm/2/hflint/PARI": 95,
+    "warm/2/hgmp/FLINT": 90,
+    "warm/2/hgmp/PARI": 95,
+    "warm/2/hpari/FLINT": 90,
+    "warm/2/hpari/PARI": 95,
+    "warm/2/hrust/FLINT": 90,
+    "warm/2/hrust/PARI": 95
+  }
+}

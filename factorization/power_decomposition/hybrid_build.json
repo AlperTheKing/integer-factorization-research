@@ -1,0 +1,35 @@
+{
+  "command": [
+    "clang",
+    "-I/Users/alper/Projects/AsalCheck/factorization/power_decomposition",
+    "-O3",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-I/private/tmp/asal-flint-dev/prefix/include",
+    "-I/private/tmp/tifa104-pari-paired-lib/include",
+    "-I/opt/homebrew/opt/gmp/include",
+    "/private/tmp/factor-power-hybrid/driver.c",
+    "/Users/alper/Projects/AsalCheck/factorization/power_decomposition/pari_stage.c",
+    "/private/tmp/tifa104-pari-paired-lib/lib/libpari.a",
+    "-L/private/tmp/asal-flint-dev/prefix/lib",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "-lflint",
+    "-lgmp",
+    "-lpthread",
+    "-lm",
+    "-o",
+    "/private/tmp/factor-power-hybrid/driver"
+  ],
+  "sha256": {
+    "hybrid.patch": "d0b4d6ef795699c700568cab8759519cd339c44f4ce42ead3a865bdb5f555740",
+    "hybrid_build.py": "47ada91e93652c11ec15614be781f244caf03376761f7d2ac3c196c6d579ea20",
+    "driver": "5a8a06db90aaa44105d45e70bff3b7c294d4b2fc0e7417cce5b96bb04080625f",
+    "generated_driver.c": "28be8408e6954d911a40fbff5fc1f1e5250b6b251667d2c34e1e773e22a2ace8",
+    "original_driver.c": "d7ed287529bd9a04559d63efac00b89c53e87feec1af0140a5da957b9dc93c88"
+  },
+  "frozen_native_manifest": "be585b9fe693f21db1d97a554248ff81f78d6c558e01dd2764c1a4866024b183"
+}

@@ -1,0 +1,36 @@
+{
+  "requests": 120,
+  "decisions": 180,
+  "backend_calls": {
+    "direct": {
+      "flint": 20,
+      "pari": 0
+    },
+    "parifull": {
+      "flint": 0,
+      "pari": 20
+    },
+    "hrust": {
+      "flint": 10,
+      "pari": 10
+    },
+    "hgmp": {
+      "flint": 10,
+      "pari": 10
+    },
+    "hpari": {
+      "flint": 10,
+      "pari": 10
+    },
+    "hflint": {
+      "flint": 10,
+      "pari": 10
+    }
+  },
+  "sha256": {
+    "hybrid_check.py": "9040b73b53a3682ed42b29d07dbda66aa2f46f5bbb397138f78e99be5d160e13",
+    "driver.c": "28be8408e6954d911a40fbff5fc1f1e5250b6b251667d2c34e1e773e22a2ace8",
+    "driver": "5a8a06db90aaa44105d45e70bff3b7c294d4b2fc0e7417cce5b96bb04080625f",
+    "traced_driver": "793c7d64fd54646ffaad21560318662197ec045e06342880e1a0a06203f9465b"
+  }
+}

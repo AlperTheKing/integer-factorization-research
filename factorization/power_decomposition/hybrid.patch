@@ -1,0 +1,60 @@
+--- driver.c
++++ driver.c
+@@ -80,7 +80,7 @@
+     return mpz_cmp(a->p, b->p);
+ }
+ 
+-static void one_request(const char *line, enum method method, rust_stage_fn rust, a4_fn a4)
++static void one_request(const char *line, enum method method, int hybrid, rust_stage_fn rust, a4_fn a4)
+ {
+     uint64_t start = ticks(CLOCK_MONOTONIC);
+     uint64_t cpu = ticks(CLOCK_PROCESS_CPUTIME_ID);
+@@ -107,7 +107,7 @@
+     uint64_t t = ticks(CLOCK_MONOTONIC);
+     struct entry *items = NULL;
+     slong len;
+-    if (method == PARI_FULL) {
++    if (method == PARI_FULL || (hybrid && e == 1)) {
+         len = pp_pari_factor(&items, n);
+         if (len < 0) fail("invalid full PARI factorization");
+     } else {
+@@ -174,18 +174,23 @@
+ {
+     if (argc != 5) fail("driver METHOD WORKERS RUST_DSO A4_DSO");
+     enum method method;
++    int hybrid = 0;
+     if (!strcmp(argv[1], "direct")) method = DIRECT;
+     else if (!strcmp(argv[1], "flint")) method = FLINT_STAGE;
+     else if (!strcmp(argv[1], "pari")) method = PARI_STAGE;
+     else if (!strcmp(argv[1], "parifull")) method = PARI_FULL;
+     else if (!strcmp(argv[1], "rust0")) method = RUST0;
+     else if (!strcmp(argv[1], "rust1")) method = RUST1;
++    else if (!strcmp(argv[1], "hrust")) { method = RUST1; hybrid = 1; }
++    else if (!strcmp(argv[1], "hgmp"))  { method = RUST0; hybrid = 1; }
++    else if (!strcmp(argv[1], "hpari")) { method = PARI_STAGE; hybrid = 1; }
++    else if (!strcmp(argv[1], "hflint")) { method = FLINT_STAGE; hybrid = 1; }
+     else fail("unknown method");
+     if (strcmp(argv[2], "1") && strcmp(argv[2], "2")) fail("workers must be 1 or 2");
+     uint64_t start = ticks(CLOCK_MONOTONIC);
+     if (method != PARI_FULL) flint_set_num_threads(atoi(argv[2]));
+     setvbuf(stdout, NULL, _IOLBF, 0);
+-    if (method == PARI_STAGE || method == PARI_FULL) pp_pari_init();
++    if (method == PARI_STAGE || method == PARI_FULL || hybrid) pp_pari_init();
+     rust_stage_fn rust = NULL;
+     if (method == RUST0 || method == RUST1)
+         rust = (rust_stage_fn)entry_point(argv[3], "pp_rust");
+@@ -195,12 +200,12 @@
+     size_t cap = 0;
+     while (getline(&line, &cap, stdin) >= 0) {
+         line[strcspn(line, "\r\n")] = 0;
+-        one_request(line, method, rust, a4);
++        one_request(line, method, hybrid, rust, a4);
+     }
+     if (ferror(stdin)) fail("input stream error");
+     free(line);
+     printf("rss\t%" PRIu64 "\n", peak_rss());
+-    if (method == PARI_STAGE || method == PARI_FULL) pp_pari_clear();
++    if (method == PARI_STAGE || method == PARI_FULL || hybrid) pp_pari_clear();
+     flint_cleanup_master();
+     return 0;
+ }

@@ -1,0 +1,123 @@
+--- driver.c
++++ driver.c
+@@ -80,7 +80,10 @@
+     return mpz_cmp(a->p, b->p);
+ }
+ 
+-static void one_request(const char *line, enum method method, int hybrid, rust_stage_fn rust, a4_fn a4)
++#include "residue_driver_search.h"
++
++static void one_request(const char *line, enum method method, int hybrid, rust_stage_fn rust, a4_fn a4,
++                        const struct search_context *search)
+ {
+     uint64_t start = ticks(CLOCK_MONOTONIC);
+     uint64_t cpu = ticks(CLOCK_PROCESS_CPUTIME_ID);
+@@ -104,30 +107,34 @@
+         stage_ns = ticks(CLOCK_MONOTONIC) - t;
+     }
+ 
++    unsigned jobs = 0;
++    uint64_t search_ns = 0;
++    int attempt = search->method != NO_SEARCH && e == 1 && mpz_sizeinbase(n, 2) >= 192;
++    int hit = 0;
++    mpz_t divisor;
++    mpz_init(divisor);
++    if (attempt) {
++        uint64_t ts = ticks(CLOCK_MONOTONIC);
++        hit = find_divisor(divisor, n, search);
++        if (hit != 0 && hit != 1) fail("invalid divisor search status");
++        if (hit && (mpz_cmp_ui(divisor, 1)<=0 || mpz_cmp(divisor, n)>=0 || !mpz_divisible_p(n, divisor)))
++            fail("search returned invalid divisor");
++        if (!hit) mpz_set_ui(divisor, 0);
++        search_ns = ticks(CLOCK_MONOTONIC) - ts;
++    }
++
+     uint64_t t = ticks(CLOCK_MONOTONIC);
+     struct entry *items = NULL;
+     slong len;
+-    if (method == PARI_FULL || (hybrid && e == 1)) {
++    if (hit) {
++        len = factor_split(&items, n, divisor, rust, &jobs);
++    } else if (method == PARI_FULL || (hybrid && e == 1)) {
+         len = pp_pari_factor(&items, n);
+         if (len < 0) fail("invalid full PARI factorization");
+     } else {
+         if (method != FLINT_STAGE)
+             fmpz_set_mpz(native, method == DIRECT ? n : base);
+-        fmpz_factor_t fac;
+-        fmpz_factor_init(fac);
+-        fmpz_factor(fac, native);
+-        len = fac->num;
+-        if (fac->sign != 1 || len < 0) fail("incomplete FLINT output");
+-        items = len ? calloc((size_t)len, sizeof(*items)) : NULL;
+-        if (len && !items) fail("out of memory");
+-        for (slong i = 0; i < len; ++i) {
+-            mpz_init(items[i].p);
+-            fmpz_get_mpz(items[i].p, fac->p + i);
+-            if (mpz_cmp_ui(items[i].p, 2) < 0 || !fac->exp[i] || fac->exp[i] > ULONG_MAX / e)
+-                fail("invalid prime power returned by FLINT");
+-            items[i].e = e * fac->exp[i];
+-        }
+-        fmpz_factor_clear(fac);
++        len = full_flint_entries(&items, native, e);
+     }
+     if (len > 1) qsort(items, (size_t)len, sizeof(*items), order_entries);
+     /* Accept a FLINT list with repeated factors by merging its sorted runs. */
+@@ -167,7 +174,8 @@
+         mpz_clear(items[i].p);
+     }
+     free(items);
+-    putchar('\n');
++    gmp_printf("\t%d\t%Zx\t%" PRIu64 "\t%u\n", attempt, divisor, search_ns, jobs);
++    mpz_clear(divisor);
+ }
+ 
+ int main(int argc, char **argv)
+@@ -175,6 +183,7 @@
+     if (argc != 5) fail("driver METHOD WORKERS RUST_DSO A4_DSO");
+     enum method method;
+     int hybrid = 0;
++    struct search_context search = {0};
+     if (!strcmp(argv[1], "direct")) method = DIRECT;
+     else if (!strcmp(argv[1], "flint")) method = FLINT_STAGE;
+     else if (!strcmp(argv[1], "pari")) method = PARI_STAGE;
+@@ -185,7 +194,16 @@
+     else if (!strcmp(argv[1], "hgmp"))  { method = RUST0; hybrid = 1; }
+     else if (!strcmp(argv[1], "hpari")) { method = PARI_STAGE; hybrid = 1; }
+     else if (!strcmp(argv[1], "hflint")) { method = FLINT_STAGE; hybrid = 1; }
+-    else fail("unknown method");
++    else {
++        method = RUST1;
++        hybrid = 1;
++        if (!strcmp(argv[1], "res1")) search.method = R1;
++        else if (!strcmp(argv[1], "res2")) search.method = R2;
++        else if (!strcmp(argv[1], "resimage")) search.method = RIMAGE;
++        else if (!strcmp(argv[1], "trial")) search.method = PRODUCT_TREE;
++        else if (!strcmp(argv[1], "flinttrial")) search.method = FLINT_SCAN;
++        else fail("unknown method");
++    }
+     if (strcmp(argv[2], "1") && strcmp(argv[2], "2")) fail("workers must be 1 or 2");
+     uint64_t start = ticks(CLOCK_MONOTONIC);
+     if (method != PARI_FULL) flint_set_num_threads(atoi(argv[2]));
+@@ -194,18 +212,20 @@
+     rust_stage_fn rust = NULL;
+     if (method == RUST0 || method == RUST1)
+         rust = (rust_stage_fn)entry_point(argv[3], "pp_rust");
++    search_setup(&search);
+     a4_fn a4 = (a4_fn)entry_point(argv[4], "a4pair_mpz");
+     printf("setup\t%" PRIu64 "\t%" PRIu64 "\n", ticks(CLOCK_MONOTONIC)-start, peak_rss());
+     char *line = NULL;
+     size_t cap = 0;
+     while (getline(&line, &cap, stdin) >= 0) {
+         line[strcspn(line, "\r\n")] = 0;
+-        one_request(line, method, hybrid, rust, a4);
++        one_request(line, method, hybrid, rust, a4, &search);
+     }
+     if (ferror(stdin)) fail("input stream error");
+     free(line);
+     printf("rss\t%" PRIu64 "\n", peak_rss());
+     if (method == PARI_STAGE || method == PARI_FULL || hybrid) pp_pari_clear();
++    search_clear(&search);
+     flint_cleanup_master();
+     return 0;
+ }

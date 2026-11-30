@@ -1,0 +1,50 @@
+{
+  "command": [
+    "rustc",
+    "--edition=2021",
+    "--cfg",
+    "residue_image",
+    "--crate-type=cdylib",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "panic=abort",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "-L",
+    "native=/opt/homebrew/opt/gmp/lib",
+    "/Users/alper/Projects/AsalCheck/factorization/power_decomposition/residue.rs",
+    "-o",
+    "/private/tmp/power-decomposition/libpp_hidden.dylib"
+  ],
+  "compiler": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "host": "arm64",
+  "modes": {
+    "0": {
+      "bytes": 1456,
+      "direct_and_square_rules": 48,
+      "distinct_source_moduli": 22
+    },
+    "1": {
+      "bytes": 3920,
+      "direct_and_square_rules": 140,
+      "distinct_source_moduli": 44
+    },
+    "2": {
+      "bytes": 211934,
+      "direct_and_square_rules": 140,
+      "distinct_source_moduli": 44
+    }
+  },
+  "sha256": {
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libgmp.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "residue.rs": "ff3885579e02029087094a2940d4ca362dccb39078b161d9b05b58902e96667b",
+    "residue_image.rs": "abf369860f9102b8daa009e901742800a344a666c4fd941227864ae56befbdbf",
+    "residue_build.py": "86e624ded1471f6adc26cd79a1610b72d6bdd075192d1ae9a27eb3aa72775eff"
+  }
+}

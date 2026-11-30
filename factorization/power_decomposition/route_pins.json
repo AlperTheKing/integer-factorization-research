@@ -1,0 +1,31 @@
+{
+  "files": {
+    "driver": "5a8a06db90aaa44105d45e70bff3b7c294d4b2fc0e7417cce5b96bb04080625f",
+    "first_inputs.tsv.gz": "a1336f729db7b416812ab1cd150d0c88c2cff5585547b405e685d725fd62f71c",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "panel.py": "3038ffa3b0b5d42eec50e9b6e48068e5fd504d9055b8671b982f0a96f96893dd",
+    "repeat_inputs.tsv.gz": "bcbc480f5f6a1a7fecbfd73213bcc1a88716336cf27be27aaad6f5b443978c5d",
+    "route1_inputs.tsv.gz": "77c7c2ecba5cd6bc28c6d1c571d96f91355e4ff38c567024c47a893e0ccfb80f",
+    "route2_inputs.tsv.gz": "e288fba90d1d7412531e65207215cc8a6ecab0f5dba07209f1162d2cbd37bc45",
+    "route_protocol.md": "bf48888ac84f42f30c05e8ac020b0ee0183bae7c447fa189546f59c0860dd4ff",
+    "route_study.py": "a94a6fa8243066da8beaf651b7531e9497b6ddbdf3d65ddaceeb6f87db55781b"
+  },
+  "methods": [
+    "direct",
+    "parifull",
+    "hrust",
+    "hflint",
+    "hpari",
+    "hgmp"
+  ],
+  "rotations": 5,
+  "seeds": {
+    "route1": 2410649,
+    "route2": 2410973
+  },
+  "worker_caps": [
+    1,
+    2
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "requests": 460,
+  "A4_calls": 840,
+  "proper_hits": 142,
+  "misses": 146,
+  "skipped": 172,
+  "faults_rejected": 4,
+  "observed_hits": {
+    "actual:hrust": 0,
+    "actual:parifull": 0,
+    "actual:trial": 34,
+    "actual:flinttrial": 34,
+    "actual:res1": 14,
+    "actual:res2": 14,
+    "actual:resimage": 34,
+    "mock:res1": 4,
+    "mock:res2": 4,
+    "mock:resimage": 4
+  },
+  "smallest_excluded_prime": 1048583,
+  "largest_included_prime": 1048573,
+  "checksum": {
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "residue_driver_check.py": "918be6e8333347a71f910c3d2bd05afa162276bf9179cde3454d432252314780"
+  }
+}

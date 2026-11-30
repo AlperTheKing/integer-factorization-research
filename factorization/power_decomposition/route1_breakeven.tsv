@@ -1,0 +1,3 @@
+panel	cap	ordinary_delta_us	ordinary_lo	ordinary_hi	power_delta_us	power_lo	power_hi	point_faster	point_threshold	status	threshold_lo	threshold_hi	possibly_faster	possible_cutoff	supported_faster	supported_cutoff
+route1	1	1.566484	-0.671797	4.826969	-16.437479	-17.076396	-15.572896	above	0.08700775	crossover-unidentified			all		above	0.23661769
+route1	2	0.555953	-1.464219	2.986937	-16.368021	-16.921958	-15.582271	above	0.03285003	crossover-unidentified			all		above	0.16085433

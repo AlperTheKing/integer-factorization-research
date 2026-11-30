@@ -1,0 +1,23 @@
+{
+  "methods": [
+    "parifull",
+    "trial",
+    "flinttrial",
+    "res1",
+    "res2",
+    "resimage",
+    "brent",
+    "ecm"
+  ],
+  "sha256": {
+    "classical.md": "3739a1692b116b06623fd93d6445fbb9d6aed7238e8b41bf8261400f9425fd20",
+    "classical_bench.py": "7fc36eb8d65380b5e9a0bd5c7ca23a084e8015540d1e0270abbe63a877c28be4",
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "witness1_inputs.tsv.gz": "85a3cab33a8748a9f269209b3e30197008ea8218e72d88becd8ddeacc01ee02d",
+    "witness2_inputs.tsv.gz": "b01b1e297c0eccd7a3c377dee0737496a97580f520e4198052eb6e36b24ccd01"
+  }
+}

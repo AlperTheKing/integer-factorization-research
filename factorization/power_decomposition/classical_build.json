@@ -1,0 +1,28 @@
+{
+  "command": [
+    "clang",
+    "-O3",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-dynamiclib",
+    "-I/private/tmp/asal-flint-dev/prefix/include",
+    "-I/private/tmp/tifa104-pari-paired-lib/include",
+    "-I/opt/homebrew/opt/gmp/include",
+    "-L/private/tmp/asal-flint-dev/prefix/lib",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "/Users/alper/Projects/AsalCheck/factorization/power_decomposition/classical.c",
+    "-lflint",
+    "-lgmp",
+    "-o",
+    "/private/tmp/factor-power-classical/libclassical.dylib"
+  ],
+  "sha256": {
+    "classical.c": "38383366b06fe09a7ec5118dd3a7c382abca8d1fef2264d6030aae040bf49fc9",
+    "classical_build.py": "7335e179824c1526204e26d95dd37d90b247cf6c5485ea8c9244a721f2533f7d",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c"
+  }
+}

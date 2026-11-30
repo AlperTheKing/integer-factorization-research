@@ -1,0 +1,10 @@
+{
+  "calls": {
+    "warm": 5760,
+    "formal": 20400
+  },
+  "outputs": 11100,
+  "formal": 8880,
+  "warm": 2220,
+  "generated_inputs": 185
+}

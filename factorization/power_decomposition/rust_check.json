@@ -1,0 +1,18 @@
+{
+  "counts": {
+    "exhaustive": 131072,
+    "known_power": 1768,
+    "wide_certified": 1008,
+    "arbitrary": 672,
+    "adjacent": 392,
+    "invalid": 9
+  },
+  "correct_checks": 134921,
+  "max_input_bits": 359020,
+  "exhaustive_inclusive": 65536,
+  "hashes": {
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "libgmp.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "rust_check.py": "e7e0e3aa5b1dabec2fed100f05fcc6a9e682e8cdb4cbed3d4f47a7cdfc391d1e"
+  }
+}

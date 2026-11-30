@@ -1,0 +1,31 @@
+{
+  "caps": [
+    1,
+    2
+  ],
+  "methods": [
+    "direct",
+    "parifull",
+    "flint",
+    "pari",
+    "rust0",
+    "rust1"
+  ],
+  "rotations": 5,
+  "seeds": {
+    "first": 2315071,
+    "repeat": 2315297
+  },
+  "sha256": {
+    "analysis.py": "8275e150ce02a1935c2ea98945e73419c5f3563d09d76e5c87ac4647d437a9f1",
+    "bench.py": "a338125f01148f3f35fa658c54674db3991e14eb1640379c48de9ceb9df43e49",
+    "driver": "d5c97abfef72ce50babf5407b586df11a6ec9bcb54d637649ab8cc0a5396f022",
+    "first_inputs.tsv.gz": "a1336f729db7b416812ab1cd150d0c88c2cff5585547b405e685d725fd62f71c",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "panel.py": "3038ffa3b0b5d42eec50e9b6e48068e5fd504d9055b8671b982f0a96f96893dd",
+    "panel_paths.py": "ffa9da6f0e3b2877e59f32860bc59ed84f112ea325c8353d65e475f18975d021",
+    "protocol.md": "2d11f0f1bc98fdc8794bb338592918b6205f7d601d0523fe771f440bb4e53605",
+    "repeat_inputs.tsv.gz": "bcbc480f5f6a1a7fecbfd73213bcc1a88716336cf27be27aaad6f5b443978c5d"
+  }
+}

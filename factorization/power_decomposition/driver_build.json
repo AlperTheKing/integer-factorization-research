@@ -1,0 +1,38 @@
+{
+  "command": [
+    "clang",
+    "-O3",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-I/private/tmp/asal-flint-dev/prefix/include",
+    "-I/private/tmp/tifa104-pari-paired-lib/include",
+    "-I/opt/homebrew/opt/gmp/include",
+    "/Users/alper/Projects/AsalCheck/factorization/power_decomposition/driver.c",
+    "/Users/alper/Projects/AsalCheck/factorization/power_decomposition/pari_stage.c",
+    "/private/tmp/tifa104-pari-paired-lib/lib/libpari.a",
+    "-L/private/tmp/asal-flint-dev/prefix/lib",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "-lflint",
+    "-lgmp",
+    "-lpthread",
+    "-lm",
+    "-o",
+    "/private/tmp/factor-power/driver"
+  ],
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)\nTarget: arm64-apple-darwin27.2.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "sha256": {
+    "driver.c": "d7ed287529bd9a04559d63efac00b89c53e87feec1af0140a5da957b9dc93c88",
+    "pari_stage.c": "fede0cd3631ef152cc17e68d1c039218b651d37aeeb13a6eb709c84ed0dc5f20",
+    "driver.h": "b9530f938b69e80bdd27ca41372c4368bb721243f6e3b5e404ec991a01a09c5b",
+    "driver_build.py": "65c9aec51223fc6eba7820bf1dc6a7227e0ad68dc215f2abfd1c8ff0b7c0bee1",
+    "driver": "d5c97abfef72ce50babf5407b586df11a6ec9bcb54d637649ab8cc0a5396f022",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libpari.a": "bf9659ca44d7e30402f7ab1c00b59289c69934a1c6ca052480a7163d008ee66f",
+    "libflint.dylib": "c80de11f3383c1d5cbe9fa9b1cc82a9c475e7bbfde5dfb7bf68f92a9f8781d7f",
+    "libgmp.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531"
+  }
+}

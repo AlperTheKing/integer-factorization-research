@@ -1,0 +1,20 @@
+{
+  "checks": {
+    "exhaustive": 24576,
+    "guaranteed_and_uncovered": 2667,
+    "arbitrary": 540,
+    "large_factors": 12,
+    "invalid": 12
+  },
+  "total": 27807,
+  "max_bits": 8192,
+  "theorem_hits_by_mode": [
+    358,
+    554,
+    554
+  ],
+  "sha256": {
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "residue_check.py": "77bf37e95acf5a2463ab6bda711d58fa61945cfcf8818c7162302fb9effa79fd"
+  }
+}

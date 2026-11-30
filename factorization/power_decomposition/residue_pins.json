@@ -1,0 +1,31 @@
+{
+  "caps": [
+    1,
+    2
+  ],
+  "methods": [
+    "hrust",
+    "parifull",
+    "res1",
+    "res2",
+    "resimage",
+    "trial",
+    "flinttrial"
+  ],
+  "rotations": 5,
+  "seeds": {
+    "witness1": 2535781,
+    "witness2": 2536157
+  },
+  "sha256": {
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "residue_bench.py": "01bf3a5c51c8434bda9070c1b9d001f9d3c866d7c8612972433627f3d2bc56cf",
+    "residue_panel.py": "bef225b58d27249684ac166f0ccae597fe463a42423ea0e7f8989551b7112e81",
+    "residue_protocol.md": "fdfebd43daf1f1c8708e3a17d703b55bb5b6310cbf8471a467e13ac129e0de04",
+    "witness1_inputs.tsv.gz": "85a3cab33a8748a9f269209b3e30197008ea8218e72d88becd8ddeacc01ee02d",
+    "witness2_inputs.tsv.gz": "b01b1e297c0eccd7a3c377dee0737496a97580f520e4198052eb6e36b24ccd01"
+  }
+}

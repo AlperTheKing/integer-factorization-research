@@ -1,0 +1,30 @@
+{
+  "compiler": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "host": "arm64",
+  "command": [
+    "rustc",
+    "--edition=2021",
+    "--crate-type=cdylib",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "panic=abort",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "-L",
+    "native=/opt/homebrew/opt/gmp/lib",
+    "/Users/alper/Projects/AsalCheck/factorization/power_decomposition/power.rs",
+    "-o",
+    "/private/tmp/power-decomposition/libpp_rust.dylib"
+  ],
+  "sha256": {
+    "power.rs": "7cf5cb173d0c42efe5106d244f71f36d9a563ba6e891ba2abafa6453e74dc48a",
+    "rust_build.py": "f788df0652b5c039854c82cffb360a415c9058bfa816b2b5b12f0d9a3fb67926",
+    "libgmp.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556"
+  }
+}

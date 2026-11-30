@@ -1,0 +1,35 @@
+{
+  "command": [
+    "clang",
+    "-I/Users/alper/Projects/AsalCheck/factorization/power_decomposition",
+    "-O3",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-I/private/tmp/asal-flint-dev/prefix/include",
+    "-I/private/tmp/tifa104-pari-paired-lib/include",
+    "-I/opt/homebrew/opt/gmp/include",
+    "/private/tmp/factor-power-residue/driver.c",
+    "/Users/alper/Projects/AsalCheck/factorization/power_decomposition/pari_stage.c",
+    "/private/tmp/tifa104-pari-paired-lib/lib/libpari.a",
+    "-L/private/tmp/asal-flint-dev/prefix/lib",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "-lflint",
+    "-lgmp",
+    "-lpthread",
+    "-lm",
+    "-o",
+    "/private/tmp/factor-power-residue/driver"
+  ],
+  "sha256": {
+    "residue_driver.patch": "ac561827f7447ef4875289ba806d07a8bcfc5f9e2a8c165a2d1c2048e6b58ace",
+    "residue_driver_search.h": "dcd09f7e4ce4266d173f4052749733dbfab4b2296097d3082a2822f9ce709e35",
+    "residue_driver_build.py": "385e57bfde810736e4500782f2e17105ab0a49c9f0d19136e1474d9334cb5c2c",
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "generated_driver.c": "d083866cd1b27882cb7642a95ba582b640f91e3b8e045870ed4c05261f648b91"
+  },
+  "frozen_hybrid_manifest": "cc5824f0e5db71f4664ee33a419190e9b501841f794c7cbb94f2381109193b18"
+}

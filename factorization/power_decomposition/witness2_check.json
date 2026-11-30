@@ -1,0 +1,11 @@
+{
+  "totals": {
+    "warm_a4": 6440,
+    "warm_requests": 1960,
+    "formal_a4": 25830,
+    "formal_requests": 7840
+  },
+  "distinct_primes": 402,
+  "inputs": 140,
+  "rotations": 5
+}
