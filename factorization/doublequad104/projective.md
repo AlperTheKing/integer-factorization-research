@@ -44,7 +44,7 @@ As a positive control, take $N=87=3\cdot29$. The two columns $(19,1),(20,1)$ hav
 | Also a quadratic residue at $q$ | 5,180 |
 | Also passes at 2 | 3,122 |
 
-The 24 values of $(p-q)^2$ have 17,172 positive divisors in total, counted separately for each input. The final set has 1,416 positive $A$ and 1,706 negative $A$. Every modulus has at least one surviving target. Additional congruence checks cannot distinguish these targets from the principal form. Determining integral representability or constructing a matching pair without the factor labels would take further work. [Enumeration](projective.py) · [Per-modulus counts](projective-counts.tsv)
+The 24 values of $(p-q)^2$ have 17,172 positive divisors in total, counted separately for each input. The final set has 1,416 positive $A$ and 1,706 negative $A$. Every modulus has at least one surviving target. Additional congruence checks cannot distinguish these targets from the principal form. A subsequent ray-class calculation established integral representability for 2,456 targets. A continued-fraction calculation gives a lower bound on the size of the corresponding coefficients. [Enumeration](projective.py) · [Per-modulus counts](projective-counts.tsv) · [Integral witnesses](global_oracle.md) · [Coefficient heights](convergent.md)
 
 Run the positive control and regenerate the per-modulus counts from the project root.
 
