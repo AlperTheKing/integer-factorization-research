@@ -1,0 +1,55 @@
+{
+  "cap": 1,
+  "cases": {
+    "g": [
+      "g-large-base-21-0",
+      "g-large-base-21-1",
+      "g-large-base-23-0",
+      "g-large-base-23-1",
+      "g-large-base-25-0",
+      "g-large-base-25-1",
+      "g-large-base-27-0",
+      "g-large-base-27-1"
+    ],
+    "h": [
+      "h-large-base-21-0",
+      "h-large-base-21-1",
+      "h-large-base-23-0",
+      "h-large-base-23-1",
+      "h-large-base-25-0",
+      "h-large-base-25-1",
+      "h-large-base-27-0",
+      "h-large-base-27-1"
+    ]
+  },
+  "hashes": {
+    "driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "driver_smooth28": "a4a74ee640554607999a3c3f3e8da491dec09a9ee41865c42632e5506474694d",
+    "flint_smooth28_build.json": "89c9e429bf6dae8c25426b5182e13fd1d6059e1c541305ddf0e000077e5cf624",
+    "flint_subset.md": "4c7c74a9f8b2917473fac5110702a92523056245095f0f69d605be7ecc003a58",
+    "flint_subset.py": "b29da97b4e14f4ae00e36e6019a90f20d5b3143e8ba370eed83c816c25a58c63",
+    "g_inputs.tsv.gz": "51ab87ffbb35a4e693dcf7354d39bba4ae082b3214cc0d9607f06181c4a6ede6",
+    "h_inputs.tsv.gz": "91e3e8dc1c34f76e168ff7d4edf41801b3d6ad8dbcf385680a55490f3397bb5e",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libbroad.dylib": "a33b28f722f362a9dfc061fa16e9a8b1ae778c7bc878da478feb04d8c3648558",
+    "libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "libcomplete_sequence.dylib": "0aca2b930e84dcaa885dee593e2a64d9ce9d5f500d7a8231f385cba5bba3c33d",
+    "libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "libprime_tail.dylib": "a0851c8cc71c8df2dc8ea7c2ab7366d52368872e2e9a4f523b15ca1c4a484972"
+  },
+  "limit_ns": 2000000000,
+  "methods": [
+    "complete",
+    "direct",
+    "smooth28"
+  ],
+  "rotations": [
+    0,
+    1,
+    2
+  ],
+  "seeds": {
+    "g": 3182177,
+    "h": 3182441
+  }
+}

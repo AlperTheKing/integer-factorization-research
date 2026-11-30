@@ -1,0 +1,68 @@
+{
+  "arms": {
+    "brent8k": [
+      "res1",
+      "/private/tmp/factor-power-sequence/libwide_ref.dylib"
+    ],
+    "complete": [
+      "res2",
+      "/private/tmp/factor-power-sequence/libcomplete_sequence.dylib"
+    ],
+    "original": [
+      "res2",
+      "/private/tmp/factor-power-sequence/libbroad_sequence.dylib"
+    ]
+  },
+  "caps": [
+    1,
+    2
+  ],
+  "macos_build": "26B8132",
+  "queue_workers": [
+    1,
+    2,
+    4
+  ],
+  "rotations": 3,
+  "seeds": {
+    "g": 3182177,
+    "h": 3182441
+  },
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/power_decomposition/driver_build.json": "be585b9fe693f21db1d97a554248ff81f78d6c558e01dd2764c1a4866024b183",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/broad_throughput.py": "4414ae1f057c70c8fdf89a100d6b738ead0372e49e79f5c9396e75929c2991e5",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/completion_pins.json": "060b5d65affc0cb95fd2a1a33f8bed087a2ea02ecee1b01e9db5415970a7e96b",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/completion_run.py": "9116e94e5bd1a1aba63c347a1f2d64f1be33efa892afc80c1291f66e0056bd36",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/g_inputs.tsv.gz": "51ab87ffbb35a4e693dcf7354d39bba4ae082b3214cc0d9607f06181c4a6ede6",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/h_inputs.tsv.gz": "91e3e8dc1c34f76e168ff7d4edf41801b3d6ad8dbcf385680a55490f3397bb5e",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/parallel_confirmation.md": "29b79e4c62d10d98f6354880a11506276601be973d9f888e123e86008eadf4ec",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/parallel_confirmation.py": "1c695d458bde77aac13fe5c2446a55c1c5f8acc3e2a565b315693252138ca74f",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/run.py": "8c6d3a6a228558e2b9a9844702a1c411b606a5375e24fe22b7865f32c07a4ce3",
+    "/Users/alper/Projects/AsalCheck/factorization/smooth_adaptive/study.py": "6e492d35de34619c7343a381e26cc6da97ae8fc4e28eff82865812f57d4def9a",
+    "/opt/homebrew/Cellar/gmp/6.3.0/lib/libgmp.10.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "/opt/homebrew/Cellar/mpfr/4.2.2/lib/libmpfr.6.dylib": "783c63a1eabe253aed197c1fa3ad5352ca0ac9796d0bc0950d7e296d1645a321",
+    "/private/tmp/asal-flint-dev/prefix/lib/libflint.25.0.dylib": "c80de11f3383c1d5cbe9fa9b1cc82a9c475e7bbfde5dfb7bf68f92a9f8781d7f",
+    "/private/tmp/factor-power-classical/libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "/private/tmp/factor-power-residue/driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "/private/tmp/factor-power-sequence/libbroad.dylib": "a33b28f722f362a9dfc061fa16e9a8b1ae778c7bc878da478feb04d8c3648558",
+    "/private/tmp/factor-power-sequence/libbroad_sequence.dylib": "3237faf80754be09900e90fca39fa0db9e8fc639aa347ed9568960b6958a0723",
+    "/private/tmp/factor-power-sequence/libcomplete_sequence.dylib": "0aca2b930e84dcaa885dee593e2a64d9ce9d5f500d7a8231f385cba5bba3c33d",
+    "/private/tmp/factor-power-sequence/libprime_tail.dylib": "a0851c8cc71c8df2dc8ea7c2ab7366d52368872e2e9a4f523b15ca1c4a484972",
+    "/private/tmp/factor-power-sequence/libwide_ref.dylib": "76647b255e45ecfa0d5c9e5341008928046b88dd3b8ab5faceffd122ddd7155b",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/power-decomposition/libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "/private/tmp/power-decomposition/libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556",
+    "/private/tmp/tifa104-pari-paired-lib/lib/libpari.a": "bf9659ca44d7e30402f7ab1c00b59289c69934a1c6ca052480a7163d008ee66f"
+  },
+  "system_libraries": [
+    "/usr/lib/libSystem.B.dylib"
+  ],
+  "uname": [
+    "Darwin",
+    "Alper-MacBook-Pro.local",
+    "27.2.0",
+    "Darwin Kernel Version 27.2.0: Wed Oct 28 21:51:24 PDT 2026; root:xnu-13432.41.4~62/RELEASE_ARM64_T6050",
+    "arm64",
+    "arm"
+  ]
+}

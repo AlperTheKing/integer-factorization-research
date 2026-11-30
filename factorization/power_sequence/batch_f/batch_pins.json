@@ -1,0 +1,28 @@
+{
+  "files": {
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/broad_throughput.py": "4414ae1f057c70c8fdf89a100d6b738ead0372e49e79f5c9396e75929c2991e5",
+    "/Users/alper/Projects/AsalCheck/factorization/power_sequence/f_inputs.tsv.gz": "241df7271ca4f83ca6b4d25a17f3c61753eba39d02339f88872cee05ab930652",
+    "/private/tmp/factor-power-classical/libclassical.dylib": "e316b47dcb89d855d2df5eed3cceab2b827a0e57776dd0bcfeb354c97b870a8c",
+    "/private/tmp/factor-power-residue/driver": "c7d8c12b03aa71afffb09d702a5329a5420ca6a752f55f797e5b9786a6da3921",
+    "/private/tmp/factor-power-sequence/libbroad.dylib": "a33b28f722f362a9dfc061fa16e9a8b1ae778c7bc878da478feb04d8c3648558",
+    "/private/tmp/factor-power-sequence/libbroad_sequence.dylib": "3237faf80754be09900e90fca39fa0db9e8fc639aa347ed9568960b6958a0723",
+    "/private/tmp/factor-power-sequence/libsequence.dylib": "7dad4a6810e60ebbff1f8eae0a87445d4b6af8852ed1adbd341b52727a8bae53",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/power-decomposition/libpp_hidden.dylib": "3d09b503745f08dde43dc4b33191cd1a8eca2ebbefcee8a2a2edcf56236856b9",
+    "/private/tmp/power-decomposition/libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556"
+  },
+  "inputs": "/Users/alper/Projects/AsalCheck/factorization/power_sequence/f_inputs.tsv.gz",
+  "methods": [
+    "full-brent",
+    "layered",
+    "image-brent",
+    "brent"
+  ],
+  "rotations": 3,
+  "seed": 2883467,
+  "workers": [
+    1,
+    2,
+    4
+  ]
+}

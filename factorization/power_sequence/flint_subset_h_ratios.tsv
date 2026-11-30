@@ -1,0 +1,11 @@
+panel	width	reference	candidate	n	reference_over_candidate_min	reference_over_candidate_max
+h	21	direct	complete	2	768.44298	768.44298
+h	21	smooth28	complete	2	555.230609	555.230609
+h	23	direct	complete	2	245.617927	245.617927
+h	23	smooth28	complete	2	187.002978	187.002978
+h	25	direct	complete	2	235.946262	235.946262
+h	25	smooth28	complete	2	199.361677	199.361677
+h	27	direct	complete	2	109.074038	109.074038
+h	27	smooth28	complete	2	145.956221	145.956221
+h	all	direct	complete	8	259.35663	259.35663
+h	all	smooth28	complete	8	220.28651	220.28651
