@@ -1,0 +1,7 @@
+group	control	candidate	n	control_us	candidate_us	ratio	ci_low	ci_high	candidate_wins
+grid-72-104	merged	joint	40	215.875	213.100	1.01303	1.00811	1.01779	29
+grid-72-104	stock	joint	40	231.594	213.100	1.08679	1.07070	1.10549	40
+grid-72-104	stock	merged	40	231.594	215.875	1.07281	1.05757	1.09121	40
+builtin-112-128	merged	joint	40	1716.434	1599.754	1.07294	1.07034	1.07559	40
+builtin-112-128	stock	joint	40	1738.581	1599.754	1.08678	1.08021	1.09378	40
+builtin-112-128	stock	merged	40	1738.581	1716.434	1.01290	1.00660	1.01974	27

@@ -1,0 +1,63 @@
+{
+  "seeds": [
+    132853,
+    132859
+  ],
+  "widths": [
+    112,
+    116,
+    120,
+    124,
+    128
+  ],
+  "records_per_seed_per_width": 4,
+  "permutations": [
+    [
+      "stock",
+      "merged",
+      "wide"
+    ],
+    [
+      "stock",
+      "wide",
+      "merged"
+    ],
+    [
+      "merged",
+      "stock",
+      "wide"
+    ],
+    [
+      "merged",
+      "wide",
+      "stock"
+    ],
+    [
+      "wide",
+      "stock",
+      "merged"
+    ],
+    [
+      "wide",
+      "merged",
+      "stock"
+    ]
+  ],
+  "reference_engines": [
+    "merged",
+    "stock"
+  ],
+  "order_policy": "alternate forward/reverse and rotate by 47 times the round index",
+  "primary": "mean of per-input median wall_ns, merged / wide, all five equally weighted widths",
+  "interval": "4000 paired input bootstrap samples stratified by width, order indices 99 and 3899",
+  "executable_sha256": {
+    "stock": "d2cc8f916ec1fae995e7252e9f1804aa88a53b29e4e5667a75860674610d0c07",
+    "merged": "548b515a9bb05d6cabb7105639ee2b89eb55c8eb4b492a829502f9ec44bf7133",
+    "wide": "fa9b4a8acc20c8b155d534a425927623e18e35234f44beae813c82fec5fdaf7a"
+  },
+  "source_sha256": {
+    "wide_study.py": "f348d63c72d74046a05b9425b23559bfee73641b5b91b094ee21705909e0cc8f",
+    "ext_study.py": "56b5eaf278eda69f8437e31855da406213242299c20637715bf8a5a70b58d0b5",
+    "bench.py": "5a000c1402fa079dca5a7b071ab604ea92aa39483cf00ddc15932b57969544af"
+  }
+}

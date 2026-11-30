@@ -1,0 +1,7 @@
+stage	policy	bits	inputs	reference	candidate	reference_us	joint_us	ratio	ci_low	ci_high	input_wins
+repeat	default	72-104	132	stock	joint	251.700	231.328	1.08806	1.08067	1.09532	127
+repeat	default	96-104	36	stock	joint	467.642	430.844	1.08541	1.07246	1.09807	36
+repeat	default	100-104	20	stock	joint	519.078	480.390	1.08054	1.06195	1.09821	20
+repeat	default	72-104	132	merged	joint	235.717	231.328	1.01897	1.01622	1.02176	96
+repeat	default	96-104	36	merged	joint	441.740	430.844	1.02529	1.02137	1.02919	35
+repeat	default	100-104	20	merged	joint	492.116	480.390	1.02441	1.01897	1.02958	19

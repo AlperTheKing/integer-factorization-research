@@ -1,0 +1,32 @@
+{
+  "sha256": {
+    "stock_default": "ae17b862498f93bbe4dfa788b0edc911ae59ac401de31775fcc89d447038aca4",
+    "stock_balanced": "6558af021bfe36790d6af11556cef293a38348e751fb2ed1fca6a7dac9bf812b",
+    "fast_default": "f92009801d6263d3d8ae153c40be812db48811bc0730e6d3be3cd387b1309f35",
+    "fast_balanced": "480d8dfff72e6c4adc535ec7b30b885b50df353f0c2c7282f6ac4818051e28e0",
+    "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "descent": "3eeb9bc9ad1e08d0f99cd3e8e9dabf1baa581def85ba4c9e11ff329efe2b422b"
+  },
+  "holdout_seeds": [
+    111211,
+    111223
+  ],
+  "selected": {
+    "default": "grid",
+    "balanced": "grid"
+  },
+  "validation_means_us": {
+    "default": {
+      "builtin": 261.5618787878788,
+      "grid": 250.60133333333334,
+      "descent": 253.13593181818183
+    },
+    "balanced": {
+      "builtin": 227.0965871212121,
+      "grid": 215.19147348484847,
+      "descent": 218.4010606060606
+    }
+  },
+  "training_sha256": "b173df26d02cfc97f36e47a8bb92a8d7c6bf1b967601fe0b3ee5132efa09f230",
+  "harness_sha256": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6"
+}

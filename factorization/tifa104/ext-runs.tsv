@@ -1,0 +1,17 @@
+round	order	engine	verified	fallbacks	launch_validate_ns
+0	0	stock	40	0	178876541
+0	1	merged	40	0	133823458
+1	0	merged	40	0	80615208
+1	1	stock	40	0	85280208
+2	0	stock	40	0	86006667
+2	1	merged	40	0	82976083
+3	0	merged	40	0	81711416
+3	1	stock	40	0	82937417
+4	0	stock	40	0	82822542
+4	1	merged	40	0	83335083
+5	0	merged	40	0	84159667
+5	1	stock	40	0	84393917
+6	0	stock	40	0	81720042
+6	1	merged	40	0	80812625
+7	0	merged	40	0	82541792
+7	1	stock	40	0	85731084

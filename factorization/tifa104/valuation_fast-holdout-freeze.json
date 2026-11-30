@@ -1,0 +1,27 @@
+{
+  "seeds": [
+    110419,
+    110421
+  ],
+  "primary": "merged/valuation, all 132 inputs",
+  "secondary": "stock/valuation, all 132 inputs",
+  "metric": "ratio of means of within-input wall medians",
+  "uncertainty": "paired width-stratified input bootstrap, 4000 samples, 95% interval",
+  "passes": "six permutations of stock, merged, valuation; each occupies each slot twice",
+  "hash": {
+    "stock": "6558af021bfe36790d6af11556cef293a38348e751fb2ed1fca6a7dac9bf812b",
+    "merged": "480d8dfff72e6c4adc535ec7b30b885b50df353f0c2c7282f6ac4818051e28e0",
+    "valuation": "1bb191dfbcab83bd6d4f0089daf4729ed3e833ff24cbf19cb1cb1e70558aa79b"
+  },
+  "grid_sha256": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "runtime_grid_probe_widths": 33,
+  "verified_grid_read_by": [
+    "stock",
+    "merged",
+    "valuation"
+  ],
+  "policy": "balanced, one thread",
+  "harness_sha256": "a54334cefd00106c1862c79bda7af606957e29b1a8db003d66d09a92e70668cd",
+  "measure_sha256": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6",
+  "bench_sha256": "5a000c1402fa079dca5a7b071ab604ea92aa39483cf00ddc15932b57969544af"
+}

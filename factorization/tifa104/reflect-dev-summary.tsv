@@ -1,0 +1,4 @@
+study	policy	bits	inputs	A	B	A_us	B_us	A_div_B	ci_low	ci_high	B_wins
+reflect	matched	72-104	132	merged	reflect	210.946	208.309	1.01266	1.00871	1.01640	87
+reflect	matched	96-104	36	merged	reflect	411.212	404.477	1.01665	1.01028	1.02312	30
+reflect	matched	100-104	20	merged	reflect	477.111	469.319	1.01660	1.00729	1.02587	16

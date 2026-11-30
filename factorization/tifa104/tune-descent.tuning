@@ -1,0 +1,19 @@
+# TIFA tuning file (schema v1)
+# algo:      siqs
+# generated: by tifa-tune (TIFA v0.5.1)
+# host:      Darwin-27.2.0-arm64-64bit
+# objective: min mean_cpu / max(p_success, eps) s.t. p_success >= 0.90
+# trials:    25 base (x2 below 90 bits, x4 below 64 bits)
+# composites: 2 balanced primes
+# search:    descent
+# key:       bitsize(n)
+columns: min_bitsize nprimes_in_base sieve_half_width threshold nprimes_tdiv nrelations use_large_primes extra_primes_in_a
+72 69 9912 27 69 8 0 0
+76 112 5280 29 112 8 0 0
+80 126 8400 30 126 8 0 0
+84 140 7140 31 140 8 0 0
+88 155 6450 29 155 8 0 0
+92 170 7050 33 170 8 0 0
+96 185 6150 34 185 8 0 0
+100 280 10500 36 280 8 0 0
+104 235 8250 35 235 8 1 0

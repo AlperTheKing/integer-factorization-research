@@ -1,0 +1,5 @@
+engine	workers	rounds	inputs_per_batch	median_batch_ms	inputs_per_s	stock_div_arm	own_1w_div_arm	mean_perinput_median_wall_us	combined_batch_wins
+stock	1	8	40	79.219	504.928	1.00000	1.00000	1870.225	8
+stock	6	8	40	19.737	2026.620	1.00000	4.01368	1952.584	8
+combined	1	8	40	73.070	547.421	1.08416	1.00000	1725.021	8
+combined	6	8	40	18.282	2187.917	1.07959	3.99677	1800.805	8

@@ -3,6 +3,7 @@ import argparse
 from collections import Counter
 import hashlib
 import json
+import os
 from pathlib import Path
 import shlex
 import shutil
@@ -18,6 +19,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("stock", "out", "gmp"):
         parser.add_argument(name, type=Path)
+    parser.add_argument("--expanded", action="store_true",
+                        help="use direct polynomial roots and allow up to 1024 primes in a single chunk")
     args = parser.parse_args()
     stock, out, gmp = (p.resolve() for p in (args.stock, args.out, args.gmp))
     src = stock / "tifa_factor-0.5.1/lib"
@@ -42,13 +45,23 @@ def main():
             raise ValueError("expected a scalar stock build")
     cc = shlex.split(records[0]["command"])[0]
     inputs["siqs.c"] = tail_source(inputs["siqs.c"])
-    inputs["siqs_sieve.c"] = scan_source(fill_source(inputs["siqs_sieve.c"]))
     out.mkdir()
+    rust_units = {name: here / f"{name}.rs" for name in ("scan", "fill", "tail")}
+    if args.expanded:
+        from wide_build import wide_rust, wide_sieve
+        from reflect_build import negative_kernel, sieve_source
+        inputs["siqs_sieve.c"] = sieve_source(wide_sieve(inputs["siqs_sieve.c"]), False)
+        rust_units["fill"] = out / "fill.rs"
+        rust_units["fill"].write_text(wide_rust())
+        rust_units["negative"] = out / "negative.rs"
+        rust_units["negative"].write_text(negative_kernel())
+    else:
+        inputs["siqs_sieve.c"] = scan_source(fill_source(inputs["siqs_sieve.c"]))
     objects = compile_objects(stock, out, inputs)
-    for name in ("scan", "fill", "tail"):
+    for name, unit in rust_units.items():
         obj = out / f"{name}.o"
         subprocess.run(["rustc", *RUST_FLAGS, "--crate-type=lib", "--emit=obj", "-C", "panic=abort",
-                        str(here / f"{name}.rs"), "-o", str(obj)], check=True)
+                        str(unit), "-o", str(obj)], check=True)
         objects.append(obj)
     library = out / "libtifa-fast.a"
     shutil.copyfile(original, library)
@@ -56,8 +69,9 @@ def main():
     for i, obj in enumerate(objects):
         if before[obj.name] != (1 if i < 2 else 0):
             raise ValueError(f"unexpected archive member {obj.name}")
-    subprocess.run(["ar", "r", library, *objects], check=True)
-    subprocess.run(["ranlib", library], check=True)
+    archive_env = dict(os.environ, ZERO_AR_DATE="1")
+    subprocess.run(["ar", "r", library, *objects], check=True, env=archive_env)
+    subprocess.run(["ranlib", library], check=True, env=archive_env)
     after = Counter(subprocess.check_output(["ar", "t", library], text=True).splitlines())
     if after != before + Counter(obj.name for obj in objects[2:]):
         raise ValueError("archive has duplicate or missing members")

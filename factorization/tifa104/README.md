@@ -1,5 +1,11 @@
 # Reducing scalar SIQS time in TIFA 0.5.1
 
+The expanded library reads the two polynomial roots directly on each half of the sieve and uses the scalar single-chunk fill with factor bases of up to 1,024 primes. On two fresh balanced-input groups, **it was 1.087× as fast as stock TIFA in each group**. Against the previous three-kernel build, its speed ratios were 1.013× at five widths from 72 through 104 bits and 1.073× at five widths from 112 through 128 bits. The smaller group used the official grid table on all builds, and the larger group used built-in settings on all builds. Every one of the 1,440 timed calls returned both certified primes. [Packaged library and use](fast_library.md) · [Final paired comparison](joint_holdout.md) · [Root reflection](reflect.md) · [Larger factor bases](wide_holdout.md)
+
+On a separate 40-input batch at 112–128 bits, six workers divided the integers among them. Median wall time including launch fell from 19.737 to 18.282 ms. The single-worker batch fell from 79.219 to 73.070 ms. These measurements cover different integers being factored at the same time. [Worker results, output and timing boundaries](wide_batch.md)
+
+## Previous three-kernel implementation
+
 On 132 previously unseen balanced 72–104-bit semiprimes, three changes to TIFA cut elapsed time at both settings of its public factoring interface. Each call returned both prime factors. The comparison ran on one software thread on an Apple M5 Max. Both builds used the same native libraries and disabled compiler loop and SLP vectorization in the factoring kernels. The published experiment fixes the binaries before generating the panel and uses eight observations per integer per build. [Holdout design and measurements](tail_holdout.md) · [TIFA upstream](https://github.com/milanje/tifa)
 
 | Run on the second holdout | Stock, µs per integer | Modified, µs per integer | Stock / modified | 95% paired interval | Inputs faster |
@@ -11,6 +17,10 @@ On 132 previously unseen balanced 72–104-bit semiprimes, three changes to TIFA
 In a separate run, comparing the unmodified default to the modified balanced mode gave 1.273×. This includes the benefit of telling TIFA that the two factors are of similar size. The matched rows above isolate the effect of the changes. The unit of resampling is the input, stratified by bit width. All 6,336 timed factorizations from the three full comparisons returned the certified answers, with zero fallbacks. [Raw times and summary](tail-holdout2-summary.tsv)
 
 The standard-API static library and a single-number command-line program are available using the same TIFA headers and GMP dependency. Both run the three measured modifications. The command accepts a decimal integer or a hexadecimal integer prefixed with `0x`. It also accepts TIFA’s optional `--balanced` hint. [Build and command-line usage](fast_library.md)
+
+## Comparison against machine-tuned TIFA
+
+The official TIFA tuner trained on 350 separate semiprimes. Stock TIFA selected the grid table on development inputs. With the selected table applied to both implementations, a fresh set of 132 balanced 72–104-bit inputs took **253.057 vs 234.324 µs** per complete factorization under the default policy and **214.046 vs 194.584 µs** with the balanced-input hint. These are 1.080× and 1.100× on one thread. The two controls differ only by the factoring code within each pair. Eight fresh six-process batches per configuration gave median throughput improvements of 1.033× and 1.028×, with overlapping ranges. [Native tuning experiment, intervals and raw observations](tune.md) · [TIFA release and tool](https://pypi.org/project/tifa-factor/0.5.1/)
 
 ## Changes and their measured contributions
 
@@ -30,8 +40,10 @@ A separate modification defers construction of ECM plans until the existing sche
 
 ## Changes tested on development inputs
 
+The central part of a sieve interval produced more fully smooth candidates per position. Marking only the interval from three eighths through seven eighths of each half reduced marked positions by 16.05% but required 67.45% more half-intervals and increased elapsed time by 6.38%. Selecting the half with the smaller mean squared polynomial value yielded 0.92% fewer fully smooth candidates than always using the positive half. A threshold based on local polynomial magnitude raised the candidate count by 7.62%. Early scoring of powers of two and three lowered the candidate count by 5.85%. Its direct and sparse implementations both increased elapsed time. [Position counts and translation bound](geometry.md) · [Cropped intervals](crop.md) · [Local magnitude](magnitude.md) · [Prime-power scoring](valuation.md)
+
 A fixed table of small modular square roots preserved root choices but covered only 28.9% of native square-root calls. Time rose from 247.488 to 248.767 µs. Another experiment attempted a dependency solve early, retaining the collected relations and restoring the original target if that solve failed. The five tested checkpoints failed to improve the full-panel mean. Four independent dependencies appeared after a median 93.1% of stock rows and eight after 96.3%. Two matrices with at least eleven dependencies still required another solve. [Square-root experiment](roots.md) · [Matrix diagnostics](rank.md) · [Checkpoint experiment](checkpoint-summary.tsv)
 
 The production archive passed all 19 native C library tests registered with the upstream helper, including SIQS retries, thread safety and time limits. An independent unlabeled command-line check covered the development panel and additional inputs outside its bit range. Four isolated RSS runs per configuration gave median peaks of 5.484 MiB for stock default and 5.531 MiB for modified default. The balanced figures were 4.531 and 4.625 MiB. All methods had the same input access and memory policy. [Upstream test runner](upstream_tests.py) · [CLI and controls](fast_library.md) · [Memory measurements](memory.tsv)
 
-For a tenfold improvement over stock under the same balanced policy on this holdout, a full factorization would need to average about 22.05 µs per integer. The measured modified implementation averages 198.52 µs. Further gains would have to come from reducing the work needed to obtain a splitting dependency or another factoring approach.
+On the final narrow-width panel, a tenfold improvement over the balanced stock control would require about 23.16 µs per input. The measured expanded library averaged 213.10 µs. Further gains would have to come from reducing the work needed to obtain a splitting dependency or another factoring approach. [Final paired measurements](joint_holdout.md)

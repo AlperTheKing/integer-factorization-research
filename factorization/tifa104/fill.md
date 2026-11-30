@@ -1,6 +1,6 @@
 # One-chunk scalar SIQS sieve
 
-On the 132 development inputs, the complete TIFA service averaged **249.118 µs** per factorization with its stock sieve and **243.365 µs** with the Rust fill kernel, a **1.02364×** development speedup (paired interval 1.01794–1.02929). The candidate had a lower median on 100 of 132 inputs. Both services returned both certified primes in all six rounds, with zero fallbacks. The experiment used one thread and disabled the compiler's loop and SLP vectorizers. These results cover the fill-only change on the development panel. [Raw cases](fill-dev-cases.tsv) · [Process runs and executable digests](fill-dev-runs.tsv) · [Paired protocol](bench_protocol.md)
+On the 132 development inputs, the complete TIFA service averaged **249.118 µs** per factorization with its stock sieve and **243.365 µs** with the Rust fill kernel, a **1.02364×** development speedup (paired interval 1.01794–1.02929). The candidate had a lower median on 100 of 132 inputs. Both services returned both certified primes in all eight rounds, with zero fallbacks. The experiment used one thread and disabled the compiler's loop and SLP vectorizers. These results cover the fill-only change on the development panel. [Raw cases](fill-dev-cases.tsv) · [Process runs and executable digests](fill-dev-runs.tsv) · [Paired protocol](bench_protocol.md)
 
 | Bits | Inputs | Stock, µs | Rust fill, µs | Stock / Rust fill | Paired interval |
 |---|---:|---:|---:|---:|---:|

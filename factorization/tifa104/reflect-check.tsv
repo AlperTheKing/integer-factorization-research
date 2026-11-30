@@ -1,0 +1,4 @@
+table	verified	positive_halves	negative_halves	positive_bytes	negative_bytes	native_chunks
+official	132	6434	6372	45949026	45505062	0
+large_base	2	0	0	0	0	229
+multiple_chunks	2	0	0	0	0	159

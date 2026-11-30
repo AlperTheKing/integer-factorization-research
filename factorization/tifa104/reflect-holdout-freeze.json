@@ -1,0 +1,18 @@
+{
+  "sha256": {
+    "stock_default": "ae17b862498f93bbe4dfa788b0edc911ae59ac401de31775fcc89d447038aca4",
+    "stock_balanced": "6558af021bfe36790d6af11556cef293a38348e751fb2ed1fca6a7dac9bf812b",
+    "merged_default": "f92009801d6263d3d8ae153c40be812db48811bc0730e6d3be3cd387b1309f35",
+    "merged_balanced": "480d8dfff72e6c4adc535ec7b30b885b50df353f0c2c7282f6ac4818051e28e0",
+    "reflect_default": "32781c1aadd4897112e06e5fd0d64207cf02cbd6a38aff250a33ac013413e46c",
+    "reflect_balanced": "04fb4d6f6eca98fe034eb63918e008ba44b51f351a029b4fefce4aa37ae1310f",
+    "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013"
+  },
+  "seeds": [
+    114211,
+    114223
+  ],
+  "rounds": 6,
+  "study_sha256": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6",
+  "wrapper_sha256": "c2c97c52fbce12ded35fcd7cf690f37ba85f437e74fdfaf8857ac67a40f17c2b"
+}

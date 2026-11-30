@@ -27,7 +27,7 @@ def compile_objects(stock, work, sources, flags=()):
     return objects
 
 
-def link(stock, out, bridge, objects, flint, gmp, mpfr):
+def link(stock, out, bridge, objects, flint, gmp, mpfr, archive=None):
     stock, out, bridge, flint, gmp, mpfr = map(lambda p: Path(p).resolve(),
                                                (stock, out, bridge, flint, gmp, mpfr))
     src = stock / "tifa_factor-0.5.1/lib"
@@ -35,6 +35,6 @@ def link(stock, out, bridge, objects, flint, gmp, mpfr):
                 src / "data/include", flint / "include", gmp / "include", mpfr / "include"]
     subprocess.run(["clang", "-O3", "-DNDEBUG", "-std=c11", "-fno-vectorize",
                     "-fno-slp-vectorize", *["-I" + str(d) for d in includes],
-                    str(bridge), *map(str, objects), str(stock / "build/lib/libtifa.a"),
+                    str(bridge), *map(str, objects), str(archive or stock / "build/lib/libtifa.a"),
                     "-L" + str(flint / "lib"), "-lflint", "-L" + str(gmp / "lib"),
                     "-lgmp", "-pthread", "-lm", "-o", str(out)], check=True)
