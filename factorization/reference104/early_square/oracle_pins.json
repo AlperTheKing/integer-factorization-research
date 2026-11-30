@@ -1,0 +1,19 @@
+{
+  "benchmark.py": "baf384895fa63b9d1635184c59c5ade3ebdc130b228eb53c8303d3e08b7753c1",
+  "bids/librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+  "bids/retained.dylib": "97f3a073940aef8bd966f329b703547fde470894dc14f536209767ed1000f747",
+  "deferred/libdeferred.dylib": "5383ba66531192e923e56d80e3539167e5fd15d20a713369db0fbba365bc961b",
+  "deferred/librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+  "deferred/retained.dylib": "f01a7e70a65f822aeb81339d25e6befd68b2916717ae84919bd33c0064f1c940",
+  "deferred_supports.json.gz": "3d725c053f0772edec2c27e32656602484b44069de9788d28c1074b78ba373cc",
+  "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "native-fixtures.tsv": "31bf6b7130ddef0fb6e8d709c0f00222400a6ddf3fd28c6a91498ccab0a39a2a",
+  "oracle-build.json": "5fda1e8d1420b44ac3c5f31dba4514c25d6e4c5d310a9672f752d6cf9f5727da",
+  "oracle/librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+  "oracle/retained.dylib": "a17f77be980ec703e601efc2bebcc393552fb687e2626d355f68805d73251523",
+  "oracle_check.json": "482a3660ca39a0d29c529222719471bc1c989eb454bb7c1d449c4bf72d1713f7",
+  "oracle_measure.py": "393aae3fbe59b4fd21499ff954ced0930ccf692414a0b78a196196ae236cfa55",
+  "oracle_protocol.md": "d89ac4d580a9e85717fd605371d781b8aa6d625f024541f4335030b2e50634af",
+  "runner": "470744bf19c5334f2b71491ff84ee08c7d4e0b9a07a8f8d502380ee1806884cb",
+  "study.py": "6fe5bfde398c8f26b6e6f59bf8099ac59d08ee5534490bbfe42e1d2d80a4ffd9"
+}

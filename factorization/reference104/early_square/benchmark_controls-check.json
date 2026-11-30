@@ -1,0 +1,182 @@
+{
+  "runner": "470744bf19c5334f2b71491ff84ee08c7d4e0b9a07a8f8d502380ee1806884cb",
+  "A4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "checks": [
+    {
+      "control": "factory_tifa_1",
+      "bits": "198",
+      "n": "2b654b8d8bc1652c49d0254b93b9ce0649447a1138a59f56a1",
+      "p": "6937151525e1548604918435b",
+      "q": "6996212a618048012f6431ab3",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "factory_tifa_2",
+      "bits": "206",
+      "n": "2a54de3af6cebac92679981307e1e19ab9292edff9a98628e249",
+      "p": "58729be380512ecec543ee31fb",
+      "q": "7a85dd1eba8f18d93ce9be0d8b",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "upstream_msiqs_1",
+      "bits": "198",
+      "n": "2b654b8d8bc1652c49d0254b93b9ce0649447a1138a59f56a1",
+      "p": "6937151525e1548604918435b",
+      "q": "6996212a618048012f6431ab3",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "strict_stock_msiqs_2",
+      "bits": "206",
+      "n": "2a54de3af6cebac92679981307e1e19ab9292edff9a98628e249",
+      "p": "58729be380512ecec543ee31fb",
+      "q": "7a85dd1eba8f18d93ce9be0d8b",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "compat_stock_1",
+      "bits": "144",
+      "n": "b5260fb663f024a5779306208cfaf2fe4cbd",
+      "p": "b7a4581a6c348202cd",
+      "q": "fc86391a075e15d1b1",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "compat_early4_2",
+      "bits": "144",
+      "n": "b5260fb663f024a5779306208cfaf2fe4cbd",
+      "p": "b7a4581a6c348202cd",
+      "q": "fc86391a075e15d1b1",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "compat_bids_1",
+      "bits": "144",
+      "n": "b5260fb663f024a5779306208cfaf2fe4cbd",
+      "p": "b7a4581a6c348202cd",
+      "q": "fc86391a075e15d1b1",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "compat_deferred_2",
+      "bits": "144",
+      "n": "b5260fb663f024a5779306208cfaf2fe4cbd",
+      "p": "b7a4581a6c348202cd",
+      "q": "fc86391a075e15d1b1",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "compat_stock_2",
+      "bits": "168",
+      "n": "9f7b35387d2186f6a88570ecafd7b7967dd0d44323",
+      "p": "a59483a472d485844af09",
+      "q": "f69218c51194c9d487fcb",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "compat_early4_1",
+      "bits": "168",
+      "n": "9f7b35387d2186f6a88570ecafd7b7967dd0d44323",
+      "p": "a59483a472d485844af09",
+      "q": "f69218c51194c9d487fcb",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "compat_bids_2",
+      "bits": "168",
+      "n": "9f7b35387d2186f6a88570ecafd7b7967dd0d44323",
+      "p": "a59483a472d485844af09",
+      "q": "f69218c51194c9d487fcb",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "compat_deferred_1",
+      "bits": "168",
+      "n": "9f7b35387d2186f6a88570ecafd7b7967dd0d44323",
+      "p": "a59483a472d485844af09",
+      "q": "f69218c51194c9d487fcb",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "compat_stock_1",
+      "bits": "192",
+      "n": "9ac7b79dd0442507a27607c65a644bd6a75381e3adf3c209",
+      "p": "b228aeb52fd4a104bd172fe7",
+      "q": "de681664e64d8867c200008f",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "compat_early4_2",
+      "bits": "192",
+      "n": "9ac7b79dd0442507a27607c65a644bd6a75381e3adf3c209",
+      "p": "b228aeb52fd4a104bd172fe7",
+      "q": "de681664e64d8867c200008f",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "compat_bids_1",
+      "bits": "192",
+      "n": "9ac7b79dd0442507a27607c65a644bd6a75381e3adf3c209",
+      "p": "b228aeb52fd4a104bd172fe7",
+      "q": "de681664e64d8867c200008f",
+      "A4": [
+        2,
+        2
+      ]
+    },
+    {
+      "control": "compat_deferred_2",
+      "bits": "192",
+      "n": "9ac7b79dd0442507a27607c65a644bd6a75381e3adf3c209",
+      "p": "b228aeb52fd4a104bd172fe7",
+      "q": "de681664e64d8867c200008f",
+      "A4": [
+        2,
+        2
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "revision": "dd5868b72079cff56db12672eb454fead6c4ef55",
+  "upstream_lock": "cd5b2440c5f64ad33b33592dbb604c16e58feecddf6c6a3ec337afe9accce60b",
+  "wide_checksum": "0ce5da8ecb62bcd8ec8b7ea19f69a51275e91299be594ea5cc6ef7819e16cd03",
+  "neon_guards": 211,
+  "rustflags": "-C target-cpu=generic -C no-vectorize-loops -C no-vectorize-slp",
+  "helper_sha256": "d235e97521422650ff2cf62f9c4b646963762d0256aa546424e0cef54e7ed484",
+  "outputs": {
+    "release": {
+      "sha256": "70a729715f3164e6bc5b12e656f8d20544a017cb7139a61ddc99b0b979ed69dc",
+      "size": 2827312,
+      "wrapper": "be559e6bf9ba7b4dec3962baf42c2a733feaebde1f995ac73127c4e87ca0cd3f",
+      "siqs": "2ed9c7f7ae10d8d1edb112dc3f295de641ea0793a3d860a35c8dbd29f6c1ba87",
+      "link": [
+        "clang",
+        "-std=c11",
+        "-O3",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-dynamiclib",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/early_square/yama.c",
+        "/private/tmp/qs-early-square-yama/target/release/libyamaquasi.a",
+        "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+        "-lgmp",
+        "-framework",
+        "Security",
+        "-framework",
+        "CoreFoundation",
+        "-liconv",
+        "-o",
+        "/private/tmp/qs-early-square-yama/retained.dylib"
+      ]
+    },
+    "qa": {
+      "sha256": "05c3ffc490377a58330c3f6ae80ccd099d754635a796a733bd7a32a7ffde122e",
+      "size": 2845936,
+      "wrapper": "a1b32e3a6363fa12ea1319cfd2e7ccc208481b9b8828e32bba1ffc11d12d95a3",
+      "siqs": "8b4d1a59a6c47579d76db422d5b04eef255661dcf3304c4a4c6fdc90a27cda4e",
+      "link": [
+        "clang",
+        "-DYAMA_WORKER_QA=1",
+        "-std=c11",
+        "-O3",
+        "-fno-vectorize",
+        "-fno-slp-vectorize",
+        "-dynamiclib",
+        "-Wl,-exported_symbol,_parallel_factor",
+        "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/early_square/yama.c",
+        "/private/tmp/qs-early-square-yama/target/release/libyamaquasi.a",
+        "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+        "-lgmp",
+        "-framework",
+        "Security",
+        "-framework",
+        "CoreFoundation",
+        "-liconv",
+        "-o",
+        "/private/tmp/qs-early-square-yama/qa/retained.dylib"
+      ]
+    }
+  }
+}

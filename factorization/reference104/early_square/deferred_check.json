@@ -1,0 +1,15 @@
+{
+  "cases": 8,
+  "dependencies": 16,
+  "original_row_occurrences": 33111,
+  "successful_A4_checks": 32,
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/early_square/deferred_check.py": "f403962eb7de2406fd07d7245cff090d6134c1dc7d8489b45208c361db2ca0d8",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/early_square/deferred_supports.json.gz": "3d725c053f0772edec2c27e32656602484b44069de9788d28c1074b78ba373cc",
+    "/private/tmp/qs-early-square-runner/runner": "470744bf19c5334f2b71491ff84ee08c7d4e0b9a07a8f8d502380ee1806884cb",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/qs-early-square/eager-trace/retained.dylib": "39893ff5e79b79d7b585e4955e1a0be6258a8ff0d6e6793b38c05961c0e47d6d",
+    "/private/tmp/qs-early-square/deferred-trace/retained.dylib": "73da7e3128fbb43487c68fd89b7d4833e2544ea33eb5ecfe13e2c0d143045003",
+    "/private/tmp/qs-early-square/deferred-trace/libdeferred.dylib": "5383ba66531192e923e56d80e3539167e5fd15d20a713369db0fbba365bc961b"
+  }
+}

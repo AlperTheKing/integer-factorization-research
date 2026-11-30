@@ -1,0 +1,98 @@
+{
+  "executable": "470744bf19c5334f2b71491ff84ee08c7d4e0b9a07a8f8d502380ee1806884cb",
+  "A4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "long_prime": "0x400000000000000000000000000000000000000000000000000000000000004f",
+  "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002",
+  "runs": [
+    {
+      "name": "largest",
+      "input_width": 256,
+      "accepted": true,
+      "actual_A4": [
+        [
+          3,
+          1
+        ],
+        [
+          28948022309329048855892746252171976963317496166410141009864396001978282410063,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "reversed",
+      "input_width": 256,
+      "accepted": true,
+      "actual_A4": [
+        [
+          3,
+          1
+        ],
+        [
+          28948022309329048855892746252171976963317496166410141009864396001978282410063,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "wrong_product",
+      "input_width": 256,
+      "accepted": false,
+      "actual_A4": []
+    },
+    {
+      "name": "composite_q",
+      "input_width": 236,
+      "accepted": false,
+      "actual_A4": [
+        [
+          9,
+          0
+        ],
+        [
+          6901746346790563787434755862277025452451108972170386555162524223799295,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "a4_error",
+      "input_width": 256,
+      "accepted": false,
+      "actual_A4": [
+        [
+          3,
+          -1
+        ],
+        [
+          28948022309329048855892746252171976963317496166410141009864396001978282410063,
+          -1
+        ]
+      ]
+    },
+    {
+      "name": "over_max",
+      "input_width": 257,
+      "accepted": false,
+      "actual_A4": []
+    },
+    {
+      "name": "under_min",
+      "input_width": 9,
+      "accepted": false,
+      "actual_A4": []
+    },
+    {
+      "name": "same",
+      "input_width": 206,
+      "accepted": false,
+      "actual_A4": []
+    },
+    {
+      "name": "even",
+      "input_width": 257,
+      "accepted": false,
+      "actual_A4": []
+    }
+  ]
+}

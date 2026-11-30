@@ -1,0 +1,10 @@
+repeat	workers	arm	peak_rss_bytes	host_busy_pct	requested	returned	status	diagnostic
+0	1	bids	23707648	6.413	5	5	0	none
+0	1	deferred	23773184	6.604	5	5	0	none
+0	1	oracle	16269312	6.656	5	5	0	none
+1	1	deferred	21856256	6.11	5	5	0	none
+1	1	oracle	16285696	6.228	5	5	0	none
+1	1	bids	21757952	6.793	5	5	0	none
+2	1	oracle	16154624	6.733	5	5	0	none
+2	1	bids	23691264	7.373	5	5	0	none
+2	1	deferred	23756800	6.479	5	5	0	none

@@ -1,0 +1,15 @@
+{
+  "inputs": "e5948f521969d951fa83423cfa28d8df9b6ff94dc336555846bd2ee691eef99f",
+  "generator": "4d5bc79ea5dbce5c1daa05a0d5fda50b455e3fb3a325a2c8b546003bebd17325",
+  "protocol": "0a9fd4375ff9ea835f3de045a9a368c13e913484aea14c3162b07696accb8626",
+  "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002",
+  "measured_inputs": 18,
+  "warm_inputs": 6,
+  "distinct_proven_factors": 48,
+  "excluded_moduli_at_widths": 27,
+  "excluded_known_prime_labels": 54,
+  "prior_manifests_with_labels_at_widths": {
+    "reference104/early_square/inputs.tsv": "c5a285bf4e8997c73b0e459737043ca7e02db397cd75e19e766bf70e8ac1d1a4",
+    "reference104/early_square/native-fixtures.tsv": "31bf6b7130ddef0fb6e8d709c0f00222400a6ddf3fd28c6a91498ccab0a39a2a"
+  }
+}

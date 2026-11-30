@@ -1,0 +1,246 @@
+{
+  "actual_A4_checks": 30,
+  "cases": [
+    {
+      "bits": 198,
+      "n_hex": "2b654b8d8bc1652c49d0254b93b9ce0649447a1138a59f56a1",
+      "full_rows": 4520,
+      "factor_entries": 129039,
+      "bytes": 1182878,
+      "sha256": "a38e06c7ebb3b3802928d68c1cbac93ecce07ef3d73ea52aad4b29b6a9f58f18",
+      "productive_id": 4519,
+      "support_size": 2025,
+      "omitted_trivial": 1,
+      "classifications": {
+        "bids-trace": [
+          [
+            4518,
+            1,
+            2057
+          ],
+          [
+            4519,
+            2,
+            2025
+          ]
+        ],
+        "deferred-trace": [
+          [
+            4518,
+            1,
+            2057
+          ],
+          [
+            4519,
+            2,
+            2025
+          ]
+        ],
+        "oracle-trace": [
+          [
+            4519,
+            2,
+            2025
+          ]
+        ]
+      },
+      "actual_A4_calls": 6
+    },
+    {
+      "bits": 202,
+      "n_hex": "29f103a1958ae45032b38531cd8a3f6c8425613db44a1341f9d",
+      "full_rows": 5280,
+      "factor_entries": 150711,
+      "bytes": 1384768,
+      "sha256": "87ca08181c8f8c37dc45bf37afaac2a412890c3652facb2a1581dae2cf6a49e3",
+      "productive_id": 5279,
+      "support_size": 2330,
+      "omitted_trivial": 1,
+      "classifications": {
+        "bids-trace": [
+          [
+            5277,
+            1,
+            2388
+          ],
+          [
+            5279,
+            2,
+            2330
+          ]
+        ],
+        "deferred-trace": [
+          [
+            5277,
+            1,
+            2388
+          ],
+          [
+            5279,
+            2,
+            2330
+          ]
+        ],
+        "oracle-trace": [
+          [
+            5279,
+            2,
+            2330
+          ]
+        ]
+      },
+      "actual_A4_calls": 6
+    },
+    {
+      "bits": 204,
+      "n_hex": "a2bd2bea2e86f2721e6a0076f48a5c9ce847b479a02e340f169",
+      "full_rows": 5682,
+      "factor_entries": 158970,
+      "bytes": 1465310,
+      "sha256": "a4833ad3869348a25816da1fc5b3f5de020ca47de35aaa5cdf14d06613b6b395",
+      "productive_id": 5681,
+      "support_size": 2593,
+      "omitted_trivial": 0,
+      "classifications": {
+        "bids-trace": [
+          [
+            5681,
+            2,
+            2593
+          ]
+        ],
+        "deferred-trace": [
+          [
+            5681,
+            2,
+            2593
+          ]
+        ],
+        "oracle-trace": [
+          [
+            5681,
+            2,
+            2593
+          ]
+        ]
+      },
+      "actual_A4_calls": 6
+    },
+    {
+      "bits": 206,
+      "n_hex": "2a54de3af6cebac92679981307e1e19ab9292edff9a98628e249",
+      "full_rows": 6119,
+      "factor_entries": 170067,
+      "bytes": 1569498,
+      "sha256": "e207c896e63ffbf853cf2c8c9f7e7b8834f8e3cd15735df3e797558801ad7661",
+      "productive_id": 6118,
+      "support_size": 2774,
+      "omitted_trivial": 2,
+      "classifications": {
+        "bids-trace": [
+          [
+            6115,
+            1,
+            2812
+          ],
+          [
+            6116,
+            1,
+            2823
+          ],
+          [
+            6118,
+            2,
+            2774
+          ]
+        ],
+        "deferred-trace": [
+          [
+            6115,
+            1,
+            2812
+          ],
+          [
+            6116,
+            1,
+            2823
+          ],
+          [
+            6118,
+            2,
+            2774
+          ]
+        ],
+        "oracle-trace": [
+          [
+            6118,
+            2,
+            2774
+          ]
+        ]
+      },
+      "actual_A4_calls": 6
+    },
+    {
+      "bits": 212,
+      "n_hex": "ba72b60a9f735ef52f575a74cb233c563220b9fcc993177410523",
+      "full_rows": 7641,
+      "factor_entries": 223455,
+      "bytes": 2056000,
+      "sha256": "c33c19d4647c7651b4e22ff3191ff4a9f6bbe6ac9b4e2179641011bef56efa4d",
+      "productive_id": 7640,
+      "support_size": 3503,
+      "omitted_trivial": 1,
+      "classifications": {
+        "bids-trace": [
+          [
+            7639,
+            1,
+            3508
+          ],
+          [
+            7640,
+            2,
+            3503
+          ]
+        ],
+        "deferred-trace": [
+          [
+            7639,
+            1,
+            3508
+          ],
+          [
+            7640,
+            2,
+            3503
+          ]
+        ],
+        "oracle-trace": [
+          [
+            7640,
+            2,
+            3503
+          ]
+        ]
+      },
+      "actual_A4_calls": 6
+    }
+  ],
+  "rejected": [
+    {
+      "mode": "retained1",
+      "n_hex": "34484617aa448a35e3588278996ce75407101a1d76397458d7",
+      "refused": true
+    },
+    {
+      "mode": "retained2",
+      "n_hex": "2b654b8d8bc1652c49d0254b93b9ce0649447a1138a59f56a1",
+      "refused": true
+    }
+  ],
+  "checker": "00eb6633ea694086603b7d81a997277a9168f9df29cd31aa9c09f26f13accf0b",
+  "runner": "470744bf19c5334f2b71491ff84ee08c7d4e0b9a07a8f8d502380ee1806884cb",
+  "A4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "build": "5fda1e8d1420b44ac3c5f31dba4514c25d6e4c5d310a9672f752d6cf9f5727da"
+}
