@@ -1,0 +1,36 @@
+{
+  "primary": "Yamaquasi Auto / combined TIFA generic, mean of per-input elapsed medians",
+  "extra": "upstream explicit SIMD vs portable; native balanced-input policy separately",
+  "panel_sha256": "801a0186e4bed8cd246f6cf5452638b0a91227255b80b56114346136e9716ce8",
+  "grid_sha256": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "services": {
+    "combined_general": "e7daddcdea9060caa02e68c9e60bec530a24c78566c715e01f35f085c27fddb9",
+    "yama_portable": "9c5cdb349d62142747aa029a184fe9b6f841f1a78c9efdd556f428cf0131eb10",
+    "yama_upstream": "bba77fe208660e96b89390949bbe68cca287fba70eaa6818012173c043768afc",
+    "combined_balanced": "d6baf4f7df4d725f2fe3374cdc714bd9c3bc93c317b19805a10cf659d5931c4e"
+  },
+  "build": {
+    "revision": "dd5868b72079cff56db12672eb454fead6c4ef55",
+    "cargo_lock_sha256": "cd5b2440c5f64ad33b33592dbb604c16e58feecddf6c6a3ec337afe9accce60b",
+    "wide_crate_sha256": "0ce5da8ecb62bcd8ec8b7ea19f69a51275e91299be594ea5cc6ef7819e16cd03",
+    "wrapper_sha256": "57a4acb7f4c3b5037352e5770f9bf11dca83f10d1193acf6e7f4b277ca1663ee",
+    "rustflags": "-C target-cpu=generic -C no-vectorize-loops -C no-vectorize-slp -L native=/private/tmp/asal-flint-dev/prefix/lib",
+    "binaries": {
+      "upstream": "bba77fe208660e96b89390949bbe68cca287fba70eaa6818012173c043768afc",
+      "portable": "9c5cdb349d62142747aa029a184fe9b6f841f1a78c9efdd556f428cf0131eb10"
+    },
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: aarch64-apple-darwin\nrelease: 1.100.1\nLLVM version: 23.1.5\n",
+    "portable_guards": {
+      "src/f32x4_.rs": 30,
+      "src/f64x2_.rs": 27,
+      "src/i16x8_.rs": 33,
+      "src/i32x4_.rs": 23,
+      "src/i64x2_.rs": 13,
+      "src/i8x16_.rs": 23,
+      "src/u16x8_.rs": 17,
+      "src/u32x4_.rs": 19,
+      "src/u64x2_.rs": 11,
+      "src/u8x16_.rs": 15
+    }
+  }
+}

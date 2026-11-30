@@ -13,6 +13,8 @@ A second computation appended numerator-valuation columns to the original parity
 
 We also compared Bradford and Wagstaff's square-form extraction with ordinary extraction on identical dependencies. On 58 inputs from a separate stock MPQS stream, all 241 completed comparisons agreed and one walk reached the step limit. On small examples each method sometimes recovered a factor missed by the other. [Matched square-form experiment](bw.md)
 
+An odd rational root can also split a composite in a single row. Across three TIFA panels, exact certificates exclude this shortcut on all 396 recorded relation streams. A separate collector tested freshly generated cube relations against a matched square sieve and measured the cost of falling back to TIFA. [Odd roots, cubic collection and scope of the exclusions](odd_results.md)
+
 ## Small examples with a second rational square
 
 Use a fixed integer multiplier $k$ and rows $x_i, v_i=x_i^2-kN$. An ordinary dependency gives a positive integer square $Y^2=\prod v_i$ and $X=\prod x_i$. The gcds of $X-Y$ and $X+Y$ with $N$ may both be trivial. If $X/Y\equiv 1\pmod N$ and this positive rational itself has a square root $a/b$, with all denominators invertible modulo $N$, then $a^2\equiv b^2\pmod N$. The new gcds can split $N$.

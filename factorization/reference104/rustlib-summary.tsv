@@ -1,0 +1,13 @@
+stage	mode	bits	n	numerator	denominator	numerator_us	denominator_us	ratio	lo95	hi95	slower_inputs
+fixed_panel	one_thread	72-104	132	yama_upstream	combined_general	982.048	216.910	4.52744	4.33595	4.71655	120
+fixed_panel	one_thread	96-104	36	yama_upstream	combined_general	1832.784	400.594	4.57517	4.46167	4.70368	36
+fixed_panel	one_thread	100-104	20	yama_upstream	combined_general	2009.883	447.157	4.49480	4.36454	4.63016	20
+fixed_panel	one_thread	72-104	132	yama_portable	combined_general	1073.635	216.910	4.94968	4.74369	5.15077	121
+fixed_panel	one_thread	96-104	36	yama_portable	combined_general	2001.734	400.594	4.99692	4.87739	5.12874	36
+fixed_panel	one_thread	100-104	20	yama_portable	combined_general	2178.607	447.157	4.87213	4.72129	5.03063	20
+fixed_panel	one_thread	72-104	132	yama_portable	yama_upstream	1073.635	982.048	1.09326	1.08654	1.09983	98
+fixed_panel	one_thread	96-104	36	yama_portable	yama_upstream	2001.734	1832.784	1.09218	1.08492	1.09894	36
+fixed_panel	one_thread	100-104	20	yama_portable	yama_upstream	2178.607	2009.883	1.08395	1.07676	1.09071	20
+fixed_panel	one_thread	72-104	132	combined_general	combined_balanced	216.910	181.446	1.19546	1.18770	1.20347	130
+fixed_panel	one_thread	96-104	36	combined_general	combined_balanced	400.594	345.273	1.16022	1.15085	1.17064	36
+fixed_panel	one_thread	100-104	20	combined_general	combined_balanced	447.157	390.790	1.14424	1.13179	1.15794	20

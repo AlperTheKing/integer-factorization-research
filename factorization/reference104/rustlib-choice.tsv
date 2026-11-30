@@ -1,0 +1,3 @@
+panel	inputs	tifa_us	yama_us	free_choice_us	max_extra_speed	yama_wins	best_fixed_cutoff_bits	cutoff_us
+rustlib	132	216.910	982.048	211.801	1.024124	12	71	216.910
+rustlib-root	132	206.640	956.129	195.779	1.055476	18	71	206.640
