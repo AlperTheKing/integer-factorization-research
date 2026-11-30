@@ -1,0 +1,16 @@
+{
+  "programs": {
+    "stock": "d2cc8f916ec1fae995e7252e9f1804aa88a53b29e4e5667a75860674610d0c07",
+    "joint": "e50f0467271e8fd4cb58220700ac393689bbf92e92cf4b51ba7b93bbee213ca1",
+    "tiny": "de900033b605132a60ea8d92ac63cef063f71572d68deeaa1f89600ef2a4560e",
+    "gmp": "f66b0d192085ab795bda73e084602a5239befcbf5d195ce0db80dab32f117365"
+  },
+  "panel_sha256": "e7fb1f845640482d6a0c904735778459ae47b2aaff884e83cccffaaf6d2e2092",
+  "grid_sha256": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "msiqs_revision": "9aae19efead320e4848464997c29c5fea3baaef4",
+  "harness_sha256": "344bbcd9e87958c8155b0aedc801ee05f023dee50961032ea55f079d3af62ea8",
+  "measurement_sha256": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6",
+  "comparisons": "stock, TinySIQS128 and embedded GMP SIQS divided by joint; per group and width",
+  "order": "four rotations and their reversals; each occupies each slot twice",
+  "summary": "mean over inputs of within-input eight-pass wall median; paired width-stratified input bootstrap"
+}

@@ -1,0 +1,46 @@
+{
+  "ordering": [
+    [
+      "baseline",
+      "ordinary",
+      "forced"
+    ],
+    [
+      "baseline",
+      "forced",
+      "ordinary"
+    ],
+    [
+      "ordinary",
+      "baseline",
+      "forced"
+    ],
+    [
+      "ordinary",
+      "forced",
+      "baseline"
+    ],
+    [
+      "forced",
+      "baseline",
+      "ordinary"
+    ],
+    [
+      "forced",
+      "ordinary",
+      "baseline"
+    ]
+  ],
+  "machine": "arm64",
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "binary_sha256": "d1ff40049c7b26cc83b03bc27d244377f4831d7adf8bc2f9e81195c41321344c",
+  "panel_sha256": "e7fb1f845640482d6a0c904735778459ae47b2aaff884e83cccffaaf6d2e2092",
+  "sources": {
+    "protocol.md": "d4b884653cefa7c6018869fc613991ad8a50a4830cc9376d2d605dec0ebc9ec4",
+    "search.rs": "673cc96086270cf0620d645888fbf6459a7b85c6883ac5a062f3505a99e69bce",
+    "arithmetic.c": "fe699a7e26827a6071fa84a64659785a228a436baead6b30698f8f8e71ff0c7f",
+    "reference.c": "33e5341a84c4dc7714408e3c18efa4e88690849045c17bc955a7f227d0ba31d4",
+    "study.py": "d17b4329ec9a6aa5b6d65a9980a1ad97e3baa22b776701dd2935a87774da8250",
+    "build.sh": "ef6bc9d1dfd47e95b00d44faff87c48163d823348ace7fe3f060f2bb424a29f6"
+  }
+}

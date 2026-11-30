@@ -1,0 +1,7 @@
+group	arm	inputs	observations	tried	smooth	rank	dependencies	native	mean_service_us	mean_setup_us	mean_search_us	within_input_median_us
+narrow	baseline	40	240	0	0	0	0	0	215.356	0.000	0.000	196.306
+narrow	ordinary	40	240	45307	0	0	0	0	1257.438	43.616	998.578	1215.361
+narrow	forced	40	240	45223	0	0	0	0	1450.903	47.649	1182.419	1397.818
+wide	baseline	40	240	0	0	0	0	0	1529.365	0.000	0.000	1494.406
+wide	ordinary	40	240	44736	0	0	0	0	3472.603	53.237	1911.478	3429.496
+wide	forced	40	240	44807	0	0	0	0	4046.246	55.253	2478.273	3998.476
