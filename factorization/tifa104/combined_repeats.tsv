@@ -1,0 +1,15 @@
+input_hint	panel	inputs	stock_us	combined_us	stock_over_combined	combined_wins
+default	root_product	132	222.547	205.921	1.08074	128
+default	shared_scale-a	132	237.944	215.592	1.10368	129
+default	shared_scale-b	132	228.602	209.763	1.08981	128
+default	dependency_order-a	132	231.910	212.574	1.09096	124
+default	dependency_order-b	132	225.946	207.772	1.08747	129
+default	packed_extract-a	132	232.750	214.253	1.08633	132
+default	packed_extract-b	132	231.115	213.319	1.08342	132
+default	all	924	230.116	211.313	1.08898	902
+balanced	root_product	132	190.913	172.694	1.10550	131
+balanced	shared_scale-a	132	203.545	179.182	1.13597	132
+balanced	shared_scale-b	132	194.559	175.255	1.11015	131
+balanced	packed_extract-a	132	198.331	179.811	1.10299	132
+balanced	packed_extract-b	132	196.957	180.021	1.09408	132
+balanced	all	660	196.861	177.393	1.10975	658

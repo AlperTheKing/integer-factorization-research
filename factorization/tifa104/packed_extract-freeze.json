@@ -1,0 +1,42 @@
+{
+  "seeds": {
+    "a": [
+      483631,
+      483647
+    ],
+    "b": [
+      483653,
+      483671
+    ]
+  },
+  "arms": [
+    "stock",
+    "combined",
+    "packed64",
+    "packed128"
+  ],
+  "primary": "complete combined / packed64 and combined / packed128 in default mode on both panels",
+  "secondary": "corresponding balanced mode and stock 0.5.2 controls",
+  "orders": "four rotations and four reverse rotations in each panel and policy",
+  "source": {
+    "packed_extract_study.py": "fc805c35d77f3356b002f2eeb5b9e244fc841e755a1b25364e17bcda78008480",
+    "packed_extract.rs": "db9f73026a67a7db7ce5d0f10e0ba7d9189ec49ffa0d84435146103e088f11a7",
+    "packed_extract_build.py": "bcb863edbe628bcaa66017994d594bd921a9dfb4bca829d229e27dd900b83cc8",
+    "packed_extract_test.c": "4ec37920916cef29e3c429dbf3249acfc8d12f605dc6f221cc199b0a2cba4c72",
+    "bench.py": "5a000c1402fa079dca5a7b071ab604ea92aa39483cf00ddc15932b57969544af",
+    "tune_study.py": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6",
+    "fill_runs_study.py": "fecdb1111c024de299bc831a5cb9f7c60c7ad2d120e419a68f9a90c3c533ef40"
+  },
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "executables": {
+    "stock-default": "242da6a6a676051ffa582dbc3f1d6e7c232f3ad8c1d381f10fb6c73aef02f09b",
+    "combined-default": "c4958e6f4c442eb51ee67c893ea5e4ff2c293276252778d5d2a5c891893a4844",
+    "packed64-default": "f78129be0fffdf35f69d0b3b66ed2633a05bd2d4d7aeba2ccbe89f5dbf3775d5",
+    "packed128-default": "5fc17b0700a79526785ae5a52a83b4fa3ae490e456ef8dbb5dccb9d6310e41e9",
+    "stock-balanced": "8ffbe20aabf2cdbbbab99ee23847ce8c1de11ba4387d4b634d687bc7c809d826",
+    "combined-balanced": "c0053878306155dbfc60ce2aa7c54eb94bf0c8aa99bb1b1981b7d7c689e5fc26",
+    "packed64-balanced": "16ac240148a61c9d79fcbdd09ccdf0cd1b652a80c5d7ed668e50dfa6dd0139e7",
+    "packed128-balanced": "f72a2eb5d17063aa5186993ae0a0e29b83fd9b485ab585a165b1760eca0f0380"
+  },
+  "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002"
+}
