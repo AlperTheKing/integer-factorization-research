@@ -1,5 +1,9 @@
 # Factoring 72–104-bit semiprimes by searching for the factor sum
 
+A fixed two-sided residue wheel took **5.660 µs** per verified factorization on 66 fresh products whose prime-sum offset from ⌈2√N⌉ lay between 2¹⁶ and 2²⁴−1. A filtered baby-step/giant-step implementation of the published method took **7.972 µs** after shared table preparation. The two-sided Rust implementation won on all 66 inputs. In fresh processes, first-factor times for the two methods were 4.429 and 4.311 ms respectively. Ascending search remained fastest for the close-prime class, and direct TIFA remained fastest for ordinary balanced products. [Full comparison and reproduction](split_bench.md) · [Correctness and prior art](split_literature.md) · [Equal-information wheel model](split_model.md) · [Independent fixture checks](split_native_check.md)
+
+## Earlier filtered search and periodic sieves
+
 On 66 held-out products constructed with a larger, bounded gap between their prime factors, a scalar implementation of the published Hittmeir–Shanks filtered baby-step/giant-step method averaged **15.02 µs**. Our strongest periodic hyperbolic sieve averaged **18.64 µs** and classical-scored MPQS averaged **245.59 µs** in the same executable. The published method led on both seeds. On 66 ordinary balanced products, direct MPQS averaged **245.58 µs**, filtered BSGS **251.17 µs**, and the periodic sieve **261.14 µs**. All three return both prime factors. The experiments establish no general 10× improvement over the applicable published methods. [Matched replication, seed results and memory](bsgs.md) · [Hittmeir, §6](https://arxiv.org/pdf/2205.10074)
 
 | Held-out input class, 66 products per row | Direct MPQS | Ascending search, 2¹⁶ positions | Published filtered BSGS, 2²⁴ | Three-period CRT sieve, 2²⁴ |

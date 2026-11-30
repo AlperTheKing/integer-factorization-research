@@ -1,0 +1,9 @@
+arm	fresh_processes	logical_shared_table_bytes	median_setup_wall_us	median_setup_cpu_us	median_warm_peak_rss_mib
+ascending	32	279176	738.542	738.708	4.875
+bsgs	32	267840	144.042	144.229	4.859
+rust_combined	32	70430	325.000	325.146	5.047
+rust_one	32	66366	319.334	319.521	4.984
+rust_one_best	32	70810	328.042	328.229	5.047
+rust_split_best	32	70810	325.709	325.854	5.281
+rust_two	32	70430	326.250	326.979	5.125
+tifa	32	0	0.667	0.833	4.625

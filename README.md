@@ -39,6 +39,8 @@ In the separate scalar benchmark, Rust MPQS averaged 1.696 ms per number and the
 
 We also ran both implementations through the same process-based batch driver. At 18 workers, the established C sieve returned 29,945 factorizations per second and Rust returned 5,821. Each method processed the same inputs in the same partitions and verified every factor pair. [Matched worker comparison](factorization/rust104/worker_control.md)
 
+On 66 fresh semiprimes constructed so that the prime sum lay between 2¹⁶ and 2²⁴−1 positions above the search origin, a fixed two-sided Rust wheel reduced mean warm factorization time from **7.972 to 5.660 µs** against the Hittmeir-style filtered baby-step/giant-step implementation (**1.408×**, paired 95% interval 1.363–1.458). Direct TIFA led on ordinary balanced inputs, where the search found only one of 66 products. Ascending Fermat search led on the close-prime inputs. [Measurements and scope](factorization/hyper104/split_bench.md) · [Correctness and prior art](factorization/hyper104/split_literature.md) · [Independent checks](factorization/hyper104/split_native_check.md)
+
 ### Earlier experiments
 
 - **Reusing the same modular roots.** On 132 balanced semiprimes, the fastest multiple-polynomial quadratic sieve (MPQS) variant that shared roots across several denominators took 248.88 µs per complete factorization. Using the ordinary denominator with the same relation collector took 241.85 µs. On a separate 66-input panel, the shared-root search split 15 numbers within its position budget. The ordinary sieve split 25 with the same per-input budgets. [Measurements and verification](factorization/homogeneous104/README.md)

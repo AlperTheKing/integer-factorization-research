@@ -1,0 +1,49 @@
+panel	class	arm	inputs	early_hits	emergency_completions	mean_wall_us	mean_cpu_us	mean_excess_on_misses_vs_direct_us
+fresh	close	ascending	66	66	0	0.890	0.997	
+fresh	close	bsgs	66	66	0	6.058	6.168	
+fresh	close	rust_combined	66	66	0	19.738	19.845	
+fresh	close	rust_one	66	66	0	7.552	7.657	
+fresh	close	rust_one_best	66	66	0	17.962	18.067	
+fresh	close	rust_split_best	66	66	0	7.017	7.123	
+fresh	close	rust_two	66	66	0	4.606	4.711	
+fresh	close	tifa	66	0	0	170.258	170.367	0.000
+fresh	far	ascending	66	0	0	182.388	182.497	3.250
+fresh	far	bsgs	66	66	0	7.972	8.081	
+fresh	far	rust_combined	66	66	0	20.027	20.134	
+fresh	far	rust_one	66	66	0	9.871	9.979	
+fresh	far	rust_one_best	66	66	0	18.956	19.065	
+fresh	far	rust_split_best	66	66	0	9.353	9.457	
+fresh	far	rust_two	66	66	0	5.660	5.768	
+fresh	far	tifa	66	0	0	179.138	179.200	0.000
+fresh	ordinary	ascending	66	1	0	174.364	174.478	3.243
+fresh	ordinary	bsgs	66	1	0	184.597	184.708	13.606
+fresh	ordinary	rust_combined	66	1	0	195.347	195.456	24.322
+fresh	ordinary	rust_one	66	1	0	187.160	187.266	16.181
+fresh	ordinary	rust_one_best	66	1	0	195.195	195.303	24.166
+fresh	ordinary	rust_split_best	66	1	0	183.315	183.419	12.303
+fresh	ordinary	rust_two	66	1	0	181.919	182.022	10.912
+fresh	ordinary	tifa	66	0	0	172.181	172.288	0.000
+previous	close	ascending	66	66	0	0.997	1.099	
+previous	close	bsgs	66	66	0	6.135	6.241	
+previous	close	rust_combined	66	66	0	18.992	19.099	
+previous	close	rust_one	66	66	0	7.538	7.648	
+previous	close	rust_one_best	66	66	0	18.523	18.629	
+previous	close	rust_split_best	66	66	0	6.872	6.978	
+previous	close	rust_two	66	66	0	4.467	4.569	
+previous	close	tifa	66	0	0	185.874	185.985	0.000
+previous	far	ascending	66	0	0	180.739	180.846	3.228
+previous	far	bsgs	66	66	0	7.865	7.972	
+previous	far	rust_combined	66	66	0	20.106	20.214	
+previous	far	rust_one	66	66	0	9.847	9.957	
+previous	far	rust_one_best	66	66	0	19.748	19.854	
+previous	far	rust_split_best	66	66	0	8.127	8.237	
+previous	far	rust_two	66	66	0	5.785	5.889	
+previous	far	tifa	66	0	0	177.510	177.620	0.000
+previous	ordinary	ascending	66	0	0	179.239	179.345	3.357
+previous	ordinary	bsgs	66	0	0	188.632	188.741	12.751
+previous	ordinary	rust_combined	66	0	0	199.733	199.841	23.851
+previous	ordinary	rust_one	66	0	0	192.158	192.269	16.276
+previous	ordinary	rust_one_best	66	0	0	199.119	199.228	23.237
+previous	ordinary	rust_split_best	66	0	0	188.774	188.885	12.893
+previous	ordinary	rust_two	66	0	0	186.267	186.380	10.385
+previous	ordinary	tifa	66	0	0	175.881	175.991	0.000

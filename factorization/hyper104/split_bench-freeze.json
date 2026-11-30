@@ -1,0 +1,40 @@
+{
+  "files": {
+    "split_bench_protocol.md": "8a21ebca5b33be185c3e07e0fc06b9abda47ea2ed6c8538b3c4cbafdb4075d74",
+    "split_bench.c": "2479dfd7de46ce646674ad5ee72d730b1ac0372e1fd586c46a76f704da03ea12",
+    "split_bench.py": "4e8cacd9c5a653e790acd10c75031715bad67466e5470e39a5c909a34122ee0f",
+    "split_bench_report.py": "e713f579734662043a18e9f86335a7450b27bb643670468d3e0c6f64a07c561a",
+    "split_build.py": "c35c0a649d8c4c4373d72d7310273173d507ea213891f2fdb33d83091153f21f",
+    "bsgs.c": "f590a27bf5470614afacfd6cba3624f4352a02f96563677a786cff00241876f5",
+    "stage.c": "a1c53eb64da9b0724d5879638c41bf490357b9cb5e802d44af6eb25326e3bb5f",
+    "bsgs.h": "dcb315dd954a1af951b52bec8672016b17fb190f6e27098645854feda36b4bd6",
+    "stage.h": "a9b59398165f2e020d6afe1c71d1cc92abf80efe82bafdb60b07fa24c85a3064",
+    "crt_bench_inputs.py": "2f0f85eeb727d149a7dd8f7f54cac7dbd1c69f182ce211ec98aec59e1fc28d43",
+    "bench_inputs.py": "78d18b4fa09e2d44c6c75defc83682078853b4270cd5a881b6433daeb4021481",
+    "inputs.py": "d247371ba7ceab8eccf8e04849129d42ac53c21b8719a3de1c2be45bae109002",
+    "split.rs": "2fab01f70c5c7cf54f96c3aca98e83958fa3808bad70db681ae496be3ceae676"
+  },
+  "binary": "78de9ef4eba6a1ad4a6e304577f2b01c49dfb28e974d3f3f130ec1daffca1095",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "archive": "39f5a38d4b80e9045eb7a5b568989b691b31f3f6ef4f4f6334b923a4c801ea54",
+  "old": "495e1936983553b187daf9a33a34657186c90ff4568a30a9c70b63b8d707b374",
+  "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002",
+  "seeds": [
+    670151,
+    670173
+  ],
+  "arms": [
+    "tifa",
+    "ascending",
+    "bsgs",
+    "rust_one",
+    "rust_two",
+    "rust_combined",
+    "rust_one_best",
+    "rust_split_best"
+  ],
+  "build_tools": {
+    "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+    "clang": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+  }
+}
