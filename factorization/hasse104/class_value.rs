@@ -28,8 +28,8 @@ fn gcd(mut a: u64, mut b: u64) -> u64 {
     a
 }
 
-fn class_value(n: u64, j: i64) -> u64 {
-    assert!(n >= 3 && n % 2 == 1 && n <= 3000);
+pub(crate) fn class_value(n: u64, j: i64) -> u64 {
+    assert!(n >= 3 && n % 2 == 1 && n <= 1_048_575);
     let j = j.rem_euclid(n as i64) as u64;
     let mut p = MaybeUninit::<Polynomial>::uninit();
     // The fmpz value 0 represents an initialized small integer. FLINT owns
@@ -52,7 +52,7 @@ fn class_value(n: u64, j: i64) -> u64 {
 
 fn main() {
     let args: Vec<_> = std::env::args().skip(1).collect();
-    assert_eq!(args.len(), 2, "usage: class-value odd-N(3..3000) signed-j");
+    assert_eq!(args.len(), 2, "usage: class-value odd-N(3..1048575) signed-j");
     let n: u64 = args[0].parse().unwrap();
     let j: i64 = args[1].parse().unwrap();
     unsafe { flint_set_num_threads(1) };

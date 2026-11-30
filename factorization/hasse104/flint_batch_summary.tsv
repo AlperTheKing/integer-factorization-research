@@ -1,0 +1,3 @@
+clock	batches	inputs	calls_per_input	calls	mean_ns_per_call	batch_min_ns_per_call	batch_p25_ns_per_call	batch_median_ns_per_call	batch_p75_ns_per_call	batch_max_ns_per_call
+wall	32	16	131072	2097152	37.525159	29.267624	31.211067	34.813889	41.859634	63.016891
+thread_cpu	32	16	131072	2097152	37.524938	29.270172	31.213600	34.816422	41.863926	63.025787

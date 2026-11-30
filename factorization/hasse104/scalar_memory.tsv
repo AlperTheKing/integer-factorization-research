@@ -1,0 +1,5 @@
+method	inputs	verified_timed_calls	peak_rss_bytes	mean_per_input_median_wall_ns	mean_per_input_median_thread_cpu_ns
+coeff	16	128	284983296	563954109.344	563317218.781
+direct	16	128	36061184	511245940.094	510726687.531
+compact	16	128	39485440	115299996.062	115191231.906
+flint	16	128	2752512	38.969	168.031

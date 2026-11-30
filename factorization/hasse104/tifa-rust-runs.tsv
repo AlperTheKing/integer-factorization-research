@@ -1,0 +1,9 @@
+round	order	engine	verified	fallbacks	process_wall_ns
+0	0	rust	132	0	337426667
+0	1	tifa	132	0	40455375
+1	0	tifa	132	0	38135417
+1	1	rust	132	0	230026584
+2	0	rust	132	0	230038917
+2	1	tifa	132	0	38038875
+3	0	tifa	132	0	37803292
+3	1	rust	132	0	229894250
