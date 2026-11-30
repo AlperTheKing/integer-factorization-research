@@ -1,0 +1,17 @@
+{
+  "services": {
+    "stock-default": "242da6a6a676051ffa582dbc3f1d6e7c232f3ad8c1d381f10fb6c73aef02f09b",
+    "combined-default": "c4958e6f4c442eb51ee67c893ea5e4ff2c293276252778d5d2a5c891893a4844"
+  },
+  "harness": "2706474d4de62a315a40b544257cafdc8ceebe7ed4618c156eeb3c4d27e7313e",
+  "study": "082533d0013723280e5e660bee410c3e0456ffab75abf93be7e40ca18b9c97cb",
+  "panels": {
+    "a": "a3ce5dc41efc6ba4b2abd6e665a98d45fca719de74dcc46cc5df4220b2671c21",
+    "b": "abf4b34c5312aa33e2a7730879bbce1ad13815fad459adb5200eea836dea153c"
+  },
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "rounds": 16,
+  "orders": "ABDC BCAD CDBA DACB, then their reversals, complete eight-round block repeated twice; A=stock/1 B=combined/1 C=stock/6 D=combined/6",
+  "batch": "100 inputs, process launch and collection included; verify all labels and zero fallback",
+  "intervals": "4000 paired bootstrap over rounds for batch medians and ratios; stratify 100 per-input one-worker latency medians by bit width"
+}

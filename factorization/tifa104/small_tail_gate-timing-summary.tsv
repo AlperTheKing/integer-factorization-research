@@ -1,0 +1,2 @@
+cases	replicates	complete_us	gate_us	complete_div_gate	ci_lo	ci_hi	gate_faster
+40	8	84.0853625	82.825075	1.0152162554636988	0.9837144236500516	1.0495565720563187	25
