@@ -1,0 +1,19 @@
+{
+  "requests": 2112,
+  "inputs": 48,
+  "status": {
+    "ok": 2112
+  },
+  "A4": 11396,
+  "PARI_fallbacks": 0,
+  "sha256": {
+    "cover_holdout_pins.json": "090b8c33a574190c41226601dfad3bdfafdb3a762ab31885dab6c1f0dcbed124",
+    "cover_holdout_0.tsv.gz": "9905afac8f6ff1cd40469387ad906f4db5b91395ee022ddbcb287c1970ca5883",
+    "cover_holdout_1.tsv.gz": "87232bcaeb39bc8f4aa0f1459c7287ecbbb3ec8c8f9a3ac67945009d783536d4",
+    "cover_holdout_2.tsv.gz": "1a8cb6e6c452d0ef7d05aa5ce316c5afca2b117827e184886580fdcc7320c991",
+    "cover_holdout_3.tsv.gz": "bd85201a182432d198891dcea1ff2bc71f37b542a136d7629808ef41e9b3b9f6",
+    "cover_holdout_medians.tsv": "d4f678b1cd3aff824228671c6b16cba754a7c97b3bc8d37e59a69712e91ba602",
+    "cover_holdout_summary.tsv": "64a669197d2e34c5c0004d8f0918b9e3faf47b286d2d3d00b2957d2574e8c51e",
+    "cover_holdout_ratios.tsv": "5ed04dcc95b60baa6739712d796a0b26f5d2cf4df46d009da6fc8b7b9aed9912"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "waves": 40,
+  "status": {
+    "ok": 40
+  },
+  "residents": 60,
+  "verified_outputs": 1280,
+  "A4": 6720,
+  "PARI_fallbacks": 0,
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/throughput_pins.json": "97c6fa89afc946f307969f6de26bd87a96b35b6d333b0bd56606789766f42dd1",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/throughput_waves.tsv": "a57097f8f51b8c2aea666751340c035103970e61e0a2b290dae9b37bd562113d",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/throughput_workers.tsv": "3d4cbc808504dff411b099272ddb3839e7856c08aa6bdf7e16f59eef4cadade1",
+    "/Users/alper/Projects/AsalCheck/factorization/early_factor/throughput_rows.tsv.gz": "3b7f16e06ad8169e8a72e1e4f97e3c3c506196f2ad9ac1820e178aa978b76567"
+  }
+}

@@ -1,6 +1,6 @@
 # Early factor search and terminal sieve on ordinary integers
 
-We timed complete factorizations of uniformly drawn integers, including even inputs, primes and powers. For each original integer the solver returns all prime factors and their multiplicities. A4 v2 tests every distinct final factor and the service checks the reconstructed product. PARI independently proved the expected primes before timing. Each service received the original integer alone. [Population](fresh_ordinary.py) · [Measurement protocol](protocol.md) · [Audited results](service_audit.json)
+We timed complete factorizations of uniformly drawn integers, including even inputs, primes and powers. For each original integer the solver returns all prime factors and their multiplicities. A4 v2 tests every distinct final factor and the service checks the reconstructed product. PARI independently proved the expected primes before timing. Each service received the original integer alone. The principal one-worker timings used one host and no explicit core pinning. Three disjoint populations comprised 240 inputs, with 8,640 timed calls and 45,520 A4 checks. The resident-process throughput tests used subsets of these inputs. [Population](fresh_ordinary.py) · [Measurement protocol](protocol.md) · [Audited results](service_audit.json)
 
 ## Independent confirmation
 
@@ -32,8 +32,20 @@ The order-search probes found zero fixed-base factors on the 55 eligible archive
 
 There is also a finite compression bound for TIFA's actual stage-two roster. At the native p−1 bounds 315/15,750, a divisibility witness exists for every deleted row of a minimum 1,255-row subset of the original 1,320. It preserves which prime orders are covered. Repeated prime factors can have different valuations in the product gcd after deletion. Generating the table alone does not establish a complete factorization speedup. [Proof for the native wheel](wheel_support.md) · [Roster counts](wheel_counts.tsv) · [Independent arithmetic witness](wheel_audit.json)
 
+## A separate 48-input test of the mathematical search
+
+On 48 additional uniform integers of 176, 200, 224 and 240 bits, the prespecified dense operand-stride search averaged 126.25 ms end to end. Its promoted primitive cover averaged 125.90 ms, a ratio of 1.003× (paired 95% interval 0.997–1.007). The search-disabled reference took 126.02 ms. Full msiqs behind the original prepass averaged 100.77 ms, with 27.81 MiB peak RSS versus 186.22 MiB for the disabled reference. The paired interval for their time ratio was 0.947–1.330. Every one of the 2,112 requests completed and matched the expected factors, with 11,396 A4 checks. The roster for this full-solver trial was fixed before the two 201-row variants were available. Their separate stage measurements appear above. [Holdout design](cover_holdout_protocol.md) · [Complete results](cover_holdout_summary.tsv) · [Paired intervals](cover_holdout_ratios.tsv)
+
+## Throughput of independent integers
+
+On a fixed 32-number subset of U/V, TIFA’s original early search with the paired sieve processed 7.18 inputs/s with one resident process and 11.23 with two. The GMP-ECM early search gave 12.84 and 17.07 inputs/s, and the original early search with an msiqs terminal gave 9.04 and 14.34. This subset includes the 223-bit residual responsible for the early-search reversal. The stage-disabled and operand-stride variants both gave about 7.18 and 11.2 inputs/s. Each process ran one worker and took a fixed round-robin queue. Wave time includes startup and validation in the coordinator. All 40 waves and 1,280 outputs passed, with 6,720 A4 checks. [Queue size, timing and memory](throughput_summary.tsv) · [Paired block results](throughput_ratios.tsv)
+
+On a separate 32-number queue from AA/AB the native early search with paired TIFA sieve went from 38.91 to 58.21 inputs/s and the same early search with an msiqs terminal from 37.31 to 58.56. Peak sums for the latter two-process run were 30.39 MiB, compared with 53.25 MiB for paired TIFA. [Independent queue results](cross_results.md#independent-input-throughput)
+
 ## Running the experiments
 
 The upstream artifacts, exact compiler commands and library hashes are recorded in the native, Yamaquasi, stride and crossed-driver build receipts. The host uses the same installed GMP across applicable services. Rust additions use scalar arithmetic. The underlying libraries include native C implementations. Restoring archived build paths or rebuilding and generating new manifests is required on another host. The archived manifests describe the original binaries.
 
 The experiment scripts accept `freeze` and `run` for the U/V/W/X service and the independently generated crossed service. Run their analysis scripts after collecting every rotation. The Y/Z roster was fixed separately. Labels for the new populations used a 256 MiB PARI stack after the initial 16 MiB allocation proved insufficient. Every original draw was retained. [Crossed holdout protocol](cross_protocol.md) · [Y/Z protocol](cover_holdout_protocol.md) · [Stage comparison protocol](cover_protocol.md)
+
+An empirical calculation on the independent 96-input factorial panel gave a cost-free selector all four complete timings on each integer. Even this hindsight choice could improve on the best fixed implementation by only 1.063× on AA/AB and 1.047× on AC/AD. Larger gains on these measured inputs require a different arithmetic path or switching within a solve. [Routing headroom](cross_ceiling.tsv)
