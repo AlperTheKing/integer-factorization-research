@@ -1,0 +1,18 @@
+{
+  "programs": {
+    "joint": "e50f0467271e8fd4cb58220700ac393689bbf92e92cf4b51ba7b93bbee213ca1",
+    "flint_qs": "6996e5a2483cc585db320bc124721ca3fc5f37488b77a55bf145643b28096d7e"
+  },
+  "sources": {
+    "flint_qs_study.py": "1f86d0f9aaabdc6afb6a7a811656a131646d0da81f858d33b3ca6138d2941665",
+    "flint_qs_adapter.c": "640360aa4f4caae2199b3826a279cfab4c556e479544e1faa92108f54655f42c",
+    "flint_qs_build.py": "9d2d75a44d5840a3ecedaa7df1a749a783a208543b39a2c81b3783138005f8af",
+    "flint_qs_test.c": "69ecc4ed2572ddc072ba1b5b11e2e0451caf4a88a97ef825dfcb3d746612e609"
+  },
+  "panel": "e7fb1f845640482d6a0c904735778459ae47b2aaff884e83cccffaaf6d2e2092",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "workers": "single input in each process, 1 / 6 independent round-robin workers for throughput",
+  "scalar": "eight paired AB BA BA AB AB BA BA AB passes per group, input order reversed and rotated",
+  "batch": "four cold-launch Williams orders per group with 40 inputs each",
+  "outcome": "input medians, then width-stratified ratio of means, 4000 paired resamples"
+}

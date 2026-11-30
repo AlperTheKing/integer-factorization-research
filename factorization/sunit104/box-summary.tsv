@@ -1,0 +1,5 @@
+low	high	arm	inputs	rows	eligible	rank	dependencies	splitting_dependencies	native	mean_service_us	mean_search_us	mean_setup_us	mean_paired_median_us
+72	104	baseline	40	0	0	0	0	0	0	202.415	0.000	0.000	195.794
+72	104	box	40	873840	90	90	0	0	0	1323.590	1099.798	2.257	1314.804
+112	128	baseline	40	0	0	0	0	0	0	1501.289	0.000	0.000	1492.701
+112	128	box	40	873840	0	0	0	0	0	2625.310	1120.304	2.273	2616.416

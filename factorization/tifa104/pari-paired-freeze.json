@@ -1,0 +1,34 @@
+{
+  "programs": {
+    "joint": "2b3e377b8cd21cd03af461437845281bdf7fb9ea6dddbddd248acfbbc9269460",
+    "pari": "9f7960855612669fd41bc5b4cb2b6706e908f2eb037e8dead17f8e049a0d542b"
+  },
+  "trace": "cf1e842a8b4fd462a96ff925e31e9a651d0a92615d34d586e8c227093d21e301",
+  "sources": {
+    "pari_paired.py": "bbac8b9797514abfedaa9385575a2f9ba9958147b5176ca39dd0ea01eab0cba5",
+    "pari_build.py": "e2d0934151ddfc3b560768f6a6c17428f01f205918757b4bc38ed97ca98c3e45",
+    "tune_study.py": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6",
+    "memory.py": "40b21bf4ba4f26d1e947a9d185c7712d15530636ecd88649602cbcc0faadbc39"
+  },
+  "panel": "e7fb1f845640482d6a0c904735778459ae47b2aaff884e83cccffaaf6d2e2092",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "groups": {
+    "grid-72-104": [
+      72,
+      80,
+      88,
+      96,
+      104
+    ],
+    "builtin-112-128": [
+      112,
+      116,
+      120,
+      124,
+      128
+    ]
+  },
+  "orders": "AB BA BA AB repeated with shifted input order",
+  "reference": "PARI 2.19.1 factorint(N,0), single engine, native default stages",
+  "joint": "expanded TIFA 0.5.1, one thread, RANDOM hint everywhere, narrow fixed grid"
+}

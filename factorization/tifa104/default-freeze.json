@@ -1,0 +1,12 @@
+{
+  "methods": {
+    "joint": "2b3e377b8cd21cd03af461437845281bdf7fb9ea6dddbddd248acfbbc9269460",
+    "flint": "b17d39533df2408205b016af9e25d1fb96965d65f548b19f39468194ff537453"
+  },
+  "native_flint_sha256": "c80de11f3383c1d5cbe9fa9b1cc82a9c475e7bbfde5dfb7bf68f92a9f8781d7f",
+  "panel": "e7fb1f845640482d6a0c904735778459ae47b2aaff884e83cccffaaf6d2e2092",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "study": "1736b5dd60d79f846d402732e0341be7024d6f0c33f12ad225aae123d48b9bfd",
+  "batch_driver": "1f86d0f9aaabdc6afb6a7a811656a131646d0da81f858d33b3ca6138d2941665",
+  "protocol": "eight AB/BA scalar observations, exact-width paired bootstrap, native inputs, one software thread"
+}

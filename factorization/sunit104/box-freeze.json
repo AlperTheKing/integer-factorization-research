@@ -1,0 +1,17 @@
+{
+  "sources": {
+    "determinant_protocol.md": "d3727deff9b0cecd284e37f4fc3d96ce137965f7dc440054ab88c0cde42d83aa",
+    "box_search.rs": "550e49f6070ea8dcac040adba3321698179fd13a32919d989e237b06d237bc98",
+    "box_service.rs": "0af41cdddc69efe07d851275325a5341c018a1797900971a5c40c3713da46971",
+    "box_build.py": "0b18f448570f0eccbf1c76487034324af49de4f1b629b4e034f3f591e78f2032",
+    "box_study.py": "17a343ff451260799b5b9bb43f53bc238091594f68204202923e3bfaf2742132",
+    "study.py": "d17b4329ec9a6aa5b6d65a9980a1ad97e3baa22b776701dd2935a87774da8250",
+    "build.sh": "ef6bc9d1dfd47e95b00d44faff87c48163d823348ace7fe3f060f2bb424a29f6",
+    "arithmetic.c": "fe699a7e26827a6071fa84a64659785a228a436baead6b30698f8f8e71ff0c7f",
+    "reference.c": "33e5341a84c4dc7714408e3c18efa4e88690849045c17bc955a7f227d0ba31d4"
+  },
+  "binary": "b46e286e65ebe87555439a091f25434c10e51245e2583259717305ce480b460b",
+  "panel": "e7fb1f845640482d6a0c904735778459ae47b2aaff884e83cccffaaf6d2e2092",
+  "machine": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "ordering": "six permutations of inputs; three AB and three BA arm orders"
+}

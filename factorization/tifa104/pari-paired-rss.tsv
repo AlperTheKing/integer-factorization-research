@@ -1,0 +1,17 @@
+group	round	slot	arm	verified	peak_rss_bytes
+grid-72-104	0	0	joint	40	5521408
+grid-72-104	0	1	pari	40	7520256
+grid-72-104	1	0	pari	40	7503872
+grid-72-104	1	1	joint	40	5636096
+grid-72-104	2	0	joint	40	5505024
+grid-72-104	2	1	pari	40	7503872
+grid-72-104	3	0	pari	40	7503872
+grid-72-104	3	1	joint	40	5636096
+builtin-112-128	0	0	joint	40	5783552
+builtin-112-128	0	1	pari	40	7536640
+builtin-112-128	1	0	pari	40	7536640
+builtin-112-128	1	1	joint	40	5783552
+builtin-112-128	2	0	joint	40	5783552
+builtin-112-128	2	1	pari	40	7536640
+builtin-112-128	3	0	pari	40	7536640
+builtin-112-128	3	1	joint	40	5767168
