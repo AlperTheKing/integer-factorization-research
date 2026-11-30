@@ -1,0 +1,20 @@
+{
+  "arms": [
+    "combined",
+    "least_restrictive_nontrivial full",
+    "least_restrictive_nontrivial prepared",
+    "min_candidates_7_of_8 full",
+    "min_candidates_7_of_8 prepared",
+    "min_candidates_6_of_8 full",
+    "min_candidates_6_of_8 prepared"
+  ],
+  "rounds": 14,
+  "shuffle_seed": 550123,
+  "interval": "4000 paired N resamples",
+  "study": "373b0e2e32cacdfb153962514487ec6113ff11bd3304add370357810738ee7e0",
+  "rust": "9c58b95e53a4e874af4891f8d54aef58c5c7d191150be9a8a77c3b135eefaf5a",
+  "binary": "8c8f9d87aa9ed56cd077712ace1139d7fd0f1da2d8b2d5b70a82ccad59aaabfc",
+  "base": "f679de275af63d5af1e649701319323e085743120e3cac25271e899cb7b167ab",
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "scope": "native polynomials and stop supplied; mark union only; no classification or fallback on missed cases"
+}

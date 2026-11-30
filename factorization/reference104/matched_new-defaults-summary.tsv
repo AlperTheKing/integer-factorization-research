@@ -1,0 +1,10 @@
+stage	policy	bits	inputs	A	B	A_us	B_us	A_div_B	lo95	hi95	B_wins
+builtin	general	72-104	132	stock	combined	243.840	221.918	1.09878	1.09231	1.10491	132
+builtin	general	96-104	36	stock	combined	464.626	424.405	1.09477	1.08481	1.10506	36
+builtin	general	100-104	20	stock	combined	532.493	485.184	1.09751	1.08467	1.11058	20
+builtin	general	72-104	132	mainline	combined	307.103	221.918	1.38386	1.34616	1.42380	129
+builtin	general	96-104	36	mainline	combined	538.819	424.405	1.26959	1.21432	1.32436	34
+builtin	general	100-104	20	mainline	combined	597.455	485.184	1.23140	1.16081	1.29932	19
+builtin	general	72-104	132	ruler	combined	4978.534	221.918	22.43413	21.33007	23.62231	132
+builtin	general	96-104	36	ruler	combined	7574.223	424.405	17.84669	16.39375	19.38750	36
+builtin	general	100-104	20	ruler	combined	9900.498	485.184	20.40565	18.47638	22.62663	20

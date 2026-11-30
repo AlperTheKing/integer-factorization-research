@@ -1,0 +1,12 @@
+{
+  "programs": {
+    "stock": "242da6a6a676051ffa582dbc3f1d6e7c232f3ad8c1d381f10fb6c73aef02f09b",
+    "combined": "c4958e6f4c442eb51ee67c893ea5e4ff2c293276252778d5d2a5c891893a4844",
+    "mainline": "e611815d39aa514211f7f5e752584001f6837ea2c0a5999f006d88676701b7b0",
+    "ruler": "a4f4c84cbb84f17bcf247607863ddd8988d3a1d0fd9c5b2af14e1c9756a45751"
+  },
+  "panel": "0303161751b35316cfde18f9545703be0d06d6037cb8c255c50628313ce23bf2",
+  "script": "f988182e0cd47209a11ab28ebac8652c4397e7a1d0bf10e3ff66b51c47d5d7bc",
+  "policy": "eight paired rotations of stock, combined, mainline and ruler; no tuning files in any arm; same inputs as primary study",
+  "endpoint": "all 132; predefined 96-104 and 100-104 subgroups"
+}

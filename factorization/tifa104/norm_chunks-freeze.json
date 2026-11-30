@@ -1,0 +1,8 @@
+{
+  "population": "The eight archived 80-bit discovery windows, followed by the fixed 40 independently generated 80-bit 12-half replication windows. All outcomes previously known only for physical order.",
+  "class": "Use the earlier two-large-prime class with odd-exponent outside primes at most 16384. In the 40-case replication every prime dividing the outside square part must also be at most 16384.",
+  "primary": "Partition each half into 250-position chunks. Order the chunks over all available halves by ascending absolute reduced polynomial value at the exact midpoint, with ties by half then position. Scan each chunk in ascending physical order.",
+  "controls": "Physical order, a fixed random permutation of identical chunks seeded by 612103 XOR N, ascending exact absolute reduced norm over all individual positions with ties in physical order, and midpoint order within consecutive groups of four halves.",
+  "outcome": "Coordinates consumed to the first exact proper gcd, or all positions on an exhausted input. Report full-position and complete-terminal-chunk charges separately. Reproduce the archived physical answers and exact nullities.",
+  "timing": "A time gain requires an implementation and matched comparison. Counts may grant advance polynomial generation and perfect recognition of the chosen relation class."
+}

@@ -1,0 +1,29 @@
+{
+  "y": 13,
+  "t": 2,
+  "selection": "maximize discovery splits then minimize unique physical candidates, then smaller y,T",
+  "grid": [
+    [
+      13,
+      31,
+      61,
+      127
+    ],
+    [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ]
+  ],
+  "source_sha256": "87a16927c370885f5ce8d56d96807a4642a30d78e0a8055a0b7a07e47f50360f",
+  "rust_sha256": "9ff7daecb2cbddd0f350c59a6ddec40aff8cfc16017f6a141c30fc5b73b90956"
+}

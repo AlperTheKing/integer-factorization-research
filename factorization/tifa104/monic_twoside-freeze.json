@@ -1,0 +1,35 @@
+{
+  "arms": {
+    "stock": "d793e4c4d4d8571005b2453a19d25edc32bc4b0b95d9e37adaae6808bf7cb208",
+    "base": "e8331f5823819844da5e5319e4109dd821da774e7e8427335262a51306cb9af4",
+    "monic": "9de063e70c8310a213a6c86a11bdd1eada93eb9c2800e0ae81a33f3149fa70be",
+    "multiple": "e14a48ff03e81474bd51dbd9daf92d8a3eb1f5c962d8a06261dd677de9a468e3"
+  },
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "seeds": [
+    708929,
+    708930,
+    708931,
+    708932,
+    708933,
+    708934,
+    708935,
+    708936,
+    708937,
+    708938
+  ],
+  "widths": [
+    80
+  ],
+  "blocks": 48,
+  "width": 1536,
+  "bound": 16384,
+  "odd_base": 96,
+  "holdout": "Two factors of generated 80-bit products, one software thread. Eight balanced arm orders. All fallbacks and primality checks paid.",
+  "sources": {
+    "monic_twoside.rs": "4519e339e2f2eedddf65712bc2d45a31aef616c7e5259c22200b278e5af04fb3",
+    "monic_twoside_bridge.c": "7bae0eb8648a89114f3e8ff512c932bb86da490a3ac648b4081c46c552dafb5d",
+    "monic_twoside_build.py": "9db82491b0528bf7f2fecb64d21eac97d92f7d3367a52a3ab97e41a33a47f995",
+    "monic_twoside_study.py": "cca3f21fd11060599e0cf25e0dd7e34ec82ae13a100153cd0d8311d63484bd1e"
+  }
+}

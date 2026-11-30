@@ -1,0 +1,17 @@
+arm	repeat	peak_bytes
+stock	0	3620864
+stock	1	3719168
+stock	2	3702784
+stock	3	3702784
+base	0	3735552
+base	1	3751936
+base	2	3768320
+base	3	3735552
+monic	0	4505600
+monic	1	4505600
+monic	2	4456448
+monic	3	4407296
+multiple	0	4538368
+multiple	1	4538368
+multiple	2	4521984
+multiple	3	4505600

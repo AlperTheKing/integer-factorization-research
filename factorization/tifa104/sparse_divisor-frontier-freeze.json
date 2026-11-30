@@ -1,0 +1,20 @@
+{
+  "policies": {
+    "least_restrictive_nontrivial": [
+      127,
+      16
+    ],
+    "min_candidates_7_of_8": [
+      61,
+      64
+    ],
+    "min_candidates_6_of_8": [
+      127,
+      512
+    ]
+  },
+  "source_sha256": "0dbe0e38d54b93a1ef4ec8ec4e03af8e14623cb0c3d6d7d10d00cbf3e3baf201",
+  "binary_sha256": "818addfddce2bc3f02a1e0b98ee3f6b1c1d43b7707638d571b658e6316096d50",
+  "discovery_sha256": "edc8a62f3ab8dc3b847b697e10be0589ac5ff9c7f4ca30f922119fb9d7ef01df",
+  "primary": "paid unique candidates, affected early splits and total CRT class visits"
+}
