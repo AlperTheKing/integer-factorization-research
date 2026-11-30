@@ -1,0 +1,3 @@
+bits	inputs	traced_halves	setup_us	fill_us	a4_us	setup_fill_us	setup_fill_a4_us	complete_control_us	control_over_prefix_a4	paired_lo95	paired_hi95
+80	8	52	19.779	4.677	56.875	24.505	81.385	143.651	1.765	1.671	1.854
+120	8	268	87.828	116.753	58.565	205.016	264.076	1359.469	5.148	4.854	5.405

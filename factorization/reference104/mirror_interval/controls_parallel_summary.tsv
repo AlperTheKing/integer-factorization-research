@@ -1,0 +1,5 @@
+bits	engine	inputs	mean_median_wall_us	mean_median_cpu_us
+120	retained1	8	1760.528	1760.375
+120	retained2	8	1261.815	2048.000
+120	stock1	8	1868.737	1867.875
+120	stock2	8	1316.685	2156.438

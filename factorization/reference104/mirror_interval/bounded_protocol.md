@@ -1,0 +1,11 @@
+# Relation coverage on the archived SIQS trajectories
+
+Use every archived coordinate from the eight 80-bit and eight 120-bit balanced synthetic inputs. The primary bound on odd prime labels is 131071. Compare the full set with a policy that accepts a row only when each odd prime above the half width has a second odd occurrence within the same half. Grant the local policy its companions from the entire half, including positions beyond the stopping coordinate and rows that fail the bound. Measure first productive coordinate, nullity, and verified integer factor. All primes through the width and all even valuations are unrestricted within the primary policy. A bound of 16384 on the 80-bit inputs cross-checks the previous independently factored trajectories. The SIQS coefficients are supplied for this dependency experiment. Measure full scalar general references separately on the same inputs with A4 on both returned factors. An oracle prefix or a root-count reduction alone establishes no elapsed-time gain.
+
+## Follow-up after the first local rank result
+
+Compare four nested parity systems using all eligible rows. For p above the width, label the parity column with (prime, group). Groups are the half, the precise polynomial including both signs, the slope dA, or the whole modulus. Smaller primes keep their original columns. Only a dependence with even parity in each group can merge into an integer square. These ranks test whether different polynomial shifts or different slopes must exchange parity. This is a retrospective extension on the same data. No parameter is trained.
+
+## Follow-up after comparing the slope and global matrices
+
+For 120 bits, keep the bound 131071 on all odd labels. Examine how many primes must be shared between the two slopes to recover a factor. Merge labels in increasing rational prime order, keeping every other label separate across slopes. A prime above the width can change the kernel only if it appears in eligible rows of both slopes. Binary-search this ordered list for two thresholds, one through the full archived window and one through the earliest globally productive coordinate. The results describe this specific ordering and use the full eligible row stream as an oracle. Recompute a witness at each threshold and verify the preceding level has no split.

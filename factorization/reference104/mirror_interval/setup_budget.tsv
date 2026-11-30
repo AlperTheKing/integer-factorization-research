@@ -1,0 +1,3 @@
+bits	inputs	complete_us	setup_a4_us	optimistic_ratio	lo95	hi95	mean_target10_us	mean_budget_after_setup_a4_us
+80	8	143.6512	76.5678	1.8761	1.7668	1.9795	14.3651	-62.2026
+120	8	1359.4686	147.2996	9.2293	8.2724	10.1192	135.9469	-11.3528

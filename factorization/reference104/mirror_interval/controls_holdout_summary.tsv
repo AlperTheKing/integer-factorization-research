@@ -1,0 +1,6 @@
+bits	engine	inputs	mean_median_wall_us	mean_median_cpu_us
+120	stock1	8	1982.427	1981.938
+120	retained1	8	1859.982	1860.688
+120	msiqs1	8	2002.638	2002.562
+120	flint1	8	5571.396	5571.500
+120	parifactor1	8	4719.203	4719.000

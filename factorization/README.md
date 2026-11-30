@@ -1,5 +1,7 @@
 # Integer factorization research
 
+An unrestricted dependency census found factors in the early sieve intervals of all sixteen balanced 120-bit inputs across two panels. The measured native setup, earliest productive fills and A4 checks give a 5.15× optimistic ratio on the original eight. [Exact arithmetic, scalar controls and parallel matrix measurements](reference104/mirror_interval/README.md)
+
 The current A4 factor-checking drivers accept recovered factors at a configurable output guarantee. The default uses the released high-confidence A4 v2 decision, with an explicit option for an exact proof. [Benchmarks, supported populations and usage](reference104/pairproof/README.md)
 
 The modified TIFA implementation cut the mean per-input median from 220.498 to 198.517 µs in a matched balanced-input comparison on 132 new semiprimes. [Implementation, holdout and worker throughput](tifa104/README.md)
