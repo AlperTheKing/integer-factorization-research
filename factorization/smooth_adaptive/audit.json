@@ -1,0 +1,44 @@
+{
+  "panels": {
+    "discovery": {
+      "warm_requests": 6400,
+      "warm_A4": 415900,
+      "formal_requests": 25600,
+      "formal_A4": 1646160
+    },
+    "confirmation": {
+      "warm_requests": 2400,
+      "warm_A4": 154280,
+      "formal_requests": 9600,
+      "formal_A4": 612980
+    },
+    "merge": {
+      "warm_requests": 1600,
+      "warm_A4": 103080,
+      "formal_requests": 6400,
+      "formal_A4": 408720
+    },
+    "end": {
+      "warm_requests": 3000,
+      "warm_A4": 194400,
+      "formal_requests": 12000,
+      "formal_A4": 772725
+    },
+    "overlap": {
+      "warm_requests": 2400,
+      "warm_A4": 153700,
+      "formal_requests": 9600,
+      "formal_A4": 612520
+    },
+    "replication": {
+      "warm_requests": 1000,
+      "warm_A4": 64475,
+      "formal_requests": 4000,
+      "formal_A4": 255825
+    }
+  },
+  "unique_products": 1200,
+  "prime_labels": 1068,
+  "large_primes": 900,
+  "label_prover": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002"
+}

@@ -1,0 +1,107 @@
+{
+  "checks": 44040,
+  "per_arm": [
+    {
+      "method": 0,
+      "workers": 1,
+      "inputs": 4404,
+      "serial_stats": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": 0,
+      "workers": 2,
+      "inputs": 4404,
+      "serial_stats": null
+    },
+    {
+      "method": 1,
+      "workers": 1,
+      "inputs": 4404,
+      "serial_stats": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "method": 1,
+      "workers": 2,
+      "inputs": 4404,
+      "serial_stats": null
+    },
+    {
+      "method": 2,
+      "workers": 1,
+      "inputs": 4404,
+      "serial_stats": [
+        0,
+        0,
+        0,
+        4367,
+        37
+      ]
+    },
+    {
+      "method": 2,
+      "workers": 2,
+      "inputs": 4404,
+      "serial_stats": null
+    },
+    {
+      "method": 3,
+      "workers": 1,
+      "inputs": 4404,
+      "serial_stats": [
+        4335,
+        0,
+        69,
+        0,
+        0
+      ]
+    },
+    {
+      "method": 3,
+      "workers": 2,
+      "inputs": 4404,
+      "serial_stats": null
+    },
+    {
+      "method": 4,
+      "workers": 1,
+      "inputs": 4404,
+      "serial_stats": [
+        4335,
+        39,
+        30,
+        0,
+        0
+      ]
+    },
+    {
+      "method": 4,
+      "workers": 2,
+      "inputs": 4404,
+      "serial_stats": null
+    }
+  ],
+  "kernel": "40a1f7524e493fb51cdb72e60b958f9b00e3613e74a46bab4c2f203e449f3031",
+  "references": "e88d747ec011820dd1d844e1b99d9f655a12ee6724cd65a0e7fe241dd5d3e55a",
+  "cases": [
+    "4404",
+    "positive; mixed tails, exact exponent boundaries, aliases and word transitions"
+  ],
+  "rejected": [
+    "zero",
+    "negative",
+    "unsupported worker cap",
+    "unsupported method"
+  ]
+}

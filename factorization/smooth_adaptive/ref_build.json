@@ -1,0 +1,49 @@
+{
+  "archived": {
+    "pilot.c": "ba6193dd94f4187408336cbf65fc0f3e7e2c75d006fa502812200ae80bbd9cd5",
+    "limb.c": "1e576a4bbdd557288b3d64e1e94ecb9e3063b9a51242bc4121185a0b29d66f30",
+    "tree.h": "e54c2e5a9b717283a07fee82dfebf1bbfe3728ad1d2eaea2909ca7f6b77364d0",
+    "tree.c": "6387202e7586f8629a67ac52bb74388979e6d6af7a0a5257f16fb14c0e739a88",
+    "support.c": "7457911b3d57ae0266c8850d134b5568f80bfea8fe1d80671a9c237d4bf46ac0"
+  },
+  "generated": {
+    "pilot.c": "b0847982ee567a75cd6bbc25dec463714a06a0ab08f2bae5b2642d948471b5c0",
+    "limb.c": "365c710bdc1149f9408584899efcccae93797a1691d6761f855d8ee178e47287",
+    "tree.h": "afda408a7fa6fc723ba7db972190820d211ed05ae5dfb45716545d487d0bc1f0",
+    "tree.c": "b1b180fe3a6b1b1957ca9579ab549bc1b0594642d5634a443b7591726f33e9d3",
+    "support.c": "bc8d02fded9b925a0ac304c172a846c58b2223ec411d630d5d70f22d3619101a",
+    "ref_prime_index.h": "5d2b17d2df77c6f7c4ca7b5e33eaf8d1ead3de604fcabc6d9ea83a0c8ff8d5fa"
+  },
+  "wrapper": "1925e1d70a763ef6819dd711a6033926f94f3ba2091df0d081e2b84058cf51ca",
+  "builder": "9de91e202ff7dca1a73aaf379cad28310b75f1da158f8b38fcdecc167ed0666b",
+  "command": [
+    "clang",
+    "-std=c11",
+    "-O3",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-fPIC",
+    "-dynamiclib",
+    "-Wall",
+    "-Wextra",
+    "-Wno-unused-function",
+    "-Wl,-install_name,@rpath/libsa_ref.dylib",
+    "-I/private/tmp/smooth-adaptive/ref-src",
+    "-I/private/tmp/asal-flint-dev/prefix/include",
+    "-I/opt/homebrew/opt/gmp/include",
+    "/Users/alper/Projects/AsalCheck/factorization/smooth_adaptive/ref_native.c",
+    "/private/tmp/smooth-adaptive/ref-src/limb.c",
+    "/private/tmp/smooth-adaptive/ref-src/tree.c",
+    "/private/tmp/smooth-adaptive/ref-src/support.c",
+    "-L/private/tmp/asal-flint-dev/prefix/lib",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "-lflint",
+    "-lgmp",
+    "-lpthread",
+    "-o",
+    "/private/tmp/smooth-adaptive/libsa_ref.dylib"
+  ],
+  "binary": "e88d747ec011820dd1d844e1b99d9f655a12ee6724cd65a0e7fe241dd5d3e55a",
+  "flint": "c80de11f3383c1d5cbe9fa9b1cc82a9c475e7bbfde5dfb7bf68f92a9f8781d7f",
+  "gmp": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531"
+}

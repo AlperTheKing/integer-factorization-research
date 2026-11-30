@@ -1,0 +1,16 @@
+method	family	inputs	serial	split	scheduled_overlap	measured_overlap	helper_calls	mean_actual_overlap_us	mean_fallback_overlap_us
+routed	all	160	76	32	52	52	6914	17.9519	0.3694
+routed	broad	40	8	32	0	0	2178		
+routed	composite-tail	40	22	0	18	18	432	5.5417	1.0671
+routed	prime-tail	40	6	0	34	34	4304	24.5221	0.0
+routed	sparse	40	40	0	0	0	0		
+carry	all	160	76	32	52	52	6914	18.6481	0.3405
+carry	broad	40	8	32	0	0	2178		
+carry	composite-tail	40	22	0	18	18	432	5.6943	0.9837
+carry	prime-tail	40	6	0	34	34	4304	25.506	0.0
+carry	sparse	40	40	0	0	0	0		
+FLINT	all	160	76	32	52	52	6914	18.3828	0.0
+FLINT	broad	40	8	32	0	0	2178		
+FLINT	composite-tail	40	22	0	18	18	432	5.9536	0.0
+FLINT	prime-tail	40	6	0	34	34	4304	24.963	0.0
+FLINT	sparse	40	40	0	0	0	0		

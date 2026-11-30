@@ -1,0 +1,22 @@
+{
+  "cases": 200,
+  "excluded_manifests": {
+    "confirmation_inputs.tsv.gz": "98b4bd23fb3fed3476e8f6003c2502fcb4c2354772757e92fec0d1ad617de9bb",
+    "discovery_inputs.tsv.gz": "2d3dd6b00adfc1461a6e426e70db4c6e23cd3c2834473a8d006157b7e9ce638d",
+    "end_inputs.tsv.gz": "9e1a7c16794f862919e958d2fb9433f2d89bc5680bb8f898f6912ad9e7bb1885",
+    "merge_inputs.tsv.gz": "e3bad37577764f3a7b773bfb45e19de26029bde5ee7a8663a58eb13a97f204d5"
+  },
+  "excluded_moduli": 800,
+  "excluded_tail_primes": 600,
+  "formal": 160,
+  "generator": "38ec037e63e4bb12009ef3b78057f1f6b9ceb0cf1c42fde3bda63f33216198d2",
+  "large_primes": 150,
+  "protocol": "e00d71bfd158751ec1c446f14fcc8cc1ec64baf8f8920aebd3c51976d2ad1c31",
+  "seeds": [
+    2019641,
+    2019683
+  ],
+  "source": "e311c2f4ee57527040bc98a4fb0aad1a33c48dfe3d097adeb6fee3202ffb9152",
+  "warm": 40,
+  "wrapper": "9f2813fbb17e62086391e9c9b7bfa23f00c06adced45d677860aef4f6c3d657e"
+}

@@ -1,0 +1,37 @@
+{
+  "compile": [
+    "clang",
+    "-O3",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-I/opt/homebrew/opt/gmp/include",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "/Users/alper/Projects/AsalCheck/factorization/smooth_adaptive/driver.c",
+    "-lgmp",
+    "-o",
+    "/private/tmp/smooth-adaptive/driver"
+  ],
+  "sha256": {
+    "A4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "analysis.py": "f10c3d6fbd02c30645070b43d743baa81c3810acfbb89f10a65b8dc9a0cf58b7",
+    "confirmation_inputs.tsv.gz": "98b4bd23fb3fed3476e8f6003c2502fcb4c2354772757e92fec0d1ad617de9bb",
+    "discovery_inputs.tsv.gz": "2d3dd6b00adfc1461a6e426e70db4c6e23cd3c2834473a8d006157b7e9ce638d",
+    "driver": "a6688669c4ff0522cbb13255c19107b4cd6d3b3383b65897926f6fb2793714d5",
+    "driver.c": "898957d60994b1520ebecb4d4d618cfd35d66c95c130c38607e71b455b4cb9bc",
+    "interval.rs": "8d856d6a5c59cfe482c3af8aa9749ab4496db0752a769b8975f5484a8ac02673",
+    "kernel": "40a1f7524e493fb51cdb72e60b958f9b00e3613e74a46bab4c2f203e449f3031",
+    "kernel.rs": "fc15940b9d381f8ba0dbc1d9aaa647a54d0e63fe6b5e61816ff93870d5060ad5",
+    "kernel_build.json": "6c98ee454e51fdd22c8875380ef76dac27ae2b0afc2e4d5de9ef1bbbcf7702f3",
+    "kernel_check.json": "155f2e3101d3564f76ccfea264b0d1363ce0411405484f96b3b2685e6d7949aa",
+    "panel.py": "38ec037e63e4bb12009ef3b78057f1f6b9ceb0cf1c42fde3bda63f33216198d2",
+    "protocol.md": "68a210b66d8424cd92aa69595bd1b6830ad975ea249796d0d07dead00eea0ea5",
+    "ref": "e88d747ec011820dd1d844e1b99d9f655a12ee6724cd65a0e7fe241dd5d3e55a",
+    "ref_build.json": "79f191c6770cfde7fdda3857491976ec9095780328c402d7a2e45c298bf0a768",
+    "ref_check.json": "6097459f205245fe1f48c264e389333a1400dffb2c5ad1152aa9718faeb7e58f",
+    "study.py": "6e492d35de34619c7343a381e26cc6da97ae8fc4e28eff82865812f57d4def9a"
+  }
+}

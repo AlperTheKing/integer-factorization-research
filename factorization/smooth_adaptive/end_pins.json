@@ -1,0 +1,96 @@
+{
+  "roster": [
+    [
+      1,
+      "interval",
+      "serial"
+    ],
+    [
+      1,
+      "routed",
+      "serial"
+    ],
+    [
+      1,
+      "wide",
+      "serial"
+    ],
+    [
+      1,
+      "carry",
+      "serial"
+    ],
+    [
+      1,
+      "FLINT",
+      "serial"
+    ],
+    [
+      2,
+      "interval",
+      "serial"
+    ],
+    [
+      2,
+      "interval",
+      "guard40"
+    ],
+    [
+      2,
+      "routed",
+      "serial"
+    ],
+    [
+      2,
+      "routed",
+      "guard40"
+    ],
+    [
+      2,
+      "carry",
+      "serial"
+    ],
+    [
+      2,
+      "carry",
+      "guard40"
+    ],
+    [
+      2,
+      "parallel-carry",
+      "serial"
+    ],
+    [
+      2,
+      "parallel-carry",
+      "guard40"
+    ],
+    [
+      2,
+      "FLINT",
+      "serial"
+    ],
+    [
+      2,
+      "FLINT",
+      "guard40"
+    ]
+  ],
+  "sha256": {
+    "a4_parallel_build.json": "83717687feda0610aad8fabf3be9327202b4a68e2a9241af0208968cea37986b",
+    "a4_parallel_check.json": "477e307f5674e34b05cb5ed01ebe90a608632949078fcd41c5d102a9173edc7a",
+    "driver.c": "898957d60994b1520ebecb4d4d618cfd35d66c95c130c38607e71b455b4cb9bc",
+    "driver_a4_parallel": "f6a8fbf20704da52685050c02b890300a8d7708ad494fe82208d27bc55518494",
+    "end_bench.py": "6d3a51f681ca63a1bcc4c8e1e645c6aaeb32124a3db8461f9539dbc4c206a966",
+    "end_inputs.tsv.gz": "9e1a7c16794f862919e958d2fb9433f2d89bc5680bb8f898f6912ad9e7bb1885",
+    "end_protocol.md": "60eaabe1966bb078461e53fff1e702a723e0aa486d0f88eb129ca754d95656f1",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libsa_kernel.dylib": "40a1f7524e493fb51cdb72e60b958f9b00e3613e74a46bab4c2f203e449f3031",
+    "libsa_ref.dylib": "e88d747ec011820dd1d844e1b99d9f655a12ee6724cd65a0e7fe241dd5d3e55a",
+    "libsa_routed.dylib": "3825b3aa3c617d2e4b50d20c1f91c685d516833a19e07811a7852611479dc688",
+    "libsa_wide.dylib": "40daf8aae999b1fa888be256b28ec208ab39f1b215e8f0175fb21d07a7af61c1",
+    "route_rule.rs": "ed2e51e8f3d029e17de89a889350d04bf0011235071d0ec0312bafb209ca5923",
+    "routed_build.json": "8afd26e297ef52371e06b66738582b6ecfd2e4be9eec3b33755462294116a38f",
+    "routed_check.json": "f85ae44335496da4b4ec869e506bdee45fe8f751743413ef04698fde8c619853"
+  }
+}

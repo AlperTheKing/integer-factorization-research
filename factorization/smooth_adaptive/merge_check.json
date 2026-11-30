@@ -1,0 +1,68 @@
+{
+  "merged_release": "ec93392c3a2baf416e952f5884bb6e0eb8983e954a206ca8c68292caaf636935",
+  "base_release": "40a1f7524e493fb51cdb72e60b958f9b00e3613e74a46bab4c2f203e449f3031",
+  "checker": "8e52e014244521e4fe7b74e5b4b66185e2772846a6381858e2fa3d1d888ae42d",
+  "checks_per_release": 9512,
+  "cases": [
+    {
+      "dataset": "edge",
+      "workers": 1,
+      "calls": 4404,
+      "merged_low": 0,
+      "merged_interval": 0,
+      "merged_fallback": 0,
+      "word": 0,
+      "parallel_jobs": 0
+    },
+    {
+      "dataset": "edge",
+      "workers": 2,
+      "calls": 4404,
+      "merged_low": 70,
+      "merged_interval": 39,
+      "merged_fallback": 30,
+      "word": 4265,
+      "parallel_jobs": 139
+    },
+    {
+      "dataset": "formal_prior_inputs",
+      "workers": 1,
+      "calls": 320,
+      "merged_low": 0,
+      "merged_interval": 0,
+      "merged_fallback": 0,
+      "word": 0,
+      "parallel_jobs": 0
+    },
+    {
+      "dataset": "formal_prior_inputs",
+      "workers": 2,
+      "calls": 320,
+      "merged_low": 260,
+      "merged_interval": 40,
+      "merged_fallback": 20,
+      "word": 0,
+      "parallel_jobs": 320
+    },
+    {
+      "dataset": "concurrent_0",
+      "workers": 2,
+      "calls": 32,
+      "merged_low": 28,
+      "merged_interval": 0,
+      "merged_fallback": 4,
+      "word": 0,
+      "parallel_jobs": 32
+    },
+    {
+      "dataset": "concurrent_1",
+      "workers": 2,
+      "calls": 32,
+      "merged_low": 24,
+      "merged_interval": 8,
+      "merged_fallback": 0,
+      "word": 0,
+      "parallel_jobs": 32
+    }
+  ]
+}

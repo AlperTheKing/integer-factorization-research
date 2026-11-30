@@ -1,0 +1,49 @@
+{
+  "eligible": {
+    "1": [
+      "k2",
+      "k4",
+      "merged",
+      "r3"
+    ],
+    "2": [
+      "k2",
+      "k4",
+      "merged",
+      "r3"
+    ]
+  },
+  "merged_binary": "ec93392c3a2baf416e952f5884bb6e0eb8983e954a206ca8c68292caaf636935",
+  "merged_method": 4,
+  "sha256": {
+    "discovery_calls.tsv.gz": "85cf65bcfab5dcd8375dc83d7afea42964784f4c9d060e6e4ca5a9c2dc21d728",
+    "measurement_pins.json": "8856aa7e8d82e54b32abcd7923831d123a46051b7feb761c4c53ee56003608b4",
+    "merge_bench.py": "c17b3d35e419f1caca03d3fd0c7e6fdc556e495496f2c7bd34b86b110b8fe1ab",
+    "merge_bench_analysis.py": "0a2558549458b619a6227ad281c1c9f768574d4f23def49b8edebb36c25443fc",
+    "merge_build.json": "e4cd88cc3c135ff61a4d873b3741c4b173475d49046e0ed25ad2e2ec245daefc",
+    "merge_build.py": "8d07471279116d31c581bdec05d24300c0ee20c90f11d8373cc5730c9d8cbd36",
+    "merge_check.json": "8b555ed47cca8ba28abcd23a3a22fc9348d813f39ba6662bec3621a6cdd62bb4",
+    "merge_check.py": "8e52e014244521e4fe7b74e5b4b66185e2772846a6381858e2fa3d1d888ae42d",
+    "merge_inputs.tsv.gz": "e3bad37577764f3a7b773bfb45e19de26029bde5ee7a8663a58eb13a97f204d5",
+    "merge_interval.rs": "e4b4890951a9114b2a61d136aef7a3f34b04b9449c5e319a75ecb2a0369264dd",
+    "merge_native.rs": "ddb9cfcc977265b39b74dc5c67082bd93666673eff1131d01289d4c866d0f778",
+    "merge_panel.json": "a954ac7bddd7998b1c960debae6c93d4783eb39163efd07eca939b562334ba39",
+    "merge_panel.py": "1bcdf1ae57c929e6dbce85ecf85e2cf4d4f683e9c8ce404953d45d6f82deb033",
+    "merge_protocol.md": "e2fe0f15b78ea6d09167bf7d43c233038ade030a88c86edc6a2a2fec2dc429da",
+    "selection.json": "6b596b6fab0796655f498785c50ebaf3d07dab266b1c7ee8fe1929266760411c"
+  },
+  "winners": {
+    "1": {
+      "extract_ns_ref": "r3",
+      "extract_ns_rust": "k2",
+      "wall_ns_ref": "r3",
+      "wall_ns_rust": "k2"
+    },
+    "2": {
+      "extract_ns_ref": "r3",
+      "extract_ns_rust": "k2",
+      "wall_ns_ref": "r3",
+      "wall_ns_rust": "k2"
+    }
+  }
+}

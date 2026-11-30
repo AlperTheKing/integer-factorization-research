@@ -1,0 +1,97 @@
+{
+  "roster": [
+    [
+      1,
+      "routed",
+      "serial"
+    ],
+    [
+      1,
+      "carry",
+      "serial"
+    ],
+    [
+      1,
+      "FLINT",
+      "serial"
+    ],
+    [
+      2,
+      "routed",
+      "serial"
+    ],
+    [
+      2,
+      "routed",
+      "guard40"
+    ],
+    [
+      2,
+      "routed",
+      "overlap24"
+    ],
+    [
+      2,
+      "carry",
+      "serial"
+    ],
+    [
+      2,
+      "carry",
+      "guard40"
+    ],
+    [
+      2,
+      "carry",
+      "overlap24"
+    ],
+    [
+      2,
+      "FLINT",
+      "serial"
+    ],
+    [
+      2,
+      "FLINT",
+      "guard40"
+    ],
+    [
+      2,
+      "FLINT",
+      "overlap24"
+    ]
+  ],
+  "sha256": {
+    "a4_overlap_build.json": "d8c0ab2e663b4ac25d519ae1fd06fbfc9ad5695f3f0754dd76c8f7144f74bf6d",
+    "a4_overlap_check.json": "511632e434d2a2c1ccfd3627ff53bb155022bb8d3e7adc4bab051a59727af245",
+    "driver_a4_overlap": "0a591f35537ceeba159a0f4068a8369bef1610612133b01aeeb5864f0697b9f8",
+    "driver_a4_parallel": "f6a8fbf20704da52685050c02b890300a8d7708ad494fe82208d27bc55518494",
+    "end_bench.py": "6d3a51f681ca63a1bcc4c8e1e645c6aaeb32124a3db8461f9539dbc4c206a966",
+    "end_calls.tsv.gz": "7a29bd02d3f9b0a4c06c7ea1d4efb614247412b84ca195be288095baecaf6785",
+    "end_pins.json": "e629460ca13d74c7d90c141eb6cd4e0c93f56a177631029ae99e5840dcc431fc",
+    "liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "libsa_kernel.dylib": "40a1f7524e493fb51cdb72e60b958f9b00e3613e74a46bab4c2f203e449f3031",
+    "libsa_ref.dylib": "e88d747ec011820dd1d844e1b99d9f655a12ee6724cd65a0e7fe241dd5d3e55a",
+    "libsa_routed.dylib": "3825b3aa3c617d2e4b50d20c1f91c685d516833a19e07811a7852611479dc688",
+    "overlap_analysis.py": "c1dc3929069297602d139f10e3a5f8edebf6a331ac2f574009b38cede8a0fc45",
+    "overlap_bench.py": "ab0aa50becb2ca2fc6950be9669b6d23e8f84fc68f5d3761c2ece5584e863bba",
+    "overlap_inputs.tsv.gz": "e311c2f4ee57527040bc98a4fb0aad1a33c48dfe3d097adeb6fee3202ffb9152",
+    "overlap_layout.md": "4e2b19a8e89f4617989d4098685b1b7c61c6a30788ffe6e3a3549e28a6758317",
+    "overlap_panel.json": "cbcf79c9e0617226b6dcbf0e81f38c24bfd04b69d47cf5c45024371addea3d13",
+    "overlap_panel.py": "9f2813fbb17e62086391e9c9b7bfa23f00c06adced45d677860aef4f6c3d657e",
+    "overlap_protocol.md": "e00d71bfd158751ec1c446f14fcc8cc1ec64baf8f8920aebd3c51976d2ad1c31",
+    "study.py": "6e492d35de34619c7343a381e26cc6da97ae8fc4e28eff82865812f57d4def9a"
+  },
+  "winners": {
+    "1": [
+      1,
+      "routed",
+      "serial"
+    ],
+    "2": [
+      2,
+      "routed",
+      "serial"
+    ]
+  }
+}

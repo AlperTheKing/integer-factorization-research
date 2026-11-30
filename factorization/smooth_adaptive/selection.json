@@ -1,0 +1,34 @@
+{
+  "confirmation": {
+    "1": [
+      "f5",
+      "k2",
+      "k3",
+      "k4",
+      "r2",
+      "r3"
+    ],
+    "2": [
+      "f5",
+      "k2",
+      "k3",
+      "k4",
+      "r2",
+      "r3"
+    ]
+  },
+  "winners": {
+    "1": {
+      "extract_ns_ref": "r3",
+      "extract_ns_rust": "k2",
+      "wall_ns_ref": "r3",
+      "wall_ns_rust": "k2"
+    },
+    "2": {
+      "extract_ns_ref": "r3",
+      "extract_ns_rust": "k2",
+      "wall_ns_ref": "r3",
+      "wall_ns_rust": "k2"
+    }
+  }
+}

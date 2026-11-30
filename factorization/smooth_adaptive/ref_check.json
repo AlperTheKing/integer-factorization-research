@@ -1,0 +1,22 @@
+{
+  "sha256": "e88d747ec011820dd1d844e1b99d9f655a12ee6724cd65a0e7fe241dd5d3e55a",
+  "fixtures": 208,
+  "calls_by_method": {
+    "0": 416,
+    "1": 416,
+    "2": 416,
+    "3": 416,
+    "4": 416,
+    "5": 416,
+    "6": 416,
+    "7": 416,
+    "8": 416,
+    "9": 416,
+    "10": 416,
+    "11": 416
+  },
+  "concurrent_interleaved_calls": 192,
+  "largest_input_bits": 65546,
+  "visitor_fixtures": 4,
+  "visitor_early_stop_checked": true
+}

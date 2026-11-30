@@ -1,0 +1,30 @@
+{
+  "libsa_routed.dylib": {
+    "cases": 325,
+    "caps": [
+      1,
+      2
+    ],
+    "counts": [
+      164,
+      30,
+      44,
+      238,
+      412
+    ]
+  },
+  "libsa_wide.dylib": {
+    "cases": 325,
+    "caps": [
+      1,
+      2
+    ],
+    "counts": [
+      206,
+      29,
+      415,
+      0,
+      0
+    ]
+  }
+}

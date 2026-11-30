@@ -1,0 +1,52 @@
+{
+  "driver": "0a591f35537ceeba159a0f4068a8369bef1610612133b01aeeb5864f0697b9f8",
+  "a4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "cases": 36,
+  "methods": [
+    "f5",
+    "r3",
+    "r11",
+    "k3"
+  ],
+  "caps": [
+    1,
+    2
+  ],
+  "policies": [
+    "overlap24",
+    "guard40",
+    "serial"
+  ],
+  "totals": {
+    "requests": 864,
+    "calls": 35778,
+    "whole_helper": 72,
+    "guarded_split": 60,
+    "observed_overlap": 57,
+    "observed_fallback_overlap": 5
+  },
+  "forced_rendezvous": [
+    {
+      "mode": "f5",
+      "helper_ns": 441917,
+      "tail_ns": 274750,
+      "intersection_ns": 267625
+    },
+    {
+      "mode": "r3",
+      "helper_ns": 475334,
+      "tail_ns": 306375,
+      "intersection_ns": 297167
+    },
+    {
+      "mode": "k3",
+      "helper_ns": 481625,
+      "tail_ns": 287541,
+      "intersection_ns": 284958
+    }
+  ],
+  "helper_reject_status": 4,
+  "forged_residual": 1031316053,
+  "forged_reject_status": 4,
+  "forged_helper_calls_before_aborting": 168
+}

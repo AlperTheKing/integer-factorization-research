@@ -1,0 +1,28 @@
+{
+  "original": "898957d60994b1520ebecb4d4d618cfd35d66c95c130c38607e71b455b4cb9bc",
+  "builder": "c9f85674c24b58b5d996bf42ce1ef69bfc855e8d30124a1fafc29ced88af6f53",
+  "header": "1dcc73787ded00cdb8e157af2e9d1884a9023e26d09f11d3bf75d7bf21e28abc",
+  "derived": "8b5a89a637a5ea9d55324a9b6fc47cf6eb8bcb112409ee85e1327ff44cfead2c",
+  "driver": "f6a8fbf20704da52685050c02b890300a8d7708ad494fe82208d27bc55518494",
+  "command": [
+    "clang",
+    "-O3",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-Wall",
+    "-Wextra",
+    "-I/Users/alper/Projects/AsalCheck/factorization/smooth_adaptive",
+    "-I/opt/homebrew/opt/gmp/include",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "/private/tmp/smooth-adaptive/a4_parallel_driver.c",
+    "-lgmp",
+    "-lpthread",
+    "-o",
+    "/private/tmp/smooth-adaptive/driver_a4_parallel"
+  ],
+  "a4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "embedded_a4_source": "daaa17e026d82af895bb46ea4c214c8f5348cc37c4e9bd6da9df0e44da900071",
+  "a4_bridge": "cd7d81a16441ccf4a39ee1fdc58dedcf5a28ea64ffd74c5f15435bab31548eb8",
+  "a4_gap_table": "4065aca97c27b601123e4a58ce5ee5d813d0e4d39a6bd087605dc09068b740a3"
+}

@@ -1,0 +1,38 @@
+{
+  "command": [
+    "rustc",
+    "--edition",
+    "2021",
+    "--crate-type=cdylib",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "panic=abort",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "-L",
+    "native=/opt/homebrew/opt/gmp/lib",
+    "-L",
+    "native=/private/tmp/smooth-adaptive",
+    "-C",
+    "link-arg=-Wl,-install_name,@loader_path/libsa_kernel.dylib",
+    "-C",
+    "link-arg=-Wl,-rpath,@loader_path",
+    "/Users/alper/Projects/AsalCheck/factorization/smooth_adaptive/kernel.rs",
+    "-o",
+    "/private/tmp/smooth-adaptive/libsa_kernel.dylib"
+  ],
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "sha256": {
+    "kernel": "40a1f7524e493fb51cdb72e60b958f9b00e3613e74a46bab4c2f203e449f3031",
+    "references": "e88d747ec011820dd1d844e1b99d9f655a12ee6724cd65a0e7fe241dd5d3e55a",
+    "kernel.rs": "fc15940b9d381f8ba0dbc1d9aaa647a54d0e63fe6b5e61816ff93870d5060ad5",
+    "interval.rs": "8d856d6a5c59cfe482c3af8aa9749ab4496db0752a769b8975f5484a8ac02673",
+    "builder": "1dc20f1e0978bb48f89cb2457ffcc81f92f285178964a7262199277c43d8bdec",
+    "gmp": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531"
+  }
+}

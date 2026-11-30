@@ -1,0 +1,39 @@
+{
+  "executable": "f6a8fbf20704da52685050c02b890300a8d7708ad494fe82208d27bc55518494",
+  "a4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "driver_modes": [
+    "f5",
+    "r3",
+    "r11",
+    "k3"
+  ],
+  "policies": [
+    "serial",
+    "guard40",
+    "always"
+  ],
+  "worker_caps": [
+    1,
+    2
+  ],
+  "inputs": 13,
+  "successful_requests": 312,
+  "paired_small_verifier_jobs": 56,
+  "verified_A4_calls": 12564,
+  "synthetic_rejections": [
+    {
+      "prime_argument": 2,
+      "real_A4_input": 9,
+      "worker": "C",
+      "exit": 4
+    },
+    {
+      "prime_argument": 3,
+      "real_A4_input": 9,
+      "worker": "H",
+      "exit": 4
+    }
+  ],
+  "forged_composite_factor": 1022117,
+  "forged_exit": 4
+}

@@ -1,0 +1,53 @@
+{
+  "command": [
+    "rustc",
+    "-A",
+    "dead_code",
+    "--edition",
+    "2021",
+    "--crate-type=cdylib",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "panic=abort",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "-L",
+    "native=/opt/homebrew/opt/gmp/lib",
+    "-L",
+    "native=/private/tmp/smooth-adaptive",
+    "-C",
+    "link-arg=-Wl,-install_name,@loader_path/libsa_merge.dylib",
+    "-C",
+    "link-arg=-Wl,-rpath,@loader_path",
+    "/private/tmp/smooth-adaptive/merge-src/merged.rs",
+    "-o",
+    "/private/tmp/smooth-adaptive/libsa_merge.dylib"
+  ],
+  "source": {
+    "merge_build.py": "8d07471279116d31c581bdec05d24300c0ee20c90f11d8373cc5730c9d8cbd36",
+    "merge_native.rs": "ddb9cfcc977265b39b74dc5c67082bd93666673eff1131d01289d4c866d0f778",
+    "merge_interval.rs": "e4b4890951a9114b2a61d136aef7a3f34b04b9449c5e319a75ecb2a0369264dd",
+    "kernel.rs": "fc15940b9d381f8ba0dbc1d9aaa647a54d0e63fe6b5e61816ff93870d5060ad5",
+    "interval.rs": "8d856d6a5c59cfe482c3af8aa9749ab4496db0752a769b8975f5484a8ac02673"
+  },
+  "generated_sha256": {
+    "merged.rs": "7dfb0648121d5014cc180fb85ba82c674874a462830cafa35abdd3118c93b28d",
+    "interval.rs": "deb5de7e4fc10a0b10d37c30f196e3e8e3b5b8918aa67522d28612113ef1eea9"
+  },
+  "merged_sha256": "ec93392c3a2baf416e952f5884bb6e0eb8983e954a206ca8c68292caaf636935",
+  "scalar_delegate_sha256": "40a1f7524e493fb51cdb72e60b958f9b00e3613e74a46bab4c2f203e449f3031",
+  "dependencies": {
+    "kernel": "40a1f7524e493fb51cdb72e60b958f9b00e3613e74a46bab4c2f203e449f3031",
+    "references": "e88d747ec011820dd1d844e1b99d9f655a12ee6724cd65a0e7fe241dd5d3e55a",
+    "kernel.rs": "fc15940b9d381f8ba0dbc1d9aaa647a54d0e63fe6b5e61816ff93870d5060ad5",
+    "interval.rs": "8d856d6a5c59cfe482c3af8aa9749ab4496db0752a769b8975f5484a8ac02673",
+    "builder": "1dc20f1e0978bb48f89cb2457ffcc81f92f285178964a7262199277c43d8bdec",
+    "gmp": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531"
+  },
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)"
+}

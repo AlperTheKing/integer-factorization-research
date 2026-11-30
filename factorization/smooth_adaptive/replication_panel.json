@@ -1,0 +1,22 @@
+{
+  "corpus": "ce202dee47d54b3effa9450044b293f89bbea3941e6d19513af0064bbb1ff7f4",
+  "formal": 160,
+  "generator": "38ec037e63e4bb12009ef3b78057f1f6b9ceb0cf1c42fde3bda63f33216198d2",
+  "large_primes": 150,
+  "pari": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002",
+  "prior": {
+    "confirmation_inputs.tsv.gz": "98b4bd23fb3fed3476e8f6003c2502fcb4c2354772757e92fec0d1ad617de9bb",
+    "discovery_inputs.tsv.gz": "2d3dd6b00adfc1461a6e426e70db4c6e23cd3c2834473a8d006157b7e9ce638d",
+    "end_inputs.tsv.gz": "9e1a7c16794f862919e958d2fb9433f2d89bc5680bb8f898f6912ad9e7bb1885",
+    "merge_inputs.tsv.gz": "e3bad37577764f3a7b773bfb45e19de26029bde5ee7a8663a58eb13a97f204d5",
+    "overlap_inputs.tsv.gz": "e311c2f4ee57527040bc98a4fb0aad1a33c48dfe3d097adeb6fee3202ffb9152"
+  },
+  "prior_large_primes": 750,
+  "prior_moduli": 1000,
+  "protocol": "300cb151a53001a4c5c6c04c3693e4bd481c6f55e7f114c24c3295a6e1e1a952",
+  "seeds": [
+    2046221,
+    2046287
+  ],
+  "warm": 40
+}

@@ -1,0 +1,28 @@
+{
+  "parent_manifest": "83717687feda0610aad8fabf3be9327202b4a68e2a9241af0208968cea37986b",
+  "parent_builder": "c9f85674c24b58b5d996bf42ce1ef69bfc855e8d30124a1fafc29ced88af6f53",
+  "builder": "89e780d7489ddfdce4149613071b46e4950224ea0881e76da2edff09c342949f",
+  "header": "649aa70e4be39e2726551ce585c76199f9e940f289382b4007dbad8ac06a1405",
+  "phase": "e2643e96864fdbb8c9359db82c74cf4bda9d3e1a89330aae0c4db7a39327bf12",
+  "generated_header": "3c8782c69ef0ec5dc9f30f6d65d39394cbf925bf72839d242b439e68b338b050",
+  "generated_driver": "62250a1125299c2ae7e37968286626643da0f4404f0e8cab1332533144300371",
+  "driver": "0a591f35537ceeba159a0f4068a8369bef1610612133b01aeeb5864f0697b9f8",
+  "a4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "command": [
+    "clang",
+    "-O3",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-Wall",
+    "-Wextra",
+    "-I/Users/alper/Projects/AsalCheck/factorization/smooth_adaptive",
+    "-I/opt/homebrew/opt/gmp/include",
+    "-L/opt/homebrew/opt/gmp/lib",
+    "/private/tmp/smooth-adaptive/a4_overlap_driver.c",
+    "-lgmp",
+    "-lpthread",
+    "-o",
+    "/private/tmp/smooth-adaptive/driver_a4_overlap"
+  ]
+}
