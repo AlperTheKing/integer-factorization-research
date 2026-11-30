@@ -1,0 +1,36 @@
+{
+  "cut": 156,
+  "seeds": [
+    942731,
+    942743
+  ],
+  "widths": [
+    128,
+    144,
+    152,
+    160,
+    168,
+    176,
+    184,
+    192
+  ],
+  "repetitions": 4,
+  "source": "98f7a91c11f21ff347f3be4050eacde167cb1d179f0c3541a2c7e1589cf1e742",
+  "route": "60b0e1f12e97f44c980ac594be094cba65618938691667a3c2a4dcef0da328ef",
+  "inputs": "8aa3f27f99c5894d54fdfeda3f10b39046c64b1a877b4b8acfff4b31a64e93d6",
+  "resident": "37a4c75bf0f95d74845d61f0f649dd7a9f5bad513dcd3a27c1a464c4baad3b8f",
+  "libraries": {
+    "sieve": "2c900cfd69a4c5b14a20793e9b20baf952c9ea5d36920fbbd1943f49eacf00b5",
+    "mainline": "d727509ab9649d4edeba8fab704be36f425378f86895c01a181f0352577ca4f4",
+    "embedded": "6fd1738629e54bec8b9bf866b11ca728b552583c698fbaf8db774255e61a63bc"
+  },
+  "hs": "0ee7cf3a0e0d26c51f00f144f591c9a9dfd3c4de663bc57ff0fc789d7f2afea1",
+  "helpers": "11ad7be7af06cce5c4352a8573399f78a3b9f23eddf49a1f2aeb4f31c6b8127d",
+  "warm": [
+    "976a967b351026f42b04c92852cbeb43",
+    "899e676b0c946d47075deb4508bca20896a95232ae3ed935"
+  ],
+  "primary": "mean complete serial time ratio fixed embedded / Rust route on all 64 products",
+  "secondary": "low 24 and same-embedded high 40, individual widths descriptive",
+  "order": "four per-input measurement pairs, twice ER and twice RE per product, within-width balanced"
+}
