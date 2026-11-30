@@ -11,6 +11,8 @@ The nullities and ranks in this table are sums of per-input dimensions. Each ind
 
 A second computation appended numerator-valuation columns to the original parity matrix and measured the rank increase directly. Using only primes up to 127, it recovered the same dimensions and all 66 boundary factors. [Independent rank calculation](inert_check.py)
 
+We also compared Bradford and Wagstaff's square-form extraction with ordinary extraction on identical dependencies. On 58 inputs from a separate stock MPQS stream, all 241 completed comparisons agreed and one walk reached the step limit. On small examples each method sometimes recovered a factor missed by the other. [Matched square-form experiment](bw.md)
+
 ## Small examples with a second rational square
 
 Use a fixed integer multiplier $k$ and rows $x_i, v_i=x_i^2-kN$. An ordinary dependency gives a positive integer square $Y^2=\prod v_i$ and $X=\prod x_i$. The gcds of $X-Y$ and $X+Y$ with $N$ may both be trivial. If $X/Y\equiv 1\pmod N$ and this positive rational itself has a square root $a/b$, with all denominators invertible modulo $N$, then $a^2\equiv b^2\pmod N$. The new gcds can split $N$.
