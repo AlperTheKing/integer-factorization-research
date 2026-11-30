@@ -41,10 +41,12 @@ For the normalized quadratic baby index the leading character at a true residue 
 
 ## A family with two independent characters supplied by the input
 
-Take even $t\ge4$ and $N=F(t)=t^4-10t^2+1$. Both $2t$ and 3 are coprime to $N$. The identities
+Take even $t\ge4$ and $N=F(t)=t^4-10t^2+1$. The integer $N$ alone identifies this representation: for $t\ge4$, $(t-1)^4<F(t)<t^4$, so test $t=\lceil N^{1/4}\rceil$ and verify $F(t)=N$ and even parity. Both $2t$ and 3 are coprime to $N$. The identities
 
 $$F(t)=(t^2-1)^2-8t^2=(t^2+1)^2-12t^2$$
 
 exhibit square roots of 2 and 3 modulo $N$ after division by $(2t)^2$. Thus every prime divisor belongs to $\{1,23\}\bmod24$. Two of the eight unit classes remain. The polynomial is the minimal polynomial of $\sqrt2+\sqrt3$ in $\mathbb Q(\sqrt2,\sqrt3)$. More generally, for a primitive integral generator of a multiquadratic field with minimal polynomial $F$, an unramified prime $p\mid F(t)$ avoiding $\operatorname{disc}(F)$ has a residue-degree-one prime above it. The extension is Galois, so $p$ splits completely. Each independent quadratic subfield therefore contributes a prescribed character.
 
 For a cyclotomic input, if $p\mid\Phi_m(t)$ with $p\nmid m$, then $t\bmod p$ has multiplicative order $m$, hence $p\equiv1\bmod m$. The quartic family supplies its characters before sieve work. Its $O(X^{1/4})$ positive values up to $X$ form a sparse part of a general integer input range. The public small-coefficient polynomial and $x-t$ already give a common root modulo $N$ for a special number field sieve polynomial pair. Comparing factorization time on this family would require accounting for that existing advantage and for the cost of enumerating the surviving classes. The fourfold reduction proved here counts divisor classes. [Lenstra, Lenstra, Manasse and Pollard, *The number field sieve*](https://infoscience.epfl.ch/entities/publication/96196942-75ab-496b-b985-5bf2855c0d6d)
+
+One possible extension to ordinary $N$ would search for a small $t$ and a multiplier with $N\mid F(t)$. For the fixed quartic and $X\le N\le2X$, the number of inputs having a witness $|t|\le X^\alpha$ is at most $X^{\alpha+o(1)}$: each nonzero $F(t)$ has polynomial size in $X$, hence $X^{o(1)}$ divisors. The same argument works for $X^{o(1)}$ fixed-degree polynomials of polynomial coefficient height when integer zeros are excluded. For $\alpha<1$ the covered fraction of balanced semiprimes tends to zero. Finding a small multiple of the quartic is consequently an insufficient route to broad coverage in this height range. Computing large modular roots by an independent low-cost method would have a different cost analysis. [Uniform divisor bound and denominator for balanced semiprimes](low-height.md)

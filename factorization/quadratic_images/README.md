@@ -12,6 +12,10 @@ The residue-known lattice searches for the smaller prime factor $p$ of $N=pq$ in
 | Transfer a square relation before it gives a dependency | Quadratic exclusion of divisor classes is classical. Rows involving primes outside the target modulus must first cancel those columns. The first relation supported on positive primes through 61 appeared at a median 95.86% of the offered rows to the first ordinary split on 80 inputs. Short individual certificates are too rare on ordinary inputs in the proved height range. [Character constraints and a quartic family](sign_transfer.md) · [Full trace and rank computation](siqs_prefix_rank.md) · [Counting proof](low-height.md) |
 | Supply an independent residue of $p+q$ | A residue of the divisor sum gives this observation on distinct-prime semiprimes. It fixes the next divisor digit under the nonzero derivative condition. [Bit cost and divisor-moment experiment](../divisor_moments/README.md) |
 
+## Complete factorization on the quartic family
+
+For $F(t)=t^4-10t^2+1$ at even $t$, the two classes $1,23$ modulo 24 suffice for every prime divisor. A scalar Rust implementation recovered the parameter from $N$ and used just these classes. On all 993 even $t$ from 64 to 2048 (24–44 bits), the mean per-input median for extraction was 6.515 µs with the full ordinary wheel, 1.798 µs with the two-class rule, and 1.134 µs with FLINT's word factorizer. Including identical A4 v2 checks and exact product reconstruction gave 21.877, 17.105 and 16.452 µs respectively. Each method received the same integer. The structural restriction sped up trial division, while FLINT led both clocks on this panel. [Protocol, timings and verifiers](structured/README.md)
+
 ## Two trace coordinates
 
 Let $N\sigma$ be a unit modulo $m$, and let $L$ consist of integer rows $(a,b)$ with $b\sigma^2\equiv aN\pmod m$. Pick any basis $(a_i,b_i)$ of $L$ and set $D=(a_1b_2-a_2b_1)/m=\pm1$. Center each trace at its rational value at $\sigma$. With $P=\sigma+mt$, put
