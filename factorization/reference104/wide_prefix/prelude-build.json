@@ -1,0 +1,37 @@
+{
+  "library": "ef8ce6f68382b17108979ba4c080d000d30353e90a296d7e8ed9931df431febd",
+  "archive": "b8a4d5f525b2ed5aaaaf38cc2f5a2f0349f34558d52c78e84048cf53d1e58d1c",
+  "command": [
+    "clang",
+    "-O3",
+    "-DNDEBUG",
+    "-std=c11",
+    "-fno-vectorize",
+    "-fno-slp-vectorize",
+    "-I/opt/homebrew/Cellar/gmp/6.3.0/include",
+    "-dynamiclib",
+    "-Wl,-exported_symbol,_prelude_factor",
+    "-Wl,-exported_symbol,_prelude_native_curves",
+    "-DTIFA",
+    "-I/private/tmp/tifa104-release052-study/stock052/build",
+    "-I/private/tmp/tifa104-release052-study/stock052/tifa_factor-0.5.2/lib/algo/include",
+    "-I/private/tmp/tifa104-release052-study/stock052/tifa_factor-0.5.2/lib/data/include",
+    "-I/private/tmp/tifa104-release052-study/stock052/tifa_factor-0.5.2/lib/utils/include",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/prelude.c",
+    "/private/tmp/qs-wide-prefix/objects/tifa_factor.c.o",
+    "/private/tmp/qs-wide-prefix/objects/ecm_schedule.c.o",
+    "/private/tmp/tifa104-root-product-052-power8-v1/libtifa-root-product.a",
+    "-L/opt/homebrew/Cellar/gmp/6.3.0/lib",
+    "-lgmp",
+    "-lm",
+    "-lpthread",
+    "-o",
+    "/private/tmp/qs-wide-prefix/prelude.dylib"
+  ],
+  "sources": {
+    "tifa_factor.c": "283efdec74ec6ab38b6fab4c24da8bcc17ba0f2ea9dd7a26317baa67240e0569",
+    "ecm_schedule.c": "62e834ec36fb3e7f6c73e0710cf3dcc5fac657574d3bdb9bd381b786a7ae94ee"
+  },
+  "adapter": "ae93037698cee0c03e7a5c4534f612c2671ef736a745ff100d488b909a89d6f2",
+  "builder": "6f810348e3e10860a8949f31a0a654a0362134703420955893b1151c7ede9cb6"
+}

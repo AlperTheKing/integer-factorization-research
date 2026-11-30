@@ -1,0 +1,67 @@
+{
+  "defaults": {
+    "DEFAULT_POLICY": "/private/tmp/qs-wide-learned/policy.tsv",
+    "DEFAULT_TIFA": "/private/tmp/qs-widersign-moment/balanced/retained.dylib",
+    "DEFAULT_MAIN": "/private/tmp/qs-mainline-rust/quarter/retained.dylib",
+    "DEFAULT_LEVELS": "/private/tmp/qs-wide-levels/levels.dylib"
+  },
+  "sources": {
+    "learned_router.rs": "53f974a86ae22a16ce80c1b6414ef9434e5a008a15b52459f75b81b9829d8798",
+    "learned_router_build.py": "a526f5e7963beb2e0461e50fcf8e7527a20f32af9e133292796f2021512196c5"
+  },
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: aarch64-apple-darwin\nrelease: 1.100.1\nLLVM version: 23.1.5\n",
+  "mounts": {
+    "trained": {
+      "command": [
+        "rustc",
+        "--edition=2021",
+        "--crate-type=cdylib",
+        "-C",
+        "opt-level=3",
+        "-C",
+        "target-cpu=generic",
+        "-C",
+        "panic=abort",
+        "-C",
+        "no-vectorize-loops",
+        "-C",
+        "no-vectorize-slp",
+        "-L",
+        "native=/opt/homebrew/opt/gmp/lib",
+        "-l",
+        "dylib=gmp",
+        "-Clink-arg=-Wl,-rpath,/opt/homebrew/opt/gmp/lib",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/learned_router.rs",
+        "-o",
+        "/private/tmp/qs-wide-learned/trained/retained.dylib"
+      ],
+      "sha256": "7e1859e9a478b2887df52a69b0cb28bdb56de80a4c8f99bb70106f2e8c951863"
+    },
+    "natural": {
+      "command": [
+        "rustc",
+        "--edition=2021",
+        "--crate-type=cdylib",
+        "-C",
+        "opt-level=3",
+        "-C",
+        "target-cpu=generic",
+        "-C",
+        "panic=abort",
+        "-C",
+        "no-vectorize-loops",
+        "-C",
+        "no-vectorize-slp",
+        "-L",
+        "native=/opt/homebrew/opt/gmp/lib",
+        "-l",
+        "dylib=gmp",
+        "-Clink-arg=-Wl,-rpath,/opt/homebrew/opt/gmp/lib",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/learned_router.rs",
+        "-o",
+        "/private/tmp/qs-wide-learned/natural/retained.dylib"
+      ],
+      "sha256": "e419c94c5991d54a3c9512b2f02ae60a898b6cabc9c01b1a6453754b1bad1538"
+    }
+  }
+}

@@ -1,5 +1,7 @@
 # Integer factorization research
 
+On two independent mixtures of balanced and asymmetric 144-, 168- and 192-bit semiprimes, a bounded elliptic-curve search followed by a signed quadratic sieve improved on general TIFA. In the 144-input confirmation, a Rust dispatcher using a fitted curve order averaged 64.53 ms against 71.55 ms on one thread, and 36.04 ms against 39.57 ms on two. Reordering and pruning the levels accounted for a 1.016× and 1.018× speed ratio over their natural order. The bare signed sieve was faster on balanced numbers. [Frozen policies, comparison groups and data](reference104/wide_prefix/README.md)
+
 The 144–192-bit comparison transfers a signed quarter-moment multiplier rule into mainline msiqs. On 36 sign-selected balanced inputs it averaged 90.22 ms on one thread versus 95.24 ms for the fastest fixed control, signed quarter-moment TIFA. On 24 asymmetric inputs general TIFA averaged 73.41 ms and the transferred rule 87.16 ms. Two A4 v2 calls on the returned factors cost 72.97 µs averaged across all 120 examples. [Comparison, A4 validation and checked inputs](reference104/mainline_moment/README.md)
 
 A signed quadratic sieve at 132–192 bits averaged 46.66 ms versus 53.04 ms for mainline msiqs on sign-selected balanced products. Unfiltered balanced products averaged 37.37 and 36.94 ms respectively. A second experiment jointly changed the real-size and small-prime scores and measured both single-worker and two-worker performance. [Complete experiments and bounds](reference104/wider_sign/README.md)

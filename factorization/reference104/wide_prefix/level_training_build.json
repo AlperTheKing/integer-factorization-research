@@ -1,0 +1,14 @@
+{
+  "pins": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/level_protocol.md": "471de0ae4dac952c5ba12bbda385447532d2de323db81b4c14516d5913672215",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/level_train.py": "e20f30e0e544cf2d3f1dbd0aa7e9ec0f63d5380c9119ee4e26eaf69ddc532e30",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/level_training_inputs.tsv": "87ff9116193790577d8f59fae0753cf1febc187fb1929989f0cd5681462796d0",
+    "/opt/homebrew/Cellar/gmp/6.3.0/lib/libgmp.10.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/qs-mainline-rust/quarter/retained.dylib": "43ccab284f70e042f883eb52166d8b6f5a2e6923fbc5c2e460e9264ba4f84785",
+    "/private/tmp/qs-wide-hybrid/none/retained.dylib": "c6acf83def6a06bdd7665dee038e1328e3ac5e301b7c92cb3c4f72c9d7537e17",
+    "/private/tmp/qs-wide-levels/levels.dylib": "eee87fd134079d500ec92452ca1d2b5993c204401d371e378f78c7408a1b79bf",
+    "/private/tmp/qs-widersign-moment/balanced/retained.dylib": "b13cb94339d2d78fbb5d7b1981674f9edca636fe721bd7cbb1b7f1d8fb23e706"
+  },
+  "training_seconds": 106.46006549801677
+}

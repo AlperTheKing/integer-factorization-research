@@ -1,0 +1,13 @@
+# Exact order selection for a finite menu of elliptic-curve searches
+
+An ECM level consists of fixed curves and bounds. Its result on a given integer is independent of earlier levels when its curves keep their original identifiers and start on the original modulus. This permits exact optimization of a small portfolio even when its levels succeed on highly overlapping inputs. This is a finite scheduling result. It gives no asymptotic bound for factoring arbitrary integers.
+
+Let $H_i$ be the set of levels that split training modulus $i$, $c_{ij}$ the measured cost of running level $j$ on that modulus, and $b_i$ the cost of the fallback sieve. Let $S$ contain all the levels already tried along the failure path. The surviving inputs are exactly $I(S)=\{i:H_i\cap S=\varnothing\}$. Put
+
+$$F(S)=\min\left(\sum_{i\in I(S)} b_i,\;\min_{j\notin S}\left[\sum_{i\in I(S)} c_{ij}+F(S\cup\{j\})\right]\right).$$
+
+Stopping costs the first sum. Choosing $j$ charges each surviving input for that attempt; only $I(S\cup\{j\})$ still needs a decision. Induction from the full set proves the recurrence and recovers an optimal ordered subset, including the empty sequence. It makes no independence assumption about stage outcomes. Up to $L2^L$ comparisons suffice after the sums are available. If each input has a fixed weight, multiplying its costs by that weight gives the same recurrence for that population mix. Reusing an identifier on a different curve or changing its bound would invalidate the isolated-stage hit masks.
+
+The planner uses input-specific level times, including cheaper early successes. Its costs are twice the measured mean in nanoseconds so the comparisons use integers. Training measures native search with GMP values already available. The subsequent A4 checks and label comparisons run outside its search timer. Every successful path returns the same two primes on a given semiprime, so an additive fixed per-input validation cost cannot change the computed minimizer. Three prospective rotations charge both real randomized A4 decisions within every complete factorization. [Planner](level_fit.py) · [Training collector](level_train.py) · [Confirmation protocol](level_protocol.md)
+
+Wall time need not add exactly across independently measured levels. Cache state, thread startup and cancellation can differ when several levels run inside one call. The learned and original-order controls use the same assembled-level engine. The full TIFA control separately measures its original schedule and p−1 prelude. Unseen inputs supply the check on the trained ordering. [Native level implementation](level_native.h) · [Rust dispatcher](learned_router.rs)

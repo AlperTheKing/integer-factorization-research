@@ -1,0 +1,647 @@
+{
+  "records": [
+    {
+      "test": "dispatch",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 1,
+      "levels": [],
+      "route": [
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": null,
+      "code": 1,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "dispatch",
+      "mode": "natural",
+      "bits": 144,
+      "workers": 1,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "route": [
+        "LEVELS",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "dispatch",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 2,
+      "levels": [
+        4,
+        0
+      ],
+      "route": [
+        "LEVELS",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "dispatch",
+      "mode": "natural",
+      "bits": 144,
+      "workers": 2,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "route": [
+        "LEVELS",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "dispatch",
+      "mode": "trained",
+      "bits": 168,
+      "workers": 1,
+      "levels": [
+        6,
+        2,
+        0
+      ],
+      "route": [
+        "LEVELS",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "d26d040ec315ee9cbce7a1565a70e894b594ba37ad"
+    },
+    {
+      "test": "dispatch",
+      "mode": "natural",
+      "bits": 168,
+      "workers": 1,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "route": [
+        "LEVELS",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "d26d040ec315ee9cbce7a1565a70e894b594ba37ad"
+    },
+    {
+      "test": "dispatch",
+      "mode": "trained",
+      "bits": 168,
+      "workers": 2,
+      "levels": [
+        3,
+        6
+      ],
+      "route": [
+        "LEVELS",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "d26d040ec315ee9cbce7a1565a70e894b594ba37ad"
+    },
+    {
+      "test": "dispatch",
+      "mode": "natural",
+      "bits": 168,
+      "workers": 2,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "route": [
+        "LEVELS",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "d26d040ec315ee9cbce7a1565a70e894b594ba37ad"
+    },
+    {
+      "test": "dispatch",
+      "mode": "trained",
+      "bits": 192,
+      "workers": 1,
+      "levels": [
+        8,
+        2,
+        1
+      ],
+      "route": [
+        "LEVELS",
+        "MAIN",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "8a4ca5dc925127830e893029f317e7a35c756201575c5581"
+    },
+    {
+      "test": "dispatch",
+      "mode": "natural",
+      "bits": 192,
+      "workers": 1,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "route": [
+        "LEVELS",
+        "MAIN",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "8a4ca5dc925127830e893029f317e7a35c756201575c5581"
+    },
+    {
+      "test": "dispatch",
+      "mode": "trained",
+      "bits": 192,
+      "workers": 2,
+      "levels": [
+        1,
+        8,
+        2
+      ],
+      "route": [
+        "LEVELS",
+        "MAIN",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "8a4ca5dc925127830e893029f317e7a35c756201575c5581"
+    },
+    {
+      "test": "dispatch",
+      "mode": "natural",
+      "bits": 192,
+      "workers": 2,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "route": [
+        "LEVELS",
+        "MAIN",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "8a4ca5dc925127830e893029f317e7a35c756201575c5581"
+    },
+    {
+      "test": "real-hit",
+      "mode": "trained",
+      "bits": 168,
+      "workers": 1,
+      "levels": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "route": [
+        "LEVELS",
+        "A4",
+        "A4"
+      ],
+      "stage": 36,
+      "code": 1,
+      "input": "deef3a64db56eb8aa46ed6c0852884ff9463051a21"
+    },
+    {
+      "test": "real-miss",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 1,
+      "levels": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "route": [
+        "LEVELS",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "real-hit",
+      "mode": "trained",
+      "bits": 168,
+      "workers": 2,
+      "levels": [
+        6,
+        5,
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "route": [
+        "LEVELS",
+        "A4",
+        "A4"
+      ],
+      "stage": 36,
+      "code": 1,
+      "input": "deef3a64db56eb8aa46ed6c0852884ff9463051a21"
+    },
+    {
+      "test": "real-miss",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 2,
+      "levels": [
+        4,
+        3,
+        2,
+        1,
+        0
+      ],
+      "route": [
+        "LEVELS",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "real-hit",
+      "mode": "natural",
+      "bits": 168,
+      "workers": 1,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "route": [
+        "LEVELS",
+        "A4",
+        "A4"
+      ],
+      "stage": 36,
+      "code": 1,
+      "input": "deef3a64db56eb8aa46ed6c0852884ff9463051a21"
+    },
+    {
+      "test": "real-miss",
+      "mode": "natural",
+      "bits": 144,
+      "workers": 1,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "route": [
+        "LEVELS",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "real-hit",
+      "mode": "natural",
+      "bits": 168,
+      "workers": 2,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "route": [
+        "LEVELS",
+        "A4",
+        "A4"
+      ],
+      "stage": 36,
+      "code": 1,
+      "input": "deef3a64db56eb8aa46ed6c0852884ff9463051a21"
+    },
+    {
+      "test": "real-miss",
+      "mode": "natural",
+      "bits": 144,
+      "workers": 2,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "route": [
+        "LEVELS",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "real-mainline",
+      "mode": "trained",
+      "bits": 192,
+      "workers": 1,
+      "levels": [
+        8,
+        2,
+        1
+      ],
+      "route": [
+        "LEVELS",
+        "MAIN",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "8a4ca5dc925127830e893029f317e7a35c756201575c5581"
+    },
+    {
+      "test": "native-error",
+      "mode": "trained",
+      "bits": 192,
+      "workers": 1,
+      "levels": [
+        8,
+        2,
+        1
+      ],
+      "route": [
+        "LEVELS"
+      ],
+      "stage": 0,
+      "code": 0,
+      "input": "8a4ca5dc925127830e893029f317e7a35c756201575c5581"
+    },
+    {
+      "test": "a4-composite",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 2,
+      "levels": [
+        4,
+        0
+      ],
+      "route": [
+        "LEVELS",
+        "A4",
+        "A4"
+      ],
+      "stage": 1,
+      "code": -3,
+      "input": "900000000000000000000000000000000009"
+    },
+    {
+      "test": "policy-absent",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 1,
+      "levels": [],
+      "route": [],
+      "stage": null,
+      "code": 0,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "policy-missing-cell",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 1,
+      "levels": [],
+      "route": [],
+      "stage": null,
+      "code": 0,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "policy-repeated-cell",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 1,
+      "levels": [],
+      "route": [],
+      "stage": null,
+      "code": 0,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "policy-bad-level",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 1,
+      "levels": [],
+      "route": [],
+      "stage": null,
+      "code": 0,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "policy-bad-cap",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 1,
+      "levels": [],
+      "route": [],
+      "stage": null,
+      "code": 0,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "policy-bad-width",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 1,
+      "levels": [],
+      "route": [],
+      "stage": null,
+      "code": 0,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "policy-duplicate-level",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 1,
+      "levels": [],
+      "route": [],
+      "stage": null,
+      "code": 0,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "policy-empty-order",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 1,
+      "levels": [],
+      "route": [],
+      "stage": null,
+      "code": 0,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "policy-duplicate-header",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 1,
+      "levels": [],
+      "route": [],
+      "stage": null,
+      "code": 0,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "policy-unexpected-token",
+      "mode": "trained",
+      "bits": 144,
+      "workers": 1,
+      "levels": [],
+      "route": [],
+      "stage": null,
+      "code": 0,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "natural-independent",
+      "mode": "natural",
+      "bits": 144,
+      "workers": 1,
+      "levels": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "route": [
+        "LEVELS",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "stage": 0,
+      "code": 1,
+      "input": "be8fb8a19911529922ef23fa74301a6a9adf"
+    },
+    {
+      "test": "policy-frozen-after-request",
+      "mode": "trained",
+      "calls": 2
+    }
+  ],
+  "dependencies": {
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/qs-widersign-runner/runner": "5a117ff37bf13c97c3e8b7fd73673850323227e7824e44e1a1c2831ab41980fc",
+    "/private/tmp/qs-widersign-moment/balanced/retained.dylib": "b13cb94339d2d78fbb5d7b1981674f9edca636fe721bd7cbb1b7f1d8fb23e706",
+    "/private/tmp/qs-mainline-rust/quarter/retained.dylib": "43ccab284f70e042f883eb52166d8b6f5a2e6923fbc5c2e460e9264ba4f84785",
+    "/private/tmp/qs-wide-levels/levels.dylib": "eee87fd134079d500ec92452ca1d2b5993c204401d371e378f78c7408a1b79bf",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/learned_router_probe.c": "a51bb27cb8906a23b4025989553d3eae7b04de62c87b674f66f039b22aba5529",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/learned_router_check.py": "ab1270016e65d521c4b7faf3c519facc4dfa5ac65de18e3980b2300df25b4529"
+  },
+  "mounts": {
+    "trained": "7e1859e9a478b2887df52a69b0cb28bdb56de80a4c8f99bb70106f2e8c951863",
+    "natural": "e419c94c5991d54a3c9512b2f02ae60a898b6cabc9c01b1a6453754b1bad1538"
+  },
+  "count": 35
+}

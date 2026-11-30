@@ -1,0 +1,177 @@
+{
+  "mounts": {
+    "none": {
+      "command": [
+        "rustc",
+        "--edition=2021",
+        "--crate-type=cdylib",
+        "-C",
+        "opt-level=3",
+        "-C",
+        "panic=abort",
+        "-C",
+        "target-cpu=generic",
+        "-C",
+        "no-vectorize-loops",
+        "-C",
+        "no-vectorize-slp",
+        "-L",
+        "native=/opt/homebrew/opt/gmp/lib",
+        "-l",
+        "dylib=gmp",
+        "-Clink-arg=-Wl,-rpath,/opt/homebrew/opt/gmp/lib",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/router.rs",
+        "-o",
+        "/private/tmp/qs-wide-hybrid/none/retained.dylib"
+      ],
+      "sha256": "c6acf83def6a06bdd7665dee038e1328e3ac5e301b7c92cb3c4f72c9d7537e17"
+    },
+    "pm1": {
+      "command": [
+        "rustc",
+        "--edition=2021",
+        "--crate-type=cdylib",
+        "-C",
+        "opt-level=3",
+        "-C",
+        "panic=abort",
+        "-C",
+        "target-cpu=generic",
+        "-C",
+        "no-vectorize-loops",
+        "-C",
+        "no-vectorize-slp",
+        "-L",
+        "native=/opt/homebrew/opt/gmp/lib",
+        "-l",
+        "dylib=gmp",
+        "-Clink-arg=-Wl,-rpath,/opt/homebrew/opt/gmp/lib",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/router.rs",
+        "-o",
+        "/private/tmp/qs-wide-hybrid/pm1/retained.dylib"
+      ],
+      "sha256": "5162f41fb2bbea7ea24dcc7f54fd0295e26157460f72ec2044d25e75bd81b99f"
+    },
+    "one": {
+      "command": [
+        "rustc",
+        "--edition=2021",
+        "--crate-type=cdylib",
+        "-C",
+        "opt-level=3",
+        "-C",
+        "panic=abort",
+        "-C",
+        "target-cpu=generic",
+        "-C",
+        "no-vectorize-loops",
+        "-C",
+        "no-vectorize-slp",
+        "-L",
+        "native=/opt/homebrew/opt/gmp/lib",
+        "-l",
+        "dylib=gmp",
+        "-Clink-arg=-Wl,-rpath,/opt/homebrew/opt/gmp/lib",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/router.rs",
+        "-o",
+        "/private/tmp/qs-wide-hybrid/one/retained.dylib"
+      ],
+      "sha256": "b31dd0d1531f05ef7b7cf0fd1ec072f864c36a43852f70be676bab2d53ace243"
+    },
+    "full": {
+      "command": [
+        "rustc",
+        "--edition=2021",
+        "--crate-type=cdylib",
+        "-C",
+        "opt-level=3",
+        "-C",
+        "panic=abort",
+        "-C",
+        "target-cpu=generic",
+        "-C",
+        "no-vectorize-loops",
+        "-C",
+        "no-vectorize-slp",
+        "-L",
+        "native=/opt/homebrew/opt/gmp/lib",
+        "-l",
+        "dylib=gmp",
+        "-Clink-arg=-Wl,-rpath,/opt/homebrew/opt/gmp/lib",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/router.rs",
+        "-o",
+        "/private/tmp/qs-wide-hybrid/full/retained.dylib"
+      ],
+      "sha256": "63b7eda0f7565935629cc674bb69af850ae21e1b9af60a0428ed380be8d449ae"
+    },
+    "cado_fixed": {
+      "command": [
+        "rustc",
+        "--edition=2021",
+        "--crate-type=cdylib",
+        "-C",
+        "opt-level=3",
+        "-C",
+        "panic=abort",
+        "-C",
+        "target-cpu=generic",
+        "-C",
+        "no-vectorize-loops",
+        "-C",
+        "no-vectorize-slp",
+        "-L",
+        "native=/opt/homebrew/opt/gmp/lib",
+        "-l",
+        "dylib=gmp",
+        "-Clink-arg=-Wl,-rpath,/opt/homebrew/opt/gmp/lib",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/router.rs",
+        "-o",
+        "/private/tmp/qs-wide-hybrid/cado_fixed/retained.dylib"
+      ],
+      "sha256": "0caf4c6a7e6786cc18be8273c7484ad56713d75f325090b4176a9028e5eb8e25"
+    },
+    "cado": {
+      "command": [
+        "rustc",
+        "--edition=2021",
+        "--crate-type=cdylib",
+        "-C",
+        "opt-level=3",
+        "-C",
+        "panic=abort",
+        "-C",
+        "target-cpu=generic",
+        "-C",
+        "no-vectorize-loops",
+        "-C",
+        "no-vectorize-slp",
+        "-L",
+        "native=/opt/homebrew/opt/gmp/lib",
+        "-l",
+        "dylib=gmp",
+        "-Clink-arg=-Wl,-rpath,/opt/homebrew/opt/gmp/lib",
+        "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/router.rs",
+        "-o",
+        "/private/tmp/qs-wide-hybrid/cado/retained.dylib"
+      ],
+      "sha256": "7f472f974ee2a357f09acb4a65b739786a7ac8987bfb5e7498b8d47a2ce2e3e7"
+    }
+  },
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: aarch64-apple-darwin\nrelease: 1.100.1\nLLVM version: 23.1.5\n",
+  "defaults": {
+    "DEFAULT_TIFA": "/private/tmp/qs-widersign-moment/balanced/retained.dylib",
+    "DEFAULT_MAIN": "/private/tmp/qs-mainline-rust/quarter/retained.dylib",
+    "DEFAULT_PREFIX": "/private/tmp/qs-wide-prefix/prelude.dylib",
+    "DEFAULT_CADO": "/private/tmp/qs-wide-cado/prelude.dylib"
+  },
+  "source_sha256": {
+    "router.rs": "77dac5854cf9f8cdf265dc9ea749fc286a367b9c6a545fc736c50539f0782e80",
+    "router_build.py": "2e9b59566882089f437d9e59ce49404cc7230e50cd635799f1e85cc45ffccfda"
+  },
+  "resolved_dependencies_at_build": {
+    "/private/tmp/qs-widersign-moment/balanced/retained.dylib": "b13cb94339d2d78fbb5d7b1981674f9edca636fe721bd7cbb1b7f1d8fb23e706",
+    "/private/tmp/qs-mainline-rust/quarter/retained.dylib": "43ccab284f70e042f883eb52166d8b6f5a2e6923fbc5c2e460e9264ba4f84785",
+    "/private/tmp/qs-wide-prefix/prelude.dylib": "ef8ce6f68382b17108979ba4c080d000d30353e90a296d7e8ed9931df431febd",
+    "/private/tmp/qs-wide-cado/prelude.dylib": "031cba33f6f1feb2d97004e20e116c996dcd76f6cd5243d0542989228e6746c3"
+  }
+}

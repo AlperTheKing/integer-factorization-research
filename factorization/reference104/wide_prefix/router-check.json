@@ -1,0 +1,833 @@
+{
+  "records": [
+    {
+      "test": "real",
+      "mode": "none",
+      "cap": 1,
+      "n": "4fffffffffffffffffffffffffffffffd7ffffffb",
+      "route": [
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "direct",
+      "stage": 0,
+      "a4": [
+        1,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "none",
+      "cap": 2,
+      "n": "4fffffffffffffffffffffffffffffffd7ffffffb",
+      "route": [
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "direct",
+      "stage": 0,
+      "a4": [
+        1,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "none",
+      "cap": 1,
+      "n": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "route": [
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "direct",
+      "stage": 0,
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "none",
+      "cap": 2,
+      "n": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "route": [
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "direct",
+      "stage": 0,
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "pm1",
+      "cap": 1,
+      "n": "4fffffffffffffffffffffffffffffffd7ffffffb",
+      "route": [
+        "PREFIX",
+        "A4",
+        "A4"
+      ],
+      "phase": "hit",
+      "stage": 1,
+      "a4": [
+        1,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "pm1",
+      "cap": 2,
+      "n": "4fffffffffffffffffffffffffffffffd7ffffffb",
+      "route": [
+        "PREFIX",
+        "A4",
+        "A4"
+      ],
+      "phase": "hit",
+      "stage": 1,
+      "a4": [
+        1,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "pm1",
+      "cap": 1,
+      "n": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "miss",
+      "stage": 0,
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "pm1",
+      "cap": 2,
+      "n": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "miss",
+      "stage": 0,
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "one",
+      "cap": 1,
+      "n": "4fffffffffffffffffffffffffffffffd7ffffffb",
+      "route": [
+        "PREFIX",
+        "A4",
+        "A4"
+      ],
+      "phase": "hit",
+      "stage": 1,
+      "a4": [
+        1,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "one",
+      "cap": 2,
+      "n": "4fffffffffffffffffffffffffffffffd7ffffffb",
+      "route": [
+        "PREFIX",
+        "A4",
+        "A4"
+      ],
+      "phase": "hit",
+      "stage": 1,
+      "a4": [
+        1,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "one",
+      "cap": 1,
+      "n": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "miss",
+      "stage": 0,
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "one",
+      "cap": 2,
+      "n": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "miss",
+      "stage": 0,
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "full",
+      "cap": 1,
+      "n": "4fffffffffffffffffffffffffffffffd7ffffffb",
+      "route": [
+        "PREFIX",
+        "A4",
+        "A4"
+      ],
+      "phase": "hit",
+      "stage": 1,
+      "a4": [
+        1,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "full",
+      "cap": 2,
+      "n": "4fffffffffffffffffffffffffffffffd7ffffffb",
+      "route": [
+        "PREFIX",
+        "A4",
+        "A4"
+      ],
+      "phase": "hit",
+      "stage": 1,
+      "a4": [
+        1,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "full",
+      "cap": 1,
+      "n": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "miss",
+      "stage": 0,
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "full",
+      "cap": 2,
+      "n": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "miss",
+      "stage": 0,
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "cado_fixed",
+      "cap": 1,
+      "n": "4fffffffffffffffffffffffffffffffd7ffffffb",
+      "route": [
+        "CADO",
+        "A4",
+        "A4"
+      ],
+      "phase": "hit",
+      "stage": 1,
+      "a4": [
+        1,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "cado_fixed",
+      "cap": 2,
+      "n": "4fffffffffffffffffffffffffffffffd7ffffffb",
+      "route": [
+        "CADO",
+        "A4",
+        "A4"
+      ],
+      "phase": "hit",
+      "stage": 1,
+      "a4": [
+        1,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "cado_fixed",
+      "cap": 1,
+      "n": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "route": [
+        "CADO",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "miss",
+      "stage": 0,
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "cado_fixed",
+      "cap": 2,
+      "n": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "route": [
+        "CADO",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "miss",
+      "stage": 0,
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "cado",
+      "cap": 1,
+      "n": "4fffffffffffffffffffffffffffffffd7ffffffb",
+      "route": [
+        "CADO",
+        "A4",
+        "A4"
+      ],
+      "phase": "hit",
+      "stage": 1,
+      "a4": [
+        1,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "cado",
+      "cap": 2,
+      "n": "4fffffffffffffffffffffffffffffffd7ffffffb",
+      "route": [
+        "CADO",
+        "A4",
+        "A4"
+      ],
+      "phase": "hit",
+      "stage": 1,
+      "a4": [
+        1,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "cado",
+      "cap": 1,
+      "n": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "route": [
+        "CADO",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "miss",
+      "stage": 0,
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "real",
+      "mode": "cado",
+      "cap": 2,
+      "n": "e9215689d56ff2ed94ea68f1969ddd7d17c7",
+      "route": [
+        "CADO",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "phase": "miss",
+      "stage": 0,
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "none",
+      "cap": 1,
+      "bits": 168,
+      "route": [
+        "TIFA",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "pm1",
+      "cap": 1,
+      "bits": 168,
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "one",
+      "cap": 1,
+      "bits": 168,
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "full",
+      "cap": 1,
+      "bits": 168,
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "cado_fixed",
+      "cap": 1,
+      "bits": 168,
+      "route": [
+        "CADO",
+        "TIFA",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "cado",
+      "cap": 1,
+      "bits": 168,
+      "route": [
+        "CADO",
+        "TIFA",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "none",
+      "cap": 2,
+      "bits": 168,
+      "route": [
+        "TIFA",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "pm1",
+      "cap": 2,
+      "bits": 168,
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "one",
+      "cap": 2,
+      "bits": 168,
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "full",
+      "cap": 2,
+      "bits": 168,
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "cado_fixed",
+      "cap": 2,
+      "bits": 168,
+      "route": [
+        "CADO",
+        "TIFA",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "cado",
+      "cap": 2,
+      "bits": 168,
+      "route": [
+        "CADO",
+        "TIFA",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "none",
+      "cap": 1,
+      "bits": 169,
+      "route": [
+        "MAIN",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "pm1",
+      "cap": 1,
+      "bits": 169,
+      "route": [
+        "PREFIX",
+        "MAIN",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "one",
+      "cap": 1,
+      "bits": 169,
+      "route": [
+        "PREFIX",
+        "MAIN",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "full",
+      "cap": 1,
+      "bits": 169,
+      "route": [
+        "PREFIX",
+        "MAIN",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "cado_fixed",
+      "cap": 1,
+      "bits": 169,
+      "route": [
+        "CADO",
+        "MAIN",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "cado",
+      "cap": 1,
+      "bits": 169,
+      "route": [
+        "CADO",
+        "MAIN",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "none",
+      "cap": 2,
+      "bits": 169,
+      "route": [
+        "MAIN",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "pm1",
+      "cap": 2,
+      "bits": 169,
+      "route": [
+        "PREFIX",
+        "MAIN",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "one",
+      "cap": 2,
+      "bits": 169,
+      "route": [
+        "PREFIX",
+        "MAIN",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "full",
+      "cap": 2,
+      "bits": 169,
+      "route": [
+        "PREFIX",
+        "MAIN",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "cado_fixed",
+      "cap": 2,
+      "bits": 169,
+      "route": [
+        "CADO",
+        "MAIN",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "boundary",
+      "mode": "cado",
+      "cap": 2,
+      "bits": 169,
+      "route": [
+        "CADO",
+        "MAIN",
+        "A4",
+        "A4"
+      ]
+    },
+    {
+      "test": "real-rust-fallback",
+      "mode": "pm1",
+      "cap": 1,
+      "n": "a53eeead8b1a81a15581478d746c1e8b1e993eebc002d8c7",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "real-rust-fallback",
+      "mode": "pm1",
+      "cap": 2,
+      "n": "a53eeead8b1a81a15581478d746c1e8b1e993eebc002d8c7",
+      "a4": [
+        2,
+        2
+      ]
+    },
+    {
+      "test": "prefix-error",
+      "mode": "one",
+      "route": [
+        "PREFIX"
+      ],
+      "rejection": 0
+    },
+    {
+      "test": "prefix-unexpected",
+      "mode": "one",
+      "route": [
+        "PREFIX"
+      ],
+      "rejection": 0
+    },
+    {
+      "test": "fallback-miss",
+      "mode": "one",
+      "route": [
+        "PREFIX",
+        "TIFA"
+      ],
+      "rejection": 0
+    },
+    {
+      "test": "fallback-error",
+      "mode": "one",
+      "route": [
+        "PREFIX",
+        "TIFA"
+      ],
+      "rejection": 0
+    },
+    {
+      "test": "fallback-no-write",
+      "mode": "one",
+      "route": [
+        "PREFIX",
+        "TIFA"
+      ],
+      "rejection": -2
+    },
+    {
+      "test": "wrong-product",
+      "mode": "one",
+      "route": [
+        "PREFIX"
+      ],
+      "rejection": -2
+    },
+    {
+      "test": "unit",
+      "mode": "one",
+      "route": [
+        "PREFIX"
+      ],
+      "rejection": -2
+    },
+    {
+      "test": "equal-factors",
+      "mode": "one",
+      "route": [
+        "PREFIX"
+      ],
+      "rejection": -2
+    },
+    {
+      "test": "composite-factor",
+      "mode": "one",
+      "route": [
+        "PREFIX",
+        "A4",
+        "A4"
+      ],
+      "rejection": -3
+    },
+    {
+      "test": "fallback-composite",
+      "mode": "one",
+      "route": [
+        "PREFIX",
+        "TIFA",
+        "A4",
+        "A4"
+      ],
+      "rejection": -3
+    }
+  ],
+  "count": 60,
+  "dependencies_sha256": {
+    "/private/tmp/qs-widersign-runner/runner": "5a117ff37bf13c97c3e8b7fd73673850323227e7824e44e1a1c2831ab41980fc",
+    "/private/tmp/qs-widersign-moment/balanced/retained.dylib": "b13cb94339d2d78fbb5d7b1981674f9edca636fe721bd7cbb1b7f1d8fb23e706",
+    "/private/tmp/qs-mainline-rust/quarter/retained.dylib": "43ccab284f70e042f883eb52166d8b6f5a2e6923fbc5c2e460e9264ba4f84785",
+    "/private/tmp/qs-wide-prefix/prelude.dylib": "ef8ce6f68382b17108979ba4c080d000d30353e90a296d7e8ed9931df431febd",
+    "/private/tmp/qs-wide-cado/prelude.dylib": "031cba33f6f1feb2d97004e20e116c996dcd76f6cd5243d0542989228e6746c3",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/router_probe.c": "b6326271570597ab7fb0924cbad55c8489013919e5e37e4146e21bf9e7e7b362",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/wide_prefix/router_check.py": "5631a9df797c6edd5329438e7c385fe342a74b8e6034625edcaf6f89eb6a6dca"
+  },
+  "mount_sha256": {
+    "none": "c6acf83def6a06bdd7665dee038e1328e3ac5e301b7c92cb3c4f72c9d7537e17",
+    "pm1": "5162f41fb2bbea7ea24dcc7f54fd0295e26157460f72ec2044d25e75bd81b99f",
+    "one": "b31dd0d1531f05ef7b7cf0fd1ec072f864c36a43852f70be676bab2d53ace243",
+    "full": "63b7eda0f7565935629cc674bb69af850ae21e1b9af60a0428ed380be8d449ae",
+    "cado_fixed": "0caf4c6a7e6786cc18be8273c7484ad56713d75f325090b4176a9028e5eb8e25",
+    "cado": "7f472f974ee2a357f09acb4a65b739786a7ac8987bfb5e7498b8d47a2ce2e3e7"
+  }
+}
