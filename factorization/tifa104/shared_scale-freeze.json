@@ -1,0 +1,35 @@
+{
+  "seeds": {
+    "a": [
+      482221,
+      482249
+    ],
+    "b": [
+      482263,
+      482281
+    ]
+  },
+  "grid": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "binaries": {
+    "stock-default": "242da6a6a676051ffa582dbc3f1d6e7c232f3ad8c1d381f10fb6c73aef02f09b",
+    "combined-default": "c4958e6f4c442eb51ee67c893ea5e4ff2c293276252778d5d2a5c891893a4844",
+    "candidate-default": "705204fda950f66644482882875de6180d784caa79e517f7ac9f8b8474d6759a",
+    "stock-balanced": "8ffbe20aabf2cdbbbab99ee23847ce8c1de11ba4387d4b634d687bc7c809d826",
+    "combined-balanced": "c0053878306155dbfc60ce2aa7c54eb94bf0c8aa99bb1b1981b7d7c689e5fc26",
+    "candidate-balanced": "06cecddbc051d12312e29ac3e1cf9c507db74636008e43e31e30f4a33ce6f5ea"
+  },
+  "policies": [
+    "default",
+    "balanced"
+  ],
+  "rounds": "all six permutations within each arm, panel and hint",
+  "primary": "combined/candidate per-input medians at 72\u2013104, default; compare two disjoint panels",
+  "source_sha256": {
+    "shared_scale_study.py": "38001051b989561c36dea148fd44528cfbc3b9fc6bca1d28c39811e607c85649",
+    "shared_scale_build.py": "a8d1170df2aa2bb3ab9c70812a8ceefe424644f1a9d689fc290bc89f1cb97c55",
+    "shared_scale_test.c": "e8a86b8c11c67033f80191e0381cfa0fcb3e41602a03916db996cee92a0c5d7b",
+    "bench.py": "5a000c1402fa079dca5a7b071ab604ea92aa39483cf00ddc15932b57969544af",
+    "tune_study.py": "4e5940f8d146f9669fa60d30fbd05ac4524f9443a8e3a653bdd183e34790eac6",
+    "fill_runs_study.py": "fecdb1111c024de299bc831a5cb9f7c60c7ad2d120e419a68f9a90c3c533ef40"
+  }
+}

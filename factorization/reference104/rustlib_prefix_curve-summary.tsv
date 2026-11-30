@@ -1,0 +1,4 @@
+stage	policy	bits	n	baseline	candidate	baseline_us	candidate_us	ratio	lo95	hi95	candidate_wins
+fresh	general	72-104	132	combined	first_curve	214.524	230.681	0.92996	0.91714	0.94357	6
+fresh	general	96-104	36	combined	first_curve	400.126	420.607	0.95130	0.94628	0.95623	0
+fresh	general	100-104	20	combined	first_curve	445.945	468.221	0.95242	0.94549	0.95877	0

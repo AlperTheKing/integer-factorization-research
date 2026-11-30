@@ -1,0 +1,61 @@
+{
+  "seeds": [
+    443541,
+    443557
+  ],
+  "orders": [
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      1,
+      0
+    ]
+  ],
+  "first_curve": "Yamaquasi ecm(n,1,200,7700,fresh silent preferences,None)",
+  "policy": "one thread, general TIFA after a miss",
+  "criterion": "positive complete mean time saving versus direct combined",
+  "widths": "4 certified products per bit 72 through 104",
+  "builder": {
+    "revision": "dd5868b72079cff56db12672eb454fead6c4ef55",
+    "rustflags": "-C target-cpu=generic -C no-vectorize-loops -C no-vectorize-slp",
+    "hashes": {
+      "service": "95434a895704c652516c46dc91e947e9905fe56c9fe246fb3059f9038cde86c9",
+      "tifa_archive": "b8a4d5f525b2ed5aaaaf38cc2f5a2f0349f34558d52c78e84048cf53d1e58d1c",
+      "driver": "20944caab0046cf1d9cde42a066b217d672b1695934e4186fac7daace1b7dffd",
+      "instrumented_driver": "d768cae5d238f5606df7df3b3ec4432182ba8a5a71b873983a074a064445aed6",
+      "upstream_pm1": "3a7c682396fe17b1b869453df230db6993c21f38e38e4b259672e2e87a23bb31",
+      "lock": "cd5b2440c5f64ad33b33592dbb604c16e58feecddf6c6a3ec337afe9accce60b",
+      "prefix": "7a549798c5d1fdee5d8bc5c07eb4cbeba932656e43abd523ad0ab7e2a5f487b1",
+      "upstream_ecm": "ffad669c260c06cd5a39ef0fe11f4bbb8be1570cfad2cda5a518d4bbfc663e11"
+    }
+  },
+  "grid_sha256": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+  "schedule_sha256": "d300a7d85e15089377d0a652b9b589a61e366c6cd8d6a113406860b6697fdfbb",
+  "validation_sha256": "f5fe41dbc321a9cf8ef4f6630a56236ed19a29ee47de5b753c7a6369680d0c6c"
+}

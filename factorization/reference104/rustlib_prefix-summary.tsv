@@ -1,0 +1,7 @@
+stage	policy	bits	n	baseline	candidate	baseline_us	candidate_us	ratio	lo95	hi95	candidate_wins
+fresh	general	72-104	132	combined	auto_pm1	209.140	218.131	0.95878	0.95539	0.96212	6
+fresh	general	96-104	36	combined	auto_pm1	386.396	401.911	0.96140	0.95614	0.96694	1
+fresh	general	100-104	20	combined	auto_pm1	434.465	449.803	0.96590	0.95950	0.97300	1
+fresh	general	72-104	132	combined	lower_bucket	209.140	212.687	0.98333	0.98049	0.98623	23
+fresh	general	96-104	36	combined	lower_bucket	386.396	391.969	0.98578	0.98182	0.98959	5
+fresh	general	100-104	20	combined	lower_bucket	434.465	438.739	0.99026	0.98528	0.99511	4
