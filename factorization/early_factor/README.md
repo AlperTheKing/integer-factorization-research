@@ -2,6 +2,10 @@
 
 We timed complete factorizations of uniformly drawn integers, including even inputs, primes and powers. For each original integer the solver returns all prime factors and their multiplicities. A4 v2 tests every distinct final factor and the service checks the reconstructed product. PARI independently proved the expected primes before timing. Each service received the original integer alone. [Population](fresh_ordinary.py) · [Measurement protocol](protocol.md) · [Audited results](service_audit.json)
 
+## Independent confirmation
+
+A second 96-input experiment crossed both choices inside the same binary and tested all four combinations. On 64 fresh 176–224-bit integers, stock TIFA averaged 29.99 ms and the original early search with paired TIFA sieve led at 27.93 ms (1.074×). On 32 fresh 160–240-bit integers, stock TIFA averaged 190.12 ms and the original early search with full msiqs led at 154.34 ms (1.232×). The joint GMP-ECM and msiqs policy took 41.01 and 202.87 ms. All 2,304 requests matched their independently verified labels. [Paired results, intervals, input sensitivity and memory](cross_results.md)
+
 ## Finite elliptic-curve search and independent solvers
 
 The primary population U/V contained 64 integers of 176, 192, 208 and 224 bits. The transfer population W/X contained 32 integers of 160, 200, 232 and 240 bits. All 4,224 calls across eleven configurations and four interleaved rotations completed within the 12-second limit, with 22,220 A4 checks and zero PARI fallbacks. The following values are averages of per-input median request times on one software worker. Each process warmed on 3 before receiving its timed input. The full table includes startup and warm-up, CPU time and peak memory. [Per-input data](service_medians.tsv) · [All configurations](service_summary.tsv) · [Paired, width-stratified intervals and leave-one-out analysis](service_ratios.tsv)

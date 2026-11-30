@@ -1,0 +1,15 @@
+{
+  "inputs": 96,
+  "states": {
+    "ok": 2304
+  },
+  "A4": 11904,
+  "PARI_fallbacks": 0,
+  "sha256": {
+    "cross_pins.json": "accc3b80ab786b121a4acaff9dda29a82443187b00279984e24dbc77f5bcf637",
+    "cross_service_0.tsv.gz": "bf83fab1cd8b52976b082b1abc57d64162362ecb39d439922357d0d66b75a4d5",
+    "cross_service_1.tsv.gz": "631cfc184502469138ad769035fff920209a30d87f919be3e15a23ef53d8e6dd",
+    "cross_service_2.tsv.gz": "133913a5df8dd84bb682f2b92d14d952d2c562447c684ea2fe1858561eb23c4a",
+    "cross_service_3.tsv.gz": "1988e86c617cde24f5cc9c0164a29b8c352cf181e606c593e5f912836f98ea87"
+  }
+}
