@@ -1,0 +1,13 @@
+series	sample	workers	experiment	inputs	control	control_us	signed_us	speed_ratio	lo95	hi95
+first	negative	1	registered	48	balanced0	1273.764	1142.842	1.11456	1.05779	1.18891
+first	negative	2	registered	48	sieve2	890.972	815.553	1.09248	1.05102	1.14520
+first	negative	1	supplementary	48	sieve	1269.965	1147.408	1.10681	1.05001	1.18004
+first	unconditional	1	registered	96	sieve	1163.847	1142.549	1.01864	1.00250	1.03853
+first	unconditional	2	registered	96	sieve2	814.835	822.502	0.99068	0.97603	1.00710
+first	unconditional	1	supplementary	96	sieve	1163.204	1144.015	1.01677	1.00115	1.03613
+replica	negative	1	registered	48	sieve	1387.326	1096.141	1.26565	1.17807	1.36429
+replica	negative	2	registered	48	sieve2	950.938	797.109	1.19298	1.12589	1.26785
+replica	negative	1	supplementary	48	sieve	1383.696	1096.408	1.26203	1.17495	1.35859
+replica	unconditional	1	registered	96	sieve	1181.348	1128.390	1.04693	1.01358	1.08845
+replica	unconditional	2	registered	96	sieve2	833.252	805.679	1.03422	1.00887	1.06471
+replica	unconditional	1	supplementary	96	sieve	1183.669	1131.169	1.04641	1.01324	1.08851

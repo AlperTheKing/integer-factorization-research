@@ -1,0 +1,5 @@
+# Physical deduplication and equal-position refill
+
+Use the same nine pure-power jobs as cross1, in their original order. The negdedup stage paints only first occurrences of absolute numerators. Compare the entire signed accepted stream, including polynomial value, residual, factor indices and row order, to the frozen solver on all 144 benchmark inputs. Compare first proper divisor, every productive dependency, and counting conventions for positions avoided. Keep egregious misses in all full-service timings.
+
+The separate negrefill stage starts with the same deduplicated jobs. Spend all saved coordinates around the two real zeros of the smallest-coefficient polynomial, using its odd-value sublane outside its original half-width. Put half the saved count on each side of zero. Clip the nearest nominal window outwards if it would enter the original interval. This guarantees unique replacements across all levels and the original total coordinate budget if no earlier split occurs. Stage order, widths, score and validation were fixed before running this version.

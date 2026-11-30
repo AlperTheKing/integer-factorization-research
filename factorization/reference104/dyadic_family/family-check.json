@@ -1,0 +1,30 @@
+{
+  "cross1": {
+    "inputs": 15,
+    "polynomials": 133,
+    "score_checks": 2261,
+    "products": 120,
+    "wide_kN_inputs": 5
+  },
+  "cross4": {
+    "inputs": 15,
+    "polynomials": 180,
+    "score_checks": 3060,
+    "products": 120,
+    "wide_kN_inputs": 5
+  },
+  "cross12": {
+    "inputs": 15,
+    "polynomials": 180,
+    "score_checks": 3060,
+    "products": 120,
+    "wide_kN_inputs": 5
+  },
+  "negfixed": {
+    "inputs": 15,
+    "polynomials": 180,
+    "score_checks": 3060,
+    "products": 120,
+    "wide_kN_inputs": 5
+  }
+}

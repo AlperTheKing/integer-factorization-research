@@ -1,0 +1,344 @@
+{
+  "runner_sha256": "c9cf7cac0f28a643ec821526a026270f51ca36c29d38070dd88ba46164dce9af",
+  "a4_sha256": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "cases": {
+    "balanced_sequence": {
+      "calls": [
+        [
+          "b1517ec2d5fb",
+          2
+        ],
+        [
+          "dba12fae52d1",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "sieve"
+    },
+    "balanced_parallel": {
+      "calls": [
+        [
+          "b1517ec2d5fb",
+          2
+        ],
+        [
+          "dba12fae52d1",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "sieve"
+    },
+    "balanced_empty_sequence": {
+      "calls": [
+        [
+          "b1517ec2d5fb",
+          2
+        ],
+        [
+          "dba12fae52d1",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "sieve"
+    },
+    "balanced_single": {
+      "calls": [
+        [
+          "b1517ec2d5fb",
+          2
+        ],
+        [
+          "dba12fae52d1",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "sieve"
+    },
+    "balanced_probe": {
+      "calls": [],
+      "status": 0,
+      "winner": "sieve"
+    },
+    "mixed_sequence": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "tifa_ec"
+    },
+    "mixed_parallel": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "sieve"
+    },
+    "mixed_empty_sequence": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "sieve"
+    },
+    "mixed_single": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "tifa_ec"
+    },
+    "mixed_probe": {
+      "calls": [],
+      "status": 0,
+      "winner": "sieve"
+    },
+    "stock1": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "stock1"
+    },
+    "stock2": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "stock2"
+    },
+    "retained1": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "retained1"
+    },
+    "retained2": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "retained2"
+    },
+    "sieve": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "sieve"
+    },
+    "sieve2": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "sieve"
+    },
+    "race": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "sieve"
+    },
+    "switch": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "sieve"
+    },
+    "flint1": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "flint1"
+    },
+    "parifactor1": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "parifactor1"
+    },
+    "msiqs1": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "msiqs1"
+    },
+    "cado": {
+      "calls": [
+        [
+          "d1b9d",
+          1
+        ],
+        [
+          "cc8500f5c5537771791",
+          2
+        ]
+      ],
+      "status": 0,
+      "winner": "default"
+    },
+    "composite_factor": {
+      "calls": [
+        [
+          "9",
+          0
+        ],
+        [
+          "1ffffffffffffffffffffff",
+          2
+        ]
+      ],
+      "status": -6,
+      "winner": null
+    },
+    "square_outside_domain": {
+      "calls": [
+        [
+          "b1517ec2d5fb",
+          2
+        ],
+        [
+          "b1517ec2d5fb",
+          2
+        ]
+      ],
+      "status": -6,
+      "winner": null
+    },
+    "native_search_error": {
+      "calls": [],
+      "status": -6,
+      "winner": null
+    },
+    "invalid_returned_divisor": {
+      "calls": [],
+      "status": -6,
+      "winner": null
+    },
+    "native_a4_error": {
+      "calls": [
+        [
+          "d1b9d",
+          -1
+        ]
+      ],
+      "status": -6,
+      "winner": null
+    }
+  }
+}
