@@ -1,0 +1,1222 @@
+{
+  "source_sha256": "230f5507e9e3447abbef9bed2765e7ffb4ba3449f54cc9cd124c8b990e0e5a04",
+  "prior_endpoint_sha256": "80248ad60c59e4b7e3828bab3b08a06d855dc46f597376c53e8694183ff5b554",
+  "heights": [
+    1,
+    4
+  ],
+  "streams": [
+    {
+      "n_hex": "a1ad38fa7134a51f937ecc63",
+      "k": 3,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 793,
+        "distinct_keys": 738,
+        "repeated_keys": 42,
+        "pairs": 71,
+        "opposite_orientation": 32,
+        "nontrivial_content": 71,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 71,
+        "equal_orientation": 39
+      },
+      "scans": {
+        "1": {
+          "anchors": 738,
+          "points": 2952,
+          "yielding_anchors": 16,
+          "smooth_quotients": 16,
+          "distinct_added_rows": 16,
+          "from_terminal_singleton": 15
+        },
+        "4": {
+          "anchors": 738,
+          "points": 7876,
+          "yielding_anchors": 18,
+          "smooth_quotients": 18,
+          "distinct_added_rows": 18,
+          "from_terminal_singleton": 16
+        }
+      },
+      "final_ranks": {
+        "0": 183,
+        "1": 183,
+        "4": 183
+      },
+      "rank_positions": {
+        "0": {
+          "64": 338250,
+          "96": 516600,
+          "128": 744150,
+          "160": 744150
+        },
+        "1": {
+          "64": 338250,
+          "96": 516600,
+          "128": 516600,
+          "160": 744150
+        },
+        "4": {
+          "64": 338250,
+          "96": 516600,
+          "128": 516600,
+          "160": 744150
+        }
+      },
+      "first_productive": {
+        "0": 861000,
+        "1": 861000,
+        "4": 744150
+      },
+      "points_through_first": {
+        "1": 2952,
+        "4": 7104
+      }
+    },
+    {
+      "n_hex": "a1ad38fa7134a51f937ecc63",
+      "k": -13,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 955,
+        "distinct_keys": 896,
+        "repeated_keys": 49,
+        "pairs": 69,
+        "opposite_orientation": 33,
+        "nontrivial_content": 69,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 69,
+        "equal_orientation": 36
+      },
+      "scans": {
+        "1": {
+          "anchors": 896,
+          "points": 1792,
+          "yielding_anchors": 0
+        },
+        "4": {
+          "anchors": 896,
+          "points": 4780,
+          "yielding_anchors": 0
+        }
+      },
+      "final_ranks": {
+        "0": 177,
+        "1": 177,
+        "4": 177
+      },
+      "rank_positions": {
+        "0": {
+          "64": 578100,
+          "96": 811800,
+          "128": 1057800,
+          "160": 1236150
+        },
+        "1": {
+          "64": 578100,
+          "96": 811800,
+          "128": 1057800,
+          "160": 1236150
+        },
+        "4": {
+          "64": 578100,
+          "96": 811800,
+          "128": 1057800,
+          "160": 1236150
+        }
+      },
+      "first_productive": {
+        "0": 1236150,
+        "1": 1236150,
+        "4": 1236150
+      },
+      "points_through_first": {
+        "1": 1656,
+        "4": 4414
+      }
+    },
+    {
+      "n_hex": "bcef6f7e7983d70b251c9f99",
+      "k": 1,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 607,
+        "distinct_keys": 572,
+        "repeated_keys": 31,
+        "pairs": 40,
+        "equal_orientation": 19,
+        "nontrivial_content": 40,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 40,
+        "opposite_orientation": 21,
+        "composite_occurrences": 1,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 571,
+          "points": 2284,
+          "yielding_anchors": 5,
+          "smooth_quotients": 5,
+          "distinct_added_rows": 5,
+          "from_terminal_singleton": 5
+        },
+        "4": {
+          "anchors": 571,
+          "points": 6062,
+          "yielding_anchors": 15,
+          "smooth_quotients": 15,
+          "distinct_added_rows": 15,
+          "from_terminal_singleton": 15
+        }
+      },
+      "final_ranks": {
+        "0": 180,
+        "1": 180,
+        "4": 181
+      },
+      "rank_positions": {
+        "0": {
+          "64": 221400,
+          "96": 399750,
+          "128": 590400,
+          "160": 590400
+        },
+        "1": {
+          "64": 221400,
+          "96": 399750,
+          "128": 590400,
+          "160": 590400
+        },
+        "4": {
+          "64": 221400,
+          "96": 399750,
+          "128": 590400,
+          "160": 590400
+        }
+      },
+      "first_productive": {
+        "0": 731850,
+        "1": 731850,
+        "4": 731850
+      },
+      "points_through_first": {
+        "1": 2284,
+        "4": 6062
+      }
+    },
+    {
+      "n_hex": "bcef6f7e7983d70b251c9f99",
+      "k": -39,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 1375,
+        "distinct_keys": 1303,
+        "repeated_keys": 60,
+        "pairs": 86,
+        "equal_orientation": 39,
+        "nontrivial_content": 86,
+        "zero_radical_coefficient": 1,
+        "same_normalized_row": 86,
+        "opposite_orientation": 47,
+        "composite_occurrences": 4,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 1299,
+          "points": 2598,
+          "yielding_anchors": 0
+        },
+        "4": {
+          "anchors": 1299,
+          "points": 6929,
+          "yielding_anchors": 0
+        }
+      },
+      "final_ranks": {
+        "0": 179,
+        "1": 179,
+        "4": 179
+      },
+      "rank_positions": {
+        "0": {
+          "64": 596550,
+          "96": 725700,
+          "128": 861000,
+          "160": 996300
+        },
+        "1": {
+          "64": 596550,
+          "96": 725700,
+          "128": 861000,
+          "160": 996300
+        },
+        "4": {
+          "64": 596550,
+          "96": 725700,
+          "128": 861000,
+          "160": 996300
+        }
+      },
+      "first_productive": {
+        "0": 1119300,
+        "1": 1119300,
+        "4": 1119300
+      },
+      "points_through_first": {
+        "1": 2598,
+        "4": 6929
+      }
+    },
+    {
+      "n_hex": "b9123561c38cda745ba4bfe5",
+      "k": 29,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 819,
+        "distinct_keys": 768,
+        "repeated_keys": 40,
+        "pairs": 66,
+        "opposite_orientation": 30,
+        "nontrivial_content": 66,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 66,
+        "equal_orientation": 36,
+        "composite_occurrences": 1,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 767,
+          "points": 3068,
+          "yielding_anchors": 9,
+          "smooth_quotients": 9,
+          "distinct_added_rows": 9,
+          "from_terminal_singleton": 9
+        },
+        "4": {
+          "anchors": 767,
+          "points": 8230,
+          "yielding_anchors": 17,
+          "smooth_quotients": 17,
+          "distinct_added_rows": 17,
+          "from_terminal_singleton": 16
+        }
+      },
+      "final_ranks": {
+        "0": 179,
+        "1": 179,
+        "4": 180
+      },
+      "rank_positions": {
+        "0": {
+          "64": 381300,
+          "96": 590400,
+          "128": 811800,
+          "160": 1057800
+        },
+        "1": {
+          "64": 381300,
+          "96": 590400,
+          "128": 811800,
+          "160": 811800
+        },
+        "4": {
+          "64": 381300,
+          "96": 590400,
+          "128": 811800,
+          "160": 811800
+        }
+      },
+      "first_productive": {
+        "0": 1057800,
+        "1": 1057800,
+        "4": 1057800
+      },
+      "points_through_first": {
+        "1": 3068,
+        "4": 8230
+      }
+    },
+    {
+      "n_hex": "b9123561c38cda745ba4bfe5",
+      "k": -3,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 744,
+        "distinct_keys": 692,
+        "repeated_keys": 45,
+        "pairs": 59,
+        "equal_orientation": 27,
+        "nontrivial_content": 59,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 59,
+        "opposite_orientation": 32,
+        "composite_occurrences": 2,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 690,
+          "points": 1380,
+          "yielding_anchors": 0
+        },
+        "4": {
+          "anchors": 690,
+          "points": 3673,
+          "yielding_anchors": 0
+        }
+      },
+      "final_ranks": {
+        "0": 180,
+        "1": 180,
+        "4": 180
+      },
+      "rank_positions": {
+        "0": {
+          "64": 276750,
+          "96": 393600,
+          "128": 565800,
+          "160": 565800
+        },
+        "1": {
+          "64": 276750,
+          "96": 393600,
+          "128": 565800,
+          "160": 565800
+        },
+        "4": {
+          "64": 276750,
+          "96": 393600,
+          "128": 565800,
+          "160": 565800
+        }
+      },
+      "first_productive": {
+        "0": 608850,
+        "1": 608850,
+        "4": 608850
+      },
+      "points_through_first": {
+        "1": 1380,
+        "4": 3673
+      }
+    },
+    {
+      "n_hex": "baffe3b375b4a67ff6953993",
+      "k": 11,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 708,
+        "distinct_keys": 666,
+        "repeated_keys": 35,
+        "pairs": 50,
+        "equal_orientation": 30,
+        "nontrivial_content": 50,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 50,
+        "opposite_orientation": 20,
+        "composite_occurrences": 2,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 664,
+          "points": 2656,
+          "yielding_anchors": 12,
+          "smooth_quotients": 14,
+          "distinct_added_rows": 14,
+          "from_terminal_singleton": 14
+        },
+        "4": {
+          "anchors": 664,
+          "points": 7074,
+          "yielding_anchors": 18,
+          "smooth_quotients": 20,
+          "distinct_added_rows": 20,
+          "from_terminal_singleton": 19
+        }
+      },
+      "final_ranks": {
+        "0": 179,
+        "1": 181,
+        "4": 181
+      },
+      "rank_positions": {
+        "0": {
+          "64": 430500,
+          "96": 430500,
+          "128": 608850,
+          "160": 768750
+        },
+        "1": {
+          "64": 430500,
+          "96": 430500,
+          "128": 608850,
+          "160": 768750
+        },
+        "4": {
+          "64": 239850,
+          "96": 430500,
+          "128": 608850,
+          "160": 768750
+        }
+      },
+      "first_productive": {
+        "0": 768750,
+        "1": 768750,
+        "4": 768750
+      },
+      "points_through_first": {
+        "1": 2580,
+        "4": 6875
+      }
+    },
+    {
+      "n_hex": "baffe3b375b4a67ff6953993",
+      "k": -5,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 1068,
+        "distinct_keys": 1005,
+        "repeated_keys": 54,
+        "pairs": 76,
+        "opposite_orientation": 40,
+        "nontrivial_content": 76,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 76,
+        "equal_orientation": 36,
+        "composite_occurrences": 6,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 999,
+          "points": 1998,
+          "yielding_anchors": 0
+        },
+        "4": {
+          "anchors": 999,
+          "points": 5346,
+          "yielding_anchors": 0
+        }
+      },
+      "final_ranks": {
+        "0": 180,
+        "1": 180,
+        "4": 180
+      },
+      "rank_positions": {
+        "0": {
+          "64": 504300,
+          "96": 645750,
+          "128": 793350,
+          "160": 940950
+        },
+        "1": {
+          "64": 504300,
+          "96": 645750,
+          "128": 793350,
+          "160": 940950
+        },
+        "4": {
+          "64": 504300,
+          "96": 645750,
+          "128": 793350,
+          "160": 940950
+        }
+      },
+      "first_productive": {
+        "0": 940950,
+        "1": 940950,
+        "4": 940950
+      },
+      "points_through_first": {
+        "1": 1988,
+        "4": 5320
+      }
+    },
+    {
+      "n_hex": "b76cccb9be374b31299f3efb",
+      "k": 83,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 663,
+        "distinct_keys": 618,
+        "repeated_keys": 38,
+        "pairs": 52,
+        "equal_orientation": 20,
+        "nontrivial_content": 52,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 52,
+        "opposite_orientation": 32
+      },
+      "scans": {
+        "1": {
+          "anchors": 618,
+          "points": 2472,
+          "yielding_anchors": 9,
+          "smooth_quotients": 9,
+          "distinct_added_rows": 9,
+          "from_terminal_singleton": 7
+        },
+        "4": {
+          "anchors": 618,
+          "points": 6620,
+          "yielding_anchors": 12,
+          "smooth_quotients": 12,
+          "distinct_added_rows": 12,
+          "from_terminal_singleton": 10
+        }
+      },
+      "final_ranks": {
+        "0": 180,
+        "1": 180,
+        "4": 180
+      },
+      "rank_positions": {
+        "0": {
+          "64": 442800,
+          "96": 633450,
+          "128": 633450,
+          "160": 817950
+        },
+        "1": {
+          "64": 442800,
+          "96": 633450,
+          "128": 633450,
+          "160": 817950
+        },
+        "4": {
+          "64": 442800,
+          "96": 442800,
+          "128": 633450,
+          "160": 817950
+        }
+      },
+      "first_productive": {
+        "0": 817950,
+        "1": 817950,
+        "4": 817950
+      },
+      "points_through_first": {
+        "1": 2472,
+        "4": 6620
+      }
+    },
+    {
+      "n_hex": "b76cccb9be374b31299f3efb",
+      "k": -37,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 773,
+        "distinct_keys": 735,
+        "repeated_keys": 35,
+        "pairs": 41,
+        "opposite_orientation": 20,
+        "nontrivial_content": 41,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 41,
+        "equal_orientation": 21,
+        "composite_occurrences": 1,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 734,
+          "points": 1468,
+          "yielding_anchors": 0
+        },
+        "4": {
+          "anchors": 734,
+          "points": 3903,
+          "yielding_anchors": 0
+        }
+      },
+      "final_ranks": {
+        "0": 178,
+        "1": 178,
+        "4": 178
+      },
+      "rank_positions": {
+        "0": {
+          "64": 448950,
+          "96": 621150,
+          "128": 793350,
+          "160": 793350
+        },
+        "1": {
+          "64": 448950,
+          "96": 621150,
+          "128": 793350,
+          "160": 793350
+        },
+        "4": {
+          "64": 448950,
+          "96": 621150,
+          "128": 793350,
+          "160": 793350
+        }
+      },
+      "first_productive": {
+        "0": 959400,
+        "1": 959400,
+        "4": 959400
+      },
+      "points_through_first": {
+        "1": 1468,
+        "4": 3903
+      }
+    },
+    {
+      "n_hex": "ad108f9fde255b453318e2f5",
+      "k": 85,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 787,
+        "distinct_keys": 739,
+        "repeated_keys": 37,
+        "pairs": 64,
+        "equal_orientation": 32,
+        "nontrivial_content": 64,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 64,
+        "opposite_orientation": 32,
+        "composite_occurrences": 1,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 738,
+          "points": 2952,
+          "yielding_anchors": 13,
+          "smooth_quotients": 13,
+          "distinct_added_rows": 13,
+          "from_terminal_singleton": 11
+        },
+        "4": {
+          "anchors": 738,
+          "points": 7852,
+          "yielding_anchors": 22,
+          "smooth_quotients": 23,
+          "distinct_added_rows": 23,
+          "from_terminal_singleton": 20
+        }
+      },
+      "final_ranks": {
+        "0": 181,
+        "1": 181,
+        "4": 181
+      },
+      "rank_positions": {
+        "0": {
+          "64": 227550,
+          "96": 332100,
+          "128": 436650,
+          "160": 436650
+        },
+        "1": {
+          "64": 227550,
+          "96": 332100,
+          "128": 436650,
+          "160": 436650
+        },
+        "4": {
+          "64": 227550,
+          "96": 332100,
+          "128": 332100,
+          "160": 436650
+        }
+      },
+      "first_productive": {
+        "0": 510450,
+        "1": 510450,
+        "4": 436650
+      },
+      "points_through_first": {
+        "1": 2952,
+        "4": 6910
+      }
+    },
+    {
+      "n_hex": "ad108f9fde255b453318e2f5",
+      "k": -11,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 1002,
+        "distinct_keys": 938,
+        "repeated_keys": 56,
+        "pairs": 75,
+        "opposite_orientation": 41,
+        "nontrivial_content": 75,
+        "zero_radical_coefficient": 1,
+        "same_normalized_row": 75,
+        "equal_orientation": 34,
+        "composite_occurrences": 1,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 937,
+          "points": 1874,
+          "yielding_anchors": 0
+        },
+        "4": {
+          "anchors": 937,
+          "points": 4998,
+          "yielding_anchors": 0
+        }
+      },
+      "final_ranks": {
+        "0": 177,
+        "1": 177,
+        "4": 177
+      },
+      "rank_positions": {
+        "0": {
+          "64": 621150,
+          "96": 842550,
+          "128": 842550,
+          "160": 1033200
+        },
+        "1": {
+          "64": 621150,
+          "96": 842550,
+          "128": 842550,
+          "160": 1033200
+        },
+        "4": {
+          "64": 621150,
+          "96": 842550,
+          "128": 842550,
+          "160": 1033200
+        }
+      },
+      "first_productive": {
+        "0": 1180800,
+        "1": 1180800,
+        "4": 1180800
+      },
+      "points_through_first": {
+        "1": 1874,
+        "4": 4998
+      }
+    },
+    {
+      "n_hex": "8aca4b4b58e3d8287037c895",
+      "k": 53,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 596,
+        "distinct_keys": 561,
+        "repeated_keys": 31,
+        "pairs": 40,
+        "opposite_orientation": 20,
+        "nontrivial_content": 40,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 40,
+        "equal_orientation": 20,
+        "composite_occurrences": 4,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 557,
+          "points": 2228,
+          "yielding_anchors": 9,
+          "smooth_quotients": 9,
+          "distinct_added_rows": 9,
+          "from_terminal_singleton": 8
+        },
+        "4": {
+          "anchors": 557,
+          "points": 5924,
+          "yielding_anchors": 19,
+          "smooth_quotients": 19,
+          "distinct_added_rows": 19,
+          "from_terminal_singleton": 16
+        }
+      },
+      "final_ranks": {
+        "0": 181,
+        "1": 181,
+        "4": 181
+      },
+      "rank_positions": {
+        "0": {
+          "64": 412050,
+          "96": 412050,
+          "128": 559650,
+          "160": 559650
+        },
+        "1": {
+          "64": 412050,
+          "96": 412050,
+          "128": 559650,
+          "160": 559650
+        },
+        "4": {
+          "64": 233700,
+          "96": 412050,
+          "128": 559650,
+          "160": 559650
+        }
+      },
+      "first_productive": {
+        "0": 719550,
+        "1": 719550,
+        "4": 719550
+      },
+      "points_through_first": {
+        "1": 2228,
+        "4": 5924
+      }
+    },
+    {
+      "n_hex": "8aca4b4b58e3d8287037c895",
+      "k": -3,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 835,
+        "distinct_keys": 782,
+        "repeated_keys": 44,
+        "pairs": 65,
+        "opposite_orientation": 30,
+        "nontrivial_content": 65,
+        "zero_radical_coefficient": 1,
+        "same_normalized_row": 65,
+        "equal_orientation": 35,
+        "composite_occurrences": 1,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 781,
+          "points": 1562,
+          "yielding_anchors": 0
+        },
+        "4": {
+          "anchors": 781,
+          "points": 4174,
+          "yielding_anchors": 0
+        }
+      },
+      "final_ranks": {
+        "0": 181,
+        "1": 181,
+        "4": 181
+      },
+      "rank_positions": {
+        "0": {
+          "64": 442800,
+          "96": 664200,
+          "128": 879450,
+          "160": 1076250
+        },
+        "1": {
+          "64": 442800,
+          "96": 664200,
+          "128": 879450,
+          "160": 1076250
+        },
+        "4": {
+          "64": 442800,
+          "96": 664200,
+          "128": 879450,
+          "160": 1076250
+        }
+      },
+      "first_productive": {
+        "0": 1076250,
+        "1": 1076250,
+        "4": 1076250
+      },
+      "points_through_first": {
+        "1": 1562,
+        "4": 4174
+      }
+    },
+    {
+      "n_hex": "c064e7b213ed3c71fa3a4b3f",
+      "k": 31,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 861,
+        "distinct_keys": 803,
+        "repeated_keys": 50,
+        "pairs": 68,
+        "equal_orientation": 29,
+        "nontrivial_content": 68,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 68,
+        "opposite_orientation": 39,
+        "composite_occurrences": 1,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 802,
+          "points": 3208,
+          "yielding_anchors": 13,
+          "smooth_quotients": 13,
+          "distinct_added_rows": 13,
+          "from_terminal_singleton": 12
+        },
+        "4": {
+          "anchors": 802,
+          "points": 8532,
+          "yielding_anchors": 25,
+          "smooth_quotients": 25,
+          "distinct_added_rows": 25,
+          "from_terminal_singleton": 23
+        }
+      },
+      "final_ranks": {
+        "0": 180,
+        "1": 180,
+        "4": 181
+      },
+      "rank_positions": {
+        "0": {
+          "64": 338250,
+          "96": 498150,
+          "128": 676500,
+          "160": 885600
+        },
+        "1": {
+          "64": 338250,
+          "96": 498150,
+          "128": 676500,
+          "160": 885600
+        },
+        "4": {
+          "64": 338250,
+          "96": 498150,
+          "128": 676500,
+          "160": 676500
+        }
+      },
+      "first_productive": {
+        "0": 885600,
+        "1": 885600,
+        "4": 885600
+      },
+      "points_through_first": {
+        "1": 3208,
+        "4": 8532
+      }
+    },
+    {
+      "n_hex": "c064e7b213ed3c71fa3a4b3f",
+      "k": -1,
+      "observed_base_primes": 185,
+      "pairs": {
+        "partial_occurrences": 762,
+        "distinct_keys": 717,
+        "repeated_keys": 36,
+        "pairs": 56,
+        "opposite_orientation": 28,
+        "nontrivial_content": 56,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 56,
+        "equal_orientation": 28,
+        "composite_occurrences": 1,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 716,
+          "points": 1432,
+          "yielding_anchors": 0
+        },
+        "4": {
+          "anchors": 716,
+          "points": 3838,
+          "yielding_anchors": 0
+        }
+      },
+      "final_ranks": {
+        "0": 181,
+        "1": 181,
+        "4": 181
+      },
+      "rank_positions": {
+        "0": {
+          "64": 362850,
+          "96": 362850,
+          "128": 559650,
+          "160": 676500
+        },
+        "1": {
+          "64": 362850,
+          "96": 362850,
+          "128": 559650,
+          "160": 676500
+        },
+        "4": {
+          "64": 362850,
+          "96": 362850,
+          "128": 559650,
+          "160": 676500
+        }
+      },
+      "first_productive": {
+        "0": 768750,
+        "1": 768750,
+        "4": 768750
+      },
+      "points_through_first": {
+        "1": 1432,
+        "4": 3838
+      }
+    }
+  ],
+  "total": {
+    "positive": {
+      "pairs": {
+        "partial_occurrences": 5834,
+        "distinct_keys": 5465,
+        "repeated_keys": 304,
+        "pairs": 451,
+        "opposite_orientation": 226,
+        "nontrivial_content": 451,
+        "zero_radical_coefficient": 0,
+        "same_normalized_row": 451,
+        "equal_orientation": 225,
+        "composite_occurrences": 10,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 5455,
+          "points": 21820,
+          "yielding_anchors": 86,
+          "smooth_quotients": 88,
+          "distinct_added_rows": 88,
+          "from_terminal_singleton": 81
+        },
+        "4": {
+          "anchors": 5455,
+          "points": 58170,
+          "yielding_anchors": 146,
+          "smooth_quotients": 149,
+          "distinct_added_rows": 149,
+          "from_terminal_singleton": 135
+        }
+      },
+      "first_productive": {
+        "0": {
+          "positions": 6352950,
+          "earlier": 0,
+          "quotient_tests": 0
+        },
+        "1": {
+          "positions": 6352950,
+          "earlier": 0,
+          "quotient_tests": 21744
+        },
+        "4": {
+          "positions": 6162300,
+          "earlier": 2,
+          "quotient_tests": 56257
+        }
+      }
+    },
+    "negative": {
+      "pairs": {
+        "partial_occurrences": 7514,
+        "distinct_keys": 7068,
+        "repeated_keys": 379,
+        "pairs": 527,
+        "opposite_orientation": 271,
+        "nontrivial_content": 527,
+        "zero_radical_coefficient": 3,
+        "same_normalized_row": 527,
+        "equal_orientation": 256,
+        "composite_occurrences": 16,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 7052,
+          "points": 14104,
+          "yielding_anchors": 0
+        },
+        "4": {
+          "anchors": 7052,
+          "points": 37641,
+          "yielding_anchors": 0
+        }
+      },
+      "first_productive": {
+        "0": {
+          "positions": 7890450,
+          "earlier": 0,
+          "quotient_tests": 0
+        },
+        "1": {
+          "positions": 7890450,
+          "earlier": 0,
+          "quotient_tests": 13958
+        },
+        "4": {
+          "positions": 7890450,
+          "earlier": 0,
+          "quotient_tests": 37249
+        }
+      }
+    },
+    "all": {
+      "pairs": {
+        "partial_occurrences": 13348,
+        "distinct_keys": 12533,
+        "repeated_keys": 683,
+        "pairs": 978,
+        "opposite_orientation": 497,
+        "nontrivial_content": 978,
+        "zero_radical_coefficient": 3,
+        "same_normalized_row": 978,
+        "equal_orientation": 481,
+        "composite_occurrences": 26,
+        "repeated_composite_keys": 0
+      },
+      "scans": {
+        "1": {
+          "anchors": 12507,
+          "points": 35924,
+          "yielding_anchors": 86,
+          "smooth_quotients": 88,
+          "distinct_added_rows": 88,
+          "from_terminal_singleton": 81
+        },
+        "4": {
+          "anchors": 12507,
+          "points": 95811,
+          "yielding_anchors": 146,
+          "smooth_quotients": 149,
+          "distinct_added_rows": 149,
+          "from_terminal_singleton": 135
+        }
+      },
+      "first_productive": {
+        "0": {
+          "positions": 14243400,
+          "earlier": 0,
+          "quotient_tests": 0
+        },
+        "1": {
+          "positions": 14243400,
+          "earlier": 0,
+          "quotient_tests": 35702
+        },
+        "4": {
+          "positions": 14052750,
+          "earlier": 2,
+          "quotient_tests": 93506
+        }
+      }
+    }
+  }
+}

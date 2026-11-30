@@ -1,0 +1,122 @@
+{
+  "requests": [
+    {
+      "id": "transfer-1687367-198-0",
+      "q9": 0,
+      "api_workers": 1,
+      "checked": true,
+      "leaf_operands": [
+        [
+          198,
+          "M",
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133"
+        ]
+      ],
+      "helper_creations": {},
+      "a4": 2,
+      "pari_fallbacks": 0
+    },
+    {
+      "id": "transfer-1687367-198-0",
+      "q9": 0,
+      "api_workers": 2,
+      "checked": true,
+      "leaf_operands": [
+        [
+          198,
+          "M",
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133"
+        ]
+      ],
+      "helper_creations": {
+        "libupstream_siqs.dylib": 2
+      },
+      "a4": 2,
+      "pari_fallbacks": 0
+    },
+    {
+      "id": "transfer-1687367-198-0",
+      "q9": 1,
+      "api_workers": 1,
+      "checked": true,
+      "leaf_operands": [
+        [
+          198,
+          "Q",
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133"
+        ]
+      ],
+      "helper_creations": {},
+      "a4": 2,
+      "pari_fallbacks": 0
+    },
+    {
+      "id": "transfer-1687367-198-0",
+      "q9": 1,
+      "api_workers": 2,
+      "checked": true,
+      "leaf_operands": [
+        [
+          198,
+          "Q",
+          "21ba823d6fb6075ee62613bde24f6e2ef5aa02ebae65860133"
+        ]
+      ],
+      "helper_creations": {
+        "libq9_siqs.dylib": 1
+      },
+      "a4": 2,
+      "pari_fallbacks": 0
+    },
+    {
+      "id": "k-192-0",
+      "q9": 1,
+      "api_workers": 1,
+      "checked": true,
+      "leaf_operands": [
+        [
+          134,
+          "M",
+          "27cba245b6ccabb860561a62bced3017d7"
+        ]
+      ],
+      "helper_creations": {},
+      "a4": 4,
+      "pari_fallbacks": 0
+    },
+    {
+      "id": "k-192-5",
+      "q9": 1,
+      "api_workers": 1,
+      "checked": true,
+      "leaf_operands": [],
+      "helper_creations": {},
+      "a4": 3,
+      "pari_fallbacks": 0
+    },
+    {
+      "id": "transfer-1687367-198-0",
+      "q9": 1,
+      "api_workers": 1,
+      "checked": false,
+      "leaf_operands": [],
+      "helper_creations": {},
+      "a4": 2,
+      "pari_fallbacks": 0
+    },
+    {
+      "id": "k-192-0",
+      "q9": 0,
+      "api_workers": 1,
+      "checked": false,
+      "leaf_operands": [],
+      "helper_creations": {},
+      "a4": 4,
+      "pari_fallbacks": 0
+    }
+  ],
+  "build_sha256": "920356d0c59ed0e509ce671f6c683038a4a3dfc91c37cc5334904a9591e62dbc",
+  "observer_source": "fb8e579dbb148c17951c4dbe7b9adffc3b8a56604cf2a342e11b3761b42a6549",
+  "checker": "d999b52fb9b181ba57b86ce8c9a2a20a154b98c921f426ebe971e673db60a6da",
+  "release_sha256": "215331115b1f92308f4a1bdd578fd562f26438015c7fead50759a3d9a36f337d"
+}

@@ -1,0 +1,16 @@
+{
+  "waves": 64,
+  "wave_status": {
+    "ok": 64
+  },
+  "workers": 96,
+  "verified_rows": 1792,
+  "A4": 9216,
+  "PARI_fallbacks": 0,
+  "hashes": {
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/parallel_pins.json": "1b8264f5a92cc6a4bfe0eb08e3206cdff555c5a3cdcc1d989fe5635d4cfa79ba",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/parallel_waves.tsv": "53dd78ac863d107aacc4d5ac48f6b9b9668ac4c0c67d589ef1e66df43fe4a120",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/parallel_workers.tsv": "d1cd43c322d8c91c2fb0b3917c9162b76dce83b8560df1d4487ac5af54e1841f",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/parallel_rows.tsv.gz": "997d61fc7628c14f179499bd7e9f170b223598537a8df9b7a180b6214d54d69a"
+  }
+}

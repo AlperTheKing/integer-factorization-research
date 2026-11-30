@@ -1,0 +1,16 @@
+panel	policy	threshold	requests	no_leaf	leaf_embedded	leaf_crossover	mixed_path	supported	scorable	mean_ms	within_16_MiB	peak_MiB
+o	crossover	513	32	17	0	15	0	True	True	30.0102975625	28	26.921875
+o	embedded	0	32	17	15	0	0	True	True	30.77277475	32	13.875
+o	empirical	513	32	17	0	15	0	True	True	30.0102975625	28	26.921875
+o	primary	513	32	17	0	15	0	True	True	30.0102975625	28	26.921875
+o	oracle	oracle	32	17	2	13	0	True	True	29.012557984375	29	23.359375
+p	crossover	513	32	21	0	11	0	True	True	27.435046875	29	39.296875
+p	embedded	0	32	21	11	0	0	True	True	28.38854884375	32	15.25
+p	empirical	513	32	21	0	11	0	True	True	27.435046875	29	39.296875
+p	primary	513	32	21	0	11	0	True	True	27.435046875	29	39.296875
+p	oracle	oracle	32	21	1	10	0	True	True	26.58961459375	30	21.4375
+op	crossover	513	64	38	0	26	0	True	True	28.72267221875	57	39.296875
+op	embedded	0	64	38	26	0	0	True	True	29.580661796875	64	15.25
+op	empirical	513	64	38	0	26	0	True	True	28.72267221875	57	39.296875
+op	primary	513	64	38	0	26	0	True	True	28.72267221875	57	39.296875
+op	oracle	oracle	64	38	3	23	0	True	True	27.8010862890625	59	23.359375

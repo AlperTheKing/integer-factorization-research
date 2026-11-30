@@ -1,0 +1,45 @@
+{
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/lattice_walk.rs": "75147a303caea285290eb62d8d4c1eb74204059906b237b6262df138dc30927b",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/wider_sign/mixed_partial_rows.tsv.gz": "230f5507e9e3447abbef9bed2765e7ffb4ba3449f54cc9cd124c8b990e0e5a04",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/lattice_walk_check.py": "9b8f6235223f1088f848b2f15360b7d9cffbfb63d011869f28f7b48c4dfd1ccf",
+    "/private/tmp/siqs-selection-lattice-walk": "a0f8cf67e700d85f90941dd9f6fd8565810a4a2d15149f44112f0352aeec15d5"
+  },
+  "command": [
+    "rustc",
+    "--edition=2021",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/lattice_walk.rs",
+    "-o",
+    "/private/tmp/siqs-selection-lattice-walk"
+  ],
+  "stream_counts": {
+    "150109499461188817258637190441": 738,
+    "58472641633026199654441459609": 571,
+    "1661025447545965828422605847793": 767,
+    "636609195182535309818667301201": 664,
+    "4711684868720119038657970662241": 618,
+    "4552678859570521136280415460185": 738,
+    "2276534966730164792884575635161": 557,
+    "1845836367197480807559439785121": 802
+  },
+  "archive_and_edge": [
+    {
+      "anchors": 5455,
+      "points": 87280,
+      "checksum": 9551406937071595231
+    },
+    {
+      "anchors": 1766,
+      "points": 28256,
+      "checksum": 18446744005223904888
+    }
+  ]
+}

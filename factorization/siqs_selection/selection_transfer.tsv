@@ -1,0 +1,3 @@
+training	held	threshold	held_ms	held_best_constant	held_constant_ms	held_standalone_support	held_scorable	constant_over_rule
+o	p	184	27.60305925	513	27.435046875	False	True	0.9939132697764289
+p	o	513	30.0102975625	513	30.0102975625	True	True	1.0

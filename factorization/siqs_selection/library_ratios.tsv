@@ -1,0 +1,7 @@
+panel	reference	candidate	ratio	lo95	hi95
+qr	msieve	crossover	7.35271	3.96166	24.04677
+qr	flint	crossover	3.35498	2.47668	7.36733
+qr	pari	crossover	3.67031	2.76812	7.94923
+st	msieve	crossover	14.04262	4.72647	85.62755
+st	flint	crossover	4.65329	2.57207	14.14413
+st	pari	crossover	2.78377	2.58965	3.95643

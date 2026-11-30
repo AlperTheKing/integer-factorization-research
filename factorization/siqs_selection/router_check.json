@@ -1,0 +1,25 @@
+{
+  "diagnostic_requests": 128,
+  "same_first_operand_or_both_absent": 64,
+  "same_all_operands": 64,
+  "additional_threshold_diagnostics": 15,
+  "release_requests": 15,
+  "forced_combined_fallback": {
+    "id": "o-192-1",
+    "n_hex": "d5eff70d299ff2ed1f3cec63791aab6bcdceaa5c779655df",
+    "router_threshold": 0,
+    "entered": 1,
+    "operand_bits": "179",
+    "operand_hex": "6ca04db6244dc950f3d6f5e23838f42fc172fe5fe2575",
+    "routes": "E",
+    "a4_calls": 4,
+    "stock_fallbacks": 1,
+    "pari_fallbacks": 0
+  },
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/build_router.json": "829c4503055fd260fd1a156f942b32bdfb7c10decdf4715fb0817c1b481fb6af",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/router_check.py": "b3f6eee5c9cefd5a696d19b76ad2aee8a31a51ee1af7d2b149d63309a93f0570",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/router_op.tsv": "ae7b8b3b26ce89459e35df3bee56daf9a81f99834b24db94c97c409c2bfa1df5",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/confirmation_inputs.tsv.gz": "0df0e26c4554fc238ed24078fce4925b67ed54ef61c23d4880c11f648f10b5f2"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "qr": {
+    "inputs": 64,
+    "leaf_requests": 26,
+    "leaf_entries": 26,
+    "q9_ids": [],
+    "q9_entries": 0,
+    "stock_recoveries": 0,
+    "pari_fallbacks": 0
+  },
+  "st": {
+    "inputs": 40,
+    "leaf_requests": 16,
+    "leaf_entries": 16,
+    "q9_ids": [
+      "t-208-4",
+      "t-224-1"
+    ],
+    "q9_entries": 2,
+    "stock_recoveries": 0,
+    "pari_fallbacks": 0
+  },
+  "compiled_source_comparison": {
+    "identical": 17,
+    "different": 1,
+    "provider-specific": 2
+  },
+  "sha256": {
+    "challenge_routes.py": "16f09a9eec509fc232d3598164ad49a0279eb40a5c8dff0237c1304349a36752",
+    "checked": "c1961659c446e9f6c9f6326e4b0474153bccab8d65b1d220b412ea8aa8b28a19",
+    "challenge_routes.tsv": "58ae49d93f7fa64e25a89d62e5fbaf279f1e9bbcc36b028c97e30d52ad028799",
+    "challenge_provider_sources.tsv": "d70a70e2c8b694942984f5a77a5962b8efa46ccaf1c4d3f2165e0edf392f88ef",
+    "mainline_build.json": "920356d0c59ed0e509ce671f6c683038a4a3dfc91c37cc5334904a9591e62dbc"
+  }
+}

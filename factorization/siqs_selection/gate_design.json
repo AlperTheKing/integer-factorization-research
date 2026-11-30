@@ -1,0 +1,92 @@
+{
+  "heights": [
+    1,
+    4
+  ],
+  "gates": [
+    "B",
+    "32",
+    "36",
+    "40",
+    "44",
+    "48",
+    "all"
+  ],
+  "development": [
+    [
+      "baffe3b375b4a67ff6953993",
+      -5
+    ],
+    [
+      "ad108f9fde255b453318e2f5",
+      85
+    ],
+    [
+      "8aca4b4b58e3d8287037c895",
+      -3
+    ],
+    [
+      "b9123561c38cda745ba4bfe5",
+      29
+    ],
+    [
+      "bcef6f7e7983d70b251c9f99",
+      1
+    ],
+    [
+      "ad108f9fde255b453318e2f5",
+      -11
+    ],
+    [
+      "a1ad38fa7134a51f937ecc63",
+      3
+    ],
+    [
+      "b9123561c38cda745ba4bfe5",
+      -3
+    ]
+  ],
+  "evaluation": [
+    [
+      "8aca4b4b58e3d8287037c895",
+      53
+    ],
+    [
+      "b76cccb9be374b31299f3efb",
+      83
+    ],
+    [
+      "c064e7b213ed3c71fa3a4b3f",
+      -1
+    ],
+    [
+      "a1ad38fa7134a51f937ecc63",
+      -13
+    ],
+    [
+      "bcef6f7e7983d70b251c9f99",
+      -39
+    ],
+    [
+      "baffe3b375b4a67ff6953993",
+      11
+    ],
+    [
+      "c064e7b213ed3c71fa3a4b3f",
+      31
+    ],
+    [
+      "b76cccb9be374b31299f3efb",
+      -37
+    ]
+  ],
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/wider_sign/mixed_partial_rows.tsv.gz": "230f5507e9e3447abbef9bed2765e7ffb4ba3449f54cc9cd124c8b990e0e5a04",
+    "/Users/alper/Projects/AsalCheck/factorization/tifa104/tune-grid.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/gate_replay.py": "caab87d9cc91ddc26c0c61935a558b7877a40dfe8a9c4f3d5e8fcad48a258435",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/gate_protocol.md": "16d06a67f3bda6ab0f8029f71f5ee7e62ae7cb75627e05192b33a6b4d3abff21",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/norm_online.py": "9e39ac1646c9df2b8a773a23dd1e158f360a277d0df8f7a4e5429e86db52d685",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/norm_pairs.py": "eaa842f61fdae930681eff875095913a4c3ec5288dc090ea307454d415fb5c3d",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/norm_online.json": "662eaf1d9ee93987309ad813a0631eb33f2e0782de709fd6f20ac0cbc3a2b88e"
+  }
+}

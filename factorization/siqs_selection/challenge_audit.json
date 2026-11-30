@@ -1,0 +1,29 @@
+{
+  "inputs": 104,
+  "arms": [
+    "stock",
+    "router_513",
+    "router_0",
+    "router_-144",
+    "router_176",
+    "main_q0",
+    "main_q1"
+  ],
+  "requests": 2912,
+  "states": {
+    "ok": 2912
+  },
+  "verified_factor_vectors": 2912,
+  "a4_calls": 14840,
+  "pari_fallbacks": 0,
+  "sha256": {
+    "challenge_pins.json": "5060eb5523c4cd697804f0dcda7fb6142b2e01ac1417464978f8e6e4acdbf384",
+    "challenge_0.tsv.gz": "198fd3035403587275ee062715fb15b73ddc68142bad528cbc56956331a0e70b",
+    "challenge_1.tsv.gz": "0faa9a21cc688a96f261b37f6d2395ec9c8c6687448ce355a0f8dc2a52b79f93",
+    "challenge_2.tsv.gz": "14e3a0df34eb0e4eb78475aa93248f9dc4c002f0b894bb6646b2e05fa7d0fb9f",
+    "challenge_3.tsv.gz": "a2512974e564c28220409b890e684086bbfba7e44cbb45a2d92625120e1a0472",
+    "challenge_summary.tsv": "cbb4905a376c7408b9f0d3555d24291a6e3338abb7db711f7732fafa00de4d0a",
+    "challenge_ratios.tsv": "f5cb8db2b8cc7b5d249aec1780f11e1286aea54be289b7c7e37cf78c7b05affd",
+    "challenge_medians.tsv": "3ce53ab55967747492d91706e94f8e3b31b1bfd536a7fbe8ae22cde15e2c60c2"
+  }
+}

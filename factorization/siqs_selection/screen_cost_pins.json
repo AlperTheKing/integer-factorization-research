@@ -1,0 +1,47 @@
+{
+  "command": [
+    "rustc",
+    "--edition=2021",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "-L",
+    "native=/opt/homebrew/opt/gmp/lib",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/screen_cost.rs",
+    "-o",
+    "/private/tmp/siqs-screen-cost"
+  ],
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/screen_cost.py": "aa2880a079ed3e4225beaf04b9b2db96f5fe7e2f3be11207ca513561b6c85882",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/screen_cost.rs": "d7b3a8f3927fa7e207af23f56b002b4bcf1338dd72894d0f1a7ed9b6d6af568a",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/norm_batch.rs": "814379d76bc027370c4e8f7143cf71d841c853b97afb46d6b5d9fc327da3d6c5",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/norm_online.json": "662eaf1d9ee93987309ad813a0631eb33f2e0782de709fd6f20ac0cbc3a2b88e",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/norm_pairs.py": "eaa842f61fdae930681eff875095913a4c3ec5288dc090ea307454d415fb5c3d",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/norm_online.py": "9e39ac1646c9df2b8a773a23dd1e158f360a277d0df8f7a4e5429e86db52d685",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/screen_protocol.md": "4e15cd650602cfcd00958c951d0dc4baa250e2914e2becbedd4c9c49f03fda7f",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/wider_sign/mixed_partial_rows.tsv.gz": "230f5507e9e3447abbef9bed2765e7ffb4ba3449f54cc9cd124c8b990e0e5a04",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/dyadic_family/signed_inputs.tsv": "d7d465046b4b5fe1e100728da99175232ca3bf4fc34e02c16079949af5e29c6d",
+    "/Users/alper/Projects/AsalCheck/factorization/tifa104/tune-grid.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "/private/tmp/tifa104-tune-study/trained/grid/siqs.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013",
+    "/private/tmp/order-geometry-engine/runner": "c9cf7cac0f28a643ec821526a026270f51ca36c29d38070dd88ba46164dce9af",
+    "/private/tmp/qs-widersign/balanced/m1/retained.dylib": "a2f29a5fe4ee16c18452b3868b1f65085f0636764f7295040611c5e3053a188c",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/siqs-screen-cost": "008e10f463a469f2d4cb5ab5a8d7b856d3ea5f07f611acfebc6893ef3aad80b7"
+  },
+  "fixture": {
+    "a1ad38fa7134a51f937ecc63": "d17f92b4b0be7d088c8c7843adae93720e18bb4bee9532246a7c7fb3577b89ab",
+    "bcef6f7e7983d70b251c9f99": "ffff65820390784c7a0e5ce39a816bc351e3b6c9797206c713455b7383ffd239",
+    "b9123561c38cda745ba4bfe5": "88a7372141002166e20a05271f63cc8d7bee828f70d16cee1f1003b905364d65",
+    "baffe3b375b4a67ff6953993": "fb0c9e12b44466192f12d6b3f88cda1fc8ed27c27e2f30f42c33eb6cc4ee2aaf",
+    "b76cccb9be374b31299f3efb": "35171e1769b8db7c4ef36e3c99bf1c64c6514be35e95986b68fb08a2ea7e1440",
+    "ad108f9fde255b453318e2f5": "2d5f80a5246d1dc00831caec85297b5bf81d3cf3a4f357fe99db3f7a8f0c9ad8",
+    "8aca4b4b58e3d8287037c895": "d228b84bfc5e14bcaf1bbdfcdb65f3db19c3d41d48a14a5d59d1d9c19f165496",
+    "c064e7b213ed3c71fa3a4b3f": "2f6b275b889b0b970f12fd5f04ea9fc797adba5d7345046bfaf983241e850600"
+  },
+  "repeats": 8
+}

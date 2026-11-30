@@ -1,0 +1,39 @@
+{
+  "rule_parameter": 513,
+  "empirical_parameter": 513,
+  "pooled_best_constant": 513,
+  "adoption_gate_passed": false,
+  "pooled_empirical_time_reduction": 0.0,
+  "transfers": [
+    {
+      "training": "o",
+      "held": "p",
+      "threshold": 184,
+      "held_ms": 27.60305925,
+      "held_best_constant": 513,
+      "held_constant_ms": 27.435046875,
+      "held_standalone_support": false,
+      "held_scorable": true,
+      "constant_over_rule": 0.9939132697764289
+    },
+    {
+      "training": "p",
+      "held": "o",
+      "threshold": 513,
+      "held_ms": 30.0102975625,
+      "held_best_constant": 513,
+      "held_constant_ms": 30.0102975625,
+      "held_standalone_support": true,
+      "held_scorable": true,
+      "constant_over_rule": 1.0
+    }
+  ],
+  "observed_16_MiB_parameter": 176,
+  "leaf_width_min": 105,
+  "leaf_width_max": 200,
+  "leaf_entries": 26,
+  "no_leaf_requests": 38,
+  "endpoint_sha256": "ae7b8b3b26ce89459e35df3bee56daf9a81f99834b24db94c97c409c2bfa1df5",
+  "design_sha256": "a08bd82aa5ec0e9f72afa0ca8ecc79c9a0762c403fa0c7f2680532d032216fab",
+  "analysis_sha256": "457ed5a10f9e9da2a765cc0029e9df700d7d7bdaad91b95776e288a8d3086795"
+}

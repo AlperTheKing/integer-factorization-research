@@ -1,0 +1,97 @@
+{
+  "arms": {
+    "main_q0": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/driver",
+      "env": {
+        "SIQS_MAIN_Q9": "0",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    },
+    "main_q1": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/driver",
+      "env": {
+        "SIQS_MAIN_Q9": "1",
+        "SIQS_MAIN_WORKERS": "1"
+      }
+    },
+    "router_-144": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection/driver",
+      "env": {
+        "SIQS_LEAF_THRESHOLD": "-144"
+      }
+    },
+    "router_0": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection/driver",
+      "env": {
+        "SIQS_LEAF_THRESHOLD": "0"
+      }
+    },
+    "router_176": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection/driver",
+      "env": {
+        "SIQS_LEAF_THRESHOLD": "176"
+      }
+    },
+    "router_513": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection/driver",
+      "env": {
+        "SIQS_LEAF_THRESHOLD": "513"
+      }
+    },
+    "stock": {
+      "binary": "/private/tmp/factor-power-dispatch/stock_tifa/driver",
+      "env": {}
+    }
+  },
+  "best_mixed": "router_-144",
+  "input_counts": {
+    "q": 32,
+    "r": 32,
+    "s": 20,
+    "t": 20
+  },
+  "primary": "router_513",
+  "request_limit_ns": 12000000000,
+  "requests": 2912,
+  "resource_candidate": "router_176",
+  "rotations": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_build.json": "69c35ace42da34f52cda83d50c010836dee226843700a27602603d2e6befef5c",
+    "/Users/alper/Projects/AsalCheck/factorization/power_dispatch/tifa_check.py": "ee9064d56c0d4ea36d956b7b59891ca829fd7eba2263f486da24189afbc53f23",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/build_router.json": "829c4503055fd260fd1a156f942b32bdfb7c10decdf4715fb0817c1b481fb6af",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/challenge_analysis.py": "24c97b323a8adccc3ee771c1a022fde3a93384c9a50d8bcd41a0a5cff08bc964",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/challenge_bench.py": "bdc8fa5f8eeaafa6319f0a5d1b25a7c05303233030ebb136d662bec58354fdd2",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/challenge_inputs.tsv.gz": "48432850d2e97fe2431da56123450f13826e6c380aee69096701609819fee4ab",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/challenge_panel.py": "eed4a9ceb43e247096227a65f86940722f8c73f70b0f03d135d73736245e8c53",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/challenge_population.json": "c5a55a42ca68ae8d21d857ea25ad0d44746f16f6de41099ee814aacf3fb9eb4d",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/challenge_protocol.md": "5fd47c923f142af0d35b820ae2c276f1a0919420ba191013738291221ea7d4fc",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/mainline_build.json": "920356d0c59ed0e509ce671f6c683038a4a3dfc91c37cc5334904a9591e62dbc",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/router.h": "dcae487efd5abcceb4dba6498531b404355b7dbd550515d22dae69d3b18b0747",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/router.rs": "013f22c6aba325c156c5effb613c3357c8266ec3d6f32d02b7a2b56645123181",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/router_check.json": "76c53f03b4b17d88de3500d79a35a480c9367bf5aa220c9f110c5274880022f3",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/selection_design.json": "a08bd82aa5ec0e9f72afa0ca8ecc79c9a0762c403fa0c7f2680532d032216fab",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/selection_fit.json": "0678c2426db101f9f06cf0c369f5e6c30e0c60ac241c794bb4bfb68a950a2518",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_selection/selection_grid.tsv": "b90c1e73c5cc16b671f8bf708561b6be6ab156aca641435aa308218375f190f6",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/compare.py": "4227754aa89f539db564bb95603a114b16988153a6ad398334cd46a6b19d2ccd",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/compare_results.py": "84a254103fbe9cc1dee6fa20681d2da6f46db3497351f11ca7be683b913b85e8",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/comparison_pins.json": "33208cc9848c887b53efb4b7d58a52047f331747c5a8fc4a3f860b9e4a903267",
+    "/Users/alper/Projects/AsalCheck/factorization/siqs_stages/controls.py": "a2726ec10df01a7ff0c93660c0ba51ad56d1cf9d1c570fece3f3729843b51af3",
+    "/private/tmp/factor-power-dispatch/libdispatch_residual.dylib": "386c630ffe9aa1e43ae9bcdbecf153594d4dcdc1804df66f39558d801c2c83fc",
+    "/private/tmp/factor-power-dispatch/stock_tifa/driver": "78e7958755ba15d2bc2dc73d0e8ae6cbbdeac4aa15aa1115e9bfcffc1de205ac",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection/driver": "56ed74a6fa43a38e5b572fe066cf75bd5b7aaac0cc3257c1e32392fa8c91b3d8",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection/libexternal_gmp_siqs.dylib": "480136f1438263809e80249543b7f52a610977b0fece1e615efcd0a81de57746",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/driver": "215331115b1f92308f4a1bdd578fd562f26438015c7fead50759a3d9a36f337d",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/libdeferred.dylib": "5383ba66531192e923e56d80e3539167e5fd15d20a713369db0fbba365bc961b",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/libfamily_roots.dylib": "d1f6d57c31fa362f4c774ab0c9a1a1cc49f80765dc086cdd50f80f941cd12e2d",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/libq9_siqs.dylib": "c8b26abdf2fd9cfe84addeacb3461cd77317213e58ac209a757e4e261ecb6444",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/librust_quarter.dylib": "c7e81d485f296d92bc2980f8157ff58149effec358d9fd8790df3bd29b026661",
+    "/private/tmp/factor-power-dispatch/stock_tifa/siqs_selection_main/libupstream_siqs.dylib": "67887c922b31a16c4bb8494a09d900b401306798dfb9f32e26d0d3802539c3d4",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/power-decomposition/libpp_rust.dylib": "2748ed919da70bec0517fc4f958b8330406cfdcf90f91df2b039c8c1a6a1d556"
+  }
+}

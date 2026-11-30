@@ -1,0 +1,9 @@
+panel	arm	n	ok	timeouts	failures	a4	fallbacks	mean_capped_ms	peak_MiB
+qr	crossover	24	96	0	0	472	0	28.05102	31.891
+qr	msieve	24	96	0	0	472	0	206.25085	25.0
+qr	flint	24	96	0	0	472	NA	94.11055	19.719
+qr	pari	24	96	0	0	472	NA	102.95592	12.156
+st	crossover	24	96	0	0	500	0	35.93717	46.312
+st	msieve	24	96	0	0	500	0	504.65209	28.453
+st	flint	24	96	0	0	500	NA	167.22593	25.734
+st	pari	24	96	0	0	500	NA	100.04068	15.531
