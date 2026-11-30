@@ -1,0 +1,9 @@
+service	width	inputs	balanced_time_share	free_unbalanced_ceiling	balanced_speedup_for_10x	balanced_speedup_for_20x
+retained1	all	432	0.66383	1.50641	6.63830	13.27660
+retained1	96	144	0.42327	2.36257	4.23268	8.46536
+retained1	112	144	0.59264	1.68738	5.92636	11.85273
+retained1	128	144	0.75141	1.33083	7.51412	15.02825
+previous_switch	all	432	0.60547	1.65162	6.05465	12.10931
+previous_switch	96	144	0.42389	2.35908	4.23895	8.47789
+previous_switch	112	144	0.65860	1.51836	6.58604	13.17208
+previous_switch	128	144	0.62530	1.59923	6.25300	12.50600

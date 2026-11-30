@@ -1,0 +1,28 @@
+{
+  "command": [
+    "rustc",
+    "--edition=2021",
+    "--crate-type=cdylib",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp",
+    "-C",
+    "panic=abort",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/torus.rs",
+    "-o",
+    "/private/tmp/order-geometry-torus/libtorus.dylib"
+  ],
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: aarch64-apple-darwin\nrelease: 1.100.1\nLLVM version: 23.1.5\n",
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/torus_build.py": "36136fab26358ed38063037692ae61fa38284e63f3931a8cd6ddeaffd3889236",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/torus.rs": "955ce84819351a1d21c2b800bc255f823083c341e40660c068d00d79238a68b9",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/rho_shape.rs": "93923958959b34f9d6dbf3427f44fe92a85f0ac761f296c248278f7cde2fceee",
+    "/private/tmp/order-geometry-torus/torus_ring.inc.rs": "3330bbad82788bad726917722d74538540367513cf1017a00c6f5fa1530f7a9c",
+    "/private/tmp/order-geometry-torus/libtorus.dylib": "17a53337b33a32c3f7279e42e1808e4b96bb4dc315e63e32def6bed4cfab0aa9"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "cpus": 18,
+  "hashes": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/follow-full.plan": "9bd295e9302c2bdcd6fdec8d549c986127d5f3affcc1fef40ef86a56752dcabb",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/plan.py": "9bc93fd9e4be5c01bfe7f6ebae3ca2439d6b63363d58813cede646f82ca0c5e9",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/build.py": "6250b884119a4216f4e15a71d7ef14d666d0278a9152b01bcf37769c5097b82d",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/inputs.tsv": "fcac5c7d998305aa174b5f2db498dc069c7a8d9239a3175e1731c8a5081a94ba",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/protocol.md": "562de117a7752aeab98b35644f3ba0edec87355b8855c01b9db35b5b87348119",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/study.py": "4015af47a564a9daa29548f481c6df391f225c5d1bcb8ade65fcc54df66ede8a",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/inputs.tsv": "b20d1585eb3f395465e1101d80ba96c1f1ffc70e5fd0096e16b451d8e2fbd1b6",
+    "/private/tmp/asal-cm-build/pari/lib/libpari.dylib": "a524e8f1508cfa622e396c79ab56ede7cd2512dfcc548acb0179be1fde7a1002",
+    "/private/tmp/cofactor-facul-01/libfaculbench.dylib": "5272526f4b1b40ad9052a77d8c1a2fdac65dff61b03882ebb5853d938181c564",
+    "/private/tmp/order-geometry-engine/build.json": "351e23f5fe70a8c80c7a12e18dd87054c4680126ebba9435d97c0400286d3335",
+    "/private/tmp/order-geometry-engine/runner": "c9cf7cac0f28a643ec821526a026270f51ca36c29d38070dd88ba46164dce9af",
+    "/private/tmp/order-geometry-ref/libref.dylib": "d2f9c75cbf05b4f80170a8e54f8a2c31d39407b39dbf53608d8a4351a0efe9f3",
+    "/private/tmp/order-geometry-torus/libtorus.dylib": "17a53337b33a32c3f7279e42e1808e4b96bb4dc315e63e32def6bed4cfab0aa9",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/parallel-ref-01/msiqs.dylib": "8a12c74709144b29e7cfd57b800109b0ce18684d743dad2d5c009ccbcc464bc5",
+    "/private/tmp/parallel-ref-01/retained.dylib": "4649d99da510f545db0c2907700d7557b997f435ca17b491b19d95c15dc0426b",
+    "/private/tmp/parallel-ref-01/stock.dylib": "4298d6e57a5a82fbcdaacab9468f6bdd0a480c684d033cca29286af65439a89c",
+    "/private/tmp/shape-race-build-01/libracenative.dylib": "a4a7b515676940febfdb4f09165de9e0c4487e0421b39c72b7b9a30c854bd8f4",
+    "/private/tmp/tifa104-tune-study/trained/grid/siqs.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013"
+  },
+  "load": [
+    1.6845703125,
+    1.80615234375,
+    1.90087890625
+  ],
+  "model": {
+    "expanded": [
+      "p1",
+      "pplus27",
+      "pplus65",
+      "ecm12a",
+      "ecm12b",
+      "ecm16",
+      "ecmsigma",
+      "smalltecm",
+      "smalledw",
+      "smallone",
+      "smallfour",
+      "smallkmpqs",
+      "smallauto",
+      "negfixed",
+      "negplain",
+      "negjac",
+      "negfixedwheel",
+      "negwheel"
+    ],
+    "lucas": [
+      "negfixed",
+      "negplain",
+      "negjac",
+      "negfixedwheel",
+      "negwheel"
+    ],
+    "reference": [
+      "p1",
+      "pplus27",
+      "pplus65",
+      "ecm12a",
+      "ecm12b",
+      "ecm16",
+      "ecmsigma",
+      "smalltecm",
+      "smalledw",
+      "smallone",
+      "smallfour",
+      "smallkmpqs",
+      "smallauto"
+    ]
+  },
+  "os": [
+    "Darwin",
+    "Alper-MacBook-Pro.local",
+    "27.2.0",
+    "Darwin Kernel Version 27.2.0: Wed Oct 28 21:51:24 PDT 2026; root:xnu-13432.41.4~62/RELEASE_ARM64_T6050",
+    "arm64"
+  ],
+  "repeats": {
+    "blind": 4,
+    "training": 3
+  }
+}

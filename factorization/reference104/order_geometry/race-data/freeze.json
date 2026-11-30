@@ -1,0 +1,62 @@
+{
+  "hashes": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/race-data/inputs.tsv": "7f2ad9d700b638ca37dd1e856059b4b6e4272fc69637409599d601399f82eb55",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/race-data/panel.json": "347aa22a8865be3c19c4a0c11dd85376fbbcd0c702190ab5032a6e40b6f273a1",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/race-protocol.md": "df60825b7c5c55819a8d8cc2329d02a75ef95b74159fcba1ca8ded3ee9a0c60f",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/race_study.py": "6c5081a7146ab6c52b0c0e2d6312594f7caae44c71c5afb0b2b399d627976781",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/inputs.tsv": "b20d1585eb3f395465e1101d80ba96c1f1ffc70e5fd0096e16b451d8e2fbd1b6",
+    "/private/tmp/order-geometry-engine/runner": "c9cf7cac0f28a643ec821526a026270f51ca36c29d38070dd88ba46164dce9af",
+    "/private/tmp/order-geometry-race/libedwardsrace.dylib": "a92fcd9ac5e68d90f7a8e59b416d5bf8e1b5a808b06c6b9176db7661f5cf0f3c",
+    "/private/tmp/order-geometry-race/race-build.json": "f83c627bb2e2e25cd81491b56feb243762f46e774c7c1ac819eb18e8987e35ad",
+    "/private/tmp/order-geometry-race/runner": "003fe86bbd5072c9b37ad8e4858d64848a67fb76da602c062b500aa0cea94c6b",
+    "/private/tmp/order-geometry-ref/libref.dylib": "d2f9c75cbf05b4f80170a8e54f8a2c31d39407b39dbf53608d8a4351a0efe9f3",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/private/tmp/parallel-ref-01/msiqs.dylib": "8a12c74709144b29e7cfd57b800109b0ce18684d743dad2d5c009ccbcc464bc5",
+    "/private/tmp/parallel-ref-01/retained.dylib": "4649d99da510f545db0c2907700d7557b997f435ca17b491b19d95c15dc0426b",
+    "/private/tmp/parallel-ref-01/stock.dylib": "4298d6e57a5a82fbcdaacab9468f6bdd0a480c684d033cca29286af65439a89c",
+    "/private/tmp/shape-race-build-01/libracenative.dylib": "a4a7b515676940febfdb4f09165de9e0c4487e0421b39c72b7b9a30c854bd8f4",
+    "/private/tmp/tifa104-tune-study/trained/grid/siqs.tuning": "1343631adb817a7999b7786723111bb188d3c6eeb0cbc17d6300ccb7ef852013"
+  },
+  "modes": {
+    "edwards_race": [
+      "new",
+      "race"
+    ],
+    "edwards_switch": [
+      "new",
+      "switch"
+    ],
+    "previous_race": [
+      "old",
+      "race"
+    ],
+    "previous_switch": [
+      "old",
+      "switch"
+    ],
+    "retained1": [
+      "old",
+      "retained1"
+    ],
+    "retained2": [
+      "old",
+      "retained2"
+    ],
+    "scalar_edwards": [
+      "old",
+      "sequence-general"
+    ],
+    "stock2": [
+      "old",
+      "stock2"
+    ]
+  },
+  "os": [
+    "Darwin",
+    "Alper-MacBook-Pro.local",
+    "27.2.0",
+    "Darwin Kernel Version 27.2.0: Wed Oct 28 21:51:24 PDT 2026; root:xnu-13432.41.4~62/RELEASE_ARM64_T6050",
+    "arm64"
+  ],
+  "worker_caps": "2 except retained1, scalar_edwards"
+}

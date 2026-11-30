@@ -1,0 +1,68 @@
+{
+  "uncancelled_matches": 48,
+  "hits_by_width": {
+    "112-0": 4,
+    "112-1": 12,
+    "128-0": 4,
+    "128-1": 12,
+    "96-0": 3,
+    "96-1": 13
+  },
+  "callback_boundaries": [
+    {
+      "polls": 1,
+      "completed_curves": 0
+    },
+    {
+      "polls": 2,
+      "completed_curves": 0
+    },
+    {
+      "polls": 3,
+      "completed_curves": 1
+    },
+    {
+      "polls": 4,
+      "completed_curves": 2
+    },
+    {
+      "polls": 9,
+      "completed_curves": 7
+    },
+    {
+      "polls": 45,
+      "completed_curves": 43
+    }
+  ],
+  "malformed": 5,
+  "completed_modes": {
+    "race": {
+      "requests": 12,
+      "a4_calls": 24,
+      "winners": {
+        "edwards_ec": 9,
+        "sieve": 3
+      }
+    },
+    "switch": {
+      "requests": 12,
+      "a4_calls": 24,
+      "winners": {
+        "edwards_ec": 6,
+        "sieve": 2,
+        "general": 4
+      }
+    }
+  },
+  "max_schedule_curves": 44,
+  "callback_polls_with_no_hit": 45,
+  "sha256": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/inputs.tsv": "b20d1585eb3f395465e1101d80ba96c1f1ffc70e5fd0096e16b451d8e2fbd1b6",
+    "/private/tmp/order-geometry-ref/libref.dylib": "d2f9c75cbf05b4f80170a8e54f8a2c31d39407b39dbf53608d8a4351a0efe9f3",
+    "/private/tmp/order-geometry-race/libedwardsrace.dylib": "a92fcd9ac5e68d90f7a8e59b416d5bf8e1b5a808b06c6b9176db7661f5cf0f3c",
+    "/private/tmp/order-geometry-race/runner": "003fe86bbd5072c9b37ad8e4858d64848a67fb76da602c062b500aa0cea94c6b",
+    "/private/tmp/pairproof-a4-01/liba4pair.dylib": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/cofactor_strategy/engine_audit.c": "322d3805d1fb1b905b685c29c22a6b65329ace7f382fd2104901af6bd4d3de8a",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/race_check.py": "d9a7f0390f36f983dfed84e67b3929595629bb72f27cb69c4f725f1e05d6d2c7"
+  }
+}

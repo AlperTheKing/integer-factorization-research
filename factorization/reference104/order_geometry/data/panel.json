@@ -1,0 +1,25 @@
+{
+  "field_condition": "distinct primes, exact bitlength; PARI isprime on each",
+  "hashes": {
+    "inputs.tsv": "fcac5c7d998305aa174b5f2db498dc069c7a8d9239a3175e1731c8a5081a94ba",
+    "protocol.md": "562de117a7752aeab98b35644f3ba0edec87355b8855c01b9db35b5b87348119",
+    "study.py": "4015af47a564a9daa29548f481c6df391f225c5d1bcb8ade65fcc54df66ede8a"
+  },
+  "per_cell": 12,
+  "seeds": {
+    "k": 942011,
+    "l": 942019,
+    "m": 942031
+  },
+  "shapes": [
+    "p20",
+    "p26",
+    "p32",
+    "balanced"
+  ],
+  "widths": [
+    96,
+    112,
+    128
+  ]
+}

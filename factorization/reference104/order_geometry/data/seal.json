@@ -1,0 +1,16 @@
+{
+  "hashes": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/expanded-fit-input.tsv.gz": "7aa115992c98def2d813d136a72b5fb47fd74bd9e33bcd70a7d7bc2194d07877",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/expanded-fit.tsv": "73d6a585a743c7bd923f8052e6e6b31201e8d4594853c817252ae5afd48c463c",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/expanded.plan": "78094fc54563bbd2c7355754f753740c9ab2ccf2634ac7e2ac3a32ebf08a6a1c",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/freeze.json": "492f8305a24668f260d6c5875b06b3a4ebf1cbee9fb083080a16dcb6d326257d",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/lucas-fit-input.tsv.gz": "3a6604defde0b49e71a5101a9c499cf77494686d3db8f8f306eac0d1cc38c087",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/lucas-fit.tsv": "6230bd83dc52ad0ed8a08150f4ac9bae6a3ac37896fb7ae18b9062aaa62d6e71",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/lucas.plan": "f075b3715b162787e2f282ac6410d52b65af46463d93d43c39fcfbffd2bdb76f",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/reference-fit-input.tsv.gz": "1c4f823020ca2c1c5caffca8b6a61d30be29021344315d10ae64e710b620d30a",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/reference-fit.tsv": "bd42db34cf79a37858e15beab1665abf7c235359ca874ed10da61cd7c8e70acf",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/reference.plan": "78094fc54563bbd2c7355754f753740c9ab2ccf2634ac7e2ac3a32ebf08a6a1c",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/train.tsv.gz": "df89fa2efa886001da2cf1a18a91038a553debd0b1a8c894bce88ebd26c42e06"
+  },
+  "terminal": "general retained TIFA; reserved name sieve in optimizer input"
+}

@@ -1,0 +1,4 @@
+bits	stages	inputs	candidates	horizon	states	prefix_hits	sieve_calls	sieve_ns	plan_ns	oracle_ns	common_first_floor_ns	model_speedup	model_speedup_ceiling
+96	pplus27	128	13	4	256	30	98	20624506	20451374	11222297	11814923	1.008466	1.745632
+112	smallfour,pplus65,ecm12b,ecm16	128	13	4	562	79	49	53412164	47162987	31239385	31837844	1.132502	1.677631
+128	smallone	128	13	4	516	30	98	114010282	112009711	95940202	97291047	1.017861	1.171848

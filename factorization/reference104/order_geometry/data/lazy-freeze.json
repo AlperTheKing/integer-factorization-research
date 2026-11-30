@@ -1,0 +1,29 @@
+{
+  "arms": [
+    "eager",
+    "lazy",
+    "smallauto",
+    "retained1"
+  ],
+  "audit": "compare p,q,hit,winner exactly on all 432 inputs",
+  "hashes": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/batch.py": "a5e17ce825d68380dc7bf5ab11c7ce552bf84f0af04d58eb47b83c12b307c383",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/batch-freeze.json": "98da17ce8b62e6630ca47b04bc9f82fcdd6cf2a515004a84d60ceb306fedb816",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/expanded.plan": "78094fc54563bbd2c7355754f753740c9ab2ccf2634ac7e2ac3a32ebf08a6a1c",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/inputs.tsv": "fcac5c7d998305aa174b5f2db498dc069c7a8d9239a3175e1731c8a5081a94ba",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/reference.plan": "78094fc54563bbd2c7355754f753740c9ab2ccf2634ac7e2ac3a32ebf08a6a1c",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/seal.json": "213d8133122e84f57afa1d094411ea996d4e62e8a10a0bfdc2d690923502f8ee",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/lazy_batch.py": "e25ee8f0a2e08c848f0241810ce35103c580d1cfddb8de4912c13e562a49faec",
+    "/private/tmp/cofactor-facul-01/libfaculbench.dylib": "5272526f4b1b40ad9052a77d8c1a2fdac65dff61b03882ebb5853d938181c564",
+    "/private/tmp/order-geometry-lazy/lazy-build.json": "4764d133757d90a909235d157466d9107238f11f91b9e5ba35ce00f1bb306d51",
+    "/private/tmp/order-geometry-lazy/lazy-check.json": "98d2768c2b07f793a446109ce394e231d290b0776592e109ec9a4de6a4effa29",
+    "/private/tmp/order-geometry-lazy/libfaculbench.dylib": "4f5f832f8cd4240b1b9083aded12e9f857663e27aadba2affe77c427a5a39450"
+  },
+  "no_input_repeats": 4,
+  "primary": "end-to-end eager vs lazy expanded; fresh run on already opened panel",
+  "timing": "identical input permutations/sharding and external wall boundaries to batch.py",
+  "workers": [
+    1,
+    4
+  ]
+}

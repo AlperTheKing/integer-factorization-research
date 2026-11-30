@@ -1,0 +1,39 @@
+{
+  "semiprimes": 15,
+  "repeat_calls": 210,
+  "native_results": {
+    "smalltecm": {
+      "hits": 12,
+      "misses": 3
+    },
+    "smalledw": {
+      "hits": 12,
+      "misses": 3
+    },
+    "smallone": {
+      "hits": 6,
+      "misses": 9
+    },
+    "smallfour": {
+      "hits": 9,
+      "misses": 6
+    },
+    "smallpre": {
+      "hits": 3,
+      "misses": 12
+    },
+    "smallkmpqs": {
+      "hits": 15,
+      "misses": 0
+    },
+    "smallauto": {
+      "hits": 15,
+      "misses": 0
+    }
+  },
+  "power_cases": 4,
+  "rejected_abi_inputs": 8,
+  "prime_cases": 2,
+  "library_sha256": "d2f9c75cbf05b4f80170a8e54f8a2c31d39407b39dbf53608d8a4351a0efe9f3",
+  "corpus_sha256": "b20d1585eb3f395465e1101d80ba96c1f1ffc70e5fd0096e16b451d8e2fbd1b6"
+}

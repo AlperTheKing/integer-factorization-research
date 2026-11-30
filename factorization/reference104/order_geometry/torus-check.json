@@ -1,0 +1,23 @@
+{
+  "inputs": 1528,
+  "valid_calls": 7640,
+  "exhaustive_through": 1500,
+  "stage_hits": {
+    "negfixed": 1192,
+    "negjac": 1220,
+    "negplain": 926,
+    "negfixedwheel": 1193,
+    "negwheel": 1221
+  },
+  "negative_api_checks": 3,
+  "witness": {
+    "n": 143,
+    "negjac": 11,
+    "negplain": 0
+  },
+  "hashes": {
+    "/private/tmp/order-geometry-torus/libtorus.dylib": "17a53337b33a32c3f7279e42e1808e4b96bb4dc315e63e32def6bed4cfab0aa9",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/torus_check.py": "fe9ee986543f08d445d13873813b0c31b1f11cebb516e9957a7dd2c64ab2ce78",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/pairproof/inputs.tsv": "b20d1585eb3f395465e1101d80ba96c1f1ffc70e5fd0096e16b451d8e2fbd1b6"
+  }
+}

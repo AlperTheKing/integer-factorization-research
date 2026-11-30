@@ -1,0 +1,24 @@
+{
+  "arms": [
+    "expanded",
+    "reference",
+    "smallauto",
+    "retained1"
+  ],
+  "hashes": {
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/batch.py": "a5e17ce825d68380dc7bf5ab11c7ce552bf84f0af04d58eb47b83c12b307c383",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/expanded.plan": "78094fc54563bbd2c7355754f753740c9ab2ccf2634ac7e2ac3a32ebf08a6a1c",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/freeze.json": "492f8305a24668f260d6c5875b06b3a4ebf1cbee9fb083080a16dcb6d326257d",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/inputs.tsv": "fcac5c7d998305aa174b5f2db498dc069c7a8d9239a3175e1731c8a5081a94ba",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/reference.plan": "78094fc54563bbd2c7355754f753740c9ab2ccf2634ac7e2ac3a32ebf08a6a1c",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/data/seal.json": "213d8133122e84f57afa1d094411ea996d4e62e8a10a0bfdc2d690923502f8ee",
+    "/Users/alper/Projects/AsalCheck/factorization/reference104/order_geometry/protocol.md": "562de117a7752aeab98b35644f3ba0edec87355b8855c01b9db35b5b87348119"
+  },
+  "inputs_per_batch": 432,
+  "repetitions": 4,
+  "timing": "input distribution, temporary file I/O, startup, per-width retirement, labels and product checks",
+  "workers": [
+    1,
+    4
+  ]
+}
