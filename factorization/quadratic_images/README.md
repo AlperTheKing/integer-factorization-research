@@ -4,6 +4,7 @@ The residue-known lattice searches for the smaller prime factor $p$ of $N=pq$ in
 
 | Candidate | Mathematical or computational result |
 |---|---|
+| Batch many different quadratic progressions | A shared factorial and a monic remainder tree evaluate intervals of total length $L$ over $t$ polynomials in soft $O(\sqrt L+t)$ modular operations with unit leading coefficients. A uniformly translated nonlinear family has no higher prime-hit probability than the same number of distinct linear indices. [Proof, coverage and exact checks](interval_products.md) |
 | Add the quotient of a short quadratic polynomial | After division by the known linear direction, the coefficient lattice maps onto the original two-dimensional trace lattice. Both index families coincide up to translations. Their geometry and implementations can still differ. [Map, inverse and norm](lift_theorem.md) |
 | Read more digits at the same odd auxiliary prime | At every regular prime the full local image is a translated square class. Its density at powers of $\ell$ approaches $\ell/(2(\ell+1))$. Additional digits do not each halve the candidate list. [Proof and exhaustive counts](lift_theorem.md) |
 | Optimize translations jointly across auxiliary primes | With every leading-sign pattern present, even sign-dependent CRT translations and an arbitrarily shaped common table attain the same optimum as independent local translations. [Proof and small exhaustive checks](block_tensor.md) |
