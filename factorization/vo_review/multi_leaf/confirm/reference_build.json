@@ -1,0 +1,19 @@
+{
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "msiqs_revision": "9aae19efead320e4848464997c29c5fea3baaef4",
+  "sha256": {
+    "inputs.tsv": "7067877bc36f4e0a72edb2c0a17c281a1a8ef122503b2a11caf10c6d11940bea",
+    "bridge.c": "d0074febd006d71b82734b296f91efbeb6acba3258dd01b970f707fe8cf803ad",
+    "libtifa.0.5.1.dylib": "37f12389cd20b5ed140c9cb4c2fc68780053c035a1bcabd7e155979a99f6f2be",
+    "libflint.dylib": "c80de11f3383c1d5cbe9fa9b1cc82a9c475e7bbfde5dfb7bf68f92a9f8781d7f",
+    "libgmp.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "vo_siqs208.c": "ce51ed51f7675de755d9bd48952fa40f1c81b2c80da5251acee6d3d3edbc1c8b",
+    "vo_siqs128.c": "05d3c82c6acda36401aa772d2aa1000aca8f605340ff77c9ccfbb9178d05e2e4",
+    "vo_factor.c": "a0631596856c746ced564c5225698092b4fc1b0226447ee369d0708dda746058",
+    "vo_default.dylib": "67baaf78b5d32a1faccc671ed12fa557fd99cf4fab8eed073ab937c81252e7bc",
+    "vo_scalar.dylib": "17abe5ef15ae2a5ac01f1eba6b6310209cc3552c8d01affb3248bc133f84f2d5",
+    "msiqs.dylib": "ef77fa7624b134273e44034848d91012533ace13d68db8cdab325a75f6844924",
+    "flint.dylib": "20762ae82f183fff69039033884a08b100f747546c2534daa119fade853d5ed0",
+    "tifa.dylib": "025c9d370a553f3a937c461b686de507b4b6660d085ab277a93e06f2bce8e367"
+  }
+}

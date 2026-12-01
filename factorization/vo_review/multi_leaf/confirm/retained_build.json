@@ -1,0 +1,12 @@
+{
+  "sha256": {
+    "inputs.tsv": "7067877bc36f4e0a72edb2c0a17c281a1a8ef122503b2a11caf10c6d11940bea",
+    "vo_factor.c": "7b6aa81618fdcd89790dd418c5a39747c50049fc31829497aad704a2b419e247",
+    "vo_siqs208.c": "80cb26142cfda77200733d49c27d2b71b89d261dbd968eae82cf3044ae91a271",
+    "partition.rs": "3ed0c788619b4b4c3fa1c67fc746f1141bf48da629bcce345c250ce2a77db3c9",
+    "retained.dylib": "75fc6ae082daf4000a09060a211a3428f5725812a3bba37b78c33139a039a1a1",
+    "forced.dylib": "dd4e03e729749f3fc28848705675f83c74e0a750180dc6bf8ae817d8506ef479"
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)"
+}

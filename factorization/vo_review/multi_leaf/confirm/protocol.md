@@ -1,0 +1,7 @@
+# Independent confirmation of continued root collection
+
+Freeze the retained policy and its limits of 24 additional tested dependencies and 512 further polynomials. On two new seeds, 0xF13A9027 and 0x67CD52A1, draw four products per seed for each of three classes. Use factor widths (65,65), (43,43,44) and (32,32,33,33) respectively. Sample odd primes with the original FLINT-proved generator. Require exactly 130 product bits and distinct factors within the new panel and from the preceding 24 products. Build fixed adapters containing only the product integers.
+
+Compare retained VO, stock full default VO, stock general-policy single-worker TIFA, and native serial full msiqs in one process. Freeze the order seed 904317. Warm each method on the first fixture of each class, then interleave four repetitions per input, balancing method order by input and repeat. Time complete extraction, exact reconstruction, and A4 on each leaf. Check labels after timing. An invalid result disqualifies the method from ranking in that class. Record continuation counters outside timing, including a forced zero-budget control to exercise the fallback.
+
+Average the four-call input medians within each class. Compare retained time with the best fixed comparator for that class. Resample complete inputs within each of the two seed groups for a descriptive paired uncertainty interval, choosing the best fixed comparator anew in each sample. Results apply to warm contexts on the measured machine.
