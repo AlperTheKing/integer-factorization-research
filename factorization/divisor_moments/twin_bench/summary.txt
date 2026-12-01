@@ -1,0 +1,7 @@
+inputs 64 calls 768
+stages {'search': 64}
+four_square_probes total 175884 median 1245.0 max 17452
+slices total 220 median 2.0 max 12
+projected_pairs total 8503 median 123.0 max 824
+extract_ns twin 11376.0391 flint 74.7734 ratio 152.1401 passes 38.754,159.293,157.346,146.435,164.290,172.917
+complete_ns twin 12172.2422 flint 861.3906 ratio 14.1309 passes 11.181,14.096,13.933,13.976,14.096,14.145

@@ -1,0 +1,56 @@
+# How many useful orthogonal extensions does one four-square representation have?
+
+Let $N=pq$ for distinct odd primes. Start with **any** ordered signed integral vector $A$ of squared length $N$. A twin is an integral vector $B$ of the same squared length perpendicular to $A$. Read these vectors as integer quaternions, with conjugation denoted by a bar. The real part of $B\bar A$ vanishes. Define $g$ as the gcd of $N$ and the three imaginary coefficients of this product. A proper value of $g$ already gives both factors by integer division.
+
+**Fixed-input count.** Every $A$ has at most 24 twins. At least eight yield a proper $g$, and the proportion doing so is at least $2/5$. If both prime factors are 3 modulo 4, **every** $A$ has exactly 24 twins, twelve of which yield a proper $g$. These fractions concern a uniform choice among the integral twins of the selected vector. A procedure that produces an arbitrary twin can have success probability zero.
+
+Machiavelo and Roçadas explicitly proposed orthogonality as a way to improve on independent four-square representations. Kiss and Kutas describe and count integral orthogonal frames. The argument below derives the per-start guarantee, the ordered-pair success probability and a restriction on ways of sampling the frames. No historical priority is claimed for these consequences. Fast algorithms for obtaining the *first* vector are available. Their output specification supplies one representation, with no sample of the twins of that representation. [Machiavelo and Roçadas, introduction](https://cmup.fc.up.pt/main/sites/default/files/publications/Quaternions_AM_LR.pdf) · [Kiss and Kutas, Theorem 4.4 and Corollary 4.5](https://arxiv.org/abs/1108.3113) · [Pollack and Treviño](https://pollack.uga.edu/finding4squares.pdf)
+
+## Conditioning on the first vector
+
+At an odd prime $r$, the quaternion algebra modulo $r$ is a two-by-two matrix algebra. Norm becomes determinant, conjugation becomes adjugation, and a quaternion whose norm is divisible exactly once by $r$ has rank one. For example, the usual generators may be taken as the matrices with rows $(0,1),(-1,0)$ and $(s,t),(t,-s)$ where $s^2+t^2=-1$ in the field. Such $s,t$ exist because the sets of squares and of negative one minus a square have combined cardinality $r+1$.
+
+For every $g\mid N$, fix an integral quaternion $\delta$ of norm $g$ whose local kernel at each $r\mid g$ is the kernel of $A$. It exists by counting. Two integral norm-$g$ quaternions with identical prescribed kernels differ by a left unit: their product with the other's conjugate is zero modulo each $r\mid g$, and division by $g$ gives an integral norm-one quaternion. There are eight left unit associates. Jacobi's four-square formula gives $8\prod_{r\mid g}(r+1)$ vectors, exactly eight per possible tuple of lines. Use $\delta=1$ if $g=1$. The same kernel test proves $\gamma=A\bar\delta/g$ is integral, $A=\gamma\delta$, and $\|\gamma\|^2=e=N/g$. [Jacobi's four-square identity](https://dlmf.nist.gov/27.13)
+
+Suppose a twin gives exactly this content divisor $g$. At each $r\mid g$, $B\bar A=0$ implies that $B$ and $A$ share their kernel. Consequently $\eta=B\bar\delta/g$ is integral, $B=\eta\delta$, and $\eta,\gamma$ are orthogonal of norm $e$. Now $B\bar A=g\eta\bar\gamma$. For each $r\mid e$, $\eta\bar\gamma\ne0\bmod r$ because the content was exactly $g$. The matrices $\eta,\gamma$ have rank one there and their sum has determinant zero since their norms are $e$ and their inner product is zero. Two rank-one matrices with singular sum have a common image or a common kernel, as seen by writing each as a column times a row. Their kernels differ because $\eta\bar\gamma\ne0$. Their common image therefore gives $\bar\gamma\eta=0\bmod r$. Since $e$ is squarefree, $u=\bar\gamma\eta/e$ is integral, has norm one and has real part zero. It is one of the six units $\pm i,\pm j,\pm k$, and
+
+$$B=\gamma u\delta.$$
+
+Conversely each of the six choices gives a distinct twin, and its content is $g$ precisely when $\gamma u\bar\gamma$ is nonzero at each $r\mid e$. At a prime of $e$, it vanishes exactly when $u$ preserves the kernel line of $\gamma$. At most one unsigned axis can preserve any fixed line: distinct axes anticommute and have nonzero eigenvalues, which makes a common eigenline impossible in odd characteristic. At primes 3 modulo 4 none preserve a line, since their squares are $-1$.
+
+Thus there are at most six twins for each of $g=1,p,q,N$. The count is exactly six for $g=N$, and at least four each for $g=p$ and $g=q$. The number of useful twins is at least eight and the number of others at most twelve. The last statement gives the fraction $8/(8+12)=2/5$. The argument includes a right-unit twin when it happens to yield a proper gcd. Counting only extensions outside both unit families measures a different event.
+
+## More than two prime factors
+
+The fixed-start argument also applies to any odd squarefree $N$. For a specified divisor $g$, the content-$g$ class has at most six twins and at least $\max(0,6-2s)$, where $s$ counts the primes $r\mid N/g$ with $r\equiv1\pmod4$. Each such prime can exclude at most one unsigned axis. When all prime factors are 3 modulo 4, every divisor $g$ has exactly six twins at every first vector $A$. Thus a uniform twin gives a uniform random divisor of $N$, with proper-divisor probability $1-2/2^{\omega(N)}$. In the same class the sum of the decoder outputs over all twins is exactly $6\sigma_1(N)$. These statements concern odd squarefree norms and require access to the extensions. The oracle also checked 64 fixed first vectors each at norms 105, 231, 1155 and 4389, including both mixed-prime and all-inert examples. [Squarefree checks](twins_squarefree.txt)
+
+## A uniformly drawn pair
+
+For the parity-normalized ordered pairs called orderly in Kiss and Kutas, put $h(r)=r+1$ and $Q(r)=r-(-1/r)$ on odd primes, extended multiplicatively to squarefree integers with value one at 1. Their parametrization gives $4 h(g)Q(N/g)$ pairs with content $g$. The four choices of signs of their first two units supply the factor four. The probability that a given $r\mid N$ occurs in $g$ is therefore $h(r)/(h(r)+Q(r))$, independently across the two primes. These probabilities are $1/2$ at primes 3 modulo 4 and $1/2+1/(2r)$ at primes 1 modulo 4. The probability of a proper gcd is
+
+$$
+\frac{1}{2}-\frac{\mathbf{1}_{p\equiv q\equiv1\ (4)}}{2N}.
+$$
+
+Uniformly enumerating orderly pairs weights first vectors by their numbers of available second vectors. The conditional bound in the previous section also covers any other distribution of the first vector, provided the second is then uniform among its twins. The distinction matters for using an efficient four-square constructor.
+
+For comparison, take two independent uniform ordered signed vectors of norm $N$, with replacement, and consider this one specified side. A fixed first vector has $8(p+q)$ second vectors whose quaternion product with its conjugate has proper coefficient gcd with $N$, now including the real coefficient. Indeed each of the $(p+1)(q+1)$ local kernel pairs occurs eight times. Exactly $p+q$ of those pairs match the first vector at precisely one prime. The independent probability is $(p+q)/((p+1)(q+1))$. Machiavelo and Roçadas print $(p+q+2)/((p+1)(q+1))$ in their introduction. Our convention and the explicit counts are provided to distinguish the two numbers. At $N=77$ the numerator under the stated convention is 18 out of 96 kernel pairs, and the Rust program checks the integer counts on independent full shells. [Original text, p. 2](https://cmup.fc.up.pt/main/sites/default/files/publications/Quaternions_AM_LR.pdf)
+
+## Which moves can change the answer?
+
+Define the two content divisors $g_L,g_R$ using $B\bar A$ and $\bar A B$. An integer check of either one can already split the input. A rational orthogonal matrix with denominators coprime to $N$, applied to both columns, preserves the two divisors if its determinant is $+1$ and swaps them if its determinant is $-1$. To see this over each $\mathbb F_r$, take the bivector $W=A\wedge B$ in four coordinates. The three independent coefficients of each of $W+*W$ and $W-*W$ are the two imaginary products up to reordering and signs, by the coordinate multiplication formula. The Hodge star commutes with the exterior square of an orientation-preserving orthogonal matrix and anticommutes for orientation reversal. Both actions are invertible at $r$. Vanishing of either triple is thus preserved or swapped. The same conclusion holds on integer pairs reached after any sequence of such moves. Rotations of the two columns within their own plane multiply $W$ only by their determinant. This proves an obstruction for a walk designed to randomize frames from an easily obtained start, even when the moves are chosen adaptively.
+
+A reflection with a denominator containing all of $N$ is an apparent way around this invariant. Take a primitive integer vector $w$ of norm $N$ and reflect a column $x$ by subtracting $2(w\cdot x)w/N$. Primitivity and odd $N$ imply that an integral image requires $N\mid w\cdot x$. For a column of norm $N$, Cauchy–Schwarz leaves only zero and $\pm N$, and equality makes $x=\pm w$. This particular reflection can only fix or negate an existing column if both images must be integral.
+
+## Finite tests and algorithms
+
+The scalar Rust oracle enumerated 43,712 possible first vectors across 33 semiprimes, and checked the fixed-start counts separately on each. It also counted 82,816 orderly pairs, giving 41,376 proper contents and matching the exact formula at every modulus. The code independently tests all signed coordinate permutations of each first vector. At $N=77$ there are 768 orderly pairs yielding a factor, but none of the 768 first vectors yields a factor by an orthogonal signed permutation. At $N=1081$ all first vectors have twelve useful extensions; only 768 of the 9,216 first vectors yield a proper content using these permutations. At $N=50{,}233$ the oracle also checked both left and right contents on all 1,104 signed-permutation orbits of the 405,504 first vectors. None of these transformations provided a split. The tables report numbers of successful starts. [Verifier](twins.rs) · [Exact counts](twins.tsv) · [Which signed transformations can work](twin_rotations.md)
+
+A separate scalar program constructs the perpendicular lattice, enumerates the last two coefficients of a reduced basis and solves an exact quadratic for the first. This supplies the missing extensions on the finite test inputs. Its proved generic upper bound on projected pairs is $O(N^{2/3})$ at fixed dimension. On a frozen 64-input 20-bit panel the algorithm found a factor through an actual lattice extension every time. Mean per-input median extraction was 11.376 µs versus 0.0748 µs for FLINT. Even supplying the first vector for free left 1.575 µs versus 0.0704 µs for FLINT in a separate control. [Matched benchmark, A4 and timings](twin_bench/README.md) [Lattice algorithm, proof and independent oracle](quaternion_slices.md)
+
+To regenerate the count table in this directory:
+
+~~~sh
+rustc --edition=2021 -O -C overflow-checks=yes -D warnings twins.rs -o /tmp/orthogonal-count
+/tmp/orthogonal-count
+~~~

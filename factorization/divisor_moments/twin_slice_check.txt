@@ -1,0 +1,2 @@
+norms=20 canonical inputs=94 slices=648 projected coefficient pairs=5348 ambient-matched twins=2078
+regular planes=73 invertible roots checked=1524 mixed roots with proper gcd=762

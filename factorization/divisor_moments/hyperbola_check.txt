@@ -1,0 +1,2 @@
+short blocks 10267, tested positions 36603, located divisors 551
+progression windows 3556, unit-range witnesses 10829, slope inequalities checked 60243

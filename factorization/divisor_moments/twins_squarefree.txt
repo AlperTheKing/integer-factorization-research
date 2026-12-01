@@ -1,0 +1,5 @@
+signed_obstruction_norm=50233 all_vectors=405504 signed_permutation_orbits=1104 both_contents_checked=true
+squarefree_norm=105 fixed_starts=64 divisors=8
+squarefree_norm=231 fixed_starts=64 divisors=8
+squarefree_norm=1155 fixed_starts=64 divisors=16
+squarefree_norm=4389 fixed_starts=64 divisors=16

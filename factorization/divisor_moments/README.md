@@ -2,6 +2,14 @@
 
 For every integer from 2 through 10,000, a scalar Rust evaluator recovered the divisor count, sum and sum of squares from one weighted evaluation of the binary multiplication constraints. The independent oracle enumerated divisors up to the integer square root. On the 2,600 products of two distinct primes the first moment recovered both primes. For all 766 integers in the range with exactly two proper, unequal, unordered factor pairs, the first two moments recovered both pairs. These are correctness results. The Rust evaluator explores consistent binary columns explicitly and has no demonstrated time advantage over established factoring implementations. [Rust evaluator and independent checks](check.rs) · [Run output](check.txt)
 
+## Two constructive tests on ordinary inputs
+
+A complication in the counting approach is that a moment which distinguishes two kinds of factors may cost more to evaluate than factoring the input. For 320 balanced 20–36-bit semiprimes with $N=1$ modulo 3, searching for a representation by $x^2+3y^2$ decided the independent first-moment residue in 5.203 µs on average. FLINT factored the input and computed the same answer in 1.594 µs. This compares the implemented positive-definite norm search on the fixed panel. [Matched timings](norm_bench/README.md) · [Local residue classification and four-square counts](theta_residues.md)
+
+A different route starts from any representation of $N=pq$ as a sum of four squares and looks for an equally long perpendicular integer vector. There are at most 24 such vectors, at least eight of which reveal a factor by a gcd. A scalar Rust search found a factor in this way on all 64 semiprimes on the 20-bit panel. The search was slower than FLINT even when given its first vector for free. [Proof and fixed-start counts](twins.md) · [End-to-end benchmark](twin_bench/README.md) · [Local obstructions for signed coordinate permutations](twin_rotations.md)
+
+Further results characterize what additional power sums can tell us over a fixed modulus, how a cross-character observation could combine local factor information, and the limits of recovering moment residues by subtracting neighboring divisor-sum queries. [Moment information and principal-norm coverage](residue_information.md) · [Hyperbola blocks and their cost](hyperbola_blocks.md)
+
 ## One evaluation with ordinary integer weights
 
 For $n$-bit $N\ge2$, choose $K=2^{2n+2}$. Each satisfying assignment to the binary multiplication constraints yields one ordered pair $(d,N/d)$. Partition the bits of the first operand across the local tables so the pieces $v_h$ owned by different tables sum to $d$. Multiply each valid local setting by $1+2K v_h+2K^2 v_h^2$. For each assignment,
