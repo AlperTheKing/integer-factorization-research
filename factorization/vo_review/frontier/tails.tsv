@@ -1,0 +1,17 @@
+idx	mode	stock_rows	stock_J	last_stock_poly	excluded_after_last_stock	added	added_full	added_partial_with_stock_partner	unique_exterior_labels_absent_from_stock	extra_J_sampled	extra_J_full_stock	stock_first_poly	stock_first_pos	first_equal_capacity_poly	first_equal_capacity_pos
+0	front_only	1701	483	415	0	10	0	2	8	0	2	415	5166	412	6856
+0	all	1701	483	415	0	14	0	4	10	0	4	415	5166	410	9258
+1	front_only	1715	492	787	0	6	0	2	4	0	2	787	1525	786	3246
+1	all	1715	492	787	0	7	0	3	4	0	3	787	1525	786	783
+2	front_only	1612	485	441	0	15	1	3	11	1	4	441	7312	440	3258
+2	all	1612	485	441	0	16	1	3	12	1	4	441	7312	440	3258
+3	front_only	1531	486	592	0	13	0	2	11	1	2	592	7361	590	9930
+3	all	1531	486	592	0	14	0	2	12	1	2	592	7361	590	9930
+4	front_only	1720	477	625	0	12	0	4	8	0	4	625	5134	623	7487
+4	all	1720	477	625	0	12	0	4	8	0	4	625	5134	623	7487
+5	front_only	1616	493	500	0	21	0	8	13	0	8	500	9052	490	10025
+5	all	1616	493	500	0	21	0	8	13	0	8	500	9052	490	10025
+6	front_only	1612	487	386	0	17	2	4	11	2	6	386	2209	382	9162
+6	all	1612	487	386	0	19	2	6	11	2	8	386	2209	382	5578
+7	front_only	1825	488	740	0	6	0	1	5	0	1	740	8271	739	7393
+7	all	1825	488	740	0	8	0	2	6	0	2	740	8271	738	8915

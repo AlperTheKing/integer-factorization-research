@@ -1,0 +1,13 @@
+{
+  "polynomial_stream_sha256": "2ae1b2a6609005c9730191eafd4f73151662a773c5d47441b834a2fe49c1ef9d",
+  "bases_sha256": "6dd38d9384c3b5946f63cedad9b5f2e9d4acf39d0237de349c01b19488addabb",
+  "eligible_sha256": "7a6ee270a69b5863f09ed30e0e43197c135c10663c046c272b6f5d2081c4dc4c",
+  "polynomials": 3290,
+  "source_stored_relations_verified": 9916,
+  "rust_process_user_seconds": 2.39157,
+  "rust_process_system_seconds": 0.112235,
+  "decompression_and_rust_wall_seconds": 2.5984653750201687,
+  "peak_rust_process_bytes": 4145152,
+  "platform": "darwin",
+  "compiler": "rustc 1.100.1 (20ddd0171 2026-11-25)"
+}

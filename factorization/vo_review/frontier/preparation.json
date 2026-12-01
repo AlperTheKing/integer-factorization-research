@@ -1,0 +1,11 @@
+{
+  "capture_build_observe_check_compress_ns": 2445033584,
+  "build_grid_oracle_ns": 360692042,
+  "oracle_and_decompression_ns": 992572166,
+  "pack_ns": 359226791,
+  "mask_bytes": 86464,
+  "load_ns": 2305791,
+  "two_complete_calls_ns": 2496958,
+  "given_capture_prebuilt_oracle_to_complete_ns": 1356601706,
+  "including_instrumented_capture_and_oracle_build_ns": 4162327332
+}

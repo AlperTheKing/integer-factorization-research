@@ -1,0 +1,5 @@
+# Candidate selection using intersections of small-prime roots
+
+Freeze the same eight labelled 130-bit products and the original centered first-power policy. Replace the dense first-power writes with a word threshold scan plus Chinese-remainder enumeration of intersections of two distinct omitted primes. Include single roots once, keep positions ordered, apply the unchanged cap, and use byte addition modulo 256. Charge for the inverses prepared per input, polynomial root updates, mask initialization, and candidate validation. This changes the construction of the candidate list. The downstream distinct-large-prime score is read from the unmodified sieve.
+
+Before timing compare every selected position to the dense definition at every polynomial of the ordinary run. Check equal work counters, final factor pair, and both A4 verdicts. Time stock scalar, dense centered, intersection centered, default-optimization VO and native serial msiqs. Use ten balanced permutations of the five methods for each input. Report all eight results together, without tuning any score or crossing threshold from observed times.

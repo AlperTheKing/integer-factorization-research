@@ -1,0 +1,42 @@
+# Exact smoothness labels at every captured position
+
+Across 64 sampled polynomial grids from eight labelled 130-bit integers, exhaustive evaluation found **53 fully smooth values and 261 values with exactly one admissible outside prime**. The original high-bit test selected 50 and 164, respectively. All 214 passed its 255-position cap. After the residual-log and completion checks, the engine stored 203. The independent reconstruction matched its designation and outside prime for every one. [Counts by input](summary.tsv) · [All 314 eligible rows](eligible.tsv.gz) · [Sampling and capture](../capture/README.md)
+
+On every polynomial of the original runs for inputs 0 and 1, the monitor saw 12,328,960 positions. Exact smoothness labels gave 587 full and 4,153 one-large-prime values. The original threshold missed 15 full and 1,166 partial relations. The cap lost none. The next residual-log test discarded a further 141 admissible partials. Two passed that test but were not evaluated after the solver achieved its stopping condition. The stored stream had 572 full and 2,844 partial relations. The two full runs overlap the 64-polynomial sample. [Complete counts](complete/summary.tsv) · [Complete eligible rows](complete/eligible.tsv.gz)
+
+The remaining six input trajectories were processed in full after the two-input result. They contain 3,290 polynomials and 33,689,600 positions. The high-bit test missed **80 full and 4,754 one-large-prime** values. The cap lost none. Of 15,104 eligible values, 9,916 were stored. Adding only complete small-prime credit would raise 4,698 of the 4,834 eligible positions below the threshold and 69,861 ineligible positions. Across all eight distinct original trajectories the independent oracle checked **46,018,560 positions and 19,844 eligible relations**, of which 13,332 were stored. [Six additional full runs](confirmation/summary.tsv) · [Eligible relation exponents](confirmation/eligible.tsv.gz) · [Independent-run receipt](confirmation/receipt.json)
+
+### Attribution of low scores
+
+The sum of all distinct explicit-prime sieve increments, the tile byte and the parabola byte, reduced modulo 256, matched the captured score at every nonzero position. We tested three counterfactual additions to the original **integer** score. They use only exact valuations recorded by the offline enumeration.
+
+- **Explicit powers** add the unused weight of prime powers of the explicitly marked base primes. A repeated root already receives two credits in this source.
+- **Full small-prime credits** add the positive difference between the true small-prime weight and the original tile byte. The exact small weight counts filled and omitted small odd primes with multiplicity and uses the true valuation at 2.
+- **Leading-coefficient credits** add the non-tiled valuations of factor-base primes dividing the leading coefficient at or above the small-prime cutoff.
+
+Of 1,181 eligible points below the original high-bit threshold in the two complete runs, explicit powers alone would lift 88 to 128. Full small-prime credits alone would lift **1,143** and also admit **21,640 ineligible** low-byte points. Leading-coefficient credits alone would lift 157 eligible points. These counts overlap. Replacing all factor-base scores with exact weighted valuations at the original potential still leaves one low partial below 128. No captured low eligible score had wrapped. The counterfactual counts cover the original polynomial streams, before candidate evaluation or dependency testing. An extra partial must still contribute to a useful dependency. The [rank study](../theory.md) evaluates these distinctions. [Per-polynomial counts](complete/per_poly.tsv)
+
+A second replay reconstructs the two actual tile bytes' sum from the stored prime exponents, the selected tile periods, and the coefficient $A$. All 19,844 eligible rows across the eight complete trajectories agreed. In the two primary runs, restoring **only the first hit of untiled small odd primes** would put 1,004 of the 1,181 missed eligible positions above threshold. The corresponding count for the remaining six runs is **4,200 of 4,834**. Across all eight streams this gives 5,204 of 6,015 (86.5%). Recovering the omitted small-prime powers beyond the first hit, including capped dyadic contributions, would lift 2,099 of 6,015 on its own. The sets overlap. This replay used known exponents of eligible coordinates and does not charge the cost of obtaining those exponents. [Tile replay](tiles.py) · [Two trajectories](complete/tile_attribution.tsv) · [Six confirmation trajectories](confirmation/tile_attribution.tsv)
+
+### Exact labels and independent checks
+
+At position $x=\mathrm{pos}-M$ compute $Q(x)=2Ax^2+2Bx+C$ in checked signed 128-bit arithmetic. For each factor-base prime $p$, the ordinary roots follow from $(2Ax+B)^2\equiv B^2-2AC\pmod p$. The verifier determines a square root by direct search once per input and prime, independently of the source's root tables, then checks the discriminant modulo $p$ for each polynomial. When $p\mid 2A$, it solves the linear or constant polynomial directly. It visits each root progression inside the actual sieve interval and removes all powers of $p$ from the exact magnitude. A separately built elementary prime table certifies each remaining cofactor up to $L_1$. A remainder of 1 gives a full relation, while a prime through $L_1$ gives one partial. All observed runs use the 1LP policy. Zero values, if present, have their own class. [Rust implementation](grid.rs)
+
+As an independent check, for the first complete grid of each input we trial-divide every value by **every prime through the base maximum**, including primes omitted from the factor base. This reproduced every remainder at 81,920 sampled positions. For each eligible row the output retains all prime exponents of $2A|Q(x)|$ except the separately recorded outside prime. Python arbitrary-precision arithmetic verifies the product, sign, exact original polynomial, and identity $(2Ax+B)^2-kN=2AQ(x)$ for every row. The original stored coordinates and outside primes also match exactly. [Reconstruction driver](run.py)
+
+`eligible.tsv.gz` lists data in polynomial and position order. `negative` gives the sign of $Q$, `exponents` is the ordered list of $p^e$ in $2A|Q|$ after excluding `outside`, and `x_side` equals $2Ax+B$. The integer `status` packs the original capped candidate, residual-gate pass, stored full, stored 1LP, stored 2LP and stage-three reached flags in bits 0 through 5. These flags reflect the executed source. The `class` field is determined solely by exact division. The per-polynomial table reports successive selection counts and low-score breakdowns. Its small-only and $A$-only columns are overlapping counterfactuals.
+
+Earlier signed-msiqs work studied lifted powers and norm-aware scoring on a different engine and width range. Here the baseline is unmodified VO208, including its tiled initialization, and the comparison follows both originally admitted and originally unseen positions through to stored relations. Quadratic-sieve analysis of prime-power increments and omitted small factors is established in the literature. [Earlier signed-msiqs evaluation](../../../reference104/sieve_norm/theory.md) · [Pomerance, Smith and Tuler](https://doi.org/10.1137/0217023)
+
+### Reproduction and resources
+
+From this directory, run the checks against the saved sample or a reconstructed full capture. The Rust process streams one polynomial at a time. On this arm64 Mac, labeling the first two complete polynomial streams took 0.978 s elapsed including input decompression, 0.894 s of Rust user CPU time and 3.87 MB peak Rust process memory. This measures offline labeling and output writing. Original capture, compilation, gzip recompression, and the independent Python validation are outside this particular interval. The receipts include host measurements and input hashes. [Sample receipt](receipt.json) · [Two full runs](complete/receipt.json)
+
+```sh
+python3 run.py ../capture /tmp/vo-truth-sample --stores ../capture/stored.tsv.gz
+python3 run.py /tmp/vo-grid-full /tmp/vo-truth-complete --stores ../capture/stored.tsv.gz
+python3 run.py /tmp/vo-grid-confirmation /tmp/vo-truth-confirmation --stores /tmp/vo-grid-confirmation/stored.tsv.gz
+python3 tiles.py ../capture /tmp/vo-truth-sample
+python3 tiles.py /tmp/vo-grid-full /tmp/vo-truth-complete
+python3 tiles.py /tmp/vo-grid-confirmation /tmp/vo-truth-confirmation
+```

@@ -1,5 +1,7 @@
 # Independent checks of VO-SIQS on small balanced products
 
+An exhaustive follow-up covers all 46,018,560 sieve positions in eight 130-bit runs. Supplying every eligible relation in the same family sequence reduced the earliest productive prefixes from 4,494 to 3,445 polynomials. Timing the ordinary small-prime score schedules, an input-specific ideal control and separate one- and two-worker batches established where the measured cost goes. [Complete front-end study](frontier/README.md)
+
 The residual-log filter in both VO engines can discard a usable relation. We replayed one 60-bit and one 130-bit input against their original source. In each replay we changed the decision for **one sieve position** and observed the engine store the missed relation. In the first case the score credits 23 once although 23² divides the residual. The remaining prime is 3019, below the allowed 7712. In the second case 941² gets one credit, and the remaining prime is 83417, below 157580. The factor tables reconstructed both identities exactly. These examples concern the extra residual-log inequality in Theorem 5. Its error term would have to bound the omitted prime powers. The finite margins in the supplied engines do not do so. [Proof, witnesses and source replay](filter/README.md)
 
 ## What changing the filter buys

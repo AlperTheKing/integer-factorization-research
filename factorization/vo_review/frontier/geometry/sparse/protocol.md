@@ -1,0 +1,3 @@
+# Sparse updates across one polynomial family
+
+After observing how little the full per-polynomial update changed the stored stream, freeze an exact compression of that same scoring rule. Mark an uncertain midpoint at family setup whenever its entire admissible absolute norm interval crosses an integer half-bit threshold. Re-evaluate only marked midpoints on every Gray step. Use the original eight inputs and all existing thresholds. Require an independent exact Horner check at all 64 midpoints on every processed polynomial and agreement of nontiming work counters with the full per-polynomial update. Benchmark stock, family, full and sparse with the same separate eight-pass design. This follow-up compares two implementations of the same per-polynomial score.

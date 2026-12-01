@@ -1,0 +1,7 @@
+idx	arm	polys	candidates	full	lp1	dependencies
+0	base	416	6746	287	1414	4
+1	base	788	6428	285	1430	2
+0	paint	348	1844	233	1604	1
+1	paint	597	1931	210	1719	1
+0	prepaid	348	1844	233	1604	1
+1	prepaid	597	1931	210	1719	1
