@@ -1,0 +1,17 @@
+{
+  "source": {
+    "vo_siqs128.c": "05d3c82c6acda36401aa772d2aa1000aca8f605340ff77c9ccfbb9178d05e2e4",
+    "vo_siqs128.h": "2a794a45707c4a134f80bba8e76b59a19ce2f86fcc089c1048a3279871bb90d1",
+    "vo_siqs208.c": "ce51ed51f7675de755d9bd48952fa40f1c81b2c80da5251acee6d3d3edbc1c8b",
+    "vo_siqs208.h": "c961da9eb5388c5b49c80f01ebb80301bc3512180b1b3424d65dd4129063f04d"
+  },
+  "adapter": "2661b7bafd3153893b262c8faceeb87cfbd3b2229814516d4c9e5bba1f972866",
+  "panel": "cde9ccaecf0ac434e3f0e62de381054bc046fe58b89ffdd8d442e0bb5326676f",
+  "outputs": {
+    "vo_stock": "9afa9207eea46a348131805b68ff2d8f2446cc98db5ddd248e261654fd7349b8",
+    "vo_q8": "b5ec0b460474574bf6ce76e78edebc22cf9e9efbbae2bd481b68213063d012f2",
+    "vo_q9": "edf435af6acf6bfe1c9fac9f11b8579b0b9d077d1dd88dfc837e072a1f1b9af9",
+    "vo_q10": "efa27c8ec8dfc7497daefa035b96a4c42719d6297121e0eecad9b94d3a4eb14e",
+    "vo_q9_native": "d077f396e3dfa46891b6e6dd3f2058c132b03a201331d63aba77becbf48c441e"
+  }
+}
