@@ -1,0 +1,14 @@
+{
+  "dylib_sha256": "eb004e421d0e9525c933def783cc953e675c581ddce17ee6612c913220e6b4d3",
+  "control_sha256": "145b72435c16f913ea34d45ba69e99015a7e652660133ca6d874a7a884560f4d",
+  "input_sha256": "7208f52b7bd0cdcad04689e1dca10c39f08d366adf110de4ddef99488c4b8088",
+  "tifa_object_set": "d257a149542efe1252348279c5de9fa62f3a2808bcd94c1af2fe78c944e83132",
+  "exact_output_pairs": 181,
+  "invalid_index_rejected": 181,
+  "table_sha256": "3b59eee0372dbd3a55931adc13d63b65883e88698d1a7d9844280c378d55ca8b",
+  "rust_source_sha256": "a6cf3f11fd8d5bfda5c5aa9cceccd6aed8d4a8b3601f87f5692604e5bcd9ddab",
+  "effective_vo_source_sha256": "442ef932a4a678661aa1a7e57dcae57c7356ee45043c000d6c36ae37fbc9f8fe",
+  "dispatcher_sha256": "7b320b3c78d4625a7e70b2f10691fdf086710cd92415813253b458e1eb4f5c44",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)"
+}

@@ -1,0 +1,32 @@
+{
+  "fixtures": 61,
+  "factor_calls": 366,
+  "rank_and_base_hash_checks": 732,
+  "allowed_negative_counts": {
+    "stock_default.dylib": [
+      55,
+      6
+    ],
+    "selector_default.dylib": [
+      55,
+      6
+    ],
+    "selector_root_default.dylib": [
+      55,
+      6
+    ],
+    "stock_scalar.dylib": [
+      55,
+      6
+    ],
+    "selector_scalar.dylib": [
+      55,
+      6
+    ],
+    "selector_root_scalar.dylib": [
+      55,
+      6
+    ]
+  },
+  "trajectory_sha256": "192cc78b98264c012c39491c2fc01d015e51b84f7def654e68eb1d618846eee0"
+}

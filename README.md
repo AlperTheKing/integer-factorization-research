@@ -38,6 +38,8 @@ The width of the factors affects the cost of validation. On a previous 384-input
 
 ## Implementation benchmarks
 
+On 30 fresh balanced 130-bit semiprimes, exact Rust setup arithmetic reduced complete VO208 time from 2.845 to 2.779 ms. Applying the same change to the earlier eleven-curve TIFA 0.5.2 combination reduced its mixed-panel mean from 2.023 to 1.980 ms in a paired replay. An independent finite analysis found that at most 9.11% of prime-labelled tier marks in eight archived runs could be reused by freely ordering, shifting or reflecting whole sibling rows. [Measured setup changes and exact whole-row bounds](factorization/vo_review/frontier/translation/README.md)
+
 On 120 previously unused semiprimes of 130 bits, a fixed combination of TIFA’s early stages and the VO208 sieve took 2.038 ms per complete factorization in a six-reference replay. The best stock mean was 2.217 ms for TIFA 0.5.2. Direct VO remained faster on all sixty inputs in the three largest smaller-factor classes. The combined service used 5.95–5.97 MiB of additional peak resident memory in a separate run. [Frozen mixture, timings and peak memory](factorization/vo_review/width130/join/README.md)
 
 Among 60 new 130-bit semiprimes, the fastest measured full implementation depended on the smaller prime. On ten balanced products VO208 averaged 2.670 ms against 3.256 ms for msiqs. When the smaller prime was 18 or 28 bits, stock general-policy TIFA took 0.082 or 0.282 ms against 2.911 or 2.834 ms for VO. All timings include both A4 checks. [Factor-width experiment](factorization/vo_review/width130/README.md)

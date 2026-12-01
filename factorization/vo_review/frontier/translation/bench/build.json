@@ -1,0 +1,16 @@
+{
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "msiqs_revision": "9aae19efead320e4848464997c29c5fea3baaef4",
+  "sources": {
+    "inputs.tsv": "3b746ca484849b205cef686f481ac2a1f1f956f6eb31a9c593be6026188d340b",
+    "fixtures.h": "2448b071176dfb2e33a6e79434d03b9bc0d171cf2f390321bb8a3ed1cc76fe97",
+    "bridge.c": "d0074febd006d71b82734b296f91efbeb6acba3258dd01b970f707fe8cf803ad",
+    "libgmp.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "libtifa.0.5.2.dylib": "043da7836548283cbfcd182ff4055e4f25d375e47de286667dc74e2d72992211"
+  },
+  "a4_sha256": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "libraries": {
+    "msiqs.dylib": "6fae89d4089927398aa2948d0cea0782b8a7e07d824ccd66e228f28e06c8c824",
+    "tifa052.dylib": "70c720bb692f6af38b59a9c93191e7b99dfe18d2e327e2adcc2613a5a0bd13b3"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "libraries": {
+    "stock_default.dylib": "ab9111053faee925a08bac9e979c5c2eeed0766eccbcfc9ae1669c94d849d31b",
+    "selector_default.dylib": "e2923c3109162ebf17dfd9492a4980aa656e713f11de77b070d7a628e90a7c4e",
+    "selector_root_default.dylib": "1df6da37f9d76b7b6f6b7077727af87a8b7b76996fb928aa278e07d92d050b26",
+    "stock_scalar.dylib": "2d7484b03a8e9977e20068aba60f80d44fe465f86cd541305a3d13889fbf7677",
+    "selector_scalar.dylib": "ac75a074f93f29035f23da752ddccdc8e134414f9bd9e2dd6a4179f08b710a8a",
+    "selector_root_scalar.dylib": "e75bd947127218dcc88ec894c25aed5663ac84a6f9433fe00a2172dd2fdd9e9e"
+  },
+  "manifest": "3b746ca484849b205cef686f481ac2a1f1f956f6eb31a9c593be6026188d340b",
+  "counts": {
+    "candidates": 105,
+    "score_primes": 31,
+    "root_primes": 1900,
+    "selector_table_bytes": 4052,
+    "root_table_bytes": 3800
+  },
+  "generated_tables": "3b59eee0372dbd3a55931adc13d63b65883e88698d1a7d9844280c378d55ca8b",
+  "native": {
+    "vo_siqs208.c": "ce51ed51f7675de755d9bd48952fa40f1c81b2c80da5251acee6d3d3edbc1c8b",
+    "vo_siqs208.h": "c961da9eb5388c5b49c80f01ebb80301bc3512180b1b3424d65dd4129063f04d",
+    "vo_siqs128.c": "05d3c82c6acda36401aa772d2aa1000aca8f605340ff77c9ccfbb9178d05e2e4",
+    "vo_siqs128.h": "2a794a45707c4a134f80bba8e76b59a19ce2f86fcc089c1048a3279871bb90d1",
+    "vo_factor.c": "a0631596856c746ced564c5225698092b4fc1b0226447ee369d0708dda746058",
+    "bridge.c": "d0074febd006d71b82734b296f91efbeb6acba3258dd01b970f707fe8cf803ad"
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)"
+}

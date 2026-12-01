@@ -1,5 +1,7 @@
 # Independent checks of VO-SIQS on small composite integers
 
+On 30 newly generated balanced 130-bit semiprimes, the Rust character and root calculations reduced complete VO208 time from 2.845 to 2.779 ms. An exact count over 68,979 sibling-polynomial pairs found that freely reordering, shifting and reflecting those existing rows could reuse at most 9.11% of tier marks in the eight archived traces. [Complete timings, mathematical bound and live arithmetic checks](frontier/translation/README.md)
+
 On 120 fresh 130-bit semiprimes across six equally weighted smaller-factor widths, TIFA early stages followed by the VO208 sieve averaged 2.038 ms in a replay with six stock implementations. The fastest stock mean was 2.217 ms for TIFA 0.5.2. Direct VO won every comparison with the combined service at the 48-, 58- and 65-bit widths. [Frozen in-process combination, paired times and memory](width130/join/README.md)
 
 A matched study holds both total width (130 bits) and the smallest prime fixed. TIFA reached SIQS in six of twenty two-prime products and in zero of the corresponding four-prime products. On the latter, TIFA averaged 0.578 ms per complete factorization against 2.965 ms for VO. [Native first splits, matched timings and finite p−1 count](first_factor/README.md)

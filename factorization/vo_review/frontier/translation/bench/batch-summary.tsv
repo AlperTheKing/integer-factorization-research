@@ -1,0 +1,5 @@
+control	control_workers	candidate	candidate_workers	median_control_ms	median_candidate_ms	ratio	repetition_lo	repetition_hi
+stock_default	1	stock_default	2	84.879104	44.162104	1.921990	1.909295	1.937589
+selector_root_default	1	selector_root_default	2	82.779167	43.128188	1.919375	1.910239	1.927947
+stock_default	1	selector_root_default	1	84.879104	82.779167	1.025368	1.021677	1.026903
+stock_default	2	selector_root_default	2	44.162104	43.128188	1.023973	1.017282	1.026862
