@@ -1,0 +1,22 @@
+{
+  "cpu": "arm64",
+  "libraries": {
+    "base": {
+      "init_ns": 1775042,
+      "sha256": "5f00d94035ec01ab91f9051b413a29300c77ecb3fd51cc2c3ffaffb09ff9ce58"
+    },
+    "chunk": {
+      "init_ns": 2549000,
+      "sha256": "d99f7668a64d153263d92bae702db1c3780834d48243c6cfee80d84b8ee6e77e"
+    },
+    "direct": {
+      "init_ns": 2576458,
+      "sha256": "cf1e4f77caa8fce1f5d34ebb0af22db1654d75cc5449233759c1bc76dcfbd430"
+    },
+    "msiqs": {
+      "init_ns": 94805750,
+      "sha256": "12740a4b13190e9bca690bdffedd9bbbd5c02bb5f78db80d0615a2ff02671056"
+    }
+  },
+  "a4_sha256": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae"
+}

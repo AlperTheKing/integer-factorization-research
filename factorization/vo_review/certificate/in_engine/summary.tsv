@@ -1,0 +1,7 @@
+bits	arm	mean_median_complete_ms	ratio_vs_stock	delta_vs_stock_ms
+130	stock	2.78697	1.0000	0.00000
+130	retain	3.26859	1.1728	0.48163
+130	certificate	5.23826	1.8796	2.45129
+160	stock	21.98820	1.0000	0.00000
+160	retain	28.23720	1.2842	6.24900
+160	certificate	56.51796	2.5704	34.52976

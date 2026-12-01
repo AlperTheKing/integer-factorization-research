@@ -1,0 +1,59 @@
+{
+  "platform": "arm64 macOS 27.2.1, build 26B8132",
+  "compiler": "Apple clang 21.0.0 (clang-2100.4.1.1)",
+  "rustc": "1.100.1 (20ddd0171 2026-11-25)",
+  "msiqs_commit": "9aae19efead320e4848464997c29c5fea3baaef4",
+  "msiqs_compile_flags": [
+    "-dynamiclib",
+    "-O3",
+    "-march=native",
+    "-falign-loops=32",
+    "-UPSIQS"
+  ],
+  "msiqs_top_level_source_and_header_sha256": {
+    "dmsiqs.h": "9ba9086c0b06ee664c8f16410bf9b26c74e485cf6beea38f311f8de28edfaafb",
+    "dmsiqs_cli.inc.c": "55002ff0bd142711732824daceeecc8721553973cb1667dbba6f003c0a6ddbaf",
+    "dmsiqs_core.inc.c": "2535c5db20999f5b6130ce2df49ef7d6be1c2854f6924f34f43c2770ab0c34e8",
+    "dmsiqs_host.inc.c": "c85e89c068aa9f7b95a42fb0d720ef9a46a3ad73960563d45ee303568c0ba451",
+    "dmsiqs_registry.c": "a33eec5e91dd696a96b1bf7ec54438e624d16a65f5dc29ac0be1afbf5b919d0f",
+    "dmsiqs_registry.h": "83ff66a195e64110fd9344da047328771b307e5508496c5b398065faab565f0a",
+    "dmsiqs_wire.c": "6d2540da997141ba3402fe4f58add5c57bc82220fd29ea6c4b155e6b71ed8b6c",
+    "dmsiqs_wire.h": "98aa35ff332755ec6d22a6e7eb025ff941131e197111cf9eaaa77ba12048cf61",
+    "dmsiqs_worker.inc.c": "6c2a9d8e00bda93d082b22401c17603e526bd9a151b0edf852d7280fd207b44d",
+    "lanczos.c": "ac871a3a339ef9ab3e8148784c47fb6e1a813efd09eef206a77fb7c459f80b48",
+    "lanczos.h": "360bd53f765ae96ab330ce4bfe2552b5a31d1a9b3e015eb6a9d1b0b5d6e5c0a9",
+    "mont64.h": "4b05245d49bdff05bf604c8fce5768960d70d1bcbdf3604467d7ac2f940af773",
+    "msiqs.c": "d23ceb03df2507148d66efe7e8e04aba2d731722d6547eb36a4d948758984b97",
+    "planczos_inc.c": "e4d433540ee9d4ab0152325d0034e62e8d9d8e6b1840b1ea668bcba08bf6db11",
+    "pr32_iter.c": "c89d17d6a065d4214dcbf71e8b66c069410aff97c4ad4262ef841cf278fe0767",
+    "pr32_iter.h": "70bf124cb3ae24f8d23fc274f55d256a12679f5779f3496bb33497b078d88703",
+    "psiqs_inc.c": "0447c7189f2ab730c614ccf4aa0a19d9262aea8a3b640a8e3727cf81bbc2dada",
+    "ptypes.h": "56609e68c7698e3195b74a36894d1455059bd1ed2ed43232260acf25603dbd35",
+    "siqs.c": "aca16b853e83d817ee7c6f98194b6395888c1f1b7636227d313991b6fe82ced3",
+    "siqs.h": "82576e00e01f2f4410a553a024ad54a795293a169ff484226ec2ea1556dffd8b",
+    "siqs_3lp_inc.c": "a52dd788c7b7f298a6d6b5ad6d2f3f7fe9f1aefb0c7b3864fcc1ec287b848060",
+    "siqs_batch_gcd_inc.c": "b993b906e10ed6fddc8b924d82f55a68f9e4e652e4eba1781e240a8e1f4f15d7",
+    "siqs_choose_inc.c": "275210cc9d6446830fae54808b7aa00e6764c3bb8354750fb79b22e471aaddec",
+    "siqs_journal_inc.c": "9703f735fc0d42be70ac60e061d99f00f032a288cb523a3f384b709f87f8348b",
+    "siqs_journal_space_inc.c": "2a5b22e9660796d33b72def74df80b17b34c1191948af7dcb5cd51f5ac426549",
+    "siqs_lp_inc.c": "b3f7ce7b643cdf3d709874430c04170cdf25047c92ec42655729cb9ab7b50083",
+    "siqs_sieve_kernel_inc.c": "e8b622f09c8aec1cfbac8381fabf5531b94cbdc9362fa37f4a7c70000dc145e8",
+    "tinyecm64.c": "534ab1c7aed5c4dfb936b46ea221d8685c1938b115bdbe5d1c4e31c4254eef4a",
+    "tinyecm64.h": "ed54045fa628c4a027aca1e838ee6a73d59db194ae819b5f2474744effaf39f5"
+  },
+  "msiqs_bridge_sha256": "9d0054d3187adf144afa84cea2b8fbfcd9c3546edf94bd0d1e7ae52260494cdf",
+  "gmp_sha256": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+  "vo_sources_sha256": {
+    "vo_siqs128.c": "05d3c82c6acda36401aa772d2aa1000aca8f605340ff77c9ccfbb9178d05e2e4",
+    "vo_siqs128.h": "2a794a45707c4a134f80bba8e76b59a19ce2f86fcc089c1048a3279871bb90d1",
+    "vo_siqs208.c": "ce51ed51f7675de755d9bd48952fa40f1c81b2c80da5251acee6d3d3edbc1c8b",
+    "vo_siqs208.h": "c961da9eb5388c5b49c80f01ebb80301bc3512180b1b3424d65dd4129063f04d"
+  },
+  "ablation_libraries_sha256": {
+    "base.dylib": "947708acd3202b548342b712c656e4a9aa9d05fbd7cd6b87e16074dea06e5fa9",
+    "native.dylib": "f89c7768b75e21747eecee30e6f050b65651188f1fbc1fee99a26644077886e3",
+    "retain.dylib": "066e7c27bf751f29b91ba2f07859bba983f377b952b5121f6b46197edceddb6b"
+  },
+  "a4_commit": "c2f7a3f89502dad6950535a50326cb00618bf7d9",
+  "a4_sha256": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae"
+}
