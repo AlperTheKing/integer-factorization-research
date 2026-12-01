@@ -1,0 +1,18 @@
+[
+  {
+    "arm": "vo",
+    "max_rss_bytes": 23838720
+  },
+  {
+    "arm": "wide",
+    "max_rss_bytes": 24936448
+  },
+  {
+    "arm": "dlp",
+    "max_rss_bytes": 24313856
+  },
+  {
+    "arm": "msiqs",
+    "max_rss_bytes": 11550720
+  }
+]

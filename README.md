@@ -38,6 +38,8 @@ The width of the factors affects the cost of validation. On a previous 384-input
 
 ## Implementation benchmarks
 
+Eight balanced 200-bit VO208 streams required 158,481 polynomials to produce their first useful squares. With the complete prime factorization of every selected candidate supplied free, the earliest possible squares still took 143,036 polynomials. A native wider bound averaged 304.047 ms on eight additional inputs, compared with 308.568 ms for stock VO208 and 315.935 ms for serial msiqs. An earlier ten-input holdout favored msiqs. [Exact fixed-stream bound, certificates and one-worker comparisons](factorization/vo_review/wide_residual/README.md)
+
 On 30 fresh balanced 130-bit semiprimes, exact Rust setup arithmetic reduced complete VO208 time from 2.845 to 2.779 ms. Applying the same change to the earlier eleven-curve TIFA 0.5.2 combination reduced its mixed-panel mean from 2.023 to 1.980 ms in a paired replay. An independent finite analysis found that at most 9.11% of prime-labelled tier marks in eight archived runs could be reused by freely ordering, shifting or reflecting whole sibling rows. [Measured setup changes and exact whole-row bounds](factorization/vo_review/frontier/translation/README.md)
 
 On 120 previously unused semiprimes of 130 bits, a fixed combination of TIFA’s early stages and the VO208 sieve took 2.038 ms per complete factorization in a six-reference replay. The best stock mean was 2.217 ms for TIFA 0.5.2. Direct VO remained faster on all sixty inputs in the three largest smaller-factor classes. The combined service used 5.95–5.97 MiB of additional peak resident memory in a separate run. [Frozen mixture, timings and peak memory](factorization/vo_review/width130/join/README.md)

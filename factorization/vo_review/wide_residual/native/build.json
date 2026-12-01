@@ -1,0 +1,19 @@
+{
+  "inputs": "74820421c52009a8f5f781aa0037851de18baa7b8a969e168bff58ecbc695add",
+  "worker_rs": "34541242da65653afa110293ccf303583f7378eac549b9b722b48769afc95091",
+  "worker_sha256": "58380d1c800606c2cbdfaf2847c747f0ef500cd1c5f6bf33c93adf71eb6d9a26",
+  "clang": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "source": "ce51ed51f7675de755d9bd48952fa40f1c81b2c80da5251acee6d3d3edbc1c8b",
+  "msiqs_revision": "9aae19efead320e4848464997c29c5fea3baaef4",
+  "msiqs_cflags": [
+    "-march=native",
+    "-falign-loops=32",
+    "-UPSIQS"
+  ],
+  "vo_cflags": [
+    "-O3",
+    "-DNDEBUG"
+  ],
+  "a4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae"
+}

@@ -1,0 +1,9 @@
+split	arm	inputs	mean_input_median_ms	median_input_median_ms	lower_than_vo	fallback_calls	vo_over_arm	ratio_lo_95	ratio_hi_95
+archive	vo	8	293.313	288.578	0	0	1.0	1.0	1.0
+archive	wide	8	291.515	286.16	6	0	1.0062	1.0019	1.0107
+archive	dlp	8	497.235	487.814	0	0	0.5899	0.5797	0.6012
+archive	msiqs	8	307.53	305.853	1	0	0.9538	0.9147	1.0078
+fresh	vo	8	308.568	308.507	0	0	1.0	1.0	1.0
+fresh	wide	8	304.047	301.5	6	0	1.0149	1.0064	1.0222
+fresh	dlp	8	508.583	490.751	0	0	0.6067	0.5862	0.6272
+fresh	msiqs	8	315.935	311.705	3	0	0.9767	0.9169	1.0402
