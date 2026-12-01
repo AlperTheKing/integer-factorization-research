@@ -1,0 +1,10 @@
+{
+  "manifest_sha256": "2226fde85f7195946867107f8497051030325d58dc560c48d9f2bb9a37563536",
+  "proved_labels": 48,
+  "prior_commit": "e9e91839f9aecc349ba131092bceae54abb14eda",
+  "indexed_prior_files": 161,
+  "prior_files_with_pq": 109,
+  "preceding_panel_sha256": "cde9ccaecf0ac434e3f0e62de381054bc046fe58b89ffdd8d442e0bb5326676f",
+  "distinct_previous_numeric_labels": 39054,
+  "shared_labels": 0
+}
