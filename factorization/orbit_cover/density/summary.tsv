@@ -1,0 +1,9 @@
+panel	arm	inputs	front_hits	classes	candidates	square_tests	extract_us	complete_us
+primary	width	256	256	28.523	125.887	17.949	0.555	1.709
+primary	density	256	256	31.215	159.254	13.098	0.569	1.722
+primary	trained	256	247	0.000	108.816	108.816	0.281	1.414
+primary	Edwards	256	0	0.000	0.000	0.000	1.758	2.892
+confirmation	width	256	256	27.926	139.820	20.574	0.595	1.744
+confirmation	density	256	256	29.457	177.941	14.371	0.592	1.751
+confirmation	trained	256	249	0.000	108.016	108.016	0.262	1.395
+confirmation	Edwards	256	0	0.000	0.000	0.000	1.725	2.858
