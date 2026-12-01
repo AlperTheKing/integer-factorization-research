@@ -1,0 +1,5 @@
+# Specialist comparison protocol
+
+After the supplementary comparison, add the two-multiplier Hart method of Harich and Neumann. Evaluate both the full method and a 512-position service with the same Edwards fallback as the candidate menus. Compare 512 positions of the geometric menu, the separately trained model menu, direct scalar Edwards, and Fermat's 512 admissible positions in the same run. Specify a separate trial-division arm for the deliberately unbalanced cases. Use an independently implemented native arithmetic control for HartFast2Mult, whose Java authors identify the 25–48-bit range. Our trial division scans reciprocal primes through the cube root and verifies each hit. The no-trial variant is the original authors' recommendation on balanced products.
+
+The first source of 768 inputs is the previous untouched, labelled supplementary panel. The new source contains a further 512 balanced 40-bit and 256 balanced 32-bit inputs drawn using the previous generator with seed 0x71649dcb883a0e5f. Use all cases, 3 passes with rotating order, verify each pair with A4. Do not change any previously chosen menu, bounds or kernel in response to these tests.
