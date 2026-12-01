@@ -1,0 +1,24 @@
+panel  workers  method  median_us_per_input  median_inputs_s  median_paired_pristine/method  range_over_blocks
+primary 1 pristine 64.403 15527.2 1.0000 [1.0000, 1.0000]
+primary 1 skip 63.742 15688.3 0.9946 [0.9809, 1.0208]
+primary 1 orient 63.349 15785.7 0.9956 [0.9828, 1.0441]
+primary 2 pristine 33.641 29725.5 1.0000 [1.0000, 1.0000]
+primary 2 skip 33.802 29584.3 0.9942 [0.9860, 1.0389]
+primary 2 orient 33.881 29515.2 0.9933 [0.9863, 1.0186]
+confirmation 1 pristine 61.507 16258.3 1.0000 [1.0000, 1.0000]
+confirmation 1 skip 62.979 15878.4 0.9988 [0.9592, 1.0132]
+confirmation 1 orient 62.645 15962.9 0.9984 [0.9818, 1.0174]
+confirmation 2 pristine 34.381 29085.4 1.0000 [1.0000, 1.0000]
+confirmation 2 skip 34.631 28876.2 1.0000 [0.9795, 1.0039]
+confirmation 2 orient 34.369 29095.8 1.0049 [0.9837, 1.0414]
+pooled 1 pristine 62.738 15939.3 1.0000 [1.0000, 1.0000]
+pooled 1 skip 63.360 15782.7 0.9962 [0.9902, 1.0026]
+pooled 1 orient 63.191 15825.2 0.9962 [0.9887, 1.0170]
+pooled 2 pristine 34.073 29348.9 1.0000 [1.0000, 1.0000]
+pooled 2 skip 34.181 29256.4 0.9967 [0.9850, 1.0199]
+pooled 2 orient 34.030 29386.2 1.0009 [0.9920, 1.0138]
+Pooled median paired one-to-two worker throughput ratios:
+pristine 1.8593
+skip 1.8642
+orient 1.8605
+Total timed, reconstructed, A4-checked and independently hash-checked requests: 186624

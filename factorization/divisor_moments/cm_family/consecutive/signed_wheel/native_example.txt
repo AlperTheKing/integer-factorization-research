@@ -1,0 +1,1 @@
+Constructed sign-essential case N=15943, local fields 107/149, E:y²=x³+x+B, B=25/29, Q=(0, 5)/(0, 25), orders 127/173; jointly-hit B1=47 columns [(150, 23)], shifted cross residue 5671, gcd 107.

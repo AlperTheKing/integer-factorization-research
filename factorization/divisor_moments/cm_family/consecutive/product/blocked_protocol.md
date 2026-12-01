@@ -1,0 +1,3 @@
+# Supplementary direct control
+
+This follow-up was specified after observing the main timings. Keep the same three table sizes, 30 inputs, four curves, exact acceptance criterion and timing driver. Compare FLINT derivative evaluation afresh against a second direct implementation which checks a gcd every 256 pairs in triangle order rather than after all pairs. Accumulate terms in four independent scalar Montgomery products in each chunk and stop the triangle as soon as a chunk splits. If a chunk gcd saturates, scan just its stored row range individually. Chunk size and accumulator count are fixed before measuring this comparison. Compare three paired passes and report any loss or reversal of the initial crossover. No table or input-specific fitting.

@@ -1,0 +1,59 @@
+primary
+bits	arm	hits	mean_extract_us	mean_complete_us	stages	pass_extract_vs_edwards
+all	full24	3	24.938	74.098	comparison=3	2.215,2.173,2.250,2.228
+all	sparse24	3	22.181	70.966	comparison=3	2.003,1.953,1.989,1.985
+all	full48	8	36.937	85.531	comparison=8	3.340,3.245,3.278,3.289
+all	sparse48	8	26.007	74.811	comparison=8	2.342,2.301,2.310,2.329
+all	wheel	8	24.438	73.253	comparison=8	2.204,2.166,2.177,2.176
+all	edwards	0	11.210	60.052	-	1.000,1.000,1.000,1.000
+48	full24	1	18.535	67.739	comparison=1	3.674,3.639,3.689,3.736
+48	sparse24	1	15.641	64.105	comparison=1	3.107,3.099,3.255,3.122
+48	full48	4	30.130	78.672	comparison=4	5.991,6.042,6.043,6.021
+48	sparse48	4	19.253	68.703	comparison=4	3.810,3.825,3.853,3.879
+48	wheel	5	18.102	66.955	comparison=5	3.626,3.647,3.661,3.607
+48	edwards	0	5.039	53.866	-	1.000,1.000,1.000,1.000
+56	full24	0	26.399	76.682	-	2.138,2.110,2.208,2.090
+56	sparse24	0	23.684	73.318	-	1.971,1.896,1.933,1.904
+56	full48	1	38.990	88.297	comparison=1	3.203,3.086,3.191,3.116
+56	sparse48	1	27.845	76.964	comparison=1	2.255,2.182,2.270,2.270
+56	wheel	1	25.617	75.200	comparison=1	2.060,2.025,2.107,2.049
+56	edwards	0	12.326	62.183	-	1.000,1.000,1.000,1.000
+60	full24	2	29.879	77.874	comparison=2	1.808,1.772,1.846,1.873
+60	sparse24	2	27.218	75.475	comparison=2	1.674,1.644,1.648,1.698
+60	full48	3	41.690	89.623	comparison=3	2.598,2.510,2.506,2.585
+60	sparse48	3	30.921	78.767	comparison=3	1.940,1.926,1.873,1.900
+60	wheel	2	29.594	77.605	comparison=2	1.860,1.819,1.780,1.835
+60	edwards	0	16.264	64.108	-	1.000,1.000,1.000,1.000
+K	curve_full_only	curve_both	curve_sparse_only	curve_neither	input_full_only	input_both	input_sparse_only	input_neither
+24	0	6	0	570	0	3	0	141
+48	0	14	0	562	0	8	0	136
+
+confirmation
+bits	arm	hits	mean_extract_us	mean_complete_us	stages	pass_extract_vs_edwards
+all	full24	5	23.045	69.987	comparison=5	2.311,2.291,2.319,2.316
+all	sparse24	4	20.843	67.787	comparison=4	2.077,2.053,2.075,2.090
+all	full48	14	34.003	81.064	comparison=14	3.379,3.358,3.418,3.408
+all	sparse48	12	23.742	70.712	comparison=12	2.356,2.370,2.378,2.365
+all	wheel	8	22.766	69.615	comparison=8	2.277,2.254,2.283,2.233
+all	edwards	0	10.040	56.685	-	1.000,1.000,1.000,1.000
+48	full24	4	16.194	62.760	comparison=4	4.260,4.268,4.344,4.394
+48	sparse24	4	13.864	60.199	comparison=4	3.660,3.619,3.582,3.715
+48	full48	9	26.841	73.308	comparison=9	7.104,6.969,7.022,7.091
+48	sparse48	7	17.220	63.950	comparison=7	4.460,4.586,4.487,4.558
+48	wheel	6	16.027	62.590	comparison=6	4.290,4.190,4.138,4.143
+48	edwards	0	3.851	49.936	-	1.000,1.000,1.000,1.000
+56	full24	0	23.148	68.675	-	2.549,2.539,2.524,2.477
+56	sparse24	0	20.345	65.414	-	2.231,2.195,2.199,2.172
+56	full48	3	33.401	78.802	comparison=3	3.647,3.680,3.640,3.531
+56	sparse48	3	22.997	68.400	comparison=3	2.578,2.504,2.499,2.471
+56	wheel	1	22.550	67.743	comparison=1	2.477,2.458,2.471,2.359
+56	edwards	0	9.232	54.115	-	1.000,1.000,1.000,1.000
+60	full24	1	29.793	78.525	comparison=1	1.752,1.723,1.750,1.761
+60	sparse24	0	28.321	77.749	-	1.645,1.632,1.667,1.679
+60	full48	2	41.769	91.080	comparison=2	2.410,2.391,2.481,2.514
+60	sparse48	2	31.009	79.785	comparison=2	1.771,1.810,1.835,1.815
+60	wheel	1	29.720	78.511	comparison=1	1.725,1.719,1.761,1.735
+60	edwards	0	17.036	66.005	-	1.000,1.000,1.000,1.000
+K	curve_full_only	curve_both	curve_sparse_only	curve_neither	input_full_only	input_both	input_sparse_only	input_neither
+24	2	6	0	568	1	4	0	139
+48	2	17	0	557	2	12	0	130

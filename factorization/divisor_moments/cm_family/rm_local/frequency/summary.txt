@@ -1,0 +1,2 @@
+primary: trivial=124, simple_prime=3, initially_open=1, open_after_rank_ceiling=0, 5183_pair_eligible=0, 5183_single_eligible=0
+confirmation: trivial=125, simple_prime=3, initially_open=0, open_after_rank_ceiling=0, 5183_pair_eligible=0, 5183_single_eligible=0

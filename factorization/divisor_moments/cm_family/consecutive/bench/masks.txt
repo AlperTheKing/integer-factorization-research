@@ -1,0 +1,4 @@
+K=24 sparse=false mask_bytes=192 pairs=276 mean_build_ns=19.0
+K=24 sparse=true mask_bytes=192 pairs=72 mean_build_ns=1318.9
+K=48 sparse=false mask_bytes=384 pairs=1128 mean_build_ns=350.4
+K=48 sparse=true mask_bytes=384 pairs=255 mean_build_ns=10770.7

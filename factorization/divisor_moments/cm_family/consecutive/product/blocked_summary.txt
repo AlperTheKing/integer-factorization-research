@@ -1,0 +1,65 @@
+Direct names denote the strengthened blocked/direct control: 256 pairs, four streams, early exit
+
+Width all, n=30, mean of per-input medians in microseconds
+arm       hits  extraction   with A4  timed-phase n   table*   affine*   compare*   rss KiB
+direct48     3       28.43     78.23            30      3.02      1.09      1.38   3296.0
+deriv48      3       45.23     97.65            30      3.01      1.13      7.90   3920.0
+direct256   11      161.31    213.49            29      7.20      3.49     36.00   3296.0
+deriv256    11      213.82    266.62            29      7.16      3.44     52.79   4064.0
+direct1024  19     1358.00   1415.03            27     22.86     13.01    493.20   3296.0
+deriv1024   19     1221.53   1280.54            27     22.93     13.28    462.26   5008.0
+edwards      0        7.88     58.45                                              3232.0
+K=48 direct/FLINT derivative, compare/extract/inclusive: 0.175/0.629/0.801
+K=256 direct/FLINT derivative, compare/extract/inclusive: 0.682/0.754/0.801
+K=1024 direct/FLINT derivative, compare/extract/inclusive: 1.067/1.112/1.105
+
+Width 48, n=10, mean of per-input medians in microseconds
+arm       hits  extraction   with A4  timed-phase n   table*   affine*   compare*   rss KiB
+direct48     3       20.38     74.85            10      2.91      0.85      1.21   3296.0
+deriv48      3       35.05     95.23            10      2.89      0.87      5.88   3920.0
+direct256    7      109.50    166.98            10      6.97      3.20     28.48   3296.0
+deriv256     7      158.02    217.10            10      6.93      3.10     45.85   4064.0
+direct1024   9      365.94    425.07             8     22.41     12.85    167.62   3296.0
+deriv1024    9      524.06    582.32             8     22.33     13.34    425.88   5008.0
+edwards      0        3.56     59.25                                              3232.0
+K=48 direct/FLINT derivative, compare/extract/inclusive: 0.206/0.581/0.786
+K=256 direct/FLINT derivative, compare/extract/inclusive: 0.621/0.693/0.769
+K=1024 direct/FLINT derivative, compare/extract/inclusive: 0.394/0.698/0.730
+
+Width 56, n=10, mean of per-input medians in microseconds
+arm       hits  extraction   with A4  timed-phase n   table*   affine*   compare*   rss KiB
+direct48     0       32.01     78.54            10      3.04      1.20      1.44   3296.0
+deriv48      0       47.87     95.19            10      3.05      1.27      8.19   3920.0
+direct256    1      191.36    240.50             9      7.25      3.60     39.56   3296.0
+deriv256     1      227.26    276.08             9      7.19      3.65     51.69   4064.0
+direct1024   3     2103.87   2160.52             9     22.70     13.12    636.52   3296.0
+deriv1024    3     1581.27   1638.78             9     22.86     13.11    456.29   5008.0
+edwards      0        9.17     55.89                                              3232.0
+K=48 direct/FLINT derivative, compare/extract/inclusive: 0.176/0.669/0.825
+K=256 direct/FLINT derivative, compare/extract/inclusive: 0.765/0.842/0.871
+K=1024 direct/FLINT derivative, compare/extract/inclusive: 1.395/1.330/1.318
+
+Width 60, n=10, mean of per-input medians in microseconds
+arm       hits  extraction   with A4  timed-phase n   table*   affine*   compare*   rss KiB
+direct48     0       32.90     81.30            10      3.12      1.24      1.49   3296.0
+deriv48      0       52.78    102.54            10      3.10      1.25      9.65   3920.0
+direct256    3      183.05    233.00            10      7.40      3.69     40.31   3296.0
+deriv256     3      256.17    306.68            10      7.36      3.58     60.73   4064.0
+direct1024   7     1604.18   1659.50            10     23.37     13.04    624.68   3296.0
+deriv1024    7     1559.26   1620.53            10     23.47     13.39    496.74   5008.0
+edwards      0       10.90     60.20                                              3232.0
+K=48 direct/FLINT derivative, compare/extract/inclusive: 0.155/0.623/0.793
+K=256 direct/FLINT derivative, compare/extract/inclusive: 0.664/0.715/0.760
+K=1024 direct/FLINT derivative, compare/extract/inclusive: 1.258/1.029/1.024
+
+* first blind curve, restricted to inputs reaching the coordinate comparison; RSS from separate complete-process runs.
+All 630 complete outputs, 540 phase rows, independent labels and paired detection stages verified.
+
+Paired and width-stratified percentile bootstrap for K=1024 extraction, 10,000 replicates
+95% interval for ratio of mean per-input medians: [1.004, 1.197]
+K=48 completed per-input source counts: {'edwards': 27, 'comparison': 3}
+K=256 completed per-input source counts: {'comparison': 10, 'edwards': 19, 'table': 1}
+K=1024 completed per-input source counts: {'comparison': 16, 'edwards': 11, 'table': 3}
+K=48 zero-cost prefix, matched Edwards control: remaining fallback 7.48 us/input, break-even prefix 0.40 us/input, extraction speed ceiling 1.05x
+K=256 zero-cost prefix, matched Edwards control: remaining fallback 4.84 us/input, break-even prefix 3.04 us/input, extraction speed ceiling 1.63x
+K=1024 zero-cost prefix, matched Edwards control: remaining fallback 2.85 us/input, break-even prefix 5.03 us/input, extraction speed ceiling 2.77x

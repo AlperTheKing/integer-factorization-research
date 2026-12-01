@@ -1,0 +1,12 @@
+width=48 arm=Edwards hits=10/10 extract_us=3.696 inclusive_us=52.833 pass_extract/inclusive_ratio_vs_Edwards= 1.000/1.000 1.000/1.000 1.000/1.000
+width=48 arm=scalar hits=0/10 extract_us=195.271 inclusive_us=245.825 pass_extract/inclusive_ratio_vs_Edwards= 55.615/4.859 52.820/4.652 53.434/4.627
+width=48 arm=RM hits=0/10 extract_us=363.117 inclusive_us=414.042 pass_extract/inclusive_ratio_vs_Edwards= 105.071/8.363 98.154/7.834 97.945/7.701
+width=56 arm=Edwards hits=10/10 extract_us=15.912 inclusive_us=65.921 pass_extract/inclusive_ratio_vs_Edwards= 1.000/1.000 1.000/1.000 1.000/1.000
+width=56 arm=scalar hits=0/10 extract_us=232.512 inclusive_us=283.267 pass_extract/inclusive_ratio_vs_Edwards= 15.126/4.381 14.606/4.289 14.465/4.317
+width=56 arm=RM hits=0/10 extract_us=425.208 inclusive_us=476.783 pass_extract/inclusive_ratio_vs_Edwards= 27.528/7.342 26.741/7.239 26.309/7.194
+width=60 arm=Edwards hits=10/10 extract_us=23.538 inclusive_us=76.387 pass_extract/inclusive_ratio_vs_Edwards= 1.000/1.000 1.000/1.000 1.000/1.000
+width=60 arm=scalar hits=0/10 extract_us=238.463 inclusive_us=292.308 pass_extract/inclusive_ratio_vs_Edwards= 10.540/3.855 10.137/3.847 10.186/3.841
+width=60 arm=RM hits=0/10 extract_us=432.738 inclusive_us=486.100 pass_extract/inclusive_ratio_vs_Edwards= 19.112/6.446 18.224/6.355 18.645/6.482
+width=0 arm=Edwards hits=30/30 extract_us=14.382 inclusive_us=65.047 pass_extract/inclusive_ratio_vs_Edwards= 1.000/1.000 1.000/1.000 1.000/1.000
+width=0 arm=scalar hits=0/30 extract_us=222.082 inclusive_us=273.800 pass_extract/inclusive_ratio_vs_Edwards= 16.138/4.303 15.443/4.215 15.417/4.214
+width=0 arm=RM hits=0/30 extract_us=407.021 inclusive_us=458.975 pass_extract/inclusive_ratio_vs_Edwards= 29.665/7.264 28.215/7.055 28.170/7.051

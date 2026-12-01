@@ -1,0 +1,13 @@
+panel   mode   stage2_calls  comparisons  saturations  old_proper  current_global  oriented_proper  oriented_trivial  invalid_xz  skipped
+primary 0 592 123778 8 7 1 0 0 1 0
+primary 1 592 123778 8 7 1 0 0 1 0
+primary 2 592 123778 8 7 1 0 0 1 0
+confirmation 0 535 110116 14 13 1 1 0 0 0
+confirmation 1 533 109832 14 13 1 1 0 0 0
+confirmation 2 533 109951 15 14 1 0 0 0 1
+Final divisors changed across dispatch variants: 0
+N=155778392095267, input Q has QZ=0; invalid-X:Z case stopped with baseline behavior
+N=154722365141219, A=150, b=49, orientation gcd=15425791
+  p=15425791, exact order 101, difference side, ordinary x(Q)=9825419
+  p=10030109, exact order 199, sum side, ordinary x(Q)=5386359
+  stage-two sequences 4 -> 2, comparisons 428 -> 144; skip-only used 2 sequences / 263 comparisons
