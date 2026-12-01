@@ -1,0 +1,5 @@
+arm	inputs	direct	fallback	steps_mean	steps_median	extract_ns_mean_of_medians	complete_ns_mean_of_medians
+twist	64	64	0	46.5000	39.0	2076.914	3505.938
+klein	64	62	2	50.6250	47.0	1909.195	3334.961
+rho	64	62	2	154.2812	127.0	1657.516	3085.969
+flint	64	NA	NA	NA	NA	837.227	2259.773

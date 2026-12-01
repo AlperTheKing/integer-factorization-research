@@ -1,0 +1,13 @@
+bits	arm	inputs	direct	fallback	map_calls_mean	map_calls_median	extract_ns_mean_of_medians	complete_ns_mean_of_medians
+20	klein	64	60	4	12.3125	15.0	532.203	1272.148
+20	rho	64	62	2	38.8750	31.0	466.164	1207.352
+20	flint	64	NA	NA	NA	NA	64.125	807.305
+24	klein	64	62	2	23.5625	23.0	955.734	2365.617
+24	rho	64	63	1	79.6250	79.0	974.258	2378.266
+24	flint	64	NA	NA	NA	NA	248.680	1656.570
+28	klein	64	62	2	50.6250	47.0	1963.539	3372.055
+28	rho	64	62	2	154.2812	127.0	2006.477	3413.078
+28	flint	64	NA	NA	NA	NA	776.336	2172.898
+28_both_1mod4	klein	15	15	0	35.2667	39.0	1383.333	2798.500
+28_both_1mod4	rho	15	14	1	148.4000	127.0	1945.733	3349.967
+28_both_1mod4	flint	15	NA	NA	NA	NA	751.333	2155.600

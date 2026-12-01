@@ -1,0 +1,7 @@
+# Chart-free follow-up
+
+The primary study of the chart-dependent quotient is complete. A separate, untuned run measures the rational Klein map against the same quadratic Brent and FLINT controls. Keep the chart study's raw data and summaries. Freeze the new quotient source at SHA-256 604d4f096d45b5aefc13235453ff436bba776e13e05bf4be3b86a5cd6b227972. All orbit methods use the fixed initial point, determinant-one projective relabeling where applicable, checkpoints, batch size eight and 384-call cap in this source.
+
+Use the first study's 20- and 24-bit products plus all 64 previously unused 28-bit products from the same fixed manifest. The holdout is new for these quotient studies. The arms receive only N. Provide one secondary 28-bit stratum with both known prime factors 1 modulo 4, selected and labeled after factor return. Report direct hits, steps, extraction and inclusive timing for the stratum. Retain every input in the primary report.
+
+Use the same six balanced orders per input, direct/fallback handling, FLINT and A4 builds, compilation flags, checks, warm-up and aggregation specified in the [original protocol](protocol.md). Substitute 192 for 128 in the pass traversal. Report both extraction and inclusive time on six individually timed calls per input and arm. Record the pass ratios and enough information to regenerate both reports from their own raw data. Do not select an iteration count, relabeling or seed from these results.

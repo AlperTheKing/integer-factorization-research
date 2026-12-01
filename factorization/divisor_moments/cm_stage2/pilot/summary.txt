@@ -1,0 +1,44 @@
+bits	arm	inputs	stage1_hits	table_hits	comparison_hits	edwards_hits	flint	mean_median_extract_ns	mean_median_complete_ns
+48	cube_x	48	0	1	3	44	0	7955.70	57440.50
+48	plain_x	48	0	1	1	46	0	8240.07	58569.05
+48	cube_index	48	0	1	4	43	0	8981.73	59169.28
+48	edwards	48	0	0	0	48	0	5071.18	54953.94
+56	cube_x	48	0	0	1	47	0	15595.51	66378.05
+56	plain_x	48	0	0	1	47	0	15361.05	66766.03
+56	cube_index	48	0	0	2	46	0	16767.40	67675.36
+56	edwards	48	0	0	0	48	0	12471.79	63252.62
+60	cube_x	48	0	0	1	47	0	19839.82	69014.74
+60	plain_x	48	0	0	1	47	0	19758.26	68990.47
+60	cube_index	48	0	0	1	47	0	20886.78	70237.88
+60	edwards	48	0	0	0	48	0	16349.36	65623.26
+
+bits	pass	cube_x/edwards_extract	plain_x/edwards_extract	cube_index/edwards_extract	cube_x/edwards_complete	plain_x/edwards_complete	cube_index/edwards_complete
+48	0	1.567	1.612	1.792	1.065	1.045	1.058
+48	1	1.586	1.686	1.763	1.049	1.080	1.084
+48	2	1.555	1.645	1.798	1.038	1.070	1.077
+48	3	1.471	1.511	1.671	1.047	1.046	1.068
+56	0	1.253	1.256	1.330	1.044	1.045	1.068
+56	1	1.234	1.212	1.325	1.054	1.063	1.080
+56	2	1.246	1.244	1.348	1.041	1.037	1.060
+56	3	1.220	1.205	1.299	1.037	1.053	1.061
+60	0	1.190	1.180	1.260	1.030	1.026	1.075
+60	1	1.211	1.199	1.253	1.041	1.028	1.053
+60	2	1.223	1.237	1.288	1.051	1.048	1.064
+60	3	1.192	1.200	1.266	1.057	1.074	1.081
+
+bits	cube_x	plain_x	cube_index	inputs
+48	0	0	0	43
+48	0	0	1	1
+48	1	0	1	2
+48	1	1	1	2
+56	0	0	0	46
+56	0	0	1	1
+56	1	1	1	1
+60	0	0	0	47
+60	1	1	1	1
+
+posthoc_panel	inputs	free_hits	all_edwards_median_ns	misses_edwards_median_ns	fixed_hitset_speed_ceiling
+48	48	4	243416.5	219208.0	1.1104
+56	48	1	598646.0	580187.5	1.0318
+60	48	1	784769.5	775186.5	1.0124
+all	144	6	1626832.0	1574582.0	1.0332

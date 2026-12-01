@@ -1,0 +1,7 @@
+bits	arm	inputs	direct	fallback	map_calls_mean	map_calls_median	extract_ns_mean_of_medians	complete_ns_mean_of_medians
+20	octa	64	62	2	11.9375	15.0	12048.766	13011.953
+20	rho	64	62	2	38.8750	31.0	555.039	1519.203
+20	flint	64	NA	NA	NA	NA	85.375	1051.727
+24	octa	64	64	0	17.9375	15.0	59195.969	61022.172
+24	rho	64	63	1	79.6250	79.0	1067.711	2896.148
+24	flint	64	NA	NA	NA	NA	339.906	2167.961

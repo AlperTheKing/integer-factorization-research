@@ -1,0 +1,1 @@
+5088 linear/cubic indexed field points and their x and x³ coordinates matched; 225 CRT composite additions, 28 separated; opposite/tangent mixture, partial y=0, full-product recovery and zero-only cases passed
