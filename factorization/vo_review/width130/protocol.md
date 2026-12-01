@@ -1,0 +1,7 @@
+# Fixed product width, varying smaller prime
+
+The unit is a synthetic product of two distinct, independently sampled primes with exactly 130 product bits. The smaller prime has 18, 28, 38, 48, 58 or 65 bits. The other has exactly 130 minus that many bits. Reject short products. Draw five products per width from each of two fixed random seeds, 0x40218A63 and 0x71534C2D. Use a separate seed for one balanced warm-up. FLINT proves each input label prime during generation. The manifest, group widths and comparisons are fixed before timing.
+
+Run one solver at a time on one worker. Compare the supplied VO208 sieve entry and full VO dispatch in scalar and default-compiler builds, serial native msiqs, general-policy stock TIFA and one-worker FLINT. Solvers receive only the integer. Log three interleaved calls per solver and input, full elapsed time through exact reconstruction and identical A4 checks on both factors, and a separate extraction clock. Keep loading, retained context creation and a common warm-up outside these clocks. Record incorrect outputs and exclude solvers with any failure in a stratum from its speed ranking.
+
+Report the arithmetic mean of input-level median full times. Paired comparisons resample inputs within each seed, keeping all timings for a given input together. Use 10,000 draws for a descriptive 95% percentile interval. Each stratum has ten distinct inputs. The experiment concerns warm serial use and supplies neither a population frequency for these groups nor a dispatch policy that knows the smaller prime's size in advance.

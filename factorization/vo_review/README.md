@@ -1,4 +1,6 @@
-# Independent checks of VO-SIQS on small balanced products
+# Independent checks of VO-SIQS on small semiprimes
+
+A new 60-input comparison holds the product at 130 bits and varies the smaller prime. On ten balanced products the full VO default build took 2.670 ms, ahead of msiqs at 3.256 ms and general-policy TIFA at 3.677 ms. TIFA led VO on every product with an 18- or 28-bit smaller prime. All 1,260 timed calls returned the verified pair. [Factor widths, complete timings and uncertainty](width130/README.md)
 
 An exhaustive follow-up covers all 46,018,560 sieve positions in eight 130-bit runs. Supplying every eligible relation in the same family sequence reduced the earliest productive prefixes from 4,494 to 3,445 polynomials. Timing the ordinary small-prime score schedules, an input-specific ideal control and separate one- and two-worker batches established where the measured cost goes. [Complete front-end study](frontier/README.md)
 
