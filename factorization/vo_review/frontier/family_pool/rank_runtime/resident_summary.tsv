@@ -1,0 +1,11 @@
+rows	method	workers	mean_input_median_us	peak_bytes_min	peak_bytes_max
+stored	family	1	85.786	3047424	3047424
+stored	family	2	97.513	3342336	3358720
+stored	owner	2	104.687	3244032	3260416
+stored	family	4	109.109	3702784	3719168
+stored	owner	4	112.391	3620864	3653632
+all	family	1	224.232	3047424	3047424
+all	family	2	240.547	3342336	3358720
+all	owner	2	236.495	3244032	3260416
+all	family	4	255.443	3702784	3719168
+all	owner	4	255.307	3620864	3653632

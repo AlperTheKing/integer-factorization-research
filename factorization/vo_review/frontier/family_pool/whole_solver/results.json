@@ -1,0 +1,16 @@
+{
+  "revision": "dd5868b72079cff56db12672eb454fead6c4ef55",
+  "lock_sha256": "3790193d376374eebf3fe3504b45eda1e32862ea38b2d29e1a71ed1c5d77e0be",
+  "rustflags": "-C target-cpu=generic -C no-vectorize-loops -C no-vectorize-slp",
+  "adapter_sha256": "e251823337537d63c13e4078821d2572813ebe3b32e4de43c286f2d10aa2fb6d",
+  "lib_sha256": "0e3f04c8f5250b3162f2d24706ec29c8412506df0ae742654373555da43b394d",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "vo_scalar_sha256": "386dd535f4aaa97af6835f8666a550f66f41bc22e57acc5715e00c084d06c2fa",
+  "a4_sha256": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+  "mean_of_input_medians_ms": {
+    "vo_scalar": 2.675224,
+    "rust_1": 11.1610234375,
+    "rust_2": 7.510078,
+    "rust_4": 5.66323175
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)",
+  "generic_scalar_flags": [
+    "--edition=2021",
+    "-C",
+    "opt-level=3",
+    "-C",
+    "target-cpu=generic",
+    "-C",
+    "no-vectorize-loops",
+    "-C",
+    "no-vectorize-slp"
+  ],
+  "pack_ns_including_python_startup": 133888500,
+  "packed_bytes": 2389056,
+  "packed_sha256": {
+    "0-all.bin": "2fef63fd4618794f03f4860e6b94a4dd0a5d9d279d17d9adb671fa09b392fff5",
+    "0-stored.bin": "65f85246a7c695d3f9f1ddac4266d31a71094b86b493c045a378bbcb11d4d3c7",
+    "1-all.bin": "d4f61b49fa2ecc3a1afc72ca26fd54071bda8cf1f4619dfe57b0d042f7562ea6",
+    "1-stored.bin": "ea2055e5de45f902dbeea53a134f8257cc90be4c5f873feabffe68fa8abc3710",
+    "2-all.bin": "3dcc3c9630ec21e2e2c4b363d16fe2f2bdac0c4e5c10630e6c3aed81e3e03329",
+    "2-stored.bin": "3d0288b7593b4809ad1b8b0a743964049a3cc37fce5bec17e04d82c003b1e82b",
+    "3-all.bin": "013a60ee65cc875a5e8adb64f4334bd5897d69acf29d1f1de2ab5fb06677866a",
+    "3-stored.bin": "cf1de0bde12a4971007619540b7a96b97f4685e6b5e94776f0588bbb2ab8f661",
+    "4-all.bin": "59198b4c6fabff45a4a30323a59de715fe3d8236ff5620d91bedcc3a31099728",
+    "4-stored.bin": "e08b4eff63b73e5a2b7969df1c8a2c6a39166c4b4fae97fadc6b037817823202",
+    "5-all.bin": "1a38b0f481972b865a8aeb90ce64986b49e4f7f2780e9648fb8b3cc819138774",
+    "5-stored.bin": "5e216014d887dc52bca575b4b6672265b363e1a69e21aed653073c7dfbc05c53",
+    "6-all.bin": "0422acc88cc17d6fa79d82478a7d04c9472c03b7575cf4b43e6b0ce5945dd706",
+    "6-stored.bin": "6ab1da8b112d6f4ce8c13e5b312dfcc1de7c9a5ee167352e5ae76418ff430970",
+    "7-all.bin": "0bce90fafe4db7514dd339cb572d875f41fe5907f9af10ee44a5ce24221992da",
+    "7-stored.bin": "f14295bee7feefcc7582cffe14992b2ec077a7c1a12caf2bfe6466f9068a8c45"
+  }
+}

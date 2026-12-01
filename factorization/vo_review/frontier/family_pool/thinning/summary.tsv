@@ -1,0 +1,21 @@
+mode	workers	eighths_shared	fixture_masks	productive	censored	same_tick	median_extra_ticks_on_success	max_extra_ticks_on_success	min_successes_per_input	max_successes_per_input
+stored	2	0	8	0	8	0			0	0
+stored	2	4	256	0	256	0			0	0
+stored	2	6	256	0	256	0			0	0
+stored	2	7	256	5	251	5	0	0	0	2
+stored	2	8	8	8	0	8	0.0	0	1	1
+stored	4	0	8	0	8	0			0	0
+stored	4	4	256	0	256	0			0	0
+stored	4	6	256	0	256	0			0	0
+stored	4	7	256	2	254	2	0.0	0	0	1
+stored	4	8	8	8	0	8	0.0	0	1	1
+all	2	0	8	8	0	0	42.0	86	1	1
+all	2	4	256	256	0	0	17.0	39	32	32
+all	2	6	256	256	0	0	8.0	20	32	32
+all	2	7	256	256	0	3	5.0	13	32	32
+all	2	8	8	8	0	8	0.0	0	1	1
+all	4	0	8	0	8	0			0	0
+all	4	4	256	256	0	0	16.5	36	32	32
+all	4	6	256	256	0	0	7.0	16	32	32
+all	4	7	256	256	0	0	3.0	9	32	32
+all	4	8	8	8	0	8	0.0	0	1	1

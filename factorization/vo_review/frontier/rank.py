@@ -47,7 +47,7 @@ def read_tsv(path):
         yield from csv.DictReader(stream, delimiter="\t")
 
 
-def analyze(polynomials, eligible, output):
+def polynomial_inputs(polynomials):
     labels = {int(r["idx"]): tuple(int(r[k]) for k in ("n","p","q"))
               for r in read_tsv(HERE.parent/"measure/gate_inputs.tsv") if r["bits"] == "130"}
     polys = {}
@@ -56,8 +56,11 @@ def analyze(polynomials, eligible, output):
         if key in polys or int(r["n"]) != labels[key[0]][0]:
             raise ValueError("unexpected polynomial label")
         polys[key] = tuple(int(r[k]) for k in ("a","b","c","m","k"))
+    return labels, polys
+
+
+def validated_relations(labels, polys, eligible):
     keys = sorted({idx for idx,_ in polys})
-    cells = {idx: {mode: Prefix() for mode in MODES} for idx in keys}
     bits = {idx: {} for idx in keys}
     signs = {idx: tuple(signature(p) for p in labels[idx][1:]) for idx in keys}
     previous = {}
@@ -91,6 +94,14 @@ def analyze(polynomials, eligible, output):
         keep = (bool(status & 28),bool(status & 1),bool(raw & 128),True)
         if any(keep[j] and not keep[j+1] for j in range(3)):
             raise ValueError("non-nested selection")
+        yield idx, poly, pos, outside, vector, keep, root, neg, fac
+
+
+def analyze(polynomials, eligible, output):
+    labels, polys = polynomial_inputs(polynomials)
+    keys = sorted({idx for idx,_ in polys})
+    cells = {idx: {mode: Prefix() for mode in MODES} for idx in keys}
+    for idx,poly,pos,outside,vector,keep,_,_,_ in validated_relations(labels, polys, eligible):
         for mode,include in zip(MODES,keep):
             if include:
                 cells[idx][mode].add(vector,outside,(poly,pos))
