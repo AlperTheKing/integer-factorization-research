@@ -67,6 +67,8 @@ def main():
     for key in ("vo-scalar", "vo-default", "flint", "tifa", "msiqs", "a4"):
         parser.add_argument("--" + key, required=True, type=Path)
     parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument("--inputs", type=Path, default=HERE / "inputs.tsv")
+    parser.add_argument("--protocol", type=Path, default=HERE / "protocol.md")
     args = parser.parse_args()
     args.out.mkdir(parents=True, exist_ok=True)
     paths = {"sieve_scalar": args.vo_scalar, "sieve_default": args.vo_default,
@@ -74,11 +76,11 @@ def main():
              "flint": args.flint, "tifa": args.tifa, "msiqs": args.msiqs}
     meta = {"platform": platform.platform(), "python": platform.python_version(),
             "sha256": {key: hashlib.sha256(path.read_bytes()).hexdigest()
-                       for key, path in {**paths, "a4": args.a4, "inputs": HERE / "inputs.tsv",
-                                         "protocol": HERE / "protocol.md"}.items()}}
+                       for key, path in {**paths, "a4": args.a4, "inputs": args.inputs,
+                                         "protocol": args.protocol}.items()}}
     arms = [Entry(name, path) for name, path in paths.items()]
     a4 = bind(c.CDLL(str(args.a4.resolve())), "a4pair_verdict", [c.c_uint64, c.c_uint64], c.c_int)
-    with (HERE / "inputs.tsv").open() as f:
+    with args.inputs.open() as f:
         fixtures = [(r["panel"], *(int(r[k]) for k in ("width", "idx", "n", "p", "q")))
                     for r in csv.DictReader(f, delimiter="\t")]
     warm, *rows = fixtures

@@ -1,0 +1,17 @@
+{
+  "deadline_ns": 632541,
+  "fixture_sha256": "3a09f105843eaa9a4e7efa6fc737c34fe4be03290c85292ee699d3d7cbc0aed5",
+  "calls": 540,
+  "mean_full_ns": {
+    "tifa": 2327407.177777778,
+    "full_default": 2892701.8333333335,
+    "deadline": 4286149.283333333
+  },
+  "deadline_routes": {
+    "tifa": 52,
+    "timeout": 103,
+    "late": 25
+  },
+  "mean_launch_ns": 1124572.1888888888,
+  "mean_ns_from_deadline_to_reap_on_fallback": 519287.4453125
+}

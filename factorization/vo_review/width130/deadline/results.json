@@ -1,0 +1,146 @@
+{
+  "deadline_ns": 632541,
+  "all": {
+    "calls": 180,
+    "completed_within_limit": 77,
+    "mean_full_ms": {
+      "full_scalar": 2.974893,
+      "full_default": 2.87086,
+      "msiqs": 3.472317,
+      "flint": 7.423545,
+      "tifa": 2.289082
+    },
+    "mean_projected_ms": 2.09801,
+    "best_fixed_over_projected": 1.0910729156996182,
+    "overhead_budget_ns_per_input": 191071.89444444445,
+    "overhead_budget_ns_per_timeout": 333912.0485436893
+  },
+  "paired_interval_95": [
+    1.0505431527144187,
+    1.138236231340971
+  ],
+  "panel": {
+    "a": {
+      "calls": 90,
+      "completed_within_limit": 42,
+      "mean_full_ms": {
+        "full_scalar": 2.884456,
+        "full_default": 2.785688,
+        "msiqs": 3.433283,
+        "flint": 7.02527,
+        "tifa": 2.196217
+      },
+      "mean_projected_ms": 1.950926,
+      "best_fixed_over_projected": 1.1257306375128853,
+      "overhead_budget_ns_per_input": 245291.1222222222,
+      "overhead_budget_ns_per_timeout": 459920.8541666667
+    },
+    "b": {
+      "calls": 90,
+      "completed_within_limit": 35,
+      "mean_full_ms": {
+        "full_scalar": 3.065329,
+        "full_default": 2.956031,
+        "msiqs": 3.511351,
+        "flint": 7.82182,
+        "tifa": 2.381947
+      },
+      "mean_projected_ms": 2.245095,
+      "best_fixed_over_projected": 1.0609563050963253,
+      "overhead_budget_ns_per_input": 136852.66666666666,
+      "overhead_budget_ns_per_timeout": 223940.72727272726
+    }
+  },
+  "width": {
+    "18": {
+      "calls": 30,
+      "completed_within_limit": 30,
+      "mean_full_ms": {
+        "full_scalar": 3.127274,
+        "full_default": 3.002978,
+        "msiqs": 3.552353,
+        "flint": 0.562118,
+        "tifa": 0.088006
+      },
+      "mean_projected_ms": 0.088006,
+      "best_fixed_over_projected": 1.0,
+      "overhead_budget_ns_per_input": 0.0,
+      "overhead_budget_ns_per_timeout": null
+    },
+    "28": {
+      "calls": 30,
+      "completed_within_limit": 30,
+      "mean_full_ms": {
+        "full_scalar": 3.009225,
+        "full_default": 2.902868,
+        "msiqs": 3.499537,
+        "flint": 5.270564,
+        "tifa": 0.279292
+      },
+      "mean_projected_ms": 0.279292,
+      "best_fixed_over_projected": 1.0,
+      "overhead_budget_ns_per_input": 0.0,
+      "overhead_budget_ns_per_timeout": null
+    },
+    "38": {
+      "calls": 30,
+      "completed_within_limit": 17,
+      "mean_full_ms": {
+        "full_scalar": 2.960037,
+        "full_default": 2.839987,
+        "msiqs": 3.295585,
+        "flint": 9.636821,
+        "tifa": 1.815721
+      },
+      "mean_projected_ms": 1.843814,
+      "best_fixed_over_projected": 0.9847637882977538,
+      "overhead_budget_ns_per_input": -28092.733333333334,
+      "overhead_budget_ns_per_timeout": -64829.38461538462
+    },
+    "48": {
+      "calls": 30,
+      "completed_within_limit": 0,
+      "mean_full_ms": {
+        "full_scalar": 2.834353,
+        "full_default": 2.753907,
+        "msiqs": 3.526529,
+        "flint": 9.948913,
+        "tifa": 4.063279
+      },
+      "mean_projected_ms": 3.386448,
+      "best_fixed_over_projected": 0.8132140169645014,
+      "overhead_budget_ns_per_input": -632541.0,
+      "overhead_budget_ns_per_timeout": -632541.0
+    },
+    "58": {
+      "calls": 30,
+      "completed_within_limit": 0,
+      "mean_full_ms": {
+        "full_scalar": 3.07924,
+        "full_default": 2.976176,
+        "msiqs": 3.715103,
+        "flint": 9.802052,
+        "tifa": 3.954876
+      },
+      "mean_projected_ms": 3.608717,
+      "best_fixed_over_projected": 0.8247186137893274,
+      "overhead_budget_ns_per_input": -632541.0,
+      "overhead_budget_ns_per_timeout": -632541.0
+    },
+    "65": {
+      "calls": 30,
+      "completed_within_limit": 0,
+      "mean_full_ms": {
+        "full_scalar": 2.839228,
+        "full_default": 2.749243,
+        "msiqs": 3.244796,
+        "flint": 9.320805,
+        "tifa": 3.533318
+      },
+      "mean_projected_ms": 3.381784,
+      "best_fixed_over_projected": 0.8129564288090251,
+      "overhead_budget_ns_per_input": -632541.0,
+      "overhead_budget_ns_per_timeout": -632541.0
+    }
+  }
+}

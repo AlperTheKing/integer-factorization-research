@@ -1,0 +1,16 @@
+{
+  "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+  "python": "3.15.2",
+  "sha256": {
+    "sieve_scalar": "386dd535f4aaa97af6835f8666a550f66f41bc22e57acc5715e00c084d06c2fa",
+    "sieve_default": "b7d5014bf11997c8b31bc4c0001839484d69ec623890fe5e89b6b99504ef3043",
+    "full_scalar": "386dd535f4aaa97af6835f8666a550f66f41bc22e57acc5715e00c084d06c2fa",
+    "full_default": "b7d5014bf11997c8b31bc4c0001839484d69ec623890fe5e89b6b99504ef3043",
+    "flint": "24d9bf488b381435a1e14c23739ba50a7bf32304503fb538ac475b012aff630c",
+    "tifa": "0d63f75bd1505450ad65b488ed9cf06f3f0621616e6c64a175c9265436a01ded",
+    "msiqs": "12740a4b13190e9bca690bdffedd9bbbd5c02bb5f78db80d0615a2ff02671056",
+    "a4": "53c214946f2b1b3b854f872bc5123cdeed857634281f3324b25f77da604f76ae",
+    "inputs": "3a09f105843eaa9a4e7efa6fc737c34fe4be03290c85292ee699d3d7cbc0aed5",
+    "protocol": "3aa1fae0ffd155d6d553d8e624e3dd5b1a3540470b3293f26252a88558b3ae46"
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "raw_sha256": "f5e75afc8efe9215f0cd25577ba0d76af527ab05d459289ee89e9a2cce276918",
+  "num_inputs": 60,
+  "full_arms": [
+    "full_scalar",
+    "full_default",
+    "msiqs",
+    "flint",
+    "tifa"
+  ],
+  "equal_mix_totals_ns": {
+    "full_scalar": 177535127,
+    "full_default": 170000539,
+    "msiqs": 207179417,
+    "flint": 422066704,
+    "tifa": 145238498
+  },
+  "input_oracle_total_ns": 108368160,
+  "width_oracle_total_ns": 116187119,
+  "cases": {
+    "input_mix": {
+      "equal_weight_ratio": "72619249/54184080",
+      "max_ratio": "1890973473908/1132889759849",
+      "workload_weights": {
+        "a/18/1": "1047333/2494979",
+        "b/58/1": "1447646/2494979"
+      },
+      "upper_bound_solver_weights": {
+        "full_default": "31397996007/2265779519698",
+        "tifa": "2234381523691/2265779519698"
+      }
+    },
+    "width_mix_with_input_oracle": {
+      "equal_weight_ratio": "72619249/54184080",
+      "max_ratio": "245189665613349/178415111995519",
+      "workload_weights": {
+        "18": "1707230/8779929",
+        "48": "7072699/8779929"
+      },
+      "upper_bound_solver_weights": {
+        "full_default": "1924417284025/178415111995519",
+        "tifa": "176490694711494/178415111995519"
+      }
+    },
+    "width_mix_with_width_oracle": {
+      "equal_weight_ratio": "145238498/116187119",
+      "max_ratio": "524221845934767/381784774919165",
+      "workload_weights": {
+        "18": "10069499/38360295",
+        "65": "28290796/38360295"
+      },
+      "upper_bound_solver_weights": {
+        "full_default": "820996461967/76356954983833",
+        "tifa": "75535958521866/76356954983833"
+      }
+    },
+    "observed_range_upper_envelope": {
+      "equal_weight_ratio": "153473540/106165833",
+      "max_ratio": "17579712282750/8147620728833",
+      "workload_weights": {
+        "a/18/1": "2985333/5916916",
+        "b/65/0": "2931583/5916916"
+      },
+      "upper_bound_solver_weights": {
+        "full_default": "152685589875/8147620728833",
+        "tifa": "7994935138958/8147620728833"
+      }
+    }
+  }
+}

@@ -19,6 +19,8 @@ These are warm single-worker measurements on one Apple M5 Max. Core affinity and
 
 The 60 products come from two seeded groups of five per factor width. Every product has exactly 130 bits, and FLINT proved primality of both labels before timing. A4 v2 uses its prime-expected path at a target of 2⁻¹²⁸ on each leaf. The smaller prime's width is unknown before factorization, so these strata alone do not supply a routing rule. [Protocol](protocol.md) · [Input manifest](inputs.tsv) · [Library hashes](build.json)
 
+Further experiments measured the process memory consumed by the five full APIs, derived and verified exact bounds on selecting among them, and applied a fixed time allowance to a new set of 60 inputs. [Single-process memory](resource/README.md) · [Selection bounds](selection.md) · [Independent confirmation](deadline/README.md)
+
 ## Reproduce the measurements
 
 From this directory, build the three fixture adapters using the supplied VO sources, stock TIFA build, GMP and FLINT prefixes. The msiqs adapter and A4 build are shared with the earlier experiments. [msiqs build](../measure/build_ms.py) · [A4 build](../../reference104/pairproof/README.md)
