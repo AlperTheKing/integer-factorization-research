@@ -1,0 +1,7 @@
+# Matched first-factor comparison
+
+Use the 20 sets of four certified 32-, 32-, 33- and 33-bit primes from the earlier multi-leaf study, in original manifest order. Each defines one block of three exactly 130-bit products. Preserve the smallest prime in all three products. Keep one 32-bit prime and append a fresh 98-bit prime, keep both 32-bit primes and append a fresh 66-bit prime, or retain the original four. Draw companions from seed 0x70B15E9D with the existing exact FLINT label check, rejecting short products and reused large primes.
+
+Inputs within a block share factors deliberately. Every measured solver receives only its current product. No experiment uses cross-input gcds or a cache of discovered factors. Benchmark the same one-worker general-policy full implementations with exact reconstruction and A4 verification of all leaves. Keep first-split latency separate from complete latency. Report medians within input and mean across the twenty blocks, paired across shapes when computing a ratio. The sample describes these matched products and is conditioned on the original four-prime product reaching 130 bits.
+
+Separately trace the first native TIFA root split and attribute it to its actual stage. If deterministic curve identities can be aligned, inspect the local outcomes, including full-modulus gcds and any recovery. Fix the numerical experiment and distinguish counted algebraic events, per-stage work and whole-solver measured time.

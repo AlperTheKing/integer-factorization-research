@@ -1,5 +1,7 @@
 # Independent checks of VO-SIQS on small composite integers
 
+A matched study holds both total width (130 bits) and the smallest prime fixed. TIFA reached SIQS in six of twenty two-prime products and in zero of the corresponding four-prime products. On the latter, TIFA averaged 0.578 ms per complete factorization against 2.965 ms for VO. [Native first splits, matched timings and finite p−1 count](first_factor/README.md)
+
 For 24 three- and four-prime products of 130 bits, continuing the same sieve beyond its first proper divisor distinguished every prime within ten further polynomials. A fresh complete timing panel found comparable VO times on two- and three-prime inputs. On the four-prime inputs stock VO took 2.980 ms and the retained version 2.797 ms, while stock TIFA took 0.600 ms. The reference msiqs already collects successive splits from a live relation basis. [Square-congruence separation, complete benchmarks and memory](multi_leaf/README.md)
 
 A new 60-input comparison holds the product at 130 bits and varies the smaller prime. On ten balanced products the full VO default build took 2.670 ms, ahead of msiqs at 3.256 ms and general-policy TIFA at 3.677 ms. TIFA led VO on every product with an 18- or 28-bit smaller prime. All 1,260 timed calls returned the verified pair. [Factor widths, complete timings and uncertainty](width130/README.md)
