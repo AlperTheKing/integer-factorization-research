@@ -1,0 +1,7 @@
+# Direct upstream msiqs compared with VO208
+
+Compare the published native eight-prime VO208 build and the unmodified msiqs public serial API on the 18 balanced transfer products at 198, 200 and 206 bits. Each seed and width cell has one further warm input. The two arms use the same resident driver and A4 on both leaves. Charge complete elapsed and process CPU time per scored request, and record full process peak RSS including the warm request. Source labels stay outside both solvers.
+
+Use three rotations. In each rotation shuffle the six seed/width blocks, shuffle the three scored inputs within each block, and shuffle the two arms. Start a clean subprocess for each arm and block, with the warm request first. Save all original timer lines, diagnostics, and status. Require the exact labelled factors, their product, and two accepting A4 statuses for each call. Preserve any failure in the receipts.
+
+Take the median of the three times for each product and each solver. The primary comparison is the sum of per-input upstream medians divided by the sum for VO208. Compute a percentile interval from 10,000 bootstrap samples of complete input pairs, retaining three products within each seed/width stratum. Repeat descriptively by width. Count VO208 wins and report the maximum RSS across measured blocks. This is a known transfer set used to choose the VO208 eight-prime configuration. No CPU affinity or exclusive machine reservation is assumed.
