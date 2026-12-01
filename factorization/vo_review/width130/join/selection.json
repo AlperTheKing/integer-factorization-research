@@ -1,0 +1,6 @@
+{
+  "train_raw_sha256": "0a245c0a2a28ac885e64009904609a00b56201b7d31ebf5ae09b778936f022f3",
+  "train_summary_sha256": "5327e542747573f2634efc37de26be86ed922337108341956d38ef9179fb242a",
+  "primary": "join11",
+  "robust": "join11"
+}
