@@ -1,0 +1,24 @@
+[
+  {
+    "workers": 1,
+    "service_exit": 0,
+    "service_stdout": "retained1\t2fde4f28afabf1978d3cdf7d42d2b36716f314aed91cb483e1\t686c22d9cc25b29a07271735b\t755a6ed8ca77371041721b673\t728059375\t730837000\t2\t2\t727926583\t124417\n",
+    "service_stderr": "yafu audit peak=1 samples=1040\n",
+    "errors": [],
+    "files": [],
+    "cli_exit": 0,
+    "cli_stdout": "attempting to parse user rng seed from 1779033703\nread: 1779033703\ninput user seed 1779033703 detected\n\n\nBuilt with llvm compiler 21.0.0 (clang-2100.4.1.1)\nPowered by GMP 6.3.0\nDetected Apple M5 Max\nDetected L1 = 131072 bytes, L2 = 16777216 bytes, CL = 0 bytes\nCPU features enabled: NEON DOTPROD \n=== Starting work on batchfile expression ===\nsiqs(300474787643583836356182614934034868006404967355705388729313)\n=============================================\n\nstarting SIQS on c60: 300474787643583836356182614934034868006404967355705388729313\n\n==== sieving in progress (1 thread):    5952 relations needed ====\n====           Press ctrl-c to abort and save state           ====\n676 rels found: 600 full + 76 from 4988 partial, (71757.86 rels/sec, ETA 0 sec)\n1458 rels found: 1196 full + 262 from 9844 partial, (74579.98 rels/sec, ETA 0 sec)\n2326 rels found: 1767 full + 559 from 14843 partial, (75944.97 rels/sec, ETA 0 sec)\n3362 rels found: 2374 full + 988 from 19961 partial, (76829.14 rels/sec, ETA 0 sec)\n4430 rels found: 2951 full + 1479 from 24586 partial, (77185.05 rels/sec, ETA 0 sec)\n5709 rels found: 3543 full + 2166 from 29963 partial, (77418.07 rels/sec, ETA 0 sec)\n5978 rels found: 3669 full + 2309 from 30944 partial, (77524.36 rels/sec)\n\nSIQS elapsed time = 0.4859 seconds\n\n\n***factors found***\nPRP30 = 581105166916187444953705723507\nPRP30 = 517074713408840140698332263259\n\nans = 1\n\n",
+    "cli_stderr": ""
+  },
+  {
+    "workers": 2,
+    "service_exit": 0,
+    "service_stdout": "retained2\t2fde4f28afabf1978d3cdf7d42d2b36716f314aed91cb483e1\t686c22d9cc25b29a07271735b\t755a6ed8ca77371041721b673\t522111042\t754849000\t2\t2\t521993334\t111459\n",
+    "service_stderr": "yafu audit peak=3 samples=692\n",
+    "errors": [],
+    "files": [],
+    "cli_exit": 0,
+    "cli_stdout": "attempting to parse user rng seed from 1779033703\nread: 1779033703\ninput user seed 1779033703 detected\n\n\nBuilt with llvm compiler 21.0.0 (clang-2100.4.1.1)\nPowered by GMP 6.3.0\nDetected Apple M5 Max\nDetected L1 = 131072 bytes, L2 = 16777216 bytes, CL = 0 bytes\nCPU features enabled: NEON DOTPROD \n=== Starting work on batchfile expression ===\nsiqs(300474787643583836356182614934034868006404967355705388729313)\n=============================================\n\nstarting SIQS on c60: 300474787643583836356182614934034868006404967355705388729313\n\n==== sieving in progress (  2 threads):    5952 relations needed ====\n====             Press ctrl-c to abort and save state            ====\n660 rels found: 592 full + 68 from 5120 partial, (124290.10 rels/sec, ETA 0 sec)\n1448 rels found: 1176 full + 272 from 10197 partial, (136162.83 rels/sec, ETA 0 sec)\n2382 rels found: 1767 full + 615 from 15012 partial, (139107.44 rels/sec, ETA 0 sec)\n3388 rels found: 2362 full + 1026 from 19909 partial, (140912.89 rels/sec, ETA 0 sec)\n4526 rels found: 2945 full + 1581 from 24900 partial, (142136.67 rels/sec, ETA 0 sec)\n5799 rels found: 3534 full + 2265 from 29937 partial, (143238.02 rels/sec, ETA 0 sec)\n5986 rels found: 3617 full + 2369 from 30629 partial, (143119.83 rels/sec)\n\nSIQS elapsed time = 0.2805 seconds\n\n\n***factors found***\nPRP30 = 517074713408840140698332263259\nPRP30 = 581105166916187444953705723507\n\nans = 1\n\n",
+    "cli_stderr": ""
+  }
+]

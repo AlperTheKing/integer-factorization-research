@@ -1,0 +1,43 @@
+{
+  "receipts_sha256": "bb240275f7a36117410a2996fdd511fe4c3eb346ee18f35b8a3e51e8da28bec9",
+  "endpoints": 1206,
+  "valid_leaf_decisions": 2412,
+  "phases": {
+    "warm": {
+      "blocks": 234,
+      "scored": 702,
+      "warmup": 234,
+      "leaf_statuses": {
+        "2": 1872
+      },
+      "valid_leaf_decisions": 1872,
+      "failed_blocks": 0,
+      "diagnostics": {
+        "none": 234
+      },
+      "host_busy_missing": 5,
+      "host_busy_min_pct": 6.667,
+      "host_busy_median_pct": 11.523,
+      "host_busy_max_pct": 27.3
+    },
+    "cold": {
+      "blocks": 270,
+      "scored": 270,
+      "warmup": 0,
+      "leaf_statuses": {
+        "2": 540
+      },
+      "valid_leaf_decisions": 540,
+      "failed_blocks": 0,
+      "diagnostics": {
+        "none": 270
+      },
+      "host_busy_missing": 77,
+      "host_busy_min_pct": 6.135,
+      "host_busy_median_pct": 10.914,
+      "host_busy_max_pct": 18.166
+    }
+  },
+  "cpu_metric": "Per-request process CPU including every solver thread. Full startup/exit CPU was not recorded.",
+  "cold_latency": "Outer wall includes launch, termination, host load capture and wait4 polling at 5 ms intervals."
+}

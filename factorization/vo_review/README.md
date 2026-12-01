@@ -1,5 +1,7 @@
 # Independent checks of VO-SIQS on small composite integers
 
+In a confirmation on 18 new balanced products, frozen VO208 completed a factorization in **343.31 ms** on one worker and **184.24 ms** on two. The serial upstream msiqs reference took 381.28 ms. The earlier two-worker Rust root cache took 218.15 ms. One 206-bit product reversed both rankings. [Prospective inputs, measured exceptions and memory limits](workers/holdout/README.md)
+
 On 18 balanced products at 198, 200 and 206 bits, two workers assigned alternate SIQS families of a single product to complete VO208 in **176.40 ms** on average. The earlier two-worker Rust root cache took 213.29 ms and matched batch-matrix msiqs took 233.60 ms. All 24 checked fixtures including warm-ups preserved the exact first productive relation. [Compared implementations, memory and verified outputs](workers/README.md)
 
 On 30 newly generated balanced 130-bit semiprimes, the Rust character and root calculations reduced complete VO208 time from 2.845 to 2.779 ms. An exact count over 68,979 sibling-polynomial pairs found that freely reordering, shifting and reflecting those existing rows could reuse at most 9.11% of tier marks in the eight archived traces. [Complete timings, mathematical bound and live arithmetic checks](frontier/translation/README.md)

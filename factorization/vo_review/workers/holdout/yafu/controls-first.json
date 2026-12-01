@@ -1,0 +1,33 @@
+[
+  {
+    "workers": 1,
+    "service_exit": 0,
+    "service_stdout": "\nstarting SIQS on c60: 300474787643583836356182614934034868006404967355705388729313\n\n==== sieving in progress (1 thread):    5952 relations needed ====\n====           Press ctrl-c to abort and save state           ====\n676 rels found: 600 full + 76 from 4988 partial, (70432.83 rels/sec, ETA 0 sec)\n1458 rels found: 1196 full + 262 from 9844 partial, (73107.26 rels/sec, ETA 0 sec)\n2326 rels found: 1767 full + 559 from 14843 partial, (74511.70 rels/sec, ETA 0 sec)\n3362 rels found: 2374 full + 988 from 19961 partial, (75519.61 rels/sec, ETA 0 sec)\n4430 rels found: 2951 full + 1479 from 24586 partial, (75968.54 rels/sec, ETA 0 sec)\n5709 rels found: 3543 full + 2166 from 29963 partial, (76230.56 rels/sec, ETA 0 sec)\n5978 rels found: 3669 full + 2309 from 30944 partial, (76341.15 rels/sec)\n\nretained1\t2fde4f28afabf1978d3cdf7d42d2b36716f314aed91cb483e1\t686c22d9cc25b29a07271735b\t755a6ed8ca77371041721b673\t729779625\t732314000\t2\t2\t729659875\t110792\nSIQS elapsed time = 0.4929 seconds\n\n\n***factors found***\nPRP30 = 581105166916187444953705723507\nPRP30 = 517074713408840140698332263259\n",
+    "service_stderr": "yafu audit peak=1 samples=1043\n",
+    "errors": [
+      {
+        "repeat": 0,
+        "bits": 198,
+        "arm": "yafu",
+        "workers": 1,
+        "seed": "990103443",
+        "group": "warm",
+        "n_hex": "2fde4f28afabf1978d3cdf7d42d2b36716f314aed91cb483e1",
+        "reason": "not enough values to unpack (expected 10, got 0)"
+      },
+      {
+        "repeat": 0,
+        "bits": 198,
+        "arm": "yafu",
+        "workers": 1,
+        "seed": "",
+        "group": "",
+        "n_hex": "",
+        "reason": "extra lines"
+      }
+    ],
+    "files": [
+      "factor.log"
+    ]
+  }
+]
