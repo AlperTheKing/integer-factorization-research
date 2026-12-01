@@ -1,0 +1,9 @@
+{
+  "sha256": {
+    "bridge.c": "d0074febd006d71b82734b296f91efbeb6acba3258dd01b970f707fe8cf803ad",
+    "libflint.dylib": "c80de11f3383c1d5cbe9fa9b1cc82a9c475e7bbfde5dfb7bf68f92a9f8781d7f",
+    "fixtures.h": "9927fbcf4d1fd4774457da3b2ac22d32289bcc09b07b1c3e0ad822eda3094d6e",
+    "flint.dylib": "07b387d42a160afe937831e3dcf64ecbee8bb6892e3e0e238a2a762e55f1161c"
+  },
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)"
+}

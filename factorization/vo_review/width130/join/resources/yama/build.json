@@ -1,0 +1,9 @@
+{
+  "revision": "dd5868b72079cff56db12672eb454fead6c4ef55",
+  "cargo_lock_sha256": "cd5b2440c5f64ad33b33592dbb604c16e58feecddf6c6a3ec337afe9accce60b",
+  "rustflags": "",
+  "manifest_sha256": "7208f52b7bd0cdcad04689e1dca10c39f08d366adf110de4ddef99488c4b8088",
+  "adapter_sha256": "20e46a6402f01b13fb8f38ee70eed7e009d917ac1570dc5d7dd9228a9751a9a6",
+  "dylib_sha256": "0710c52256e058a0e192f8a9d37339779063eff9f9c6eddc7f80b0b0343039fc",
+  "rustc": "rustc 1.100.1 (20ddd0171 2026-11-25)\nbinary: rustc\ncommit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf\ncommit-date: 2026-11-25\nhost: aarch64-apple-darwin\nrelease: 1.100.1\nLLVM version: 23.1.5\n"
+}

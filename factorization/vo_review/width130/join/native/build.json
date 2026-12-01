@@ -1,0 +1,35 @@
+{
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "caps": {
+    "0": 0,
+    "2": 15,
+    "4": 20,
+    "7": 25,
+    "11": 30
+  },
+  "sources": {
+    "vo_siqs208.c": "ce51ed51f7675de755d9bd48952fa40f1c81b2c80da5251acee6d3d3edbc1c8b",
+    "libgmp.dylib": "9e9030352a38d1397fd23dccec5397c260890d2a54e9164b579c96548a9fd531",
+    "libtifa.0.5.1.dylib": "37f12389cd20b5ed140c9cb4c2fc68780053c035a1bcabd7e155979a99f6f2be",
+    "bridge.c": "d0074febd006d71b82734b296f91efbeb6acba3258dd01b970f707fe8cf803ad",
+    "inputs.tsv": "7208f52b7bd0cdcad04689e1dca10c39f08d366adf110de4ddef99488c4b8088",
+    "tifa_factor.c": "41785da1bec66c873dfae0e2339ae059f95b0440a588fa2a82f95e8b2ffca390",
+    "ecm_schedule.c": "e72c8158ee6cf8548825f259c80f21919a0d615adf8467a4bc2d9b02cb9db9bc",
+    "vo_siqs208.h": "c961da9eb5388c5b49c80f01ebb80301bc3512180b1b3424d65dd4129063f04d",
+    "fixtures.h": "9927fbcf4d1fd4774457da3b2ac22d32289bcc09b07b1c3e0ad822eda3094d6e"
+  },
+  "bridge_sha256": "46d90041e9352fe7863e51b8ab6929ca501133a53d83fda94235a7f1d2eaf6bb",
+  "tifa_object_set": "d5009ba6fab7b2e638a05ed39abce2c9899ce0e2b881ec9790a67a9c7aa818cd",
+  "dylibs": {
+    "join0.dylib": "5ec736a3a2c8c10cd0c009e7874ed7b65b8614b314fbc7c7205005667da80cea",
+    "join0-observed.dylib": "06cea860ffa9b1103d6c7b0af1a905c9fa9a024d6eee53832f6fa7b63d483539",
+    "join2.dylib": "a3cdbdff7370d7df28d71cf3243aed5c262b8f1b2623f21da283ce492e67aba6",
+    "join2-observed.dylib": "3cfc894842110a151835b88a7a52be1552c13a12f3ce14e13807f1b0d85976c8",
+    "join4.dylib": "eeb609b3c38073a65dc08552e5b4268bd041d519416ee2145d78db2d5968a477",
+    "join4-observed.dylib": "a1c5b38c032dfe0d271d430403afdbf329a9e5d32346ecb111d74c418cfccf5d",
+    "join7.dylib": "4c89ea09b908e2127d86900ef89d2f5abd4b39ad7128609b222bea53c551251d",
+    "join7-observed.dylib": "baaeccac6c44a26f5cbed8277a996781efa481f5e9a098d5a5421db0d7ebdb2d",
+    "join11.dylib": "2db9be4c96ce3b159311cf5fffc7c6a4507d1f0d8f6da054b2bebcd904d6e44d",
+    "join11-observed.dylib": "bde103ded58c6082b5272327ca66f5e09220860e95e8f4763883ef9b8d3d8a76"
+  }
+}

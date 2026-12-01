@@ -38,6 +38,8 @@ The width of the factors affects the cost of validation. On a previous 384-input
 
 ## Implementation benchmarks
 
+On 120 previously unused semiprimes of 130 bits, a fixed combination of TIFA’s early stages and the VO208 sieve took 2.038 ms per complete factorization in a six-reference replay. The best stock mean was 2.217 ms for TIFA 0.5.2. Direct VO remained faster on all sixty inputs in the three largest smaller-factor classes. The combined service used 5.95–5.97 MiB of additional peak resident memory in a separate run. [Frozen mixture, timings and peak memory](factorization/vo_review/width130/join/README.md)
+
 Among 60 new 130-bit semiprimes, the fastest measured full implementation depended on the smaller prime. On ten balanced products VO208 averaged 2.670 ms against 3.256 ms for msiqs. When the smaller prime was 18 or 28 bits, stock general-policy TIFA took 0.082 or 0.282 ms against 2.911 or 2.834 ms for VO. All timings include both A4 checks. [Factor-width experiment](factorization/vo_review/width130/README.md)
 
 Two same-width panels of 60 inputs give 1.340× and 1.331× perfect per-input selection speedups over the fastest fixed full implementation at equal weights. On the second panel a live single-worker hybrid tried TIFA under a frozen deadline before switching to VO. It took 4.286 ms per input against 2.327 ms for direct TIFA. [Selection ceilings](factorization/vo_review/width130/selection.md) · [Live comparison](factorization/vo_review/width130/deadline/live.md)

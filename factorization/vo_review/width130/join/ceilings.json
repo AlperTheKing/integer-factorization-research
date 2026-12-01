@@ -1,0 +1,68 @@
+{
+  "join11": {
+    "equal_width_speed_ratio": "1410611/1285763",
+    "min_over_width_mixtures": "106329619/125810621",
+    "max_over_width_mixtures": "16448452640661487/14466570255055164",
+    "attaining_mix": {
+      "18": "37946958/146597957",
+      "65": "108650999/146597957"
+    },
+    "dual_reference_weights": {
+      "tifa": "4798311382941651/4822190085018388",
+      "vo_default": "23878702076737/4822190085018388"
+    }
+  },
+  "free_choice_among_five_per_input": {
+    "equal_width_speed_ratio": "266605479/206872999",
+    "min_over_width_mixtures": "112371083/112431545",
+    "max_over_width_mixtures": "16448452640661487/12328600279456843",
+    "attaining_mix": {
+      "18": "37946958/146597957",
+      "65": "108650999/146597957"
+    },
+    "dual_reference_weights": {
+      "tifa": "12226191569090537/12328600279456843",
+      "vo_default": "102408710366306/12328600279456843"
+    }
+  },
+  "free_choice_among_all_eight_per_input": {
+    "equal_width_speed_ratio": "533210958/410927827",
+    "min_over_width_mixtures": "106329619/105797623",
+    "max_over_width_mixtures": "16448452640661487/12219962441804360",
+    "attaining_mix": {
+      "18": "37946958/146597957",
+      "65": "108650999/146597957"
+    },
+    "dual_reference_weights": {
+      "tifa": "6057380986869639/6109981220902180",
+      "vo_default": "52600234032541/6109981220902180"
+    }
+  },
+  "failure_only_stopping": {
+    "train": {
+      "minimax_slowdown": "309682368807421/263135383651441",
+      "best_pure_slowdown": "61412877/51890459",
+      "curve_cap_weights": {
+        "join7": "16652013886538/263135383651441",
+        "join11": "246483369764903/263135383651441"
+      },
+      "dual_width_weights": {
+        "28": "28745936201224/789406150954323",
+        "65": "760660214753099/789406150954323"
+      }
+    },
+    "holdout_retrospective_optimum": {
+      "minimax_slowdown": "576571400345565/536513969374328",
+      "best_pure_slowdown": "114390501/106329619",
+      "curve_cap_weights": {
+        "join4": "1262827038147/48773997215848",
+        "join7": "47511170177701/48773997215848"
+      },
+      "dual_width_weights": {
+        "28": "2343190818353/146321991647544",
+        "48": "143978800829191/146321991647544"
+      }
+    },
+    "holdout_slowdown_at_training_weights": "32915058027435109410301/27979085089076550330979"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "release": "0.5.2",
+  "source_url": "https://pypi.org/project/tifa-factor/0.5.2/",
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+  "cmake_args": [
+    "-G",
+    "Unix Makefiles",
+    "-DCMAKE_C_COMPILER=/usr/bin/clang",
+    "-DCMAKE_BUILD_TYPE=Release",
+    "-DCMAKE_C_FLAGS_RELEASE=-O3",
+    "-DCMAKE_EXPORT_COMPILE_COMMANDS=ON",
+    "-DTIFA_BUILD_TESTS=OFF",
+    "-DTIFA_BUILD_BENCH=ON",
+    "-DTIFA_BUILD_PYTHON=OFF",
+    "-DTIFA_USE_BAKED_TUNING=OFF",
+    "-DTIFA_TUNING_DIR=",
+    "-DTIFA_GENERATE_DOXYGEN_DOC=OFF",
+    "-DGMP_INCDIR=/opt/homebrew/opt/gmp/include",
+    "-DGMP_LIBDIR=/opt/homebrew/opt/gmp/lib"
+  ],
+  "sources": {
+    "inputs.tsv": "7208f52b7bd0cdcad04689e1dca10c39f08d366adf110de4ddef99488c4b8088",
+    "fixtures.h": "9927fbcf4d1fd4774457da3b2ac22d32289bcc09b07b1c3e0ad822eda3094d6e",
+    "tifa104-upstream-052.tar.gz": "602fc976c0fbb284da3b9274be6487c964e9f769bd5d107864b7e32830d16bca",
+    "tifa_factor.c": "41785da1bec66c873dfae0e2339ae059f95b0440a588fa2a82f95e8b2ffca390",
+    "ecm_schedule.c": "3b3a7f0f4b034421b50cca14150751ae13bbdd4f9caf11abb1bd6aee05369641",
+    "vo_siqs208.c": "ce51ed51f7675de755d9bd48952fa40f1c81b2c80da5251acee6d3d3edbc1c8b",
+    "libtifa.0.5.2.dylib": "043da7836548283cbfcd182ff4055e4f25d375e47de286667dc74e2d72992211"
+  },
+  "bridge_sha256": "46d90041e9352fe7863e51b8ab6929ca501133a53d83fda94235a7f1d2eaf6bb",
+  "tifa_object_set": "d257a149542efe1252348279c5de9fa62f3a2808bcd94c1af2fe78c944e83132",
+  "dylibs": {
+    "tifa052.dylib": "16e67c71b545defd4db100c6c31637717d1a425aa5c628a2be6df9ba38cc8d6c",
+    "join052.dylib": "145b72435c16f913ea34d45ba69e99015a7e652660133ca6d874a7a884560f4d"
+  }
+}

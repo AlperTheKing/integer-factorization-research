@@ -1,0 +1,8 @@
+width	inputs	candidate	stock	ratio_stock_over_candidate	ci_2_5pct	ci_97_5pct	candidate_faster_inputs
+18	20	join11	tifa	0.967140	0.952633	0.981955	4
+28	20	join11	tifa	0.987010	0.971739	1.002031	8
+38	20	join11	tifa	1.074236	0.974297	1.111857	12
+48	20	join11	vo_default	0.845156	0.836330	0.853416	0
+58	20	join11	vo_default	0.846755	0.837492	0.854925	0
+65	20	join11	vo_default	0.851033	0.845971	0.856114	0
+all	120	join11	tifa	1.097100	1.074022	1.119907	75

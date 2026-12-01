@@ -33,7 +33,7 @@ def read_times(path=HERE / "calls.tsv.gz"):
 
 def matrix_game(payoff):
     """Solve max sum x subject to A x <= 1 by Bland's simplex rule."""
-    n, m = len(payoff), len(ARMS)
+    n, m = len(payoff), len(payoff[0])
     basic = list(range(m, m+n))
     tab = [list(row) + [Q(i == k) for k in range(n)] + [Q(1)] for i, row in enumerate(payoff)]
     tab.append([Q(-1)]*m + [Q(0)]*(n+1))
