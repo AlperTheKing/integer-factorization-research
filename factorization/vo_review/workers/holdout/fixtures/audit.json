@@ -1,0 +1,26 @@
+{
+  "source_commit": "8e13235962d0e369da234d784e716ac594143f63",
+  "seeds": [
+    990103443,
+    703621535
+  ],
+  "balanced": 18,
+  "warm": 6,
+  "distinct_FLINT_proven_labels": 48,
+  "input_sha256": "eee8dec5898477b44a2633613aa870e8bf559ae173e924c7d5631ef75701367f",
+  "indexed_public_data_blobs": 2601,
+  "path_oid_list_sha256": "2e0deb1a1ea539e5a534bb7086b5b04a3ff71cec9d0734c51489c53ca4536c96",
+  "named_tabular_manifest_count": 172,
+  "manifest_index_sha256": "104dd3c63b39621704fce95e497bfaa364ce7e69786622289c0df369ddf9efbc",
+  "named_tables_with_parseable_moduli": 170,
+  "distinct_previous_moduli_gcd_checked": 27579,
+  "distinct_explicit_previous_pq": 39184,
+  "preceding_sha256": {
+    "bench": "cde9ccaecf0ac434e3f0e62de381054bc046fe58b89ffdd8d442e0bb5326676f",
+    "transfer": "2226fde85f7195946867107f8497051030325d58dc560c48d9f2bb9a37563536"
+  },
+  "shared_labels": 0,
+  "shared_factors_of_moduli": 0,
+  "shared_decimal_or_hex_literals_in_public_data_blobs": 0,
+  "FLINT_sha256": "c80de11f3383c1d5cbe9fa9b1cc82a9c475e7bbfde5dfb7bf68f92a9f8781d7f"
+}
